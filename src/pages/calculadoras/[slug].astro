@@ -6,7 +6,7 @@
  */
 import { render } from 'astro:content';
 import PaginaSeo from '../../components/seo/PaginaSeo.astro';
-import { publicadas, portada, enlacesDe, faqPage, url, type Entrada } from '../../lib/seo';
+import { publicadas, portada, enlacesDe, faqPage, url, type Entrada, oculta } from '../../lib/seo';
 import { SITE } from '../../consts';
 
 export async function getStaticPaths() {
@@ -42,6 +42,7 @@ const enlaces = await enlacesDe('calculadora', c.id, { nicho: c.data.nicho, proc
   portada={img}
   datos={datos}
   enlaces={enlaces}
+  oculta={oculta('calculadoras', c)}
   cuerpo={c.body}
   diagrama={{ nicho: c.data.nicho, proceso: c.data.proceso }}
 >

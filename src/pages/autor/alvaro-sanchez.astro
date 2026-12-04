@@ -7,11 +7,11 @@
 import { Image } from 'astro:assets';
 import Layout from '../../layouts/Layout.astro';
 import CTAFunnel from '../../components/seo/CTAFunnel.astro';
-import { AUTOR, persona, publicadas, url } from '../../lib/seo';
+import { AUTOR, persona, visibles, url } from '../../lib/seo';
 import { ruta } from '../../rutas';
 import foto from '../../assets/equipo/alvaro-sanchez.png';
 
-const articulos = (await publicadas('blog')).sort((a, b) => b.data.fecha.getTime() - a.data.fecha.getTime()).slice(0, 12);
+const articulos = (await visibles('blog')).sort((a, b) => b.data.fecha.getTime() - a.data.fecha.getTime()).slice(0, 12);
 const perfil = {
   '@type': 'ProfilePage',
   mainEntity: {
