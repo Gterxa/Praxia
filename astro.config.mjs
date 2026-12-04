@@ -17,7 +17,12 @@ const analitica = cspAnalitica(idsAnalitica(loadEnv(process.env.NODE_ENV ?? 'pro
 // https://astro.build/config
 export default defineConfig({
   site: SITE.url,
-  trailingSlash: 'ignore',
+  // Una sola dirección por página: sin barra final. Antes ('ignore') las dos
+  // versiones respondían 200, el canonical y los enlaces iban sin barra y el
+  // sitemap con barra: Google recibía señales cruzadas (dic-2026). Con 'never'
+  // el sitemap sale sin barra y el adaptador de Vercel redirige (308) la
+  // versión con barra a la sin barra.
+  trailingSlash: 'never',
   // El sitio sigue siendo estático. El adaptador solo existe para la única ruta
   // de servidor, /api/funnel (prerender = false), que guarda el funnel en GHL.
   adapter: vercel(),
