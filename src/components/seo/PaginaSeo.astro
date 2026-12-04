@@ -44,9 +44,11 @@ interface Props {
   tipoOG?: 'website' | 'article';
   /** Diagrama de flujo animado (src/lib/flujos.ts). Sin proceso: el principal del rubro. */
   diagrama?: { nicho: Nicho; proceso?: Proceso };
+  /** Página de un rubro que hoy no se promociona: noindex (ver RUBROS_ACTIVOS). */
+  oculta?: boolean;
 }
 
-const { d, antetitulo, migas, portada, datos, enlaces, cuerpo = '', preguntaCierre, tituloDemo, tipoOG = 'website', diagrama } =
+const { d, antetitulo, migas, portada, datos, enlaces, cuerpo = '', preguntaCierre, tituloDemo, tipoOG = 'website', diagrama, oculta = false } =
   Astro.props;
 const minutos = Math.max(2, Math.round((cuerpo.split(/\s+/).length + d.tldr.join(' ').split(/\s+/).length) / 200));
 const actualizado = d.actualizado ?? d.fecha;
@@ -61,6 +63,7 @@ const compartir = encodeURIComponent(`${d.titulo} ${urlPagina}`);
   imagen={portada?.og}
   migas={migas}
   tipoOG={tipoOG}
+  noIndex={oculta}
   contextoWhatsApp={`leí «${d.titulo}» y quiero conversar`}
 >
   <article class="contenedor pagina-seo">

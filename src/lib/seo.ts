@@ -10,7 +10,7 @@
 import { getCollection, type CollectionEntry } from 'astro:content';
 import { existsSync } from 'node:fs';
 import { SITE } from '../consts';
-import { INFO_PROCESO, type Proceso } from './procesos';
+import { INFO_PROCESO, rubroActivo, type Proceso } from './procesos';
 
 export type Coleccion = 'nichos' | 'ciudades' | 'nichoProceso' | 'nichoCiudad' | 'blog' | 'comparativas' | 'calculadoras';
 export type Entrada<C extends Coleccion> = CollectionEntry<C>;
@@ -23,6 +23,25 @@ export async function publicadas<C extends Coleccion>(c: C): Promise<Entrada<C>[
 
 /** «ecommerce--atencion.md» → ['ecommerce', 'atencion']. */
 export const partes = (id: string) => id.split('--');
+
+/** El rubro al que pertenece una entrada (undefined si es contenido general). */
+export function rubroDe<C extends Coleccion>(c: C, e: Entrada<C>): string | undefined {
+  if (c === 'nichos') return e.id;
+  if (c === 'nichoProceso' || c === 'nichoCiudad') return partes(e.id)[0];
+  if (c === 'ciudades') return undefined;
+  return (e.data as { nicho?: string }).nicho;
+}
+
+/** Página de un rubro que hoy no se promociona: noindex y fuera de índices (ver RUBROS_ACTIVOS). */
+export const oculta = <C extends Coleccion>(c: C, e: Entrada<C>) => !rubroActivo(rubroDe(c, e));
+
+/**
+ * Lo publicado y promocionado: lo que va en índices, enlaces internos y la
+ * home. Las páginas ocultas se siguen generando con `publicadas`.
+ */
+export async function visibles<C extends Coleccion>(c: C): Promise<Entrada<C>[]> {
+  return (await publicadas(c)).filter((e) => !oculta(c, e));
+}
 
 export const url = {
   nicho: (nicho: string) => `/soluciones/${nicho}`,
@@ -71,14 +90,15 @@ const grupo = (titulo: string, enlaces: Enlace[]): GrupoEnlaces[] => (enlaces.le
 
 /** Todo lo publicado, una sola vez por build. */
 async function todo() {
+  // Solo lo visible: ninguna página enlaza a un rubro oculto.
   const [nichos, ciudades, nichoProceso, nichoCiudad, blog, comparativas, calculadoras] = await Promise.all([
-    publicadas('nichos'),
-    publicadas('ciudades'),
-    publicadas('nichoProceso'),
-    publicadas('nichoCiudad'),
-    publicadas('blog'),
-    publicadas('comparativas'),
-    publicadas('calculadoras'),
+    visibles('nichos'),
+    visibles('ciudades'),
+    visibles('nichoProceso'),
+    visibles('nichoCiudad'),
+    visibles('blog'),
+    visibles('comparativas'),
+    visibles('calculadoras'),
   ]);
   return { nichos, ciudades, nichoProceso, nichoCiudad, blog, comparativas, calculadoras };
 }

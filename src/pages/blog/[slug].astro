@@ -1,7 +1,7 @@
 ---
 import { render } from 'astro:content';
 import PaginaSeo from '../../components/seo/PaginaSeo.astro';
-import { publicadas, portada, enlacesDe, article, faqPage, persona, url, type Entrada } from '../../lib/seo';
+import { publicadas, portada, enlacesDe, article, faqPage, persona, url, type Entrada, oculta } from '../../lib/seo';
 
 export async function getStaticPaths() {
   const [blog, nichos] = await Promise.all([publicadas('blog'), publicadas('nichos')]);
@@ -25,6 +25,7 @@ const enlaces = await enlacesDe('blog', b.id, { nicho: b.data.nicho, ciudad: b.d
   portada={img}
   datos={datos}
   enlaces={enlaces}
+  oculta={oculta('blog', b)}
   cuerpo={b.body}
   tipoOG="article"
   diagrama={b.data.nicho ? { nicho: b.data.nicho, proceso: b.data.proceso } : undefined}

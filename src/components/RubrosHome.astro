@@ -1,0 +1,121 @@
+---
+/**
+ * Industrias en la home: un enlace a la página de cada rubro activo.
+ *
+ * La home es la página con más autoridad del sitio y, hasta dic-2026, en su
+ * contenido solo enlazaba al funnel: Google entraba y no encontraba camino a
+ * las páginas de rubro. Los rubros salen de RUBROS_ACTIVOS (src/lib/procesos.ts)
+ * vía `visibles`, así que esta sección cambia sola si se activa o se oculta uno.
+ */
+import Seccion from './Seccion.astro';
+import CabeceraSeccion from './CabeceraSeccion.astro';
+import Icon from './Icon.astro';
+import { visibles, url } from '../lib/seo';
+import { ruta } from '../rutas';
+
+const rubros = (await visibles('nichos')).sort((a, b) => a.data.orden - b.data.orden);
+---
+
+{
+  rubros.length > 0 && (
+    <Seccion id="industrias" class="seccion-cosmoq">
+      <CabeceraSeccion etiqueta="Industrias" icono="personas">
+        <h2 slot="titulo" class="revelar" style="--i:0">
+          Soluciones por industria
+        </h2>
+        <p slot="subtitulo" class="lead text-texto-2 revelar" style="--i:1">
+          Empresas con varias sedes, obras o frentes, donde ya sabemos qué automatizar primero.
+        </p>
+      </CabeceraSeccion>
+
+      <ul class="rubros-home mt-10" role="list">
+        {rubros.map((r, i) => (
+          <li class="revelar-item" style={`--i:${i + 2}`}>
+            <a href={ruta(url.nicho(r.id))} class="tarjeta rubro-home">
+              <h3 class="rubro-home-nombre">{r.data.nombre}</h3>
+              <p class="text-texto-2">{r.data.seoDescripcion}</p>
+              <span class="rubro-home-mas mono">
+                Ver qué automatizar
+                <Icon nombre="flecha" tamano={16} />
+              </span>
+            </a>
+          </li>
+        ))}
+      </ul>
+
+      <p class="mt-8 text-center revelar" style={`--i:${rubros.length + 2}`}>
+        <a href={ruta('/soluciones')} class="enlace-rubros">
+          Ver todas las soluciones por industria
+        </a>
+      </p>
+    </Seccion>
+  )
+}
+
+<style>
+  .rubros-home {
+    display: grid;
+    gap: 1rem;
+  }
+
+  @media (min-width: 48rem) {
+    .rubros-home {
+      grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+      gap: 1.25rem;
+    }
+  }
+
+  .rubro-home {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    height: 100%;
+    text-decoration: none;
+  }
+
+  .rubro-home:focus-visible {
+    outline: 2px solid var(--color-linea-viva);
+    outline-offset: 3px;
+  }
+
+  .rubro-home:active {
+    transform: translateY(-1px);
+  }
+
+  .rubro-home-nombre {
+    font-size: 1.1875rem;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    color: var(--color-texto);
+  }
+
+  .rubro-home-mas {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-top: auto;
+    padding-top: 0.5rem;
+    color: var(--color-brasa);
+  }
+
+  .enlace-rubros {
+    color: var(--color-texto);
+    text-decoration: underline;
+    text-decoration-color: var(--color-brasa);
+    text-underline-offset: 4px;
+    transition: color 200ms var(--ease-suave);
+  }
+
+  .enlace-rubros:hover {
+    color: var(--color-brasa-alto);
+  }
+
+  .enlace-rubros:focus-visible {
+    outline: 2px solid var(--color-linea-viva);
+    outline-offset: 3px;
+  }
+
+  .enlace-rubros:active {
+    color: var(--color-brasa);
+  }
+</style>

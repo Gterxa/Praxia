@@ -1,7 +1,7 @@
 ---
 import Indice from '../../components/seo/Indice.astro';
-import { publicadas, url } from '../../lib/seo';
-const [blog, nichos] = await Promise.all([publicadas('blog'), publicadas('nichos')]);
+import { visibles, url } from '../../lib/seo';
+const [blog, nichos] = await Promise.all([visibles('blog'), visibles('nichos')]);
 const orden = nichos.sort((a, b) => a.data.orden - b.data.orden);
 const recientes = (lista: typeof blog) => lista.sort((a, b) => b.data.fecha.getTime() - a.data.fecha.getTime());
 const grupos = [

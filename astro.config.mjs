@@ -7,7 +7,10 @@ import vercel from '@astrojs/vercel';
 import { loadEnv } from 'vite';
 
 import { SITE } from './src/consts.ts';
+import { esDeRubroOculto } from './src/lib/rubros-sitemap.ts';
 import { cspAnalitica, idsAnalitica } from './src/analitica.ts';
+
+const rubroOculto = esDeRubroOculto();
 
 // GA4, Meta y Clarity entran a la CSP solo si su ID está en el entorno del
 // build (Vercel o .env). Mismo criterio que Layout.astro para montar los scripts.
@@ -33,7 +36,9 @@ export default defineConfig({
       // se buildean porque viven en src/pages, pero no son contenido del sitio.
       // /diagnostico-gratis es la página de anuncios (funnel VSL): noindex y fuera.
       // /confirmado es el destino del botón «Sí, ahí estaré» de los recordatorios: noindex y fuera.
-      filter: (pagina) => !/\/(legal|privacidad|pruebas|diagnostico-gratis|funnel|confirmado)\/?/.test(pagina),
+      // Los rubros que hoy no se promocionan (RUBROS_ACTIVOS en src/lib/procesos.ts) también quedan fuera.
+      filter: (pagina) =>
+        !/\/(legal|privacidad|pruebas|diagnostico-gratis|funnel|confirmado)\/?/.test(pagina) && !rubroOculto(pagina),
     }),
   ],
 
