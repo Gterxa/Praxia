@@ -1,44 +1,78 @@
 # Praxia
 
-> Praxia es una empresa peruana de software que automatiza con IA los procesos que un negocio hace a mano: atención por WhatsApp, agenda de citas, seguimiento de clientes, documentos, reportes y contenido. También hace páginas web, SEO y seguridad y mantenimiento. Valida cada idea en 15 minutos, sin costo, y la construye en 2 a 4 semanas sobre las herramientas que el negocio ya usa (WhatsApp, correo, Excel, su web).
+> Praxia es una empresa peruana de ingenieros de sistemas que construye software e inteligencia artificial a medida para empresas con muchas áreas. Trabaja el sistema completo de la empresa: captura de datos, tableros para gerencia, automatizaciones y asistentes de IA conectados a lo que la empresa ya usa. Al pago total, el código y los datos son del cliente y corren en su nube, sin licencia ni cobro por usuario.
 
-- Sede: Laurel Rosa 248, Surquillo, Lima 15038, Perú
-- Atiende: Perú, Latinoamérica y negocios latinos en Estados Unidos, en remoto por videollamada y WhatsApp
-- Horario: lunes a sábado de 9:00 a 19:00 (hora de Lima)
-- Teléfono / WhatsApp: +51 941 639 094
+- Razón social: Praxia Customer Growth Management S.A.C. (RUC 20616777344)
+- Sede: Surquillo, Lima, Perú
+- Atiende: Perú, Latinoamérica y empresas latinas en Estados Unidos
+- WhatsApp: +51 941 639 094
 - Correo: contacto@trypraxia.tech
+- Contacto: https://www.trypraxia.tech/contacto/
+- LinkedIn: https://www.linkedin.com/company/trypraxia/
 - Instagram: https://www.instagram.com/praxias.ai/
-- Google Maps: https://maps.google.com/?cid=7632389877815695382
-
-## Servicios
-
-- [Automatización con IA: qué se puede automatizar](https://www.trypraxia.tech/que-puedes-automatizar): las seis capacidades.
-- [Atención y respuestas por WhatsApp](https://www.trypraxia.tech/que-puedes-automatizar/atencion-y-respuestas): chatbot con IA que responde a cualquier hora y deriva a una persona cuando hace falta.
-- [Citas y recordatorios](https://www.trypraxia.tech/que-puedes-automatizar/citas-y-recordatorios): agenda, confirmación y recordatorios automáticos por WhatsApp.
-- [Clientes y seguimiento](https://www.trypraxia.tech/que-puedes-automatizar/clientes-y-seguimiento): registro de consultas y reactivación de clientes.
-- [Documentos y archivo](https://www.trypraxia.tech/que-puedes-automatizar/documentos-y-archivo): clasificación y archivo automático de documentos.
-- [Reportes y control](https://www.trypraxia.tech/que-puedes-automatizar/reportes-y-control): resúmenes y alertas semanales sin armar un Excel.
-- [Contenido y presencia](https://www.trypraxia.tech/que-puedes-automatizar/contenido-y-presencia): publicaciones listas para aprobar.
-- [Servicios: web, SEO, seguridad y mantenimiento](https://www.trypraxia.tech/servicios)
-- [Soluciones mayores](https://www.trypraxia.tech/soluciones-mayores): espacios de trabajo para archivos grandes de documentos.
-
-## Cómo trabajan
-
-- [Cómo trabajamos](https://www.trypraxia.tech/como-trabajamos): 4 pasos — conversación de 15 minutos, validación con precio y plazo, construcción en 2 a 4 semanas, capacitación.
-- [Preguntas frecuentes](https://www.trypraxia.tech/preguntas-frecuentes): plazos, precio, factura, propiedad del sistema, datos.
-- [Seguridad y datos](https://www.trypraxia.tech/seguridad)
-- [Nosotros](https://www.trypraxia.tech/nosotros)
-- [Diagnóstico gratis (formulario y agenda)](https://www.trypraxia.tech/funnel)
 
 ## Datos clave
 
-- El precio se da en la llamada de validación, según el alcance. La validación no tiene costo.
-- Emiten factura. Sin contratos de permanencia.
-- El sistema entregado (código, accesos, documentación) es del cliente.
+- El sistema que Praxia construye es del cliente al pago total: código y datos, en su nube, sin licencia ni cobro por usuario.
+- Cada sistema pasa una prueba de intrusión antes de salir a producción.
+- Praxia acompaña al equipo del cliente durante 30 días después de la entrega.
+- La primera llamada es gratuita. La inversión se define por alcance, después del diagnóstico.
+- Praxia emite factura y trabaja con contrato.
 
-## Soluciones por rubro y ciudad
+## Servicios
 
-- [Soluciones por rubro](https://www.trypraxia.tech/soluciones): qué automatizar en ecommerce, wellness, inmobiliarias, concesionarias, clínicas privadas, estudios de abogados, contratistas mineros y constructoras.
-- [Ciudades](https://www.trypraxia.tech/ciudades): Lima, Arequipa, Trujillo, Ciudad de México, Monterrey, Bogotá, Medellín, Santiago, Miami, Houston, Los Ángeles, Dallas y Nueva York. Todas se atienden en remoto; la única sede es Surquillo, Lima.
-- [Blog](https://www.trypraxia.tech/blog): respuestas cortas a lo que pregunta un dueño antes de automatizar.
-- [Calculadoras](https://www.trypraxia.tech/calculadoras): cuánto pierde un negocio por hacerlo a mano, con sus propios números.
+- [Todos los servicios](https://www.trypraxia.tech/servicios/): Del diagnóstico de IA al soporte: doce servicios para diseñar, construir y cuidar el sistema que une las áreas de tu empresa. El código queda a tu nombre.
+- [Asistentes de IA para atención](https://www.trypraxia.tech/servicios/asistentes-ia-atencion/): Asistentes de IA que responden llamadas y mensajes con los datos reales de tu empresa, agendan y derivan a una persona. Conectados a tu sistema.
+- [Automatización administrativa](https://www.trypraxia.tech/servicios/automatizacion-administrativa/): Planillas, facturas y documentos pasan a tu sistema: cada dato se ingresa una vez y tu equipo administrativo deja de copiar entre programas.
+- [Automatización comercial](https://www.trypraxia.tech/servicios/automatizacion-comercial/): Seguimiento de prospectos, clientes antiguos, anuncios y reseñas desde un solo sistema con IA, conectado a tus ventas y a tu facturación.
+- [CRM a medida](https://www.trypraxia.tech/servicios/crm-medida/): Clientes, prospectos y ventas en un CRM propio, armado sobre tus etapas y conectado al resto de tu sistema. Sin cobro por usuario y a tu nombre.
+- [Diagnóstico de IA](https://www.trypraxia.tech/servicios/diagnostico-ia/): Revisamos el software que pagas y el trabajo que tu equipo hace a mano. Recibes un plan escrito de dónde la IA rinde y dónde no.
+- [Herramientas y capacitación en IA](https://www.trypraxia.tech/servicios/herramientas-capacitacion-ia/): Elegimos las herramientas de IA para cada puesto, capacitamos a tu equipo con su trabajo real y dejamos reglas claras para cuidar tus datos.
+- [Implementación de IA](https://www.trypraxia.tech/servicios/implementacion-ia/): Construimos el sistema con IA que definió el diagnóstico, lo conectamos con tus programas actuales y capacitamos a tu equipo. El código es tuyo.
+- [Integración con lo que ya usas](https://www.trypraxia.tech/servicios/integracion-sistemas/): Conectamos tu contabilidad y tus programas actuales con un sistema a medida, para que cada dato se ingrese una sola vez. Las conexiones son tuyas.
+- [Seguridad de IA](https://www.trypraxia.tech/servicios/seguridad-ia/): Reglas y controles para usar IA con datos sensibles: accesos por rol, puntos de aprobación y registro de cada acción. Prueba de intrusión incluida.
+- [Sistema integral a medida](https://www.trypraxia.tech/servicios/sistema-integral-medida/): Almacén, ventas, despacho, compras y facturación en un solo sistema hecho a tu forma de trabajar. Al pago total, el código y los datos son tuyos.
+- [Software con IA a medida](https://www.trypraxia.tech/servicios/software-ia-medida/): Un sistema propio con agentes y asistentes de IA, armado sobre tu forma de trabajar. Al pago total, el código y los datos son de tu empresa.
+- [Soporte y hosting](https://www.trypraxia.tech/servicios/soporte-hosting/): Plan opcional de monitoreo, parches de seguridad, correcciones y hosting para el sistema que construimos. El código y la nube siguen a tu nombre.
+
+## Industrias
+
+- [Todas las industrias](https://www.trypraxia.tech/industrias/): Concesionarias, clínicas, constructoras, inmobiliarias, minería, legal y más: qué construimos para cada rubro, con las palabras y las reglas de ese rubro.
+- [Empresas con muchas áreas](https://www.trypraxia.tech/empresas-muchas-areas/): Un solo sistema para todas tus áreas y sedes: el mismo proceso, un registro único de clientes y reportes que se arman solos. Hecho a medida y tuyo.
+- [Agroindustria](https://www.trypraxia.tech/industrias/agroindustria/): Software e IA a medida para agroindustria: campo, planta y exportación con trazabilidad por lote y gastos por campaña en un solo sistema tuyo.
+- [Clínicas privadas](https://www.trypraxia.tech/industrias/clinicas/): Agenda, admisión, caja, laboratorio y facturación de tu clínica en un solo sistema con IA, conectado a tu sistema de historias. El código es tuyo.
+- [Concesionarias de autos](https://www.trypraxia.tech/industrias/concesionarias/): Ventas, taller, repuestos, almacén y facturación de tu concesionaria en un solo sistema con IA. El código y los datos son tuyos al pago total.
+- [Constructoras](https://www.trypraxia.tech/industrias/constructoras/): Control de obra, compras, almacén, cuadrillas y valorizaciones en un solo sistema con IA para tu constructora. El código y los datos son tuyos.
+- [Ecommerce](https://www.trypraxia.tech/industrias/ecommerce/): Pedidos, inventario, despacho, atención y recompra de tu marca en un solo sistema con IA, conectado a tu tienda en línea. El código es tuyo.
+- [Educación](https://www.trypraxia.tech/industrias/educacion/): Software e IA a medida para colegios e institutos con varias sedes: admisión, pensiones, comunicación con familias y reportes en un sistema.
+- [Grupos de empresas](https://www.trypraxia.tech/industrias/grupos-empresas/): Las cifras de todas tus razones sociales en una sola vista, con cada empresa en sus propios libros. Sistema a medida con IA, y el código es tuyo.
+- [Inmobiliarias](https://www.trypraxia.tech/industrias/inmobiliarias/): Prospectos, visitas, separaciones, contratos y cobranza de tus proyectos en un solo sistema con IA. El código y los datos son tuyos al pago total.
+- [Legal](https://www.trypraxia.tech/industrias/legal/): Expedientes, plazos, documentos, horas y facturación de tu estudio en un sistema propio con IA y accesos por caso. El código y los datos son tuyos.
+- [Logística y distribución](https://www.trypraxia.tech/industrias/logistica/): Software e IA a medida para logística y distribución: almacén, despacho, flota y facturación en un solo sistema, con cada pedido a la vista.
+- [Manufactura](https://www.trypraxia.tech/industrias/manufactura/): Software e IA a medida para manufactura: producción, mantenimiento, compras y calidad conectados, con el consumo real de cada orden a la vista.
+- [Minería](https://www.trypraxia.tech/industrias/mineria/): Acreditación, parte diario, equipos, almacén y valorizaciones de tu contratista minera en un solo sistema con IA. El código y los datos son tuyos.
+- [Restaurantes y hoteles](https://www.trypraxia.tech/industrias/restaurantes-hoteles/): Software e IA a medida para grupos de restaurantes y hoteles: reservas, compras, personal y caja de cada local en una sola vista para el dueño.
+- [Retail](https://www.trypraxia.tech/industrias/retail/): Software e IA a medida para tiendas con varios locales: inventario, precios, promociones y caja en un solo sistema que es tuyo.
+- [Seguros y corredores](https://www.trypraxia.tech/industrias/seguros/): Software e IA a medida para corredores de seguros: pólizas, renovaciones, siniestros y comisiones en un solo sistema, con una ficha por cliente.
+- [Servicios en campo](https://www.trypraxia.tech/industrias/servicios-campo/): Software e IA a medida para empresas con cuadrillas en campo: órdenes de trabajo, rutas, repuestos y cobros desde el teléfono, en un sistema tuyo.
+- [Servicios profesionales](https://www.trypraxia.tech/industrias/servicios-profesionales/): Software e IA a medida para estudios contables y consultoras: clientes, entregables, horas y facturación conectados en un solo sistema tuyo.
+- [Wellness](https://www.trypraxia.tech/industrias/wellness/): Agenda, membresías, cobros y seguimiento de clientes para cadenas de spa, estética y bienestar con varias sedes. Sistema con IA, y el código es tuyo.
+
+## La empresa
+
+- [Nosotros](https://www.trypraxia.tech/nosotros/): Praxia Customer Growth Management S.A.C. planifica, construye y protege software e IA a medida para empresas con muchas áreas. Quiénes somos y cómo trabajamos.
+- [Nuestros equipos](https://www.trypraxia.tech/equipos/): Software a medida, ingeniería de IA, ciberseguridad, crecimiento, búsqueda y entrega: seis equipos en un mismo proyecto, con un solo alcance escrito.
+- [Cómo trabajamos](https://www.trypraxia.tech/como-trabajamos/): Cinco etapas: diagnóstico, alcance e inversión por escrito, construcción, pruebas con lanzamiento y acompañamiento de 30 días. El resultado es tuyo.
+- [Resultados de clientes](https://www.trypraxia.tech/resultados/): 15 proyectos en operación. Lo que Praxia construyó: el embudo de ventas por WhatsApp con IA de De-Lows, el ERP de abastecimiento de Corimayo, el sitio con SEO local de XS Hair Salon (del puesto 20 al 1 en Port Chester), la validación de CV con IA de OCA Global (80 a 90 % menos tiempo) y dos clientes confidenciales (logística y seguros). Cada caso tiene su página: /resultados/de-lows/, /resultados/corimayo/, /resultados/xs-hair-salon/, /resultados/oca-global/, /resultados/cliente-confidencial-logistica/ y /resultados/cliente-confidencial-seguros/.
+- [Seguridad](https://www.trypraxia.tech/seguridad/): Prueba de intrusión antes de cada lanzamiento, accesos por rol, registro de cambios e IA con límites. Tus datos y tu código se quedan en tu nube.
+- [Preguntas y respuestas](https://www.trypraxia.tech/preguntas-frecuentes/): Respuestas claras para dueños y gerentes: inversión, propiedad del código, plazos, qué pasa después del lanzamiento y cómo cuidamos tus datos.
+- [Glosario](https://www.trypraxia.tech/glosario/): API, CRM, ERP, agente de IA, hosting, cesión del código y más: las palabras de tecnología que vas a oír de un proveedor, explicadas sin jerga.
+- [Aliados estratégicos](https://www.trypraxia.tech/aliados/): Si conoces a dueños de empresas con muchas áreas, preséntanos. Tú haces la presentación y nosotros el diagnóstico y el proyecto. Postula aquí.
+
+## Insights y recursos
+
+- [Insights](https://www.trypraxia.tech/blog/): Artículos de Praxia para dueños y gerentes: cómo ordenar ventas, atención, documentos y reportes con software e IA, rubro por rubro.
+- [Soluciones por rubro](https://www.trypraxia.tech/soluciones): qué construir en ecommerce, wellness, inmobiliarias, concesionarias, clínicas privadas, estudios de abogados, constructoras y minería.
+- [Comparativas](https://www.trypraxia.tech/comparativas): opciones frente a frente, explicadas sin jerga.
+- [Calculadoras](https://www.trypraxia.tech/calculadoras): cuánto le cuesta a una empresa hacerlo a mano, con sus propios números.
+- [Ciudades](https://www.trypraxia.tech/ciudades): dónde atiende Praxia.

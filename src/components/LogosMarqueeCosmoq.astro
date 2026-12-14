@@ -17,6 +17,8 @@
  * cada frame. Automotores Inka quedó fuera a pedido de Tony (no estaba en
  * la lista original).
  *
+ * Pacífico salió de la franja (cliente confidencial) y Colegio Duni también (Álvaro, 13-dic).
+ *
  * Mismo marquee, mismo gap, misma animación — solo cambian las fotos.
  *
  * object-fit pasó de cover a contain: con cover, la caja fija de 450x144
@@ -27,16 +29,12 @@
 import { getImage } from 'astro:assets';
 import oca from '../assets/clientes-mono/oca-global.png';
 import deLows from '../assets/clientes-mono/de-lows.png';
-import pacifico from '../assets/clientes-mono/pacifico.png';
 import xsPeluqueria from '../assets/clientes-mono/xs-peluqueria.png';
-import colegioDuni from '../assets/clientes-mono/colegio-duni.png';
 
 const ARCHIVOS = [
   { src: oca, nombre: 'OCA Global' },
   { src: deLows, nombre: 'De-Lows' },
-  { src: pacifico, nombre: 'Pacífico' },
   { src: xsPeluqueria, nombre: 'XS Peluquería' },
-  { src: colegioDuni, nombre: 'Colegio Duni' },
 ];
 
 // 900px = 2x el ancho mostrado (450px): nítido en pantallas retina sin

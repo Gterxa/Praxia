@@ -1,0 +1,147 @@
+{
+  "name": "Praxia · Web: formularios (aviso y confirmación)",
+  "nodes": [
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "praxia-web-formularios",
+        "authentication": "headerAuth",
+        "responseMode": "responseNode",
+        "options": {}
+      },
+      "id": "a1f0c7e2-5b1d-4c58-9a51-0d6f2b7c1e01",
+      "name": "Formulario de la web",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [0, 0],
+      "webhookId": "praxia-web-formularios",
+      "credentials": {
+        "httpHeaderAuth": { "id": "REEMPLAZAR", "name": "Praxia web (X-Praxia-Secret)" }
+      }
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": { "caseSensitive": true, "leftValue": "", "typeValidation": "strict", "version": 2 },
+          "conditions": [
+            {
+              "id": "5d0b8f3a-0c5e-4a0e-8f51-6c1f2a9b7d02",
+              "leftValue": "={{ $json.body.tipo }}",
+              "rightValue": "boletin",
+              "operator": { "type": "string", "operation": "equals" }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "id": "b2e1d8f3-6c2e-4d69-8b62-1e7a3c8d2f02",
+      "name": "¿Es el boletín?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [220, 0]
+    },
+    {
+      "parameters": {
+        "fromEmail": "Praxia <contacto@trypraxia.tech>",
+        "toEmail": "={{ $('Formulario de la web').item.json.body.correo }}",
+        "subject": "Ya estás en el boletín de Praxia",
+        "emailFormat": "text",
+        "text": "Hola:\n\nConfirmamos tu suscripción al boletín de Praxia. Te enviaremos nuestros insights sobre software e IA para empresas.\n\nSi no te suscribiste o prefieres dejar de recibirlo, escríbenos a contacto@trypraxia.tech y te damos de baja.\n\nSaludos,\nEl equipo de Praxia\ntrypraxia.tech",
+        "options": { "appendAttribution": false, "replyTo": "contacto@trypraxia.tech" }
+      },
+      "id": "c3f2e9a4-7d3f-4e7a-9c73-2f8b4d9e3a03",
+      "name": "Boletín: confirmación",
+      "type": "n8n-nodes-base.emailSend",
+      "typeVersion": 2.1,
+      "position": [460, -140],
+      "credentials": {
+        "smtp": { "id": "REEMPLAZAR", "name": "Correo de Praxia (SMTP)" }
+      }
+    },
+    {
+      "parameters": {
+        "respondWith": "noData",
+        "options": { "responseCode": 204 }
+      },
+      "id": "d4a3f0b5-8e4a-4f8b-8d84-3a9c5e0f4b04",
+      "name": "Responder: boletín recibido",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.5,
+      "position": [700, -140]
+    },
+    {
+      "parameters": {
+        "fromEmail": "Praxia web <contacto@trypraxia.tech>",
+        "toEmail": "contacto@trypraxia.tech",
+        "subject": "=Mensaje nuevo de la web: {{ $('Formulario de la web').item.json.body.nombre }}",
+        "emailFormat": "text",
+        "text": "=Llegó un mensaje por el formulario de {{ $('Formulario de la web').item.json.body.tipo === 'aliado' ? 'aliados' : 'contacto' }} de trypraxia.tech.\n\nNombre: {{ $('Formulario de la web').item.json.body.nombre }}\nCorreo: {{ $('Formulario de la web').item.json.body.correo }}\nTeléfono: {{ $('Formulario de la web').item.json.body.telefono || 'no lo dejó o no se pudo leer' }}\nEmpresa: {{ $('Formulario de la web').item.json.body.empresa || 'no la indicó' }}\n\n{{ $('Formulario de la web').item.json.body.nota }}\n\nRecibido: {{ $('Formulario de la web').item.json.body.recibido }}\nPara contestarle, responde este correo: la respuesta le llega a la persona.",
+        "options": {
+          "appendAttribution": false,
+          "replyTo": "={{ $('Formulario de la web').item.json.body.correo }}"
+        }
+      },
+      "id": "e5b4a1c6-9f5b-4a9c-9e95-4b0d6f1a5c05",
+      "name": "Aviso al equipo",
+      "type": "n8n-nodes-base.emailSend",
+      "typeVersion": 2.1,
+      "position": [460, 140],
+      "credentials": {
+        "smtp": { "id": "REEMPLAZAR", "name": "Correo de Praxia (SMTP)" }
+      }
+    },
+    {
+      "parameters": {
+        "respondWith": "noData",
+        "options": { "responseCode": 204 }
+      },
+      "id": "f6c5b2d7-0a6c-4b0d-8f06-5c1e7a2b6d06",
+      "name": "Responder: mensaje recibido",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.5,
+      "position": [700, 140]
+    },
+    {
+      "parameters": {
+        "fromEmail": "Praxia <contacto@trypraxia.tech>",
+        "toEmail": "={{ $('Formulario de la web').item.json.body.correo }}",
+        "subject": "Recibimos tu mensaje",
+        "emailFormat": "text",
+        "text": "=Hola{{ $('Formulario de la web').item.json.body.nombre ? ', ' + $('Formulario de la web').item.json.body.nombre.split(' ')[0] : '' }}:\n\nRecibimos tu mensaje. Una persona del equipo de Praxia lo leerá y te responderá por correo o por WhatsApp.\n\nSi necesitas agregar algo, escríbenos a contacto@trypraxia.tech.\n\nSaludos,\nEl equipo de Praxia\ntrypraxia.tech",
+        "options": { "appendAttribution": false, "replyTo": "contacto@trypraxia.tech" }
+      },
+      "id": "a7d6c3e8-1b7d-4c1e-9a17-6d2f8b3c7e07",
+      "name": "A la persona: recibimos tu mensaje",
+      "type": "n8n-nodes-base.emailSend",
+      "typeVersion": 2.1,
+      "position": [940, 140],
+      "onError": "continueRegularOutput",
+      "credentials": {
+        "smtp": { "id": "REEMPLAZAR", "name": "Correo de Praxia (SMTP)" }
+      }
+    }
+  ],
+  "connections": {
+    "Formulario de la web": {
+      "main": [[{ "node": "¿Es el boletín?", "type": "main", "index": 0 }]]
+    },
+    "¿Es el boletín?": {
+      "main": [
+        [{ "node": "Boletín: confirmación", "type": "main", "index": 0 }],
+        [{ "node": "Aviso al equipo", "type": "main", "index": 0 }]
+      ]
+    },
+    "Boletín: confirmación": {
+      "main": [[{ "node": "Responder: boletín recibido", "type": "main", "index": 0 }]]
+    },
+    "Aviso al equipo": {
+      "main": [[{ "node": "Responder: mensaje recibido", "type": "main", "index": 0 }]]
+    },
+    "Responder: mensaje recibido": {
+      "main": [[{ "node": "A la persona: recibimos tu mensaje", "type": "main", "index": 0 }]]
+    }
+  },
+  "settings": { "executionOrder": "v1" },
+  "pinData": {}
+}
