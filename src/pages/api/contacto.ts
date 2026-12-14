@@ -85,12 +85,13 @@ const pasaLimite = (clave: string, max: number) => {
 };
 // Una sola dirección, sin comas, punto y coma ni signos de cabecera.
 const CORREO_OK = /^[^\s@,;<>"'()\[\]\\]{1,64}@[a-z0-9.-]{1,180}\.[a-z]{2,24}$/;
-// Nombre para el correo de respuesta: solo letras, espacios, apóstrofo, punto y guion; sin enlaces.
+// Nombre para el correo de respuesta: solo letras, espacios, apóstrofo y guion; sin enlaces.
+// El punto se quita del todo (y se cambia por espacio) para que «evil.c!om» no termine en «evil.com».
 const nombreSeguro = (v: string) =>
   v
     .replace(/<[^>]*>/g, '')
     .replace(/\S*(https?:|www\.|@|\.[a-z]{2,}\/?\b)\S*/gi, '')
-    .replace(/[^\p{L}\s'.-]/gu, '')
+    .replace(/[^\p{L}\s'-]/gu, ' ')
     .replace(/\s+/g, ' ')
     .trim()
     .slice(0, 60);
