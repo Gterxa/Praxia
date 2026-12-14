@@ -70,7 +70,33 @@ function telefonoE164(crudo: string): string | undefined {
   return undefined;
 }
 
-export const POST: APIRoute = async ({ request, url }) => {
+// Freno de abuso, por instancia (best effort en serverless): máximo 5 envíos por IP
+// y 3 por correo cada 10 minutos. Evita usar el formulario para mandar correos en masa.
+const VENTANA = 10 * 60_000;
+const vistos = new Map<string, number[]>();
+const pasaLimite = (clave: string, max: number) => {
+  const ahora = Date.now();
+  const marcas = (vistos.get(clave) ?? []).filter((t) => ahora - t < VENTANA);
+  if (marcas.length >= max) return false;
+  marcas.push(ahora);
+  vistos.set(clave, marcas);
+  if (vistos.size > 5000) vistos.clear();
+  return true;
+};
+// Una sola dirección, sin comas, punto y coma ni signos de cabecera.
+const CORREO_OK = /^[^\s@,;<>"'()\[\]\\]{1,64}@[a-z0-9.-]{1,180}\.[a-z]{2,24}$/;
+// Nombre para el correo de respuesta: solo letras, espacios, apóstrofo, punto y guion; sin enlaces.
+const nombreSeguro = (v: string) =>
+  v
+    .replace(/<[^>]*>/g, '')
+    .replace(/\S*(https?:|www\.|@|\.[a-z]{2,}\/?\b)\S*/gi, '')
+    .replace(/[^\p{L}\s'.-]/gu, '')
+    .replace(/\s+/g, ' ')
+    .trim()
+    .slice(0, 60);
+
+export const POST: APIRoute = async (ctx) => {
+  const { request, url } = ctx;
   // Solo desde el propio sitio. El navegador siempre manda Origin en un POST.
   const desde = request.headers.get('origin');
   if (!desde || new URL(desde).host !== url.host) return new Response(null, { status: 403 });
@@ -98,9 +124,16 @@ export const POST: APIRoute = async ({ request, url }) => {
 
   const claveCorreo = Object.keys(campos).find((k) => k.includes('correo'));
   const correo = (claveCorreo ? campos[claveCorreo] : '').toLowerCase();
-  if (!/^\S+@\S+\.\S+$/.test(correo) || correo.length > 120) return new Response(null, { status: 400 });
+  if (!CORREO_OK.test(correo) || correo.length > 120) return new Response(null, { status: 400 });
 
-  const nombre = (campos['nombre-completo'] ?? [campos.nombre, campos.apellido].filter(Boolean).join(' ')).slice(0, 120);
+  let ip = 'sin-ip';
+  try {
+    ip = request.headers.get('x-real-ip') || ctx.clientAddress || ip;
+  } catch {}
+  if (!pasaLimite(`ip:${ip}`, 5) || !pasaLimite(`correo:${correo}`, 3)) return new Response(null, { status: 429 });
+
+  const nombreCrudo = (campos['nombre-completo'] ?? [campos.nombre, campos.apellido].filter(Boolean).join(' ')).slice(0, 120);
+  const nombre = nombreSeguro(nombreCrudo);
   if (tipo !== 'boletin' && !nombre) return new Response(null, { status: 400 });
   if (tipo === 'contacto' && (!campos.empresa || !campos['como-podemos-ayudar'])) return new Response(null, { status: 400 });
 
@@ -109,6 +142,7 @@ export const POST: APIRoute = async ({ request, url }) => {
     ...Object.entries(campos)
       .filter(([k]) => k !== claveCorreo && !IDENTIDAD.has(k))
       .map(([k, v]) => `${ETIQUETA[k] ?? k}: ${v}`),
+    nombreCrudo && nombreCrudo !== nombre ? `Nombre (como lo escribió): ${nombreCrudo}` : '',
     campos.telefono ? `Teléfono (como lo escribió): ${campos.telefono}` : '',
     pagina ? `Página: ${pagina}` : '',
     ...Object.entries(origen).map(([k, v]) => `${k}: ${v}`),
