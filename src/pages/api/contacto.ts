@@ -182,7 +182,15 @@ export const POST: APIRoute = async (ctx) => {
       const r = await fetch(webhook, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', ...(secreto ? { 'X-Praxia-Secret': secreto } : {}) },
-        body: JSON.stringify({ ...contacto, campos, origen, pagina, recibido: new Date().toISOString() }),
+        // Los campos de nombre van sin limpiar solo dentro de «nota» (para el equipo); acá se quitan
+        // para que ninguna plantilla de correo hacia afuera los use por error.
+        body: JSON.stringify({
+          ...contacto,
+          campos: Object.fromEntries(Object.entries(campos).filter(([k]) => !IDENTIDAD.has(k) || k === 'telefono')),
+          origen,
+          pagina,
+          recibido: new Date().toISOString(),
+        }),
         signal: AbortSignal.timeout(8000),
       });
       if (r.ok) guardado = true;
