@@ -52,25 +52,7 @@ export default defineConfig({
     defaultStrategy: 'viewport',
   },
 
-  // Rediseño "v2" (sep 2026): el diagnóstico pasó a llamarse "validación" y la
-  // página de precios se retiró (el precio se da en la llamada, no en la web).
-  // Redirects reales para que los enlaces e índices viejos no rompan.
-  //
-  // 16-nov-2026 (Tony): /validar muere y toda entrada va al funnel. Las
-  // páginas viejas de contacto (/validar y el funnel VSL /diagnostico-gratis)
-  // redirigen a /funnel para que anuncios, bios e índices viejos no rompan.
-  redirects: {
-    // 16-dic-2026 (Álvaro): el funnel se bajó con el diseño anterior; sus entradas van a Contacto.
-    '/validar': '/contacto/',
-    '/diagnostico': '/contacto/',
-    '/diagnostico-gratis': '/contacto/',
-    '/funnel': '/contacto/',
-    '/en/funnel': '/contacto/',
-    '/precios': '/servicios',
-    // Sitio nuevo (dic 2026): «Casos» pasó a llamarse «Resultados» e «Insights» es el blog.
-    '/casos': '/resultados/',
-    '/insights': '/blog/',
-  },
+  // 16-dic-2026 (Álvaro): sin redirecciones; solo existen las direcciones del sitio nuevo.
 
   // Las fuentes se descargan en el build y se sirven desde el mismo dominio.
   // No hay pedidos a Google en tiempo de ejecución.
