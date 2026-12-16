@@ -38,7 +38,8 @@ export default defineConfig({
       // se buildean porque viven en src/pages, pero no son contenido del sitio.
       // /diagnostico-gratis es la página de anuncios (funnel VSL): noindex y fuera.
       // /confirmado es el destino del botón «Sí, ahí estaré» de los recordatorios: noindex y fuera.
-      filter: (pagina) => !/\/(legal|privacidad|pruebas|diagnostico-gratis|funnel|confirmado)\/?/.test(pagina),
+      // 16-dic: el patrón va anclado a la raíz; antes sacaba también /industrias/legal/ y /blog/tema/legal/.
+      filter: (pagina) => !/^https?:\/\/[^/]+\/(legal|privacidad|cookies|reembolsos|cancelacion|pruebas|diagnostico-gratis|funnel|confirmado)(\/|$)/.test(pagina),
       customPages: paginasNuevas,
     }),
   ],
@@ -59,9 +60,12 @@ export default defineConfig({
   // páginas viejas de contacto (/validar y el funnel VSL /diagnostico-gratis)
   // redirigen a /funnel para que anuncios, bios e índices viejos no rompan.
   redirects: {
-    '/validar': '/funnel',
-    '/diagnostico': '/funnel',
-    '/diagnostico-gratis': '/funnel',
+    // 16-dic-2026 (Álvaro): el funnel se bajó con el diseño anterior; sus entradas van a Contacto.
+    '/validar': '/contacto/',
+    '/diagnostico': '/contacto/',
+    '/diagnostico-gratis': '/contacto/',
+    '/funnel': '/contacto/',
+    '/en/funnel': '/contacto/',
     '/precios': '/servicios',
     // Sitio nuevo (dic 2026): «Casos» pasó a llamarse «Resultados» e «Insights» es el blog.
     '/casos': '/resultados/',

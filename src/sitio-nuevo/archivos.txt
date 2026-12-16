@@ -45,8 +45,10 @@ blog/tema/inmobiliarias/index.html
 blog/tema/legal/index.html
 blog/tema/mineria/index.html
 blog/tema/wellness/index.html
+cancelacion/index.html
 como-trabajamos/index.html
 contacto/index.html
+cookies/index.html
 empresas-muchas-areas/index.html
 equipos/busqueda-visibilidad-ia/index.html
 equipos/ciberseguridad/index.html
@@ -80,10 +82,13 @@ industrias/seguros/index.html
 industrias/servicios-campo/index.html
 industrias/servicios-profesionales/index.html
 industrias/wellness/index.html
+legal/index.html
 mapa-del-sitio/index.html
 nosotros/index.html
 og-praxia.png
 preguntas-frecuentes/index.html
+privacidad/index.html
+reembolsos/index.html
 resultados/cliente-confidencial-logistica/index.html
 resultados/cliente-confidencial-seguros/index.html
 resultados/corimayo/index.html
