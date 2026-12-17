@@ -1512,6 +1512,10 @@ li:has(> a.zoom):hover h2 a, li:has(> a.zoom):hover h3 a, .post:hover h3 a { col
 .burger { position: relative; }
 .burger::before { content: 'Menú'; position: absolute; right: 44px; top: 50%; translate: 0 -50%; font: 600 13px/1 var(--sans); letter-spacing: .1em; text-transform: uppercase; white-space: nowrap; }
 html.mnav-open .burger::before { content: 'Cerrar'; }
+html[lang="en"] .burger::before { content: 'Menu'; }
+html[lang="en"].mnav-open .burger::before { content: 'Close'; }
+html[lang="pt-BR"] .burger::before { content: 'Menu'; }
+html[lang="pt-BR"].mnav-open .burger::before { content: 'Fechar'; }
 
 /* «Dónde lo hemos hecho» con un solo caso: la tarjeta va a la derecha (Álvaro, 16-dic) */
 .done > li:only-child { grid-column: -2 / -1; }
@@ -1555,5 +1559,14 @@ html.mnav-open .burger::before { content: 'Cerrar'; }
   padding: 5px 8px; background: rgba(0, 1, 23, .72); color: #fff;
   font: 500 10px/1 var(--sans); letter-spacing: .08em; text-transform: uppercase; white-space: nowrap; pointer-events: none;
 }
+html[lang="en"] .media:has(> img)::after, html[lang="en"] .hero-bg::after, html[lang="en"] .band:has(.bg img)::before { content: 'Placeholder image'; }
+html[lang="pt-BR"] .media:has(> img)::after, html[lang="pt-BR"] .hero-bg::after, html[lang="pt-BR"] .band:has(.bg img)::before { content: 'Imagem provisória'; }
 .hero-bg::after { bottom: auto; top: 112px; right: 24px; }
 @media (max-width: 767px) { .hero-bg::after { top: 84px; right: 16px; } }
+
+/* ── selector de idioma (16-dic): en el header va en la barra de arriba; en el menú móvil, ES · EN · PT */
+.drop a[aria-current] { font-weight: 600; }
+.drop a[aria-current]::after { content: ' ✓'; color: var(--brand, #F16449); }
+.mnav .mnav-lang { display: inline-flex; gap: 4px; align-items: center; }
+.mnav .mnav-lang a { min-width: 44px; justify-content: center; padding: 0 6px; border: 1px solid transparent; }
+.mnav .mnav-lang a[aria-current] { border-color: currentColor; }

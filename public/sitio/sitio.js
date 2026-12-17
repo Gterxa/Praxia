@@ -1,4 +1,6 @@
 window.PRAXIA = {"ga4": "G-QXD1524FZT", "meta": "1628560602305032", "clarity": "z6kbpnik6e", "medirAntes": false};
+var PRAXIA_T = {"en": {"Reanudar el carrusel": "Resume the carousel", "Pausar el carrusel": "Pause the carousel", "Enlace copiado": "Link copied", "Cerrar el menú": "Close the menu", "Abrir el menú": "Open the menu", "El correo no parece válido. Revísalo.": "That email doesn’t look right. Please check it.", "Para escribirte por WhatsApp necesitamos tu teléfono.": "To message you on WhatsApp we need your phone number.", "Falta responder: ": "Please answer: ", "Falta completar: ": "Please fill in: ", "Listo. Quedaste en la lista.": "Done. You’re on the list.", "Recibimos tu hoja de reclamación. Te llega una copia a tu correo.": "We received your complaint form. A copy is on its way to your email.", "Recibimos tu mensaje. Te escribimos pronto.": "We received your message. We’ll write back soon.", "No pudimos enviarlo. Escríbenos a contacto@trypraxia.tech.": "We couldn’t send it. Write to us at contacto@trypraxia.tech.", " Guardado": " Saved", " Guardar": " Save", "Quitar de guardados": "Remove from saved", "Guardar": "Save", "Quitado de tus insights guardados": "Removed from your saved insights", "Agregado a tus insights guardados": "Added to your saved insights", "Ver guardados": "See saved", "Artículo": "Article", "Conversemos": "Let’s talk", "/contacto/": "/en/contact/"}, "pt": {"Reanudar el carrusel": "Retomar o carrossel", "Pausar el carrusel": "Pausar o carrossel", "Enlace copiado": "Link copiado", "Cerrar el menú": "Fechar o menu", "Abrir el menú": "Abrir o menu", "El correo no parece válido. Revísalo.": "O e-mail não parece válido. Confira.", "Para escribirte por WhatsApp necesitamos tu teléfono.": "Para falar com você pelo WhatsApp, precisamos do seu telefone.", "Falta responder: ": "Falta responder: ", "Falta completar: ": "Falta preencher: ", "Listo. Quedaste en la lista.": "Pronto. Você está na lista.", "Recibimos tu hoja de reclamación. Te llega una copia a tu correo.": "Recebemos sua reclamação. Uma cópia chegará ao seu e-mail.", "Recibimos tu mensaje. Te escribimos pronto.": "Recebemos sua mensagem. Responderemos em breve.", "No pudimos enviarlo. Escríbenos a contacto@trypraxia.tech.": "Não conseguimos enviar. Escreva para contacto@trypraxia.tech.", " Guardado": " Salvo", " Guardar": " Salvar", "Quitar de guardados": "Remover dos salvos", "Guardar": "Salvar", "Quitado de tus insights guardados": "Removido dos seus insights salvos", "Agregado a tus insights guardados": "Adicionado aos seus insights salvos", "Ver guardados": "Ver salvos", "Artículo": "Artigo", "Conversemos": "Vamos conversar", "/contacto/": "/pt/contato/"}};
+function __t(s) { var d = PRAXIA_T[(document.documentElement.lang || 'es').slice(0, 2)]; return d && d[s] || s; }
 /* Copia 1:1 · interacciones y movimiento con los tiempos medidos en el sitio de referencia. */
 (function () {
   var doc = document, root = doc.documentElement;
@@ -44,7 +46,7 @@ window.PRAXIA = {"ga4": "G-QXD1524FZT", "meta": "1628560602305032", "clarity": "
     });
     pause.addEventListener('click', function () {
       var p = hero.classList.toggle('paused');
-      pause.setAttribute('aria-label', p ? 'Reanudar el carrusel' : 'Pausar el carrusel');
+      pause.setAttribute('aria-label', p ? __t('Reanudar el carrusel') : __t('Pausar el carrusel'));
       pause.innerHTML = p ? '<svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 1l9 5-9 5z" fill="currentColor"/></svg>' : '<svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 1h3v10H2zM7 1h3v10H7z" fill="currentColor"/></svg>';
     });
     if (!motion) hero.classList.add('paused');
@@ -154,7 +156,7 @@ window.PRAXIA = {"ga4": "G-QXD1524FZT", "meta": "1628560602305032", "clarity": "
   $$('[data-copy]').forEach(function (b) {
     var lab = $('span', b), txt = lab.textContent;
     b.addEventListener('click', function () {
-      var done = function () { lab.textContent = 'Enlace copiado'; setTimeout(function () { lab.textContent = txt; }, 1800); };
+      var done = function () { lab.textContent = __t('Enlace copiado'); setTimeout(function () { lab.textContent = txt; }, 1800); };
       if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(location.href).then(done, done); else done();
     });
   });
@@ -164,7 +166,7 @@ window.PRAXIA = {"ga4": "G-QXD1524FZT", "meta": "1628560602305032", "clarity": "
   if (burger) {
     burger.addEventListener('click', function () {
       var open = root.classList.toggle('mnav-open');
-      burger.setAttribute('aria-expanded', open); burger.setAttribute('aria-label', open ? 'Cerrar el menú' : 'Abrir el menú');
+      burger.setAttribute('aria-expanded', open); burger.setAttribute('aria-label', open ? __t('Cerrar el menú') : __t('Abrir el menú'));
     });
     addEventListener('keydown', function (e) { if (e.key === 'Escape' && root.classList.contains('mnav-open')) burger.click(); });
     matchMedia('(min-width: 1024px)').addEventListener('change', function (e) { if (e.matches) root.classList.remove('mnav-open'); });
@@ -193,22 +195,22 @@ window.PRAXIA = {"ga4": "G-QXD1524FZT", "meta": "1628560602305032", "clarity": "
         var lab = c.closest('label'), nombre = c.dataset.nombre || c.getAttribute('aria-label') || (lab && lab.querySelector('.lab span') ? lab.querySelector('.lab span').textContent : c.name || c.type);
         var v = c.type === 'checkbox' ? c.checked : c.value.trim();
         if (c.tagName === 'SELECT' && c.selectedIndex === 0) v = '';
-        d.campos[slug(nombre)] = v;
+        d.campos[c.dataset.clave || slug(nombre)] = v;
         var opcional = lab && lab.querySelector('.lab em');
         if (!falta && !opcional && c.type !== 'checkbox') {
           if (!v) falta = { c: c, nombre: nombre };
-          else if (c.type === 'email' && !/^\S+@\S+\.\S+$/.test(v)) falta = { c: c, texto: 'El correo no parece válido. Revísalo.' };
+          else if (c.type === 'email' && !/^\S+@\S+\.\S+$/.test(v)) falta = { c: c, texto: __t('El correo no parece válido. Revísalo.') };
         }
       });
       var medio = f.querySelector('select[data-contacto]'), tel = f.querySelector('input[type=tel]');
-      if (!falta && medio && tel && medio.value === 'WhatsApp' && !tel.value.trim()) falta = { c: tel, texto: 'Para escribirte por WhatsApp necesitamos tu teléfono.' };
+      if (!falta && medio && tel && medio.value === 'WhatsApp' && !tel.value.trim()) falta = { c: tel, texto: __t('Para escribirte por WhatsApp necesitamos tu teléfono.') };
       d.web = (f.querySelector('.hp') || {}).value || '';
       new URLSearchParams(location.search).forEach(function (v, k) { if (/^utm_|^fbclid$/.test(k)) d.origen[k] = v; });
-      if (falta) { decir(falta.texto || (/^¿/.test(falta.nombre) ? 'Falta responder: ' + falta.nombre : 'Falta completar: ' + falta.nombre.toLowerCase() + '.')); falta.c.focus(); return; }
+      if (falta) { decir(falta.texto || (/^¿/.test(falta.nombre) ? __t('Falta responder: ') + falta.nombre : __t('Falta completar: ') + falta.nombre.toLowerCase() + '.')); falta.c.focus(); return; }
       btn.disabled = true;
       fetch(DESTINO, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(d) })
-        .then(function (r) { if (!r.ok) throw new Error(r.status); f.reset(); document.dispatchEvent(new CustomEvent('praxia:envio', { detail: f.dataset.form })); decir(f.dataset.form === 'boletin' ? 'Listo. Quedaste en la lista.' : f.dataset.form === 'reclamo' ? 'Recibimos tu hoja de reclamación. Te llega una copia a tu correo.' : 'Recibimos tu mensaje. Te escribimos pronto.', true); })
-        .catch(function () { decir('No pudimos enviarlo. Escríbenos a contacto@trypraxia.tech.'); })
+        .then(function (r) { if (!r.ok) throw new Error(r.status); f.reset(); document.dispatchEvent(new CustomEvent('praxia:envio', { detail: f.dataset.form })); decir(f.dataset.form === 'boletin' ? __t('Listo. Quedaste en la lista.') : f.dataset.form === 'reclamo' ? __t('Recibimos tu hoja de reclamación. Te llega una copia a tu correo.') : __t('Recibimos tu mensaje. Te escribimos pronto.'), true); })
+        .catch(function () { decir(__t('No pudimos enviarlo. Escríbenos a contacto@trypraxia.tech.')); })
         .finally(function () { btn.disabled = false; });
     });
   });
@@ -286,7 +288,7 @@ window.PRAXIA = {"ga4": "G-QXD1524FZT", "meta": "1628560602305032", "clarity": "
   function pintar(b, on) {
     b.classList.toggle('on', on); b.setAttribute('aria-pressed', on);
     var p = $('path', b); if (p) p.setAttribute('fill', on ? 'currentColor' : 'none');
-    if (b.classList.contains('txt')) b.lastChild.textContent = on ? ' Guardado' : ' Guardar'; else b.setAttribute('aria-label', on ? 'Quitar de guardados' : 'Guardar');
+    if (b.classList.contains('txt')) b.lastChild.textContent = on ? __t(' Guardado') : __t(' Guardar'); else b.setAttribute('aria-label', on ? __t('Quitar de guardados') : __t('Guardar'));
   }
   function enlazar(b) {
     var u = b.dataset.u;
@@ -299,7 +301,7 @@ window.PRAXIA = {"ga4": "G-QXD1524FZT", "meta": "1628560602305032", "clarity": "
       $$('.save').forEach(function (o) { if (o.dataset.u === u) pintar(o, !ya); });
       contar();
       var caja = $('[data-guardados]'); if (caja) render(caja);
-      avisar(ya ? 'Quitado de tus insights guardados' : 'Agregado a tus insights guardados');
+      avisar(ya ? __t('Quitado de tus insights guardados') : __t('Agregado a tus insights guardados'));
     });
   }
   /* aviso corto al guardar o quitar un insight, con el enlace a la página de guardados (Álvaro, 16-dic) */
@@ -308,7 +310,7 @@ window.PRAXIA = {"ga4": "G-QXD1524FZT", "meta": "1628560602305032", "clarity": "
     var t = $('.aviso-g');
     if (!t) {
       t = el('div', 'aviso-g'); t.setAttribute('role', 'status'); t.setAttribute('aria-live', 'polite');
-      t.appendChild(el('span')); var a = el('a', '', 'Ver guardados'); a.href = '/guardados/'; t.appendChild(a);
+      t.appendChild(el('span')); var a = el('a', '', __t('Ver guardados')); a.href = '/guardados/'; t.appendChild(a);
       doc.body.appendChild(t);
     }
     t.firstChild.textContent = txt;
@@ -325,11 +327,11 @@ window.PRAXIA = {"ga4": "G-QXD1524FZT", "meta": "1628560602305032", "clarity": "
       var li = el('li', 'post in'), a = el('a', 'media r169 zoom'), im = doc.createElement('img');
       a.href = x.u; a.tabIndex = -1; a.setAttribute('aria-hidden', 'true');
       if (/^\/sitio\/blog\/[a-z0-9-]+\.webp$/.test(x.i || '')) { im.src = x.i; im.alt = ''; im.loading = 'lazy'; a.appendChild(im); }
-      var h = el('h2', 't21h mt8'), ha = el('a', '', x.t || 'Artículo'); ha.href = x.u; h.appendChild(ha);
+      var h = el('h2', 't21h mt8'), ha = el('a', '', x.t || __t('Artículo')); ha.href = x.u; h.appendChild(ha);
       var meta = el('div', 'post-meta'), b = el('button', 'save');
       b.type = 'button'; b.dataset.u = x.u; b.dataset.t = x.t || ''; b.dataset.c = x.c || ''; b.dataset.f = x.f || ''; b.dataset.i = x.i || '';
       b.innerHTML = '<svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M5 2.500h10v15l-5-4-5 4z" fill="none"/></svg>';
-      meta.appendChild(el('p', 't15 mute2', 'Artículo' + (x.f ? ' · ' + x.f : ''))); meta.appendChild(b);
+      meta.appendChild(el('p', 't15 mute2', __t('Artículo') + (x.f ? ' · ' + x.f : ''))); meta.appendChild(b);
       li.appendChild(a); li.appendChild(el('p', 't16 deep mt20', x.c || '')); li.appendChild(h); li.appendChild(meta);
       caja.appendChild(li); enlazar(b);
     });
@@ -353,7 +355,7 @@ window.PRAXIA = {"ga4": "G-QXD1524FZT", "meta": "1628560602305032", "clarity": "
 
   /* ── botón fijo «Conversemos» en celular: aparece al bajar, y no en la página de contacto */
   if (!/^\/(contacto|aliados|libro-reclamaciones)\//.test(location.pathname)) {
-    var fijo = el('a', 'cta-fijo', 'Conversemos'); fijo.href = '/contacto/'; doc.body.appendChild(fijo);
+    var fijo = el('a', 'cta-fijo', __t('Conversemos')); fijo.href = __t('/contacto/'); doc.body.appendChild(fijo);
     var ver = function () { fijo.classList.toggle('on', scrollY > 700 && !(ck && ck.classList.contains('on')) && scrollY + innerHeight < doc.body.scrollHeight - 500); };
     addEventListener('scroll', ver, { passive: true }); ver();
   }
