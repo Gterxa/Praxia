@@ -164,7 +164,7 @@ a:hover .zoom img, .zoom:hover img { scale: 1.045; }
 .intro .media { margin-top: 7px; }
 .intro-tx { max-width: 672px; }
 .chips { display: flex; flex-wrap: wrap; gap: 16px; }
-.chip { display: inline-flex; align-items: center; padding: 10px 20px; border: 1px solid var(--line); border-radius: 999px; font: 500 17px/28.9px var(--sans); color: var(--deep); background: #fff; }
+.chip { display: inline-flex; align-items: center; padding: 10px 20px; border: 1px solid var(--line); border-radius: 0; font: 500 17px/28.9px var(--sans); color: var(--deep); background: #fff; }
 .chip:hover { border-color: var(--deep); background: var(--deep); color: #fff; }
 .chips .all { flex-basis: 100%; }
 .chips .all a { font: 400 15px/25.5px var(--serif); color: var(--mute); text-decoration: underline; text-underline-offset: 3px; }
@@ -812,7 +812,7 @@ h1, h2, h3, .t56b, .t52 { text-wrap: balance; }
   --sans: 'Poppins', Arial, sans-serif; --serif: 'Manrope', Arial, sans-serif;
   --horizonte: radial-gradient(60% 106.5% at 0% 100%, #F58454 0%, #EF614F 13%, #DD4B6A 22%, #CF327E 36%, #C8307D 50%, #9D2A72 58%, #58215F 71%, #19153E 88%, #000117 100%);
   --esfera: radial-gradient(circle at 30% 22%, #FDD07E 0%, #FBB836 20%, #F58633 42%, #E92644 64%, #851750 84%, #390F3F 100%);
-  --r-tarjeta: 20px; --r-panel: 16px; --r-campo: 12px;
+  --r-tarjeta: 0; --r-panel: 0; --r-campo: 0;   /* esquinas cuadradas en todo el sitio (Álvaro, 16-dic) */
 }
 .paper { --mute2: #55565C; }
 ::selection { background: var(--coral); color: var(--noche); }
@@ -821,11 +821,11 @@ h1, h2, h3, .t56b, .t52 { text-wrap: balance; }
 .logo { font: 600 25px/22px var(--sans); letter-spacing: -.5px; gap: 3px; }
 .logo i { width: 10px; height: 10px; border-radius: 50%; background: var(--esfera); margin-bottom: 3px; }
 
-/* botones y controles: píldora */
-.btn, .fbtn, .tag, .others a, .ft-news input, .burger + * .btn { border-radius: 999px; }
+/* botones y controles: esquinas cuadradas, como jtsolutions (Álvaro, 16-dic) */
+.btn, .fbtn, .tag, .others a, .ft-news input, .burger + * .btn { border-radius: 0; }
 .btn.solid { background-color: var(--coral); border-color: var(--coral); color: var(--noche); }
 .btn.solid:hover { color: #fff; border-color: var(--noche); }
-.gl-nav a { border-radius: 999px; }
+.gl-nav a { border-radius: 0; }
 .tag { padding: 0 10px; }
 .form input, .form select, .form textarea, .qf input { border-radius: var(--r-campo); }
 .form input:focus, .form select:focus, .form textarea:focus, .qf input:focus { border-color: var(--noche); box-shadow: 0 0 0 3px rgba(241, 100, 73, .25); }
@@ -833,7 +833,7 @@ h1, h2, h3, .t56b, .t52 { text-wrap: balance; }
 /* fotos y tarjetas: radios de la guía */
 .media { background: var(--navy); border-radius: var(--r-panel); }
 .hero-bg, .cs-m, .work .media, .res-f .media, .media.abig, .media.cover { border-radius: 0; }
-.pn .media { border-radius: 12px; }
+.pn .media { border-radius: 0; }
 .cs2 > li, .cs3 > li, .tipos > li, .work, .res-f, .eqs, .signs, .owns, .vp, .soft, .duo > div, .stat, .tile, .mosaic .media { border-radius: var(--r-tarjeta); }
 .cs2 > li, .cs3 > li, .work, .res-f, .eqs, .tile { overflow: hidden; }
 .cs2 > li, .cs3 > li, .tipos > li { border-color: var(--line); }
@@ -877,7 +877,7 @@ h1, h2, h3, .t56b, .t52 { text-wrap: balance; }
 
 /* Resultados: rubros con proyectos en curso (Álvaro, 13-dic) */
 .rubros { display: flex; flex-wrap: wrap; gap: 12px; padding: 24px 0 64px; }
-.rubros a { display: inline-block; padding: 10px 20px; border: 1px solid var(--line); border-radius: 999px; font-size: 17px; line-height: 24px; transition: border-color .2s, color .2s; }
+.rubros a { display: inline-block; padding: 10px 20px; border: 1px solid var(--line); border-radius: 0; font-size: 17px; line-height: 24px; transition: border-color .2s, color .2s; }
 .rubros a:hover, .rubros a:focus-visible { border-color: var(--brand); color: var(--brand); }
 
 /* Caso: «Lo que cambió», versión clara de .signs (14-dic) */
@@ -1446,7 +1446,7 @@ a.fbtn { text-decoration: none; }
 @media (max-width: 1279px) { .media.abig { margin: 0 20px; height: auto; aspect-ratio: 16 / 9; } }
 .chat { margin-top: 56px; border: 1px solid var(--line); border-radius: var(--r-tarjeta, 0); padding: 28px 32px 32px; }
 .chat ol { margin-top: 20px; display: flex; flex-direction: column; gap: 10px; }
-.chat li { max-width: 78%; padding: 12px 16px; border-radius: 16px; background: var(--paper); }
+.chat li { max-width: 78%; padding: 12px 16px; border-radius: 0; background: var(--paper); }
 .chat li.c { align-self: flex-end; background: var(--ink); color: #fff; }
 .chat li p { font: 400 16px/24px var(--serif); }
 .chat li span { display: block; margin-top: 4px; font: 400 12px/16px var(--sans); opacity: .6; }
@@ -1458,7 +1458,7 @@ a.fbtn { text-decoration: none; }
 /* botón fijo en celular */
 .cta-fijo { display: none; }
 @media (max-width: 767px) {
-  .cta-fijo { display: flex; position: fixed; left: 16px; right: 16px; bottom: 14px; z-index: 55; height: 52px; align-items: center; justify-content: center; border-radius: 999px;
+  .cta-fijo { display: flex; position: fixed; left: 16px; right: 16px; bottom: 14px; z-index: 55; height: 52px; align-items: center; justify-content: center; border-radius: 0;
     background: var(--brand); color: #fff; font: 600 15px/1 var(--sans); letter-spacing: .2px; box-shadow: 0 12px 28px -12px rgba(0, 1, 23, .55);
     translate: 0 90px; opacity: 0; transition: translate .35s var(--ease-out), opacity .25s; pointer-events: none; }
   .cta-fijo.on { translate: 0 0; opacity: 1; pointer-events: auto; }
@@ -1479,9 +1479,70 @@ a.fbtn { text-decoration: none; }
 }
 
 /* enlace para saltar al contenido: solo aparece al navegar con el teclado */
-.skip { position: fixed; left: 16px; top: -72px; z-index: 2000; padding: 12px 18px; border-radius: 4px; background: #000117; color: #fff; font: 500 15px/1.2 var(--sans); text-decoration: none; transition: top .15s ease-out; }
+.skip { position: fixed; left: 16px; top: -72px; z-index: 2000; padding: 12px 18px; border-radius: 0; background: #000117; color: #fff; font: 500 15px/1.2 var(--sans); text-decoration: none; transition: top .15s ease-out; }
 .skip:focus { top: 16px; outline: 2px solid #F16449; outline-offset: 2px; }
 main:focus { outline: none; }
 
 /* formularios en celular: aire entre un campo y la etiqueta del siguiente (antes quedaban pegados) */
 @media (max-width: 767px) { .f2 { row-gap: 20px; } }
+
+/* ───────── Revisión de Álvaro, 16-dic ───────── */
+/* fotos: se ven en cuanto cargan; sin la cortina que las mostraba recién al bajar */
+html[data-motion=on] [data-reveal=image] { clip-path: none; }
+html[data-motion=on] [data-reveal=image] img { scale: 1; }
+html[data-motion=on] [data-reveal-group] > *:has(img), html[data-motion=on] [data-reveal]:has(img) { opacity: 1; translate: 0 0; }
+/* tarjetas con foto (insights, casos): al pasar el mouse por cualquier parte, la foto hace un zoom corto y el título se resalta */
+html body .zoom:hover img, html body li:hover > a.zoom img, html body .post:hover .zoom img { scale: 1.045; }
+li:has(> a.zoom) h2 a, li:has(> a.zoom) h3 a { transition: color .25s ease-out; }
+li:has(> a.zoom):hover h2 a, li:has(> a.zoom):hover h3 a, .post:hover h3 a { color: var(--deep); }
+
+/* menú desplegable abierto sobre la foto de portada: la cabecera pasa a blanco, como en jtsolutions */
+.hd.over:has(.mega.open) { background: #fff; color: #000; }
+.hd.over:has(.mega.open) .hd-top { border-bottom-color: var(--line); }
+.hd.over:has(.mega.open) .hd-main { border-bottom-color: var(--line); }
+.hd.over:has(.mega.open) .nav .chev { color: var(--brand); }
+/* columna izquierda del menú: texto y enlaces en coral con triángulo */
+.mega .mega-l { display: flex; flex-direction: column; }
+.mega .mega-ir { margin-top: 28px; display: grid; gap: 14px; }
+.mega .mega-ir a { display: inline-flex; align-items: center; gap: 10px; color: var(--deep); font: 500 17px/1.5 var(--sans); }
+.mega .mega-ir a svg { rotate: -90deg; transition: translate .2s ease-out; }
+.mega .mega-ir a:hover svg { translate: 0 3px; }
+
+/* celular: «Menú» a la izquierda de las líneas */
+.burger { position: relative; }
+.burger::before { content: 'Menú'; position: absolute; right: 44px; top: 50%; translate: 0 -50%; font: 600 13px/1 var(--sans); letter-spacing: .1em; text-transform: uppercase; white-space: nowrap; }
+html.mnav-open .burger::before { content: 'Cerrar'; }
+
+/* «Dónde lo hemos hecho» con un solo caso: la tarjeta va a la derecha (Álvaro, 16-dic) */
+.done > li:only-child { grid-column: -2 / -1; }
+/* Inicio, «Lo que construimos es tuyo»: la foto en espejo, con los edificios a la derecha */
+.band-inv .bg img { transform: scaleX(-1); }
+/* Inicio, «¿Cuál es tu rubro?»: cada rubro con su icono */
+.chips .chip { gap: 10px; padding: 12px 20px 12px 16px; }
+.chips .chip .ico { flex: none; color: var(--coral); transition: color .2s ease-out; }
+.chips .chip:hover .ico, .chips .chip:focus-visible .ico { color: #fff; }
+/* aviso al guardar un insight */
+.aviso-g { position: fixed; left: 50%; bottom: 24px; z-index: 1500; display: flex; align-items: center; gap: 20px; padding: 14px 20px; background: var(--noche); color: #fff; font: 500 15px/1.4 var(--sans); box-shadow: 0 12px 32px -12px rgba(0, 1, 23, .5); translate: -50% 16px; opacity: 0; pointer-events: none; transition: opacity .2s ease-out, translate .3s var(--ease-out); }
+.aviso-g.on { opacity: 1; translate: -50% 0; pointer-events: auto; }
+.aviso-g a { color: var(--coral); text-decoration: underline; text-underline-offset: 3px; }
+@media (max-width: 767px) { .aviso-g { bottom: 80px; width: calc(100% - 32px); justify-content: space-between; } }
+/* Inicio: más aire entre la foto y el texto, y el título en dos líneas (Álvaro, 16-dic: «tres líneas de título se ven horribles») */
+@media (min-width: 1024px) {
+  .intro { grid-template-columns: 440px minmax(0, 1fr); gap: 88px; }
+  .intro-tx { max-width: none; }
+  .intro-tx h1 { font-size: 34px; line-height: 1.25; }
+}
+/* menú: el elemento abierto o con el mouse encima se subraya en coral, como en jtsolutions */
+.hd-main .nav > li:hover > a::after, .hd-main .nav > li.open > a::after { bottom: 0; height: 3px; background: var(--brand); }
+/* Servicios: al pasar el mouse por una fila, la raya de arriba crece en coral y el nombre y la flecha se pintan de coral, como jtsolutions (Álvaro, 16-dic) */
+.rows > li { position: relative; }
+.rows > li::before { content: ''; position: absolute; left: 0; right: 0; top: -1px; height: 3px; background: var(--brand); scale: 0 1; transform-origin: 0 50%; transition: scale .5s var(--ease-out); pointer-events: none; }
+.rows > li:hover::before, .rows > li:focus-within::before { scale: 1 1; }
+.rows a:hover h3 span { background-size: 0 1px; }
+.rows h3, .rows .go { transition: color .25s ease-out, translate .3s var(--ease-out); }
+.rows a:hover h3, .rows a:hover .go, .rows a:focus-visible h3 { color: var(--deep); }
+
+/* Foto ancha bajo el encabezado de cada servicio, como jtsolutions (comentario #13, 16-dic) */
+.serv-foto { display: block; aspect-ratio: 2.2 / 1; margin-top: 64px; overflow: hidden; border-radius: 0; }
+.serv-foto img { width: 100%; height: 100%; object-fit: cover; display: block; }
+@media (max-width: 767px) { .serv-foto { aspect-ratio: 4 / 3; margin-top: 40px; } }

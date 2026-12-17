@@ -299,7 +299,22 @@ window.PRAXIA = {"ga4": "G-QXD1524FZT", "meta": "1628560602305032", "clarity": "
       $$('.save').forEach(function (o) { if (o.dataset.u === u) pintar(o, !ya); });
       contar();
       var caja = $('[data-guardados]'); if (caja) render(caja);
+      avisar(ya ? 'Quitado de tus insights guardados' : 'Agregado a tus insights guardados');
     });
+  }
+  /* aviso corto al guardar o quitar un insight, con el enlace a la página de guardados (Álvaro, 16-dic) */
+  var avisoT;
+  function avisar(txt) {
+    var t = $('.aviso-g');
+    if (!t) {
+      t = el('div', 'aviso-g'); t.setAttribute('role', 'status'); t.setAttribute('aria-live', 'polite');
+      t.appendChild(el('span')); var a = el('a', '', 'Ver guardados'); a.href = '/guardados/'; t.appendChild(a);
+      doc.body.appendChild(t);
+    }
+    t.firstChild.textContent = txt;
+    $('a', t).hidden = location.pathname === '/guardados/';
+    t.classList.add('on'); clearTimeout(avisoT);
+    avisoT = setTimeout(function () { t.classList.remove('on'); }, 3200);
   }
   function el(tag, cls, txt) { var n = doc.createElement(tag); if (cls) n.className = cls; if (txt != null) n.textContent = txt; return n; }
   function render(caja) {

@@ -21,24 +21,24 @@
 
 ## Servicios
 
-- [Todos los servicios](https://www.trypraxia.tech/servicios/): Del diagnóstico de IA al soporte: doce servicios para diseñar, construir y cuidar el sistema que une las áreas de tu empresa. El código queda a tu nombre.
-- [Asistentes de IA para atención](https://www.trypraxia.tech/servicios/asistentes-ia-atencion/): Asistentes de IA que responden llamadas y mensajes con los datos reales de tu empresa, agendan y derivan a una persona. Conectados a tu sistema.
-- [Automatización administrativa](https://www.trypraxia.tech/servicios/automatizacion-administrativa/): Planillas, facturas y documentos pasan a tu sistema: cada dato se ingresa una vez y tu equipo administrativo deja de copiar entre programas.
-- [Automatización comercial](https://www.trypraxia.tech/servicios/automatizacion-comercial/): Seguimiento de prospectos, clientes antiguos, anuncios y reseñas desde un solo sistema con IA, conectado a tus ventas y a tu facturación.
-- [CRM a medida](https://www.trypraxia.tech/servicios/crm-medida/): Clientes, prospectos y ventas en un CRM propio, armado sobre tus etapas y conectado al resto de tu sistema. Sin cobro por usuario y a tu nombre.
-- [Diagnóstico de IA](https://www.trypraxia.tech/servicios/diagnostico-ia/): Revisamos el software que pagas y el trabajo que tu equipo hace a mano. Recibes un plan escrito de dónde la IA rinde y dónde no.
-- [Herramientas y capacitación en IA](https://www.trypraxia.tech/servicios/herramientas-capacitacion-ia/): Elegimos las herramientas de IA para cada puesto, capacitamos a tu equipo con su trabajo real y dejamos reglas claras para cuidar tus datos.
-- [Implementación de IA](https://www.trypraxia.tech/servicios/implementacion-ia/): Construimos el sistema con IA que definió el diagnóstico, lo conectamos con tus programas actuales y capacitamos a tu equipo. El código es tuyo.
-- [Integración con lo que ya usas](https://www.trypraxia.tech/servicios/integracion-sistemas/): Conectamos tu contabilidad y tus programas actuales con un sistema a medida, para que cada dato se ingrese una sola vez. Las conexiones son tuyas.
-- [Seguridad de IA](https://www.trypraxia.tech/servicios/seguridad-ia/): Reglas y controles para usar IA con datos sensibles: accesos por rol, puntos de aprobación y registro de cada acción. Prueba de intrusión incluida.
-- [Sistema integral a medida](https://www.trypraxia.tech/servicios/sistema-integral-medida/): Almacén, ventas, despacho, compras y facturación en un solo sistema hecho a tu forma de trabajar. Al pago total, el código y los datos son tuyos.
-- [Software con IA a medida](https://www.trypraxia.tech/servicios/software-ia-medida/): Un sistema propio con agentes y asistentes de IA, armado sobre tu forma de trabajar. Al pago total, el código y los datos son de tu empresa.
-- [Soporte y hosting](https://www.trypraxia.tech/servicios/soporte-hosting/): Plan opcional de monitoreo, parches de seguridad, correcciones y hosting para el sistema que construimos. El código y la nube siguen a tu nombre.
+- [Todos los servicios](https://www.trypraxia.tech/servicios/): De la consultoría de IA al soporte: doce servicios para planificar, construir y proteger el sistema de tu empresa y de todas sus sedes. El código es tuyo.
+- [Automatización de back office](https://www.trypraxia.tech/servicios/automatizacion-back-office/): Planillas, recibos por honorarios, facturas, cobranza y documentos los hace el software. Tu equipo recupera su tiempo. El código es tuyo.
+- [CRM a medida](https://www.trypraxia.tech/servicios/crm-medida/): Un CRM hecho para tu proceso de ventas, para reemplazar Salesforce, HubSpot o el de tu rubro. Sin cobro por usuario y con el código a tu nombre.
+- [Capacitación en IA para tu equipo](https://www.trypraxia.tech/servicios/capacitacion-ia/): Herramientas de IA configuradas para tu empresa y capacitación práctica por puesto, con reglas claras para cuidar tus datos.
+- [Consultoría de IA](https://www.trypraxia.tech/servicios/consultoria-ia/): Revisamos el software que pagas y el trabajo que tu equipo hace a mano. Recibes un plan escrito de dónde la IA se paga sola y dónde no.
+- [Implementación de IA](https://www.trypraxia.tech/servicios/implementacion-ia/): Llevamos la IA del plan a un sistema que funciona: conectado a tu software, probado, lanzado y enseñado a tu equipo. El código es tuyo.
+- [Integración con lo que ya usas](https://www.trypraxia.tech/servicios/integracion-sistemas/): Tu contabilidad y el software de tu rubro se quedan y quedan conectados, para que cada dato se ingrese una sola vez. El código es tuyo.
+- [Recepcionistas de IA](https://www.trypraxia.tech/servicios/recepcionistas-ia/): Un asistente de IA que contesta cada llamada y mensaje, agenda la cita y le pasa a una persona lo que no le toca. El código es tuyo.
+- [Seguridad de IA](https://www.trypraxia.tech/servicios/seguridad-ia/): Límites y controles para usar IA con datos reales: aprobaciones, accesos por rol, registro de cada acción y prueba de intrusión incluida.
+- [Sistema integral a medida](https://www.trypraxia.tech/servicios/sistema-integral-medida/): Un sistema hecho sobre la forma en que tu empresa ya trabaja, para reemplazar los programas que alquilas. Al pago total, el código y los datos son tuyos.
+- [Software de IA a medida](https://www.trypraxia.tech/servicios/software-ia-medida/): Software hecho para tu empresa, con agentes, asistentes y recepcionistas de IA que hacen parte del trabajo. El código y los datos son tuyos.
+- [Soporte y hosting](https://www.trypraxia.tech/servicios/soporte-hosting/): Monitoreo, correcciones, cambios menores y hosting del sistema que construimos. Alguien contesta cuando llamas, y el código sigue siendo tuyo.
+- [Ventas y marketing](https://www.trypraxia.tech/servicios/ventas-marketing/): Respuesta a prospectos, reactivación, anuncios, reseñas y visibilidad en Google y en la IA, desde un solo sistema que es tuyo.
 
 ## Industrias
 
 - [Todas las industrias](https://www.trypraxia.tech/industrias/): Concesionarias, clínicas, constructoras, inmobiliarias, minería, legal y más: qué construimos para cada rubro, con las palabras y las reglas de ese rubro.
-- [Empresas con muchas áreas](https://www.trypraxia.tech/empresas-muchas-areas/): Un solo sistema para todas tus áreas y sedes: el mismo proceso, un registro único de clientes y reportes que se arman solos. Hecho a medida y tuyo.
+- [Empresas con muchas sedes](https://www.trypraxia.tech/empresas-muchas-sedes/): Un solo sistema para todas tus sedes: el mismo proceso, un registro único de clientes y reportes que se arman solos. Hecho a medida y tuyo.
 - [Agroindustria](https://www.trypraxia.tech/industrias/agroindustria/): Software e IA a medida para agroindustria: campo, planta y exportación con trazabilidad por lote y gastos por campaña en un solo sistema tuyo.
 - [Clínicas privadas](https://www.trypraxia.tech/industrias/clinicas/): Agenda, admisión, caja, laboratorio y facturación de tu clínica en un solo sistema con IA, conectado a tu sistema de historias. El código es tuyo.
 - [Concesionarias de autos](https://www.trypraxia.tech/industrias/concesionarias/): Ventas, taller, repuestos, almacén y facturación de tu concesionaria en un solo sistema con IA. El código y los datos son tuyos al pago total.
