@@ -37,9 +37,9 @@ export default defineConfig({
       // /pruebas/* son bancos de prueba internos (tipografía, fondos del hero):
       // se buildean porque viven en src/pages, pero no son contenido del sitio.
       // /diagnostico-gratis es la página de anuncios (funnel VSL): noindex y fuera.
-      // /confirmado es el destino del botón «Sí, ahí estaré» de los recordatorios: noindex y fuera.
+      // 17-dic: /confirmado/ se quitó del sitio (Álvaro: «ya no va»).
       // 16-dic: el patrón va anclado a la raíz; antes sacaba también /industrias/legal/ y /blog/tema/legal/.
-      filter: (pagina) => !/^https?:\/\/[^/]+\/(legal|privacidad|cookies|reembolsos|cancelacion|pruebas|diagnostico-gratis|funnel|confirmado)(\/|$)/.test(pagina),
+      filter: (pagina) => !/^https?:\/\/[^/]+\/(legal|privacidad|cookies|reembolsos|cancelacion|pruebas|diagnostico-gratis|funnel)(\/|$)/.test(pagina),
       customPages: paginasNuevas,
     }),
   ],
