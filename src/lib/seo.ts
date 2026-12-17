@@ -212,7 +212,7 @@ export const AUTOR = {
 
 const absoluta = (ruta: string) => new URL(ruta, SITE.url).toString();
 
-export const idAutor = `${SITE.url}/autor/${AUTOR.slug}#persona`;
+export const idAutor = `${SITE.url}/nosotros/#${AUTOR.slug}`;
 
 export function persona() {
   return {
@@ -220,7 +220,7 @@ export function persona() {
     '@id': idAutor,
     name: AUTOR.nombre,
     jobTitle: AUTOR.rol,
-    url: absoluta(`/autor/${AUTOR.slug}`),
+    url: absoluta(`/nosotros/`),
     worksFor: { '@id': `${SITE.url}/#praxia` },
     sameAs: [AUTOR.linkedin, AUTOR.instagram],
   };

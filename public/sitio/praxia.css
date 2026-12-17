@@ -1488,8 +1488,7 @@ main:focus { outline: none; }
 
 /* ───────── Revisión de Álvaro, 16-dic ───────── */
 /* fotos: se ven en cuanto cargan; sin la cortina que las mostraba recién al bajar */
-html[data-motion=on] [data-reveal=image] { clip-path: none; }
-html[data-motion=on] [data-reveal=image] img { scale: 1; }
+/* (17-dic) la cortina de las fotos vuelve, como en jtsolutions (#28, #29): ver el bloque «Revisión de Álvaro, 17-dic» */
 html[data-motion=on] [data-reveal-group] > *:has(img), html[data-motion=on] [data-reveal]:has(img) { opacity: 1; translate: 0 0; }
 /* tarjetas con foto (insights, casos): al pasar el mouse por cualquier parte, la foto hace un zoom corto y el título se resalta */
 html body .zoom:hover img, html body li:hover > a.zoom img, html body .post:hover .zoom img { scale: 1.045; }
@@ -1570,3 +1569,75 @@ html[lang="pt-BR"] .media:has(> img)::after, html[lang="pt-BR"] .hero-bg::after,
 .mnav .mnav-lang { display: inline-flex; gap: 4px; align-items: center; }
 .mnav .mnav-lang a { min-width: 44px; justify-content: center; padding: 0 6px; border: 1px solid transparent; }
 .mnav .mnav-lang a[aria-current] { border-color: currentColor; }
+
+/* ───────── Revisión de Álvaro, 17-dic (segunda tanda, copiado de jtsolutions) ───────── */
+/* Fotos: se destapan de arriba abajo con un zoom que se asienta (1.1 s y 1.4 s), igual que jtsolutions (#28, #29) */
+/* el recorte va en la foto y no en su caja: con la caja recortada el navegador no la «ve» y la foto aparecía recién al pasarla */
+html[data-motion=on] [data-reveal=image] { clip-path: none; }
+html[data-motion=on] [data-reveal=image] > img { clip-path: inset(0 0 100% 0); scale: 1.12; transition: clip-path 1.1s var(--ease-out), scale 1.4s var(--ease-out); }
+html[data-motion=on] [data-reveal=image].in > img { clip-path: inset(0 0 0 0); scale: 1; }
+
+/* Cabecera sobre la foto de portada: al pasar el mouse pasa a la versión blanca (#15) */
+.hd.over { transition: background-color .3s ease-out, color .3s ease-out; }
+@media (hover: hover) and (min-width: 1024px) {
+  .hd.over:hover { background: #fff; color: #000; }
+  .hd.over:hover .hd-top, .hd.over:hover .hd-main { border-bottom-color: var(--line); }
+  .hd.over:hover .nav .chev { color: var(--brand); }
+}
+
+/* Servicios: la foto se monta sobre el crema, sin la raya coral (#19) */
+.pagehead.ph-foto { border-bottom: 0; }
+.pagehead.ph-foto .wrap { padding-bottom: 256px; }
+.pagehead.ph-foto + .wrap .serv-foto { margin-top: -192px; position: relative; }
+@media (max-width: 1023px) { .pagehead.ph-foto .wrap { padding-bottom: 176px; } .pagehead.ph-foto + .wrap .serv-foto { margin-top: -128px; } }
+@media (max-width: 767px) { .pagehead.ph-foto .wrap { padding-bottom: 128px; } .pagehead.ph-foto + .wrap .serv-foto { margin-top: -96px; } }
+
+/* Tarjetas (insights, resultados, casos): toda la tarjeta responde al mouse, no línea por línea (#30, #31, #35).
+   Foto con zoom lento, título en coral, «Leer…» subrayado y la flecha se corre. */
+:is(.ins-top article, .ins-side > li, .cards3 > li, .res > li, .done > li, .cs2 > li, .cs3 > li) { position: relative; }
+:is(.ins-top article, .ins-side > li, .cards3 > li, .res > li, .done > li, .cs2 > li, .cs3 > li) :is(h2, h3) a::after { content: ''; position: absolute; inset: 0; z-index: 1; }
+:is(.ins-top article, .ins-side > li, .cards3 > li, .res > li, .done > li, .cs2 > li, .cs3 > li) :is(h2, h3) a { transition: color .25s ease-out; }
+:is(.ins-top article, .ins-side > li, .cards3 > li, .res > li, .done > li, .cs2 > li, .cs3 > li) :is(h2, h3) .ll { background-size: 0 1px !important; }
+:is(.ins-top article, .ins-side > li, .cards3 > li, .res > li, .done > li, .cs2 > li, .cs3 > li):hover :is(h2, h3) a { color: var(--deep); }
+:is(.ins-top article, .ins-side > li, .cards3 > li, .res > li, .done > li, .cs2 > li, .cs3 > li):hover .tri .ll { background-size: 100% 1px; }
+:is(.ins-top article, .ins-side > li, .cards3 > li, .res > li, .done > li, .cs2 > li, .cs3 > li) .media img { transition: scale 1.1s var(--ease-out); }
+:is(.ins-top article, .ins-side > li, .cards3 > li, .res > li, .done > li, .cs2 > li, .cs3 > li):hover .media > img { scale: 1.045; }
+:is(.ins-top article, .ins-side > li, .cards3 > li, .res > li, .done > li, .cs2 > li, .cs3 > li) :is(.save, .tri, .tag, button) { position: relative; z-index: 2; }
+
+/* Industrias: filas con título coral y flecha coral que se corre (#26) */
+.irows a h3 { transition: color .25s ease-out; }
+.irows a .ll { background-size: 0 1px !important; }
+.irows a:hover h3, .irows a:focus-visible h3 { color: var(--deep); }
+.irows .go { color: var(--deep); transition: translate .3s var(--ease-out); }
+.irows a:hover .go { translate: 6px 0; }
+
+/* Industria: barra «En esta página» fija con la rayita coral animada debajo de la sección activa (#25) */
+.subnav { position: sticky; top: 0; z-index: 20; }
+.subnav a { position: relative; transition: color .2s ease-out; }
+.subnav a::after { content: ''; position: absolute; left: 0; right: 0; bottom: -1px; height: 3px; background: var(--brand); transform-origin: 0 50%; scale: 0 1; transition: scale .3s var(--ease-out); }
+.subnav a.on::after { scale: 1 1; }
+section[id^="i-"] { scroll-margin-top: 72px; }
+/* «Cómo podemos ayudar»: al pasar el mouse la raya de arriba crece en coral y toda la tarjeta es el enlace (#25) */
+.help > li { position: relative; }
+.help > li::before { content: ''; position: absolute; left: 0; right: 0; top: -1px; height: 3px; background: var(--brand); transform-origin: 0 50%; scale: 0 1; transition: scale .5s var(--ease-out); pointer-events: none; }
+.help > li:hover::before, .help > li:focus-within::before { scale: 1 1; }
+.help h3 a::after { content: ''; position: absolute; inset: 0; z-index: 1; }
+.help h3 a { transition: color .25s ease-out; }
+.help h3 .ll { background-size: 0 1px !important; }
+.help > li:hover h3 a { color: var(--deep); }
+.help > li:hover .tri .ll { background-size: 100% 1px; }
+
+/* Equipos: la barra coral de la pestaña crece de arriba abajo y el texto no se mueve, como jtsolutions (#34) */
+[data-tabs] [role=tablist] { border-top: 1px solid var(--ink); }
+.vt { position: relative; border-left: 0; transition: color .2s ease-out; }
+.vt::before { content: ''; position: absolute; top: 0; bottom: 0; left: 0; width: 3px; background: var(--brand); transform-origin: 50% 0; scale: 1 0; transition: scale .3s var(--ease-out); }
+.vt.on::before { scale: 1 1; }
+.vt span { color: var(--deep); }
+
+/* Artículo: la foto cubre todo el ancho, de izquierda a derecha, como el blog de jtsolutions (#38) */
+.media.abig { max-width: none; width: 100%; margin: 0; height: auto; aspect-ratio: 21 / 8; max-height: 640px; }
+@media (max-width: 767px) { .media.abig { margin: 0; aspect-ratio: 16 / 9; } }
+
+/* Guardados: aire entre el subtítulo, las tarjetas y el enlace (#46) */
+[data-guardados] { margin-top: 64px; row-gap: 56px; }
+[data-guardados]:not([hidden]) ~ p .tri { margin-top: 32px; display: inline-flex; }

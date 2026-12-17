@@ -87,7 +87,7 @@ const compartir = encodeURIComponent(`${d.titulo} ${urlPagina}`);
       <p class="lead respuesta mt-6">{d.respuesta}</p>
       <CTAFunnel />
       <p class="meta pequeno mt-8" data-plantilla>
-        Por <a href={ruta(`/autor/${AUTOR.slug}`)} class="enlace">{AUTOR.nombre}</a>
+        Por {AUTOR.nombre}
         <span aria-hidden="true">·</span>
         <time datetime={actualizado.toISOString()}>Actualizado el {fechaLarga(actualizado)}</time>
         <span aria-hidden="true">·</span>
@@ -163,7 +163,7 @@ const compartir = encodeURIComponent(`${d.titulo} ${urlPagina}`);
       <div>
         <p class="mono text-texto-3">Escrito por</p>
         <p class="mt-1 font-[family-name:var(--font-titulos)] text-[1.125rem] font-medium text-texto">
-          <a href={ruta(`/autor/${AUTOR.slug}`)} class="hover:text-brasa">{AUTOR.nombre}</a>
+          {AUTOR.nombre}
         </p>
         <p class="pequeno mt-1 text-texto-2">
           Ingeniero de sistemas y fundador de Praxia. Antes de Praxia construyó software para empresas grandes; hoy
