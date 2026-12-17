@@ -1124,7 +1124,7 @@ html.mnav-open .burger span:nth-child(2) { translate: 0 -4px; rotate: -45deg; }
   .stepnav ul { display: flex; }
   .stepnav ul > li { flex: 0 0 auto; }
   .subnav a, .filters .fbtn { white-space: nowrap; }
-  .toc-l, .qnav, .aside { position: static; }
+  .toc, .toc-l, .qnav, .aside { position: static; }
   .emp-card { width: auto; }
   .orange { padding: 80px 0; }
   .band { padding: 104px 0; }
