@@ -3,8 +3,8 @@
 > Praxia es una empresa peruana de ingenieros de sistemas que construye software e inteligencia artificial a medida para empresas con muchas áreas. Trabaja el sistema completo de la empresa: captura de datos, tableros para gerencia, automatizaciones y asistentes de IA conectados a lo que la empresa ya usa. Al pago total, el código y los datos son del cliente y corren en su nube, sin licencia ni cobro por usuario.
 
 - Razón social: Praxia Customer Growth Management S.A.C. (RUC 20616777344)
-- Sede: Surquillo, Lima, Perú
-- Atiende: Perú, Latinoamérica y empresas latinas en Estados Unidos
+- Sede: Lima, Perú
+- Atiende: empresas grandes de Perú, Colombia, México, Chile y Estados Unidos
 - WhatsApp: +51 941 639 094
 - Correo: contacto@trypraxia.tech
 - Contacto: https://www.trypraxia.tech/contacto/
