@@ -42,7 +42,7 @@ faq:
   - pregunta: "¿Puede cobrar un adelanto al reservar?"
     respuesta: "Sí, si tu medspa trabaja así. El enlace de pago llega con la reserva y la cita se confirma al recibirlo."
 fecha: 2026-11-10
-portadaAlt: "Consultorio de un medspa con camilla blanca y una tablet mostrando la agenda del día"
+portadaAlt: "Cabina de un medspa con camilla y ventanal"
 ---
 
 Una agenda automática para un medspa es más que un calendario en línea: tiene que saber qué tratamientos necesitan evaluación previa, qué profesional puede hacer cada uno, qué equipo usa y cuánto tiempo debe pasar entre sesiones. Con esas reglas cargadas, la paciente reserva por WhatsApp a cualquier hora, recibe su ficha antes de llegar y confirma el día anterior, y tu recepción solo interviene en los casos que piden criterio.

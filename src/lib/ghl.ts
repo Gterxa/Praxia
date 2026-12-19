@@ -542,3 +542,85 @@ export async function guardarEnGhl(token: string, lead: LeadFunnel): Promise<{ c
 
   return { contactId, categoria: resultado?.categoria };
 }
+
+/** Lo que llega por /api/contacto: formulario de contacto, de aliados o boletín del sitio. */
+export interface ContactoWeb {
+  tipo: 'contacto' | 'aliado' | 'boletin';
+  nombre: string;
+  correo: string;
+  /** En formato +51…; si no se pudo armar, no va (el teléfono tal cual queda en la nota). */
+  telefono?: string;
+  empresa?: string;
+  /** Todo lo que escribió, ya limpio, para leerlo en la ficha del contacto. */
+  nota: string;
+}
+
+const ETIQUETA_WEB = { contacto: 'web-contacto', aliado: 'web-aliado', boletin: 'web-boletin' } as const;
+
+/**
+ * Guarda en GHL a quien escribió por el sitio: crea el contacto o usa el que
+ * ya tiene ese correo o teléfono, deja lo que escribió como nota y al final le
+ * pone la etiqueta del formulario (web-contacto, web-aliado o web-boletin).
+ * Esa etiqueta dispara los workflows del panel: «Web · Contacto y aliados:
+ * aviso y confirmación» (correo al equipo y correo a la persona) y «Web ·
+ * Boletín: confirmación de suscripción».
+ *
+ * Igual que en el funnel, un contacto que ya existe no cambia de nombre,
+ * correo ni teléfono desde acá: el endpoint es público. Endpoints según el
+ * OpenAPI oficial de HighLevel (apps/contacts.json): POST /contacts/,
+ * POST y DELETE /contacts/{id}/tags y POST /contacts/{id}/notes, versión 2021-07-28.
+ */
+export async function guardarContactoWeb(token: string, c: ContactoWeb): Promise<{ contactId: string }> {
+  const etiqueta = ETIQUETA_WEB[c.tipo];
+  const buscar = async (): Promise<string | null> => {
+    const claves: [string, string][] = [['email', c.correo]];
+    if (c.telefono) claves.push(['number', c.telefono]);
+    for (const [clave, valor] of claves) {
+      const q = new URLSearchParams({ locationId: LOCATION_ID, [clave]: valor });
+      const { contact } = await ghl<{ contact: { id: string } | null }>(token, 'GET', `/contacts/search/duplicate?${q}`);
+      if (contact?.id) return contact.id;
+    }
+    return null;
+  };
+
+  let contactId = await buscar();
+  let yaExistia = Boolean(contactId);
+  if (!contactId) {
+    try {
+      const { contact } = await ghl<{ contact: { id: string } }>(token, 'POST', '/contacts/', {
+        locationId: LOCATION_ID,
+        ...(c.nombre ? { name: c.nombre, firstName: c.nombre.split(/\s+/)[0] } : {}),
+        email: c.correo,
+        ...(c.telefono ? { phone: c.telefono } : {}),
+        ...(c.empresa ? { companyName: c.empresa } : {}),
+        source: `web ${c.tipo}`,
+      });
+      contactId = contact.id;
+    } catch (e) {
+      if (!esConflicto(e)) throw e;
+      contactId = await reintentarBusqueda(buscar);
+      if (!contactId) throw e;
+      yaExistia = true;
+    }
+  }
+
+  // La nota va antes que la etiqueta: la etiqueta dispara la automatización de GHL
+  // que avisa al equipo, y para entonces lo que la persona escribió ya está guardado.
+  try {
+    await ghl(token, 'POST', `/contacts/${contactId}/notes`, { body: c.nota });
+  } catch (e) {
+    console.error('[ghl] nota del formulario web', e instanceof Error ? e.message : 'error');
+  }
+
+  // «Tag added» solo dispara si la etiqueta no estaba. Quien ya escribió antes y vuelve a
+  // escribir tiene que avisar de nuevo: se quita y se pone. El boletín no se repite.
+  if (yaExistia && c.tipo !== 'boletin') {
+    try {
+      await ghl(token, 'DELETE', `/contacts/${contactId}/tags`, { tags: [etiqueta] });
+    } catch (e) {
+      console.error('[ghl] quitar etiqueta web', e instanceof Error ? e.message : 'error');
+    }
+  }
+  await ghl(token, 'POST', `/contacts/${contactId}/tags`, { tags: [etiqueta] });
+  return { contactId };
+}

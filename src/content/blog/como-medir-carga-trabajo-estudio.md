@@ -36,7 +36,7 @@ faq:
   - pregunta: "¿Quién ve el resumen?"
     respuesta: "Los socios ven el consolidado; cada abogado ve lo suyo. Se define en el diagnóstico."
 fecha: 2026-11-10
-portadaAlt: "Socio de un estudio de abogados revisando en la tablet la distribución de casos entre su equipo"
+portadaAlt: "Sala de reuniones con una mesa larga de madera"
 ---
 
 ## Por qué la carga importa

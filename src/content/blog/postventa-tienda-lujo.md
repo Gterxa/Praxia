@@ -39,7 +39,7 @@ faq:
   - pregunta: "¿Qué se automatiza y qué no?"
     respuesta: "Se automatizan los avisos, el calendario de cuidados y el registro. La conversación personal y la solución de problemas la lleva su asesor."
 fecha: 2026-11-10
-portadaAlt: "Collar de plata en un estuche abierto junto a una tarjeta escrita a mano"
+portadaAlt: "Collar en una vitrina iluminada de joyería"
 ---
 
 La postventa de una tienda online de lujo es el tramo que convierte una compra en una relación. Va desde el despacho hasta años después: avisos para que el cliente nunca tenga que preguntar por su pedido, una pregunta genuina sobre cómo le fue, el cuidado de la pieza en las fechas correctas y una solución inmediata cuando algo falla. Esta guía recorre cada etapa y qué se automatiza en cada una.

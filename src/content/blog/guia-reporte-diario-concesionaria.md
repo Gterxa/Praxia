@@ -39,7 +39,7 @@ faq:
   - pregunta: "¿Incluye métricas de la marca?"
     respuesta: "Si tu marca te pide reportar ciertos indicadores, se pueden incluir siempre que los datos existan en tu operación."
 fecha: 2026-11-10
-portadaAlt: "Gerente de concesionaria leyendo el reporte del día en su celular antes de abrir el salón"
+portadaAlt: "Hombre revisando su celular al volante de un auto"
 ---
 
 El reporte diario de una concesionaria responde tres preguntas antes de abrir el salón: qué pasó ayer, qué hay hoy y qué está en riesgo. Se arma solo con los datos de la operación y llega al celular del gerente en un formato que se lee en un minuto.

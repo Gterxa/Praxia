@@ -40,7 +40,7 @@ faq:
   - pregunta: "¿Cuánto tarda mi equipo en acostumbrarse?"
     respuesta: "Si el CRM se llena solo desde WhatsApp, el cambio para el asesor es mínimo: sigue conversando como siempre. Lo nuevo es revisar su lista de pendientes cada mañana."
 fecha: 2026-11-10
-portadaAlt: "Asesor inmobiliario revisando en su laptop la lista de interesados mientras conversa por WhatsApp"
+portadaAlt: "Ejecutivo trabajando en su laptop junto a la ventana"
 ---
 
 Un CRM con WhatsApp para inmobiliaria vale la pena cuando registra solo cada conversación, le pone a cada interesado un próximo paso y le dice al asesor a quién escribir hoy. Si depende de que el asesor copie los chats a mano, no va a funcionar.

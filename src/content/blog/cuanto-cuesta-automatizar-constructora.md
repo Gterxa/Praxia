@@ -34,7 +34,7 @@ faq:
   - pregunta: "¿Cómo sé si la inversión se recupera?"
     respuesta: "En el diagnóstico estimamos el retorno con tus propios números: obras que se perdieron por falta de seguimiento, días de atraso en cobros y horas de tu equipo."
 fecha: 2026-11-10
-portadaAlt: "Dueño de constructora con casco en la mano revisando números en una laptop dentro de una caseta de obra"
+portadaAlt: "Casco rojo de obra sobre el piso"
 ---
 
 ## No hay un precio por «automatizar la constructora»

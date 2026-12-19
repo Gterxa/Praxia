@@ -39,7 +39,7 @@ faq:
   - pregunta: "¿Cada cuánto lo reviso?"
     respuesta: "Una vez por semana alcanza para tomar decisiones. El reporte diario sirve para lo urgente."
 fecha: 2026-11-10
-portadaAlt: "Pasillo de un spa con puertas de cabinas de madera y luz tenue"
+portadaAlt: "Zona de piscina de un spa con tumbonas"
 ---
 
 Medir la ocupación de las cabinas de tu spa es comparar las horas que cada cabina se usó con las horas que estuvo disponible, separando por día de la semana y franja horaria. El promedio solo no dice mucho: lo valioso es ver dónde están los huecos que se repiten y cuántas horas se pierden por citas que no llegaron. Con ese dato, las decisiones de turnos, promociones y crecimiento dejan de ser corazonadas.

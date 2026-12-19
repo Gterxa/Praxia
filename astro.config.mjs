@@ -4,6 +4,7 @@ import sitemap from '@astrojs/sitemap';
 import react from '@astrojs/react';
 import tailwindcss from '@tailwindcss/vite';
 import vercel from '@astrojs/vercel';
+import { readFileSync } from 'node:fs';
 import { loadEnv } from 'vite';
 
 import { SITE } from './src/consts.ts';
@@ -12,6 +13,10 @@ import { cspAnalitica, idsAnalitica } from './src/analitica.ts';
 // GA4, Meta y Clarity entran a la CSP solo si su ID está en el entorno del
 // build (Vercel o .env). Mismo criterio que Layout.astro para montar los scripts.
 // loadEnv lee los .env y también process.env (así llegan las variables de Vercel).
+// Las páginas del sitio nuevo son HTML ya armado en public/ (lo deja el generador, ver
+// docs/web-nueva/README.md). Astro no las conoce como rutas, así que entran al sitemap por esta lista.
+const paginasNuevas = JSON.parse(readFileSync(new URL('./src/sitio-nuevo/direcciones.json', import.meta.url), 'utf8'));
+
 const analitica = cspAnalitica(idsAnalitica(loadEnv(process.env.NODE_ENV ?? 'production', process.cwd(), 'PUBLIC_')));
 
 // https://astro.build/config
@@ -32,8 +37,10 @@ export default defineConfig({
       // /pruebas/* son bancos de prueba internos (tipografía, fondos del hero):
       // se buildean porque viven en src/pages, pero no son contenido del sitio.
       // /diagnostico-gratis es la página de anuncios (funnel VSL): noindex y fuera.
-      // /confirmado es el destino del botón «Sí, ahí estaré» de los recordatorios: noindex y fuera.
-      filter: (pagina) => !/\/(legal|privacidad|pruebas|diagnostico-gratis|funnel|confirmado)\/?/.test(pagina),
+      // 17-dic: /confirmado/ se quitó del sitio (Álvaro: «ya no va»).
+      // 16-dic: el patrón va anclado a la raíz; antes sacaba también /industrias/legal/ y /blog/tema/legal/.
+      filter: (pagina) => !/^https?:\/\/[^/]+\/(legal|privacidad|cookies|reembolsos|cancelacion|pruebas|diagnostico-gratis|funnel)(\/|$)/.test(pagina),
+      customPages: paginasNuevas,
     }),
   ],
 
@@ -45,19 +52,7 @@ export default defineConfig({
     defaultStrategy: 'viewport',
   },
 
-  // Rediseño "v2" (sep 2026): el diagnóstico pasó a llamarse "validación" y la
-  // página de precios se retiró (el precio se da en la llamada, no en la web).
-  // Redirects reales para que los enlaces e índices viejos no rompan.
-  //
-  // 16-nov-2026 (Tony): /validar muere y toda entrada va al funnel. Las
-  // páginas viejas de contacto (/validar y el funnel VSL /diagnostico-gratis)
-  // redirigen a /funnel para que anuncios, bios e índices viejos no rompan.
-  redirects: {
-    '/validar': '/funnel',
-    '/diagnostico': '/funnel',
-    '/diagnostico-gratis': '/funnel',
-    '/precios': '/servicios',
-  },
+  // 16-dic-2026 (Álvaro): sin redirecciones; solo existen las direcciones del sitio nuevo.
 
   // Las fuentes se descargan en el build y se sirven desde el mismo dominio.
   // No hay pedidos a Google en tiempo de ejecución.

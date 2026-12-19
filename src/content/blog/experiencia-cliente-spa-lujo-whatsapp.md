@@ -42,7 +42,7 @@ faq:
   - pregunta: "¿Se pueden detectar fechas especiales como cumpleaños?"
     respuesta: "Si la clienta lo cuenta, como en el ejemplo, se anota y el equipo puede preparar un detalle. Nunca se usan datos que la clienta no compartió."
 fecha: 2026-11-10
-portadaAlt: "Sala de descanso de un spa con chimenea encendida y sillones con mantas"
+portadaAlt: "Piscina interior de un spa con tumbonas"
 ---
 
 La experiencia de una clienta de spa de lujo por WhatsApp no es una sucesión de mensajes: es el lobby del spa, abierto a cualquier hora. Se diseña momento a momento, desde la primera respuesta hasta el mensaje del día siguiente, con un objetivo claro en cada contacto y la voz de la casa en todos. Lo automático aporta rapidez; lo personal aporta memoria y criterio.

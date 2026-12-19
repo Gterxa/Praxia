@@ -41,7 +41,7 @@ faq:
   - pregunta: "¿Cambia el costo si tengo varias sedes?"
     respuesta: "Sí, porque cada sede tiene su agenda, sus profesionales y a veces su propia carta. Pero se arma una vez y se replica."
 fecha: 2026-11-10
-portadaAlt: "Cabina de spa preparada con toallas y aceites junto a una agenda de reservas"
+portadaAlt: "Clienta en bata tomando un té en un spa"
 ---
 
 Automatizar un spa no tiene un precio de catálogo porque cada centro es distinto: no se cotiza igual un spa de barrio con una sede que un medspa con evaluaciones, varias profesionales y clientas en dos idiomas. Lo que sí puedes saber antes de pedir una propuesta es qué mueve el costo, para leer cualquier cotización con criterio y compararlas bien.

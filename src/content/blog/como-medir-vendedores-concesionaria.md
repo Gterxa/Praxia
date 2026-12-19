@@ -39,7 +39,7 @@ faq:
   - pregunta: "¿Los vendedores deberían ver sus propios números?"
     respuesta: "Sí. Un reporte diario corto con sus leads, pruebas y cotizaciones pendientes los ayuda a ordenar su día sin esperar la reunión."
 fecha: 2026-11-10
-portadaAlt: "Jefe de ventas de concesionaria conversando con una vendedora frente a una pantalla con el embudo de ventas"
+portadaAlt: "Dos mujeres conversan en una mesa junto a la ventana"
 ---
 
 Medir a un vendedor de autos solo por unidades vendidas es mirar el final de la película. El embudo completo (respuesta, prueba de manejo, cotización y venta), comparado con los leads que recibió cada uno, te dice en qué etapa necesita ayuda y qué conversación tener con él.

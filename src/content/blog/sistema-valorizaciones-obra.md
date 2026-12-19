@@ -34,7 +34,7 @@ faq:
   - pregunta: "¿Quién aprueba la valorización antes de enviarla?"
     respuesta: "Siempre tu equipo. El sistema arma el borrador y marca lo que no cuadra; la revisión y la firma son tuyas."
 fecha: 2026-11-10
-portadaAlt: "Ingeniero revisando una valorización impresa con fotos de obra adjuntas sobre una mesa con planos"
+portadaAlt: "Persona revisando planos sobre una mesa"
 ---
 
 ## Por qué la valorización se atrasa

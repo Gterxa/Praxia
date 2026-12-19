@@ -39,7 +39,7 @@ faq:
   - pregunta: "¿Qué tratamientos conviene seguir así?"
     respuesta: "Los que se deciden después de la consulta: ortodoncia, implantes, rehabilitación, tratamientos estéticos o paquetes de varias sesiones."
 fecha: 2026-11-10
-portadaAlt: "Odontólogo explicando un plan de tratamiento a una paciente con un modelo dental sobre la mesa"
+portadaAlt: "Odontólogo conversando con una paciente en su consultorio"
 ---
 
 ## El presupuesto que se queda en la cartera

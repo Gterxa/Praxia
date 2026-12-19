@@ -34,7 +34,7 @@ faq:
   - pregunta: "¿Aplica a contratistas fuera de Perú?"
     respuesta: "No, es la norma peruana. En Chile rige el Reglamento de Seguridad Minera y cada país tiene la suya; los documentos se parecen, pero sus nombres y exigencias cambian."
 fecha: 2026-11-10
-portadaAlt: "Ejemplar del diario oficial abierto sobre una mesa junto a un casco minero, un formato de ATS y un lapicero"
+portadaAlt: "Pila de diarios impresos"
 ---
 
 ## Qué es y por qué te importa como contratista

@@ -38,7 +38,7 @@ faq:
   - pregunta: "¿El diagnóstico tiene costo?"
     respuesta: "El diagnóstico inicial es una conversación para entender tu operación y ver si tiene sentido trabajar juntos. Al final recibes las opciones y decides sin compromiso."
 fecha: 2026-11-10
-portadaAlt: "Dueño de inmobiliaria con una calculadora y planos sobre el escritorio evaluando una inversión"
+portadaAlt: "Departamento moderno vacío con cocina abierta"
 ---
 
 El costo de automatizar una inmobiliaria no tiene un número fijo: depende de cuántos procesos automatizas, cuántos canales conectas, dónde están tus datos, cuántos asesores lo usan y cuánto acompañamiento quieres después. Aquí te explicamos cómo pesa cada uno, para que llegues al diagnóstico sabiendo qué preguntar.

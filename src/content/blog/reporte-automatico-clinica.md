@@ -39,7 +39,7 @@ faq:
   - pregunta: "¿Los datos de pacientes salen en el reporte?"
     respuesta: "El resumen usa cantidades. Las listas con nombres van solo a quien hace ese seguimiento, nunca al grupo general."
 fecha: 2026-11-10
-portadaAlt: "Directora médica leyendo un resumen de la agenda en su celular antes de entrar a la clínica"
+portadaAlt: "Médico revisando su celular"
 ---
 
 ## Por qué casi ninguna clínica mira sus números a tiempo

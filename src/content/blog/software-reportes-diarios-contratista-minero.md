@@ -34,7 +34,7 @@ faq:
   - pregunta: "¿Cuánto tarda en estar funcionando?"
     respuesta: "Depende de cuántos frentes y formatos tengas. En el diagnóstico te damos el plazo con tu caso concreto, empezando por un solo frente."
 fecha: 2026-11-10
-portadaAlt: "Supervisor minero llenando un formulario en su celular junto a un volquete en una rampa de tajo abierto"
+portadaAlt: "Camión minero en una operación a tajo abierto"
 ---
 
 ## Lo que buscas cuando buscas «software de reportes»

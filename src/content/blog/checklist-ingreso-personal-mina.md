@@ -34,7 +34,7 @@ faq:
   - pregunta: "¿Cuándo se revisa?"
     respuesta: "Con tiempo para resolver lo que falte: varios días antes de la subida, no la noche anterior."
 fecha: 2026-11-10
-portadaAlt: "Portapapeles con una lista de verificación marcada, un casco y un par de lentes de seguridad sobre una banca de vestuario"
+portadaAlt: "Casco de seguridad amarillo sobre una mesa"
 ---
 
 ## Cómo usar este checklist

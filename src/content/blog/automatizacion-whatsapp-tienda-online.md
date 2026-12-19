@@ -42,7 +42,7 @@ faq:
   - pregunta: "¿Se puede usar el mismo número para atender y para vender?"
     respuesta: "Sí. El mismo número contesta dudas, comparte enlaces de compra, informa el estado del pedido y recibe cambios. Todo queda en el mismo historial del cliente."
 fecha: 2026-11-10
-portadaAlt: "Set de tazas de cerámica azul sobre una mesa de madera junto a un celular con WhatsApp abierto"
+portadaAlt: "Vajilla de cerámica celeste con borde plateado"
 ---
 
 Automatizar el WhatsApp de tu tienda online es lograr que cada pregunta de un cliente reciba una respuesta correcta en minutos, a cualquier hora, sin que alguien de tu equipo tenga que escribirla. Vale la pena cuando tu tienda ya vende todos los días y el chat se volvió el lugar donde se ganan o se pierden ventas.

@@ -39,7 +39,7 @@ faq:
   - pregunta: "¿Dónde quedan los documentos?"
     respuesta: "En la carpeta del cliente dentro del sistema o la nube que tu estudio ya usa. Lo definimos por escrito en el diagnóstico."
 fecha: 2026-11-10
-portadaAlt: "Abogada corporativa revisando en dos pantallas un borrador de poder junto a la plantilla original"
+portadaAlt: "Manos firmando un documento sobre un escritorio"
 ---
 
 ## El trabajo que nadie quiere hacer y todos hacen

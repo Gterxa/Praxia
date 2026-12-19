@@ -39,7 +39,7 @@ faq:
   - pregunta: "¿Se puede armar con Excel?"
     respuesta: "Se puede, pero alguien tiene que llenarlo cada semana, y ahí es donde falla. Si los datos se generan solos desde los procesos, el reporte también se arma solo."
 fecha: 2026-11-10
-portadaAlt: "Celular con un resumen semanal de ventas inmobiliarias junto a una agenda abierta"
+portadaAlt: "Ejecutivo sonriente hablando por teléfono en su escritorio"
 ---
 
 El reporte semanal de una inmobiliaria tiene que caber en la pantalla de un celular: tres números, lo que cambió, una alerta y el detalle a un toque. Si para leerlo hay que abrir un archivo de diez pestañas, nadie lo lee.

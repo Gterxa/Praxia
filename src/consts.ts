@@ -112,9 +112,9 @@ export const CONTEXTO = {
  * está acá: el header lo pone aparte, como botón.
  */
 export const NAV_PRINCIPAL = [
-  { texto: 'Servicios', href: '/#servicios' },
-  { texto: 'Cómo trabajamos', href: '/#proceso' },
-  { texto: 'Preguntas', href: '/#preguntas' },
+  { texto: 'Servicios', href: '/servicios' },
+  { texto: 'Cómo trabajamos', href: '/como-trabajamos' },
+  { texto: 'Preguntas', href: '/preguntas-frecuentes' },
 ] as const;
 
 /**
@@ -213,7 +213,6 @@ export const CLIENTES: readonly {
   url?: string;
 }[] = [
   { nombre: 'Universidad de Lima', logo: '/clientes/universidad-de-lima.jpg', ancho: 1280, alto: 720 },
-  { nombre: 'Pacífico', logo: '/clientes/procesados/pacifico.png', ancho: 1875, alto: 1277 },
   { nombre: 'OCA Global', logo: '/clientes/procesados/oca-global.png', ancho: 756, alto: 184 },
   { nombre: 'Maxiautos' },
   { nombre: 'Automotores Inka', logo: '/clientes/automotores-inka.png', ancho: 384, alto: 53 },

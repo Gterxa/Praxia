@@ -39,7 +39,7 @@ faq:
   - pregunta: "¿De dónde salen los datos?"
     respuesta: "De las conversaciones, la agenda de visitas y el registro de operaciones. Si esos procesos están automatizados, los datos se generan solos."
 fecha: 2026-11-10
-portadaAlt: "Gerente de inmobiliaria conversando con un asesor frente a una pizarra con el embudo de ventas"
+portadaAlt: "Dos ejecutivos conversan frente a una pizarra"
 ---
 
 Medir a tus asesores inmobiliarios con justicia es mirar su embudo completo con los leads que recibió cada uno: tiempo de respuesta, cuántos leads pasan a visita, cuántas visitas avanzan y cuántas cierran. Si solo cuentas cierres, premias al que recibió mejores leads, no al que trabaja mejor.
