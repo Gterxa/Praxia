@@ -4,41 +4,2378 @@
     {
       "source": "/(.*)",
       "headers": [
-        { "key": "X-Frame-Options", "value": "DENY" },
-        { "key": "X-Content-Type-Options", "value": "nosniff" },
-        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
+        {
+          "key": "X-Frame-Options",
+          "value": "DENY"
+        },
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
         {
           "key": "Permissions-Policy",
           "value": "camera=(), microphone=(), geolocation=(), payment=(), usb=()"
         },
-        { "key": "Cross-Origin-Opener-Policy", "value": "same-origin" },
-        { "key": "Cross-Origin-Resource-Policy", "value": "same-origin" },
-        { "key": "X-Permitted-Cross-Domain-Policies", "value": "none" }
+        {
+          "key": "Cross-Origin-Opener-Policy",
+          "value": "same-origin"
+        },
+        {
+          "key": "Cross-Origin-Resource-Policy",
+          "value": "same-origin"
+        },
+        {
+          "key": "X-Permitted-Cross-Domain-Policies",
+          "value": "none"
+        }
       ]
     },
     {
       "source": "/sitio/(.*)\\.(css|js)",
       "headers": [
-        { "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
       ]
     },
     {
       "source": "/sitio/fuentes/(.*)",
       "headers": [
-        { "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
       ]
     },
     {
       "source": "/_astro/(.*)",
       "headers": [
-        { "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
       ]
     },
     {
       "source": "/(.*)\\.(png|jpg|jpeg|webp|svg|ico|woff2)",
       "headers": [
-        { "key": "Cache-Control", "value": "public, max-age=604800" }
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=604800"
+        }
       ]
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/funnel",
+      "destination": "/contacto/",
+      "permanent": false
+    },
+    {
+      "source": "/funnel/:path*",
+      "destination": "/contacto/",
+      "permanent": false
+    },
+    {
+      "source": "/diagnostico-gratis",
+      "destination": "/contacto/",
+      "permanent": false
+    },
+    {
+      "source": "/diagnostico-gratis/:path*",
+      "destination": "/contacto/",
+      "permanent": false
+    },
+    {
+      "source": "/validar",
+      "destination": "/contacto/",
+      "permanent": false
+    },
+    {
+      "source": "/validar/:path*",
+      "destination": "/contacto/",
+      "permanent": false
+    },
+    {
+      "source": "/en/funnel",
+      "destination": "/en/contact/",
+      "permanent": false
+    },
+    {
+      "source": "/en/funnel/:path*",
+      "destination": "/en/contact/",
+      "permanent": false
+    },
+    {
+      "source": "/soluciones",
+      "destination": "/industrias/",
+      "permanent": true
+    },
+    {
+      "source": "/soluciones/:path*",
+      "destination": "/industrias/",
+      "permanent": true
+    },
+    {
+      "source": "/soluciones-mayores",
+      "destination": "/empresas-muchas-sedes/",
+      "permanent": true
+    },
+    {
+      "source": "/soluciones-mayores/:path*",
+      "destination": "/empresas-muchas-sedes/",
+      "permanent": true
+    },
+    {
+      "source": "/calculadoras",
+      "destination": "/servicios/",
+      "permanent": true
+    },
+    {
+      "source": "/calculadoras/:path*",
+      "destination": "/servicios/",
+      "permanent": true
+    },
+    {
+      "source": "/comparativas",
+      "destination": "/servicios/",
+      "permanent": true
+    },
+    {
+      "source": "/comparativas/:path*",
+      "destination": "/servicios/",
+      "permanent": true
+    },
+    {
+      "source": "/que-puedes-automatizar",
+      "destination": "/servicios/",
+      "permanent": true
+    },
+    {
+      "source": "/que-puedes-automatizar/:path*",
+      "destination": "/servicios/",
+      "permanent": true
+    },
+    {
+      "source": "/casos",
+      "destination": "/resultados/",
+      "permanent": true
+    },
+    {
+      "source": "/casos/:path*",
+      "destination": "/resultados/",
+      "permanent": true
+    },
+    {
+      "source": "/ciudades/:path+",
+      "destination": "/ciudades/",
+      "permanent": true
+    },
+    {
+      "source": "/autor/:path*",
+      "destination": "/nosotros/",
+      "permanent": true
+    },
+    {
+      "source": "/confirmado",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/confirmado/:path*",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/eliminacion-datos",
+      "destination": "/privacidad/",
+      "permanent": true
+    },
+    {
+      "source": "/eliminacion-datos/:path*",
+      "destination": "/privacidad/",
+      "permanent": true
+    },
+    {
+      "source": "/pruebas/:path*",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/acreditar-personal-ingreso-mina-rapido",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/acreditar-personal-ingreso-mina-rapido/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/agenda-consultas-abogado-whatsapp",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/agenda-consultas-abogado-whatsapp/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/agendar-citas-taller-concesionaria",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/agendar-citas-taller-concesionaria/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/agendar-prueba-manejo-whatsapp",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/agendar-prueba-manejo-whatsapp/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/agendar-visitas-inmuebles-whatsapp",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/agendar-visitas-inmuebles-whatsapp/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/agendar-visitas-tecnicas-obra",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/agendar-visitas-tecnicas-obra/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/asistente-whatsapp-constructora",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/asistente-whatsapp-constructora/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/asistente-whatsapp-trabajadores-mina",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/asistente-whatsapp-trabajadores-mina/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/atencion-personal-compradores-vip",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/atencion-personal-compradores-vip/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/atender-black-friday-sin-colapsar",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/atender-black-friday-sin-colapsar/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/atender-clientas-ingles-espanol-medspa",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/atender-clientas-ingles-espanol-medspa/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/atender-clientes-ingles-espanol-tienda",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/atender-clientes-ingles-espanol-tienda/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/aumentar-recompra-tienda-lujo",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/aumentar-recompra-tienda-lujo/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/automatizacion-whatsapp-spa-lujo",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/automatizacion-whatsapp-spa-lujo/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/automatizar-donde-esta-mi-pedido",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/automatizar-donde-esta-mi-pedido/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/automatizar-inmobiliaria-ia",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/automatizar-inmobiliaria-ia/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/automatizar-valorizaciones-mineras",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/automatizar-valorizaciones-mineras/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/avisar-reposicion-stock-clientes",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/avisar-reposicion-stock-clientes/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/avisos-resultados-listos-pacientes",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/avisos-resultados-listos-pacientes/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/chatbot-instagram-centro-bienestar",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/chatbot-instagram-centro-bienestar/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/chatbot-instagram-tienda-lujo",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/chatbot-instagram-tienda-lujo/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/chatbot-whatsapp-clinica-privada",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/chatbot-whatsapp-clinica-privada/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/chatbot-whatsapp-concesionaria",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/chatbot-whatsapp-concesionaria/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/chatbot-whatsapp-estudio-abogados",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/chatbot-whatsapp-estudio-abogados/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/checklist-agenda-online-medspa",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/checklist-agenda-online-medspa/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/checklist-agenda-whatsapp-clinica",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/checklist-agenda-whatsapp-clinica/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/checklist-antes-automatizar-constructora",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/checklist-antes-automatizar-constructora/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/checklist-antes-automatizar-contratista-minero",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/checklist-antes-automatizar-contratista-minero/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/checklist-antes-automatizar-tienda-online",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/checklist-antes-automatizar-tienda-online/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/checklist-auditoria-seguridad-contratista-minero",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/checklist-auditoria-seguridad-contratista-minero/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/checklist-automatizar-clinica",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/checklist-automatizar-clinica/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/checklist-automatizar-concesionaria",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/checklist-automatizar-concesionaria/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/checklist-automatizar-estudio-abogados",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/checklist-automatizar-estudio-abogados/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/checklist-automatizar-inmobiliaria",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/checklist-automatizar-inmobiliaria/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/checklist-automatizar-spa",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/checklist-automatizar-spa/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/checklist-cierre-compraventa-documentos",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/checklist-cierre-compraventa-documentos/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/checklist-cierre-mes-contratista-minero",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/checklist-cierre-mes-contratista-minero/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/checklist-contratar-automatizacion-concesionaria",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/checklist-contratar-automatizacion-concesionaria/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/checklist-contratar-automatizacion-inmobiliaria",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/checklist-contratar-automatizacion-inmobiliaria/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/checklist-entrega-auto-nuevo",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/checklist-entrega-auto-nuevo/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/checklist-entrega-obra",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/checklist-entrega-obra/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/checklist-ficha-propiedad",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/checklist-ficha-propiedad/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/checklist-inicio-obra",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/checklist-inicio-obra/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/checklist-plantillas-documentos-estudio",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/checklist-plantillas-documentos-estudio/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/checklist-politica-cambios-devoluciones",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/checklist-politica-cambios-devoluciones/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/checklist-proveedor-ia-confidencialidad",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/checklist-proveedor-ia-confidencialidad/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/checklist-proveedor-ia-datos-salud",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/checklist-proveedor-ia-datos-salud/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/checklist-publicacion-auto-usado",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/checklist-publicacion-auto-usado/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/checklist-recepcion-spa-lujo",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/checklist-recepcion-spa-lujo/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/checklist-reporte-semanal-obra",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/checklist-reporte-semanal-obra/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/checklist-reporte-semanal-spa",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/checklist-reporte-semanal-spa/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/checklist-temporada-alta-tienda-online",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/checklist-temporada-alta-tienda-online/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/checklist-whatsapp-business-tienda",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/checklist-whatsapp-business-tienda/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/cobrar-valorizaciones-mineras-tiempo",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/cobrar-valorizaciones-mineras-tiempo/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/cobrar-valorizaciones-obra-tiempo",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/cobrar-valorizaciones-obra-tiempo/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/como-atender-clientes-inmobiliaria-fuera-horario",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/como-atender-clientes-inmobiliaria-fuera-horario/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/como-atender-clientes-latinos-estudio-estados-unidos",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/como-atender-clientes-latinos-estudio-estados-unidos/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/como-atender-compradores-latinos-estados-unidos",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/como-atender-compradores-latinos-estados-unidos/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/como-atender-pacientes-espanol-estados-unidos",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/como-atender-pacientes-espanol-estados-unidos/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/como-automatizar-cobranza-alquileres",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/como-automatizar-cobranza-alquileres/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/como-calificar-compradores-autos",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/como-calificar-compradores-autos/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/como-calificar-leads-inmobiliarios",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/como-calificar-leads-inmobiliarios/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/como-cobrar-honorarios-pendientes",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/como-cobrar-honorarios-pendientes/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/como-conseguir-resenas-estudio-abogados",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/como-conseguir-resenas-estudio-abogados/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/como-conseguir-resenas-google-clinica",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/como-conseguir-resenas-google-clinica/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/como-controlar-plazos-estudio-abogados",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/como-controlar-plazos-estudio-abogados/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/como-convertir-consultas-clientes-estudio",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/como-convertir-consultas-clientes-estudio/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/como-cotizar-autos-whatsapp",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/como-cotizar-autos-whatsapp/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/como-cuidar-confidencialidad-clientes-ia",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/como-cuidar-confidencialidad-clientes-ia/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/como-cuidar-datos-pacientes-automatizacion",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/como-cuidar-datos-pacientes-automatizacion/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/como-filtrar-consultas-estudio-abogados",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/como-filtrar-consultas-estudio-abogados/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/como-hacer-seguimiento-compradores-inmuebles",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/como-hacer-seguimiento-compradores-inmuebles/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/como-llenar-cancelaciones-ultima-hora-clinica",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/como-llenar-cancelaciones-ultima-hora-clinica/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/como-medir-ocupacion-agenda-clinica",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/como-medir-ocupacion-agenda-clinica/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/como-ordenar-documentos-compraventa",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/como-ordenar-documentos-compraventa/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/como-ordenar-expediente-financiamiento-auto",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/como-ordenar-expediente-financiamiento-auto/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/como-ordenar-papeleo-administrativo-clinica",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/como-ordenar-papeleo-administrativo-clinica/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/como-pedir-documentos-clientes-estudio",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/como-pedir-documentos-clientes-estudio/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/como-preparar-pacientes-antes-procedimiento",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/como-preparar-pacientes-antes-procedimiento/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/como-preparar-primera-consulta-legal",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/como-preparar-primera-consulta-legal/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/como-publicar-contenido-legal-redes",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/como-publicar-contenido-legal-redes/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/como-publicar-propiedades-mas-rapido",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/como-publicar-propiedades-mas-rapido/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/como-publicar-redes-clinica-sin-tiempo",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/como-publicar-redes-clinica-sin-tiempo/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/como-reactivar-leads-antiguos-inmobiliaria",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/como-reactivar-leads-antiguos-inmobiliaria/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/como-reactivar-leads-concesionaria",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/como-reactivar-leads-concesionaria/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/como-reactivar-pacientes-inactivos",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/como-reactivar-pacientes-inactivos/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/como-recuperar-clientes-taller-postventa",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/como-recuperar-clientes-taller-postventa/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/como-reducir-ausencias-consultas-legales",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/como-reducir-ausencias-consultas-legales/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/como-reducir-inasistencias-clinica",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/como-reducir-inasistencias-clinica/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/como-reducir-no-shows-prueba-manejo",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/como-reducir-no-shows-prueba-manejo/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/como-reducir-visitas-canceladas-inmobiliaria",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/como-reducir-visitas-canceladas-inmobiliaria/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/como-responder-como-va-mi-caso",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/como-responder-como-va-mi-caso/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/como-responder-leads-marketplace-autos",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/como-responder-leads-marketplace-autos/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/como-responder-pacientes-fuera-horario",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/como-responder-pacientes-fuera-horario/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/como-tasar-auto-parte-pago-whatsapp",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/como-tasar-auto-parte-pago-whatsapp/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/como-vender-autos-seminuevos-mas-rapido",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/como-vender-autos-seminuevos-mas-rapido/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/como-vender-preventa-departamentos",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/como-vender-preventa-departamentos/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/confirmar-pedidos-contraentrega-whatsapp",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/confirmar-pedidos-contraentrega-whatsapp/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/consentimientos-informados-medspa-digitales",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/consentimientos-informados-medspa-digitales/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/contenido-redes-medspa-sin-agencia",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/contenido-redes-medspa-sin-agencia/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/control-avance-obra-whatsapp",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/control-avance-obra-whatsapp/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/control-epp-trabajadores-mina",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/control-epp-trabajadores-mina/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/controlar-asistencia-personal-obra",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/controlar-asistencia-personal-obra/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/controlar-materiales-obra",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/controlar-materiales-obra/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/controlar-vencimientos-emo-sctr-personal",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/controlar-vencimientos-emo-sctr-personal/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/convocatorias-personal-minero-whatsapp",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/convocatorias-personal-minero-whatsapp/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/coordinar-subcontratistas-obra",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/coordinar-subcontratistas-obra/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/cuanto-cuesta-agenda-online-medspa",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/cuanto-cuesta-agenda-online-medspa/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/cuanto-cuesta-asistente-presupuestos-construccion",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/cuanto-cuesta-asistente-presupuestos-construccion/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/cuanto-cuesta-asistente-whatsapp-contratista-minero",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/cuanto-cuesta-asistente-whatsapp-contratista-minero/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/cuanto-cuesta-asistente-whatsapp-spa",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/cuanto-cuesta-asistente-whatsapp-spa/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/cuanto-cuesta-automatizar-devoluciones-ecommerce",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/cuanto-cuesta-automatizar-devoluciones-ecommerce/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/cuanto-cuesta-automatizar-membresias-wellness",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/cuanto-cuesta-automatizar-membresias-wellness/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/cuanto-cuesta-automatizar-reportes-mineros",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/cuanto-cuesta-automatizar-reportes-mineros/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/cuanto-cuesta-chatbot-clinica",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/cuanto-cuesta-chatbot-clinica/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/cuanto-cuesta-chatbot-concesionaria",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/cuanto-cuesta-chatbot-concesionaria/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/cuanto-cuesta-chatbot-estudio-abogados",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/cuanto-cuesta-chatbot-estudio-abogados/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/cuanto-cuesta-chatbot-inmobiliaria",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/cuanto-cuesta-chatbot-inmobiliaria/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/cuanto-cuesta-chatbot-whatsapp-ecommerce",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/cuanto-cuesta-chatbot-whatsapp-ecommerce/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/cuanto-cuesta-control-obra-digital",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/cuanto-cuesta-control-obra-digital/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/cuanto-cuesta-crm-concesionaria",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/cuanto-cuesta-crm-concesionaria/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/cuanto-cuesta-crm-inmobiliario",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/cuanto-cuesta-crm-inmobiliario/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/cuanto-cuesta-reporte-ventas-automatico-tienda",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/cuanto-cuesta-reporte-ventas-automatico-tienda/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/descripciones-producto-ia-tienda",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/descripciones-producto-ia-tienda/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/errores-agenda-spa-whatsapp",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/errores-agenda-spa-whatsapp/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/errores-atencion-leads-inmobiliaria",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/errores-atencion-leads-inmobiliaria/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/errores-automatizar-atencion-ecommerce",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/errores-automatizar-atencion-ecommerce/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/errores-automatizar-documentos-legales",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/errores-automatizar-documentos-legales/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/errores-automatizar-inmobiliaria",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/errores-automatizar-inmobiliaria/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/errores-automatizar-medspa",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/errores-automatizar-medspa/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/errores-carritos-abandonados",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/errores-carritos-abandonados/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/errores-chatbot-clinica",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/errores-chatbot-clinica/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/errores-chatbot-estudio-abogados",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/errores-chatbot-estudio-abogados/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/errores-comunicacion-cliente-obra",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/errores-comunicacion-cliente-obra/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/errores-contratar-automatizacion-clinica",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/errores-contratar-automatizacion-clinica/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/errores-contratar-automatizacion-ecommerce",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/errores-contratar-automatizacion-ecommerce/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/errores-contratar-automatizacion-estudio",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/errores-contratar-automatizacion-estudio/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/errores-documentacion-seguridad-minera",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/errores-documentacion-seguridad-minera/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/errores-gestion-turnos-mina",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/errores-gestion-turnos-mina/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/errores-membresias-centro-bienestar",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/errores-membresias-centro-bienestar/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/errores-postventa-taller",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/errores-postventa-taller/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/errores-recepcion-spa-lujo",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/errores-recepcion-spa-lujo/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/errores-recordatorios-citas-clinica",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/errores-recordatorios-citas-clinica/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/errores-recordatorios-citas-wellness",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/errores-recordatorios-citas-wellness/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/errores-reportes-diarios-contratista-minero",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/errores-reportes-diarios-contratista-minero/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/errores-reportes-ventas-ecommerce",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/errores-reportes-ventas-ecommerce/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/errores-seguimiento-clientes-estudio",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/errores-seguimiento-clientes-estudio/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/errores-seguimiento-leads-autos",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/errores-seguimiento-leads-autos/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/errores-seguimiento-pacientes-clinica",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/errores-seguimiento-pacientes-clinica/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/errores-seguimiento-presupuestos-construccion",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/errores-seguimiento-presupuestos-construccion/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/errores-tienda-lujo-whatsapp",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/errores-tienda-lujo-whatsapp/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/errores-valorizaciones-mineras",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/errores-valorizaciones-mineras/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/errores-valorizaciones-obra",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/errores-valorizaciones-obra/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/errores-visitas-inmuebles",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/errores-visitas-inmuebles/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/errores-whatsapp-inmobiliaria",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/errores-whatsapp-inmobiliaria/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/errores-whatsapp-vendedores-autos",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/errores-whatsapp-vendedores-autos/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/estudio-abogados-listo-automatizar",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/estudio-abogados-listo-automatizar/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/fotos-avance-obra-redes",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/fotos-avance-obra-redes/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/gestionar-adicionales-obra",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/gestionar-adicionales-obra/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/guia-contratistas-mineros-chile-papeles",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/guia-contratistas-mineros-chile-papeles/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/guia-dealers-latinos-estados-unidos",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/guia-dealers-latinos-estados-unidos/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/guia-ia-asesores-inmobiliarios",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/guia-ia-asesores-inmobiliarios/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/guia-ia-vendedores-autos",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/guia-ia-vendedores-autos/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/guia-postventa-inmobiliaria",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/guia-postventa-inmobiliaria/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/guia-whatsapp-business-concesionarias",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/guia-whatsapp-business-concesionarias/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/guia-whatsapp-business-inmobiliarias",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/guia-whatsapp-business-inmobiliarias/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/ia-clinica-que-puede-hacer",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/ia-clinica-que-puede-hacer/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/ia-contratistas-mineros-automatizar-primero",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/ia-contratistas-mineros-automatizar-primero/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/ia-estudio-abogados-que-puede-hacer",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/ia-estudio-abogados-que-puede-hacer/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/indicaciones-antes-tratamiento-whatsapp",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/indicaciones-antes-tratamiento-whatsapp/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/informar-avance-obra-cliente",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/informar-avance-obra-cliente/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/llenar-horarios-vacios-spa",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/llenar-horarios-vacios-spa/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/medspa-clientas-latinas-estados-unidos",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/medspa-clientas-latinas-estados-unidos/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/ordenar-ats-iperc-campo",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/ordenar-ats-iperc-campo/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/ordenar-cambios-talla-tienda-ropa",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/ordenar-cambios-talla-tienda-ropa/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/ordenar-cuaderno-obra-actas",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/ordenar-cuaderno-obra-actas/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/parte-diario-horas-maquina-mina",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/parte-diario-horas-maquina-mina/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/parte-diario-obra-sin-papel",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/parte-diario-obra-sin-papel/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/pedir-resenas-clientes-ecommerce",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/pedir-resenas-clientes-ecommerce/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/politica-cancelacion-spa",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/politica-cancelacion-spa/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/postventa-constructora-reclamos-garantias",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/postventa-constructora-reclamos-garantias/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/preguntas-preventa-tienda-online",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/preguntas-preventa-tienda-online/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/preparar-homologacion-proveedor-minero",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/preparar-homologacion-proveedor-minero/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/programar-rotacion-turnos-mina",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/programar-rotacion-turnos-mina/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/publicar-contenido-tienda-sin-community-manager",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/publicar-contenido-tienda-sin-community-manager/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/que-automatizar-primero-clinica",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/que-automatizar-primero-clinica/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/reactivar-clientas-inactivas-spa",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/reactivar-clientas-inactivas-spa/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/recepcion-clinica-saturada",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/recepcion-clinica-saturada/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/recordatorios-citas-spa-whatsapp",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/recordatorios-citas-spa-whatsapp/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/recordatorios-citas-whatsapp-clinica",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/recordatorios-citas-whatsapp-clinica/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/recuperar-carritos-abandonados-whatsapp",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/recuperar-carritos-abandonados-whatsapp/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/reducir-devoluciones-tienda-online",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/reducir-devoluciones-tienda-online/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/reducir-inasistencias-spa",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/reducir-inasistencias-spa/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/reducir-observaciones-auditoria-contratista-minero",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/reducir-observaciones-auditoria-contratista-minero/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/reporte-desempeno-terapeutas-spa",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/reporte-desempeno-terapeutas-spa/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/reporte-diario-ventas-tienda-online",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/reporte-diario-ventas-tienda-online/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/reporte-incidentes-mina-mismo-turno",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/reporte-incidentes-mina-mismo-turno/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/reporte-semanal-socios-estudio",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/reporte-semanal-socios-estudio/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/resenas-google-spa",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/resenas-google-spa/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/responder-consultas-precio-medspa",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/responder-consultas-precio-medspa/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/responder-dms-instagram-fuera-horario",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/responder-dms-instagram-fuera-horario/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/responder-leads-portales-inmobiliarios",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/responder-leads-portales-inmobiliarios/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/responder-licitaciones-mineras-tiempo",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/responder-licitaciones-mineras-tiempo/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/responder-solicitudes-presupuesto-construccion",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/responder-solicitudes-presupuesto-construccion/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/retener-miembros-centro-bienestar",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/retener-miembros-centro-bienestar/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/saber-anuncios-venden-tienda-online",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/saber-anuncios-venden-tienda-online/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/seguimiento-consultas-estudio-abogados",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/seguimiento-consultas-estudio-abogados/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/seguimiento-leads-concesionaria",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/seguimiento-leads-concesionaria/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/seguimiento-licitaciones-privadas-constructora",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/seguimiento-licitaciones-privadas-constructora/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/seguimiento-pacientes-whatsapp-clinica",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/seguimiento-pacientes-whatsapp-clinica/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/seguimiento-postratamiento-medspa",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/seguimiento-postratamiento-medspa/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/seguridad-obra-g050-papeles",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/seguridad-obra-g050-papeles/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sistema-documentacion-seguridad-contratista-minero",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sistema-documentacion-seguridad-contratista-minero/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/software-parte-diario-obra",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/software-parte-diario-obra/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/tarjetas-regalo-spa-ordenadas",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/tarjetas-regalo-spa-ordenadas/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/vender-estados-unidos-tienda-latina",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/vender-estados-unidos-tienda-latina/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/vender-paquetes-sesiones-medspa",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/vender-paquetes-sesiones-medspa/",
+      "destination": "/blog/",
+      "permanent": true
     }
   ]
 }
