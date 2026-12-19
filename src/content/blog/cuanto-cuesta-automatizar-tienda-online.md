@@ -41,7 +41,7 @@ faq:
   - pregunta: "¿El precio cambia si mi tienda crece?"
     respuesta: "El armado no, pero los costos por uso suben con el volumen de mensajes. Por eso conviene saber desde el principio cómo se calculan."
 fecha: 2026-11-10
-portadaAlt: "Dueña de una marca de cuidado de la piel revisando su tienda online en una laptop"
+portadaAlt: "Frascos de cuidado de la piel sobre una bandeja"
 ---
 
 Automatizar una tienda online no tiene un precio de lista porque depende de qué se automatiza, con qué herramientas se conecta, cuánto volumen maneja y cuánto acompañamiento necesitas después. Lo que sí puedes saber antes de pedir una cotización es qué mueve ese precio, para entender cualquier propuesta y compararlas bien.

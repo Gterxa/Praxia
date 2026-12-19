@@ -42,7 +42,7 @@ faq:
   - pregunta: "¿Qué pasa si después cambio horarios o sumo especialistas?"
     respuesta: "Se actualiza dentro del acompañamiento que acordemos. En la propuesta dice qué cambios entran y cuáles se cotizan aparte."
 fecha: 2026-11-10
-portadaAlt: "Sala de espera de un centro de imágenes con pacientes y una pantalla de turnos"
+portadaAlt: "Sala de espera de una clínica con sillas azules"
 ---
 
 ## Por qué no hay un precio de lista

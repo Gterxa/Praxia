@@ -38,7 +38,7 @@ faq:
   - pregunta: "¿Qué pasa con las ventas a empresas?"
     respuesta: "Se detectan desde la primera conversación y pasan a tu área corporativa con lo esencial anotado, como en el ejemplo."
 fecha: 2026-11-10
-portadaAlt: "Gerente de concesionaria revisando con su equipo el flujo de ventas en una pizarra junto al salón"
+portadaAlt: "Reunión de trabajo con laptops alrededor de una mesa"
 ---
 
 Automatizar una concesionaria con IA empieza por donde más ventas se pierden: la respuesta al lead y el seguimiento de cotizaciones. Después siguen las agendas, la publicación de seminuevos y el reporte. Negociar, tasar y entregar siguen siendo de tu equipo.

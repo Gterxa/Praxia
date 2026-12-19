@@ -38,7 +38,7 @@ faq:
   - pregunta: "¿El diagnóstico me compromete a algo?"
     respuesta: "No. Es una conversación para entender tu operación. Al final recibes opciones y decides."
 fecha: 2026-11-10
-portadaAlt: "Gerente de concesionaria revisando una propuesta en su escritorio con un modelo a escala de auto al lado"
+portadaAlt: "Gerente revisando papeles en su escritorio"
 ---
 
 Automatizar una concesionaria no tiene precio de lista. Cambia según cuántas marcas y sucursales tienes, cuántos canales de leads hay que juntar, si tus sistemas se pueden conectar, qué procesos incluyes y cuánto acompañamiento quieres. Aquí van las preguntas que mueven el presupuesto, para que llegues al diagnóstico con las respuestas.

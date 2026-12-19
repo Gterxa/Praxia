@@ -39,7 +39,7 @@ faq:
   - pregunta: "¿Qué hago con los casos que no cuadran?"
     respuesta: "Revisarlos uno por uno. Casi siempre son errores de registro, pagos pendientes o reembolsos que alguien olvidó anotar."
 fecha: 2026-11-10
-portadaAlt: "Velas aromáticas en una repisa junto a una laptop con una planilla de pagos"
+portadaAlt: "Pago con el celular en un lector sin contacto"
 ---
 
 Cuadrar los pagos de la pasarela con los pedidos de tu tienda online es cruzar, uno por uno, cada pedido con su cobro, y quedarte con la lista de los que no calzan. El total del mes casi nunca coincide a la primera, y no importa tanto: lo que importa son los casos sueltos, porque cada uno es plata que no entró, un cobro duplicado o un reembolso mal registrado.

@@ -42,7 +42,7 @@ faq:
   - pregunta: "¿Se puede limitar qué atiende cada especialista?"
     respuesta: "Sí. Si un dermatólogo no ve pacientes pediátricos o un traumatólogo solo ve columna, se configura para que no se le asignen citas que no atiende."
 fecha: 2026-11-10
-portadaAlt: "Pasillo de un centro médico con puertas de consultorios numeradas y nombres de especialistas"
+portadaAlt: "Pasillo de una clínica con puertas dobles al fondo"
 ---
 
 ## El problema de las clínicas grandes

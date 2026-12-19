@@ -34,7 +34,7 @@ faq:
   - pregunta: "¿Cómo convenzo al residente de reportar más?"
     respuesta: "Haciéndolo más fácil (audio, fotos, formulario corto) y mostrándole que su reporte sirve: le ahorra llamadas del dueño y del cliente."
 fecha: 2026-11-10
-portadaAlt: "Gerente de constructora revisando en su laptop un cronograma con barras en rojo, con un casco al lado"
+portadaAlt: "Laptop con un sistema abierto junto a una taza de café"
 ---
 
 ## El margen se va en lo que nadie anotó

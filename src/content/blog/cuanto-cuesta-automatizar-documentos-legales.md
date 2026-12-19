@@ -36,7 +36,7 @@ faq:
   - pregunta: "¿Qué pasa cuando cambia una norma y hay que actualizar una plantilla?"
     respuesta: "El abogado responsable actualiza la plantilla y desde ese momento los borradores salen con la versión nueva. Cómo se piden esos cambios queda escrito en el acompañamiento."
 fecha: 2026-11-10
-portadaAlt: "Escritorio de un estudio de abogados con una carpeta de modelos de contratos y una laptop abierta"
+portadaAlt: "Libros de derecho abiertos sobre un escritorio de madera"
 ---
 
 ## No hay precio de lista, y hay una razón

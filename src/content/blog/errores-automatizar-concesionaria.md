@@ -38,7 +38,7 @@ faq:
   - pregunta: "¿Cuánto tiempo de mi equipo requiere?"
     respuesta: "Al inicio, algunas horas para explicar cómo trabajan y revisar pruebas. Después, lo necesario para mantener inventario y campañas al día."
 fecha: 2026-11-10
-portadaAlt: "Gerente de concesionaria revisando con su equipo una pantalla con el inventario de autos"
+portadaAlt: "Un grupo de colegas revisa juntos una laptop"
 ---
 
 Los errores que más arruinan la automatización de una concesionaria son el inventario desactualizado, ignorar las reglas de la marca, dejar fuera a los vendedores, mezclar ventas y taller, no poner límites a la IA y quedarse sin soporte. Ninguno es técnico: todos son de cómo se arma el proyecto.

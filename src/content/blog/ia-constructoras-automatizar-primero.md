@@ -34,7 +34,7 @@ faq:
   - pregunta: "¿Necesito contratar a alguien de tecnología?"
     respuesta: "No para empezar. Lo armamos, te lo explicamos sin jerga y seguimos contigo para los ajustes."
 fecha: 2026-11-10
-portadaAlt: "Residente de obra enviando un audio desde su celular mientras sostiene un plano enrollado frente a un edificio en construcción"
+portadaAlt: "Trabajador con casco y chaleco en una obra"
 ---
 
 ## Empieza por donde se pierde plata

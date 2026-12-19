@@ -909,6 +909,8 @@ h1, h2, h3, .t56b, .t52 { text-wrap: balance; }
 .rubros-d { padding: 0; }
 .rubros-d a { border-color: rgba(255, 255, 255, .28); color: #fff; }
 .rubros-d a:hover, .rubros-d a:focus-visible { border-color: var(--brand); color: #fff; }
+/* Portada con fotos de stock (18-dic): las fotos nuevas son más claras que las de IA, así que la capa sube y toma el azul noche para que el titular blanco se lea */
+.hero::after { background: linear-gradient(90deg, rgba(0, 1, 23, .78), rgba(0, 1, 23, .5) 55%, rgba(0, 1, 23, .22)), linear-gradient(180deg, rgba(0, 1, 23, .5), rgba(0, 1, 23, 0) 28%, rgba(0, 1, 23, 0) 68%, rgba(0, 1, 23, .55)); }
 
 /* Capa adaptable. Generada por gen_resp.py: no editar a mano (editar resp-mano.css). */
 /* Parte escrita a mano de la capa adaptable. gen_resp.py la reparte en los tres cortes. */
@@ -1562,6 +1564,15 @@ html[lang="en"] .media:has(> img)::after, html[lang="en"] .hero-bg::after, html[
 html[lang="pt-BR"] .media:has(> img)::after, html[lang="pt-BR"] .hero-bg::after, html[lang="pt-BR"] .band:has(.bg img)::before { content: 'Imagem provisória'; }
 .hero-bg::after { bottom: auto; top: 112px; right: 24px; }
 @media (max-width: 767px) { .hero-bg::after { top: 84px; right: 16px; } }
+/* Las tarjetas de rubro (.tile) ya usan ::after para su degradé: ahí la etiqueta lo pisaba y tapaba la tarjeta entera con azul (18-dic). La etiqueta pasa a ::before */
+.tile.media:has(> img)::after { content: ''; inset: 0; padding: 0; z-index: auto; background: linear-gradient(180deg, rgba(0, 0, 0, 0) 40%, rgba(0, 0, 0, .72)); }
+.tile.media:has(> img)::before {
+  content: 'Imagen provisional'; position: absolute; right: 10px; top: 10px; z-index: 3;
+  padding: 5px 8px; background: rgba(0, 1, 23, .72); color: #fff;
+  font: 500 10px/1 var(--sans); letter-spacing: .08em; text-transform: uppercase; white-space: nowrap; pointer-events: none;
+}
+html[lang="en"] .tile.media:has(> img)::before { content: 'Placeholder image'; }
+html[lang="pt-BR"] .tile.media:has(> img)::before { content: 'Imagem provisória'; }
 
 /* ── selector de idioma (16-dic): en el header va en la barra de arriba; en el menú móvil, ES · EN · PT */
 .drop a[aria-current] { font-weight: 600; }

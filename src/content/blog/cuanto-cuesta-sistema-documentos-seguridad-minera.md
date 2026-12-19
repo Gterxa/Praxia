@@ -34,7 +34,7 @@ faq:
   - pregunta: "¿Puedo empezar solo con los vencimientos?"
     respuesta: "Sí. Es la opción más común para empezar: control de vencimientos con alertas, y después se suman los formatos de campo."
 fecha: 2026-11-10
-portadaAlt: "Pila de carpetas de documentos de personal junto a un escáner portátil en una oficina de contratista"
+portadaAlt: "Pilas de documentos y carpetas en una oficina"
 ---
 
 ## Por qué no hay precio de lista

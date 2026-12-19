@@ -42,7 +42,7 @@ faq:
   - pregunta: "¿Quién decide el orden?"
     respuesta: "Los socios, con los números del diagnóstico a la vista. Nosotros proponemos; el estudio decide."
 fecha: 2026-11-10
-portadaAlt: "Socio de un estudio frente a una pizarra con preguntas escritas a mano"
+portadaAlt: "Mujer escribiendo ideas en una pizarra"
 ---
 
 ## Cinco preguntas, en este orden
