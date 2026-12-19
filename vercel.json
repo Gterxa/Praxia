@@ -73,6 +73,36 @@
   ],
   "redirects": [
     {
+      "source": "/empresas-muchas-sedes",
+      "destination": "/empresas-medianas-y-grandes/",
+      "permanent": true
+    },
+    {
+      "source": "/empresas-muchas-sedes/(.*)",
+      "destination": "/empresas-medianas-y-grandes/",
+      "permanent": true
+    },
+    {
+      "source": "/en/multi-site-companies",
+      "destination": "/en/mid-size-and-large-companies/",
+      "permanent": true
+    },
+    {
+      "source": "/en/multi-site-companies/(.*)",
+      "destination": "/en/mid-size-and-large-companies/",
+      "permanent": true
+    },
+    {
+      "source": "/pt/empresas-com-muitas-unidades",
+      "destination": "/pt/empresas-medias-e-grandes/",
+      "permanent": true
+    },
+    {
+      "source": "/pt/empresas-com-muitas-unidades/(.*)",
+      "destination": "/pt/empresas-medias-e-grandes/",
+      "permanent": true
+    },
+    {
       "source": "/funnel",
       "destination": "/contacto/",
       "permanent": false
@@ -124,12 +154,12 @@
     },
     {
       "source": "/soluciones-mayores",
-      "destination": "/empresas-muchas-sedes/",
+      "destination": "/empresas-medianas-y-grandes/",
       "permanent": true
     },
     {
       "source": "/soluciones-mayores/(.*)",
-      "destination": "/empresas-muchas-sedes/",
+      "destination": "/empresas-medianas-y-grandes/",
       "permanent": true
     },
     {
