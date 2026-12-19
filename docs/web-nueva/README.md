@@ -36,7 +36,9 @@ Para verlas: `npm run build` y servir `.vercel/output/static` con cualquier serv
 ## Variables de Vercel
 
 - `GHL_TOKEN` (ya existe): la integración privada necesita poder crear contactos, ponerles etiquetas y notas.
-- `FORM_WEBHOOK_URL` (opcional, secreta): si existe, cada envío se reenvía además a esa dirección https.
+- `N8N_CORREO_URL` y `N8N_CORREO_SECRETO` (secretas): las mismas, con los mismos valores, que tiene el proyecto
+  `praxia-interno`. Con ellas salen los correos de los formularios y la copia del Libro (ver abajo).
+- El Libro de Reclamaciones no necesita variables: usa la llave pública de Supabase «praxia-generals», fija en `src/lib/libro.ts`.
 - Los ID de medición (GA4, píxel de Meta y Clarity) van fijos en `public/sitio/sitio.js`; salen de `publicar.py`.
 
 ## Formularios y GoHighLevel
@@ -57,39 +59,50 @@ Prueba del 13-dic-2026 con un contacto de prueba: las dos automatizaciones se di
 correo sale. El panel dice «Configured email service is expired»: el servicio de correo de la subcuenta está vencido
 y los avisos del funnel fallan por lo mismo desde el 17-nov. Hay que reconectarlo en Settings → Email Services.
 
-## Formularios por n8n (sin depender del correo del panel)
+## Correos de los formularios (19-dic)
 
-`docs/web-nueva/n8n/praxia-web-formularios.json` es un flujo listo para importar: recibe el mismo envío por webhook,
-avisa al equipo, responde al sitio y le confirma a la persona; el boletín solo recibe su confirmación. Validado con
-el validador de n8n (7 nodos, 0 errores); no se ha ejecutado en un n8n real.
-Desde el 18-dic el correo de bienvenida al boletín sale en HTML con versión de texto (para los correos que no muestran
-HTML) y en el idioma en que la persona veía la web: `/api/contacto` manda `idioma` (es, en o pt) y el nodo
-«Boletín: armar correo (idioma)» elige el texto. Ese cambio no pasó por el validador de n8n.
-El correo sigue el manual de marca v1: logotipo como imagen y horizonte en la cabecera (`public/correo/`,
-servidos desde https://trypraxia.tech/correo/, así que se ven recién cuando esta rama esté en producción), cuerpo en
-Manrope con respaldo Arial y la píldora coral del botón.
+La web no tiene flujo propio en n8n. Arma sus correos en `src/lib/correo/plantillas.ts` y los manda por el flujo
+que ya usa la plataforma interna, «Praxia · Plataforma: correos» (n8n de Praxia, SMTP de Zoho, remitente
+`Praxia <contacto@trypraxia.tech>`), con `src/lib/correo/enviar.ts`. Decisión de Álvaro del 19-dic: se reutiliza
+el flujo que ya funciona en vez de mantener otro. El flujo de la web que se había preparado (borrador en n8n desde
+el 13-dic) ya no se usa; su JSON se quitó del repo.
 
-1. En n8n: Import from file. Crear la credencial SMTP del buzón que envía y la credencial «Header Auth» del webhook
-   (nombre `X-Praxia-Secret`, valor largo al azar). Activar el flujo.
-2. En los tres nodos de correo, el remitente debe ser el buzón de esa credencial SMTP (o un alias suyo). El aviso
-   al equipo sale a `contacto@trypraxia.tech`: agregar más direcciones separadas por coma si hace falta.
-3. En Vercel: `FORM_WEBHOOK_URL` con la dirección de producción del webhook y `FORM_WEBHOOK_SECRET` con el mismo valor.
-4. Si el correo del panel vuelve a funcionar, dejar en borrador las dos automatizaciones «Web · …» para no enviar doble.
+| Formulario | Correos |
+|---|---|
+| Contacto y aliados | Aviso a contacto@trypraxia.tech (con botón para responder a la persona) y confirmación a la persona en su idioma (es, en o pt) |
+| Boletín | Bienvenida a la persona en su idioma, con el botón a los artículos |
+| Libro de Reclamaciones | Copia de la hoja a la persona y otra a contacto@trypraxia.tech (el flujo no tiene copia oculta) |
 
-El sitio da el envío por bueno si GoHighLevel o el webhook lo aceptan. El flujo responde recién después de enviar el
-aviso al equipo: si ese correo falla, n8n devuelve error y la página le pide a la persona que escriba al correo.
+Los correos siguen el manual de marca v1: logotipo como imagen y horizonte en la cabecera (`public/correo/`), cuerpo
+en Manrope con respaldo Arial y la píldora coral del botón. El sitio da el envío por bueno si GoHighLevel lo guardó
+o si el aviso al equipo salió.
+
+Ojo con los correos dobles: las dos automatizaciones «Web · …» del panel de GoHighLevel siguen publicadas. Hoy no
+envían porque el servicio de correo de la subcuenta está vencido, pero si alguien lo reconecta, la persona recibiría
+dos confirmaciones. Hay que dejarlas en borrador.
+
+En local, `/api/contacto` no guarda ni envía nada (responde 204; el Libro devuelve `PRUEBA-LOCAL`). Para probar con
+datos reales: `FORMULARIOS_REALES_EN_LOCAL=1` y las dos variables de correo en `.env`.
 
 ## Medición y cookies
 
 Las páginas nuevas cargan GA4, el píxel de Meta y Clarity solo después de «Aceptar todas» en el aviso de cookies.
 Las páginas de Astro que se conservan siguen cargándolas como antes, sin aviso (`src/scripts/analitica.ts`).
 
-## Libro de Reclamaciones (18-dic)
+## Libro de Reclamaciones (18-dic; guardado en Supabase desde el 19-dic)
 
 - Encendido (`LIBRO = True` en el generador). La hoja va por `/api/contacto` con `tipo: 'reclamo'`.
-- Solo se recibe si existe `FORM_WEBHOOK_URL`: n8n numera la hoja (`000001-2026`, correlativo por año guardado en el flujo) y envía la copia en HTML a la persona, con copia oculta a contacto@trypraxia.tech. Sin n8n, la página pide escribir al correo.
-- La hoja no se guarda en GoHighLevel, para no repartir el documento de identidad. El registro es el correo que llega a contacto@.
-- La dirección del proveedor en la hoja y en la política de privacidad queda como «Lima, Perú», sin la dirección completa (decisión de Álvaro, 19-dic). Constante `DOMICILIO_PROVEEDOR` del nodo «Libro: numerar y armar la hoja».
-- El contador solo se guarda en ejecuciones de producción (flujo activo), no en pruebas manuales.
-- Antiabuso de la copia (18-dic): a todo lo que escribe la persona se le quitan enlaces, correos y dominios, y los campos de opciones solo aceptan sus opciones. Así el formulario no sirve para mandar enlaces a terceros desde contacto@.
-- Pendiente antes de mucho volumen: el contador vive en los datos del flujo y dos hojas exactamente simultáneas podrían recibir el mismo número. La solución es un contador atómico (secuencia en Supabase «praxia-generals») y guardar cada hoja antes de enviar el correo. También falta un límite de envíos persistente o un CAPTCHA (Turnstile) para el Libro: el freno actual es por instancia.
+- Cada hoja se guarda primero en Supabase «praxia-generals», tabla `praxia_web.libro_hojas`, con su número
+  correlativo por año (`000001-2026`). La numeración la hace la base (`public.libro_registrar_hoja`) con bloqueo por
+  fila: dos hojas simultáneas nunca reciben el mismo número. Migración: `docs/web-nueva/supabase/`.
+- Después sale la copia a la persona y a contacto@. Si la copia a la persona salió, la hoja queda con `copia_enviada`;
+  si no, la página le muestra su número y le avisa que no le llegó el correo (nunca promete un correo que no salió).
+- Las hojas se leen y se responden en el panel de Supabase (columnas `estado`, `respuesta`, `respondido_en`). La ley
+  pide guardarlas al menos 2 años. La llave pública solo puede registrar hojas y marcar su copia; no puede leerlas.
+- Freno de abuso en la base: más de 20 hojas en 10 minutos se rechazan. Sigue pendiente un CAPTCHA (Turnstile) si
+  llega spam.
+- La hoja no se guarda en GoHighLevel, para no repartir el documento de identidad.
+- La dirección del proveedor en la hoja y en la política de privacidad queda como «Lima, Perú», sin la dirección
+  completa (decisión de Álvaro, 19-dic). Constante `DOMICILIO_PROVEEDOR` de `src/lib/correo/plantillas.ts`.
+- Antiabuso de la copia (18-dic): a todo lo que escribe la persona se le quitan enlaces, correos y dominios, y los
+  campos de opciones solo aceptan sus opciones. Así el formulario no sirve para mandar enlaces a terceros desde contacto@.

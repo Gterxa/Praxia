@@ -210,7 +210,7 @@ function __t(s) { var d = PRAXIA_T[(document.documentElement.lang || 'es').slice
       btn.disabled = true;
       fetch(DESTINO, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(d) })
         .then(function (r) { if (!r.ok) throw new Error(r.status); return r.status === 200 ? r.json().catch(function () { return {}; }) : {}; })
-        .then(function (j) { f.reset(); document.dispatchEvent(new CustomEvent('praxia:envio', { detail: f.dataset.form })); decir(f.dataset.form === 'boletin' ? __t('Listo. Quedaste en la lista.') : f.dataset.form === 'reclamo' ? 'Registramos tu hoja de reclamación' + (j && j.numero ? ' N.° ' + j.numero : '') + '. Te llega una copia a tu correo.' : __t('Recibimos tu mensaje. Te escribimos pronto.'), true); })
+        .then(function (j) { f.reset(); document.dispatchEvent(new CustomEvent('praxia:envio', { detail: f.dataset.form })); decir(f.dataset.form === 'boletin' ? __t('Listo. Quedaste en la lista.') : f.dataset.form === 'reclamo' ? 'Registramos tu hoja de reclamación' + (j && j.numero ? ' N.° ' + j.numero : '') + (j && j.copia === false ? '. Guarda este número: no pudimos enviarte la copia por correo y te escribiremos.' : '. Te llega una copia a tu correo.') : __t('Recibimos tu mensaje. Te escribimos pronto.'), true); })
         .catch(function () { decir(__t('No pudimos enviarlo. Escríbenos a contacto@trypraxia.tech.')); })
         .finally(function () { btn.disabled = false; });
     });
