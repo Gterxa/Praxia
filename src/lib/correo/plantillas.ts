@@ -231,15 +231,14 @@ export const sinEnlaces = (v: unknown) =>
     .slice(0, 2000)
     .normalize('NFKC')
     .replace(/[\u200B-\u200F\u202A-\u202E\u2060-\u2064\uFEFF\u00AD]/g, '')
+    // Todo lo que parece un punto (。．｡․﹒܁ y parecidos) cuenta como punto, para que no burle las reglas de abajo.
+    .replace(/[\u3002\uFF0E\uFF61\u2024\uFE52\u0701\u0702\u06D4\u2E3C\u00B7\u2027\u22C5\u30FB]/g, '.')
     .replace(/\b(?:https?:\/\/|www\.)\S+/gi, '[enlace omitido]')
     .replace(/[^\s@]+@[^\s@]+\.[^\s@]+/g, '[correo omitido]')
     .replace(/\b[\w-]+(?:\s*\.\s*[\w-]+)*\s*\.\s*(?:com|net|org|info|io|co|pe|me|ly|xyz|link|app|site|online|top|click|tk|ru|cn)\b\/?\S*/gi, '[enlace omitido]')
     .replace(/\b[\w-]+(?:\.[\w-]+)*\.[a-z]{2,}\b\/?\S*/gi, '[enlace omitido]')
     .replace(/\+\s?\d[\d\s().-]{6,}\d/g, '[teléfono omitido]')
     .replace(/(?<!\d)9\d{2}[\s.-]?\d{3}[\s.-]?\d{3}(?!\d)/g, '[teléfono omitido]');
-
-/** Campos que no son texto libre: la persona escribe aquí sus propios datos y no se tocan los números. */
-const DATOS_PROPIOS = new Set(['telefono', 'numero-de-documento', 'monto-reclamado']);
 
 /** Los campos de opciones solo pueden traer una de sus opciones: cualquier otro texto se descarta. */
 export const OPCIONES_LIBRO: Record<string, readonly string[]> = {
@@ -249,13 +248,24 @@ export const OPCIONES_LIBRO: Record<string, readonly string[]> = {
   'como-quieres-recibir-la-respuesta': ['Correo', 'Carta a tu domicilio'],
 };
 
-/** Teléfono, documento y monto: solo dígitos, letras y signos básicos, sin enlaces. */
-const soloDato = (v: unknown) => String(v ?? '').normalize('NFKC').replace(/[^\p{L}\d\s+().,/-]/gu, '').slice(0, 40);
+/**
+ * Campos de datos propios: cada uno con su forma exacta. Lo que no calce se deja en blanco (la hoja
+ * se guarda igual con lo que escribió la persona en los demás campos).
+ */
+const FORMA_DATO: Record<string, RegExp> = {
+  telefono: /^\+?[\d\s().-]{6,20}$/,
+  'numero-de-documento': /^[A-Za-z0-9-]{4,20}$/,
+  'monto-reclamado': /^(?:S\/|US\$|\$|USD|PEN)?\s?\d[\d.,\s]{0,14}$/i,
+};
+const soloDato = (k: string, v: unknown) => {
+  const t = String(v ?? '').normalize('NFKC').trim().slice(0, 40);
+  return FORMA_DATO[k]!.test(t) ? t : '';
+};
 
 /** Deja la hoja lista para guardar y para la copia: sin enlaces y con las opciones validadas. */
 export function limpiarHoja(campos: Record<string, string>, nombre: string, correo: string): Record<string, string> {
   const c: Record<string, string> = Object.fromEntries(
-    Object.entries(campos).map(([k, v]) => [k, DATOS_PROPIOS.has(k) ? soloDato(v) : sinEnlaces(v)]),
+    Object.entries(campos).map(([k, v]) => [k, k in FORMA_DATO ? soloDato(k, v) : sinEnlaces(v)]),
   );
   for (const [k, ops] of Object.entries(OPCIONES_LIBRO)) if (!ops.includes(c[k] ?? '')) c[k] = '';
   c.nombre = sinEnlaces(nombre).slice(0, 120);
