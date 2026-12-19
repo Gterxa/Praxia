@@ -78,7 +78,7 @@
       "permanent": false
     },
     {
-      "source": "/funnel/:path*",
+      "source": "/funnel/(.*)",
       "destination": "/contacto/",
       "permanent": false
     },
@@ -88,7 +88,7 @@
       "permanent": false
     },
     {
-      "source": "/diagnostico-gratis/:path*",
+      "source": "/diagnostico-gratis/(.*)",
       "destination": "/contacto/",
       "permanent": false
     },
@@ -98,7 +98,7 @@
       "permanent": false
     },
     {
-      "source": "/validar/:path*",
+      "source": "/validar/(.*)",
       "destination": "/contacto/",
       "permanent": false
     },
@@ -108,7 +108,7 @@
       "permanent": false
     },
     {
-      "source": "/en/funnel/:path*",
+      "source": "/en/funnel/(.*)",
       "destination": "/en/contact/",
       "permanent": false
     },
@@ -118,7 +118,7 @@
       "permanent": true
     },
     {
-      "source": "/soluciones/:path*",
+      "source": "/soluciones/(.*)",
       "destination": "/industrias/",
       "permanent": true
     },
@@ -128,7 +128,7 @@
       "permanent": true
     },
     {
-      "source": "/soluciones-mayores/:path*",
+      "source": "/soluciones-mayores/(.*)",
       "destination": "/empresas-muchas-sedes/",
       "permanent": true
     },
@@ -138,7 +138,7 @@
       "permanent": true
     },
     {
-      "source": "/calculadoras/:path*",
+      "source": "/calculadoras/(.*)",
       "destination": "/servicios/",
       "permanent": true
     },
@@ -148,7 +148,7 @@
       "permanent": true
     },
     {
-      "source": "/comparativas/:path*",
+      "source": "/comparativas/(.*)",
       "destination": "/servicios/",
       "permanent": true
     },
@@ -158,7 +158,7 @@
       "permanent": true
     },
     {
-      "source": "/que-puedes-automatizar/:path*",
+      "source": "/que-puedes-automatizar/(.*)",
       "destination": "/servicios/",
       "permanent": true
     },
@@ -168,17 +168,17 @@
       "permanent": true
     },
     {
-      "source": "/casos/:path*",
+      "source": "/casos/(.*)",
       "destination": "/resultados/",
       "permanent": true
     },
     {
-      "source": "/ciudades/:path+",
+      "source": "/ciudades/(.+)",
       "destination": "/ciudades/",
       "permanent": true
     },
     {
-      "source": "/autor/:path*",
+      "source": "/autor/(.*)",
       "destination": "/nosotros/",
       "permanent": true
     },
@@ -188,7 +188,7 @@
       "permanent": true
     },
     {
-      "source": "/confirmado/:path*",
+      "source": "/confirmado/(.*)",
       "destination": "/",
       "permanent": true
     },
@@ -198,12 +198,12 @@
       "permanent": true
     },
     {
-      "source": "/eliminacion-datos/:path*",
+      "source": "/eliminacion-datos/(.*)",
       "destination": "/privacidad/",
       "permanent": true
     },
     {
-      "source": "/pruebas/:path*",
+      "source": "/pruebas/(.*)",
       "destination": "/",
       "permanent": true
     },
