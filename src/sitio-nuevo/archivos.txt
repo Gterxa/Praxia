@@ -50,7 +50,7 @@ ciudades/index.html
 como-trabajamos/index.html
 contacto/index.html
 cookies/index.html
-empresas-muchas-sedes/index.html
+empresas-medianas-y-grandes/index.html
 en/about/index.html
 en/contact/index.html
 en/faq/index.html
@@ -76,7 +76,7 @@ en/industries/real-estate/index.html
 en/industries/restaurants-hotels/index.html
 en/industries/retail/index.html
 en/industries/wellness/index.html
-en/multi-site-companies/index.html
+en/mid-size-and-large-companies/index.html
 en/partners/index.html
 en/results/confidential-client-insurance/index.html
 en/results/confidential-client-logistics/index.html
@@ -149,7 +149,7 @@ preguntas-frecuentes/index.html
 privacidad/index.html
 pt/como-trabalhamos/index.html
 pt/contato/index.html
-pt/empresas-com-muitas-unidades/index.html
+pt/empresas-medias-e-grandes/index.html
 pt/equipes/busca-visibilidade-ia/index.html
 pt/equipes/ciberseguranca/index.html
 pt/equipes/crescimento-marketing/index.html
