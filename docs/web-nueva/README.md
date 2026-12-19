@@ -65,6 +65,9 @@ el validador de n8n (7 nodos, 0 errores); no se ha ejecutado en un n8n real.
 Desde el 18-dic el correo de bienvenida al boletín sale en HTML con versión de texto (para los correos que no muestran
 HTML) y en el idioma en que la persona veía la web: `/api/contacto` manda `idioma` (es, en o pt) y el nodo
 «Boletín: armar correo (idioma)» elige el texto. Ese cambio no pasó por el validador de n8n.
+El correo sigue el manual de marca v1: logotipo como imagen y horizonte en la cabecera (`public/correo/`,
+servidos desde https://trypraxia.tech/correo/, así que se ven recién cuando esta rama esté en producción), cuerpo en
+Manrope con respaldo Arial y la píldora coral del botón.
 
 1. En n8n: Import from file. Crear la credencial SMTP del buzón que envía y la credencial «Header Auth» del webhook
    (nombre `X-Praxia-Secret`, valor largo al azar). Activar el flujo.
