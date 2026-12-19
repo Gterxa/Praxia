@@ -91,3 +91,5 @@ Las páginas de Astro que se conservan siguen cargándolas como antes, sin aviso
 - La hoja no se guarda en GoHighLevel, para no repartir el documento de identidad. El registro es el correo que llega a contacto@.
 - Pendiente: la dirección del proveedor en la hoja dice «Lima, Perú» (constante `DOMICILIO_PROVEEDOR` del nodo «Libro: numerar y armar la hoja»). El reglamento pide la dirección.
 - El contador solo se guarda en ejecuciones de producción (flujo activo), no en pruebas manuales.
+- Antiabuso de la copia (18-dic): a todo lo que escribe la persona se le quitan enlaces, correos y dominios, y los campos de opciones solo aceptan sus opciones. Así el formulario no sirve para mandar enlaces a terceros desde contacto@.
+- Pendiente antes de mucho volumen: el contador vive en los datos del flujo y dos hojas exactamente simultáneas podrían recibir el mismo número. La solución es un contador atómico (secuencia en Supabase «praxia-generals») y guardar cada hoja antes de enviar el correo. También falta un límite de envíos persistente o un CAPTCHA (Turnstile) para el Libro: el freno actual es por instancia.
