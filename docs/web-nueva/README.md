@@ -62,6 +62,9 @@ y los avisos del funnel fallan por lo mismo desde el 17-nov. Hay que reconectarl
 `docs/web-nueva/n8n/praxia-web-formularios.json` es un flujo listo para importar: recibe el mismo envío por webhook,
 avisa al equipo, responde al sitio y le confirma a la persona; el boletín solo recibe su confirmación. Validado con
 el validador de n8n (7 nodos, 0 errores); no se ha ejecutado en un n8n real.
+Desde el 18-dic el correo de bienvenida al boletín sale en HTML con versión de texto (para los correos que no muestran
+HTML) y en el idioma en que la persona veía la web: `/api/contacto` manda `idioma` (es, en o pt) y el nodo
+«Boletín: armar correo (idioma)» elige el texto. Ese cambio no pasó por el validador de n8n.
 
 1. En n8n: Import from file. Crear la credencial SMTP del buzón que envía y la credencial «Header Auth» del webhook
    (nombre `X-Praxia-Secret`, valor largo al azar). Activar el flujo.

@@ -13,22 +13,36 @@
       "name": "Formulario de la web",
       "type": "n8n-nodes-base.webhook",
       "typeVersion": 2,
-      "position": [0, 0],
+      "position": [
+        0,
+        0
+      ],
       "webhookId": "praxia-web-formularios",
       "credentials": {
-        "httpHeaderAuth": { "id": "REEMPLAZAR", "name": "Praxia web (X-Praxia-Secret)" }
+        "httpHeaderAuth": {
+          "id": "REEMPLAZAR",
+          "name": "Praxia web (X-Praxia-Secret)"
+        }
       }
     },
     {
       "parameters": {
         "conditions": {
-          "options": { "caseSensitive": true, "leftValue": "", "typeValidation": "strict", "version": 2 },
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 2
+          },
           "conditions": [
             {
               "id": "5d0b8f3a-0c5e-4a0e-8f51-6c1f2a9b7d02",
               "leftValue": "={{ $json.body.tipo }}",
               "rightValue": "boletin",
-              "operator": { "type": "string", "operation": "equals" }
+              "operator": {
+                "type": "string",
+                "operation": "equals"
+              }
             }
           ],
           "combinator": "and"
@@ -39,36 +53,67 @@
       "name": "¿Es el boletín?",
       "type": "n8n-nodes-base.if",
       "typeVersion": 2.2,
-      "position": [220, 0]
+      "position": [
+        220,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "// Arma el correo de bienvenida al boletín en el idioma en que la persona veía la web\n// (es, en o pt; llega en body.idioma desde /api/contacto). Sale en HTML y en texto:\n// el cliente de correo que no muestra HTML enseña la versión de texto.\nconst cuerpo = $('Formulario de la web').first().json.body || {};\nconst idioma = /^en/i.test(cuerpo.idioma || '') ? 'en' : /^pt/i.test(cuerpo.idioma || '') ? 'pt' : 'es';\n\nconst T = {\n  es: {\n    asunto: 'Gracias por suscribirte al boletín de Praxia',\n    previa: 'Novedades de IA y ciberseguridad aplicadas a empresas como la tuya.',\n    saludo: 'Hola, ¿qué tal?',\n    p1: 'Muchas gracias por suscribirte al boletín de Praxia.',\n    p2: 'Te mantendremos informado con las novedades de inteligencia artificial y ciberseguridad, y con cómo se están aplicando en empresas de tu rubro: casos reales, herramientas nuevas y lo que conviene mirar antes de invertir.',\n    boton: 'Leer nuestros artículos',\n    enlace: 'https://trypraxia.tech/blog/',\n    firma: 'El equipo de Praxia',\n    baja: 'Si no te suscribiste o prefieres dejar de recibirlo, responde este correo y te damos de baja.',\n  },\n  en: {\n    asunto: 'Thanks for subscribing to the Praxia newsletter',\n    previa: 'AI and cybersecurity news, applied to companies like yours.',\n    saludo: 'Hi there,',\n    p1: 'Thank you for subscribing to the Praxia newsletter.',\n    p2: \"We'll keep you posted on what's new in artificial intelligence and cybersecurity, and on how companies in your industry are putting it to work: real cases, new tools and what to look at before you invest.\",\n    boton: 'Visit our website',\n    enlace: 'https://trypraxia.tech/en/',\n    firma: 'The Praxia team',\n    baja: \"If you didn't subscribe or would rather stop receiving it, just reply to this email and we'll take you off the list.\",\n  },\n  pt: {\n    asunto: 'Obrigado por assinar o boletim da Praxia',\n    previa: 'Novidades de IA e cibersegurança aplicadas a empresas como a sua.',\n    saludo: 'Olá, tudo bem?',\n    p1: 'Muito obrigado por assinar o boletim da Praxia.',\n    p2: 'Vamos manter você informado sobre as novidades de inteligência artificial e cibersegurança, e sobre como elas estão sendo aplicadas em empresas do seu setor: casos reais, ferramentas novas e o que vale a pena olhar antes de investir.',\n    boton: 'Visitar nosso site',\n    enlace: 'https://trypraxia.tech/pt/',\n    firma: 'Equipe Praxia',\n    baja: 'Se você não se inscreveu ou prefere deixar de receber, responda a este e-mail e removemos você da lista.',\n  },\n}[idioma];\n\nconst fuente = \"Manrope, 'Segoe UI', Arial, Helvetica, sans-serif\";\nconst marca = \"Poppins, 'Segoe UI', Arial, Helvetica, sans-serif\";\n\nconst html = `<!DOCTYPE html>\n<html lang=\"${idioma === 'pt' ? 'pt-BR' : idioma}\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<meta name=\"color-scheme\" content=\"light\">\n<title>${T.asunto}</title>\n</head>\n<body style=\"margin:0;padding:0;background:#ECE8DB;\">\n<div style=\"display:none;max-height:0;overflow:hidden;opacity:0;\">${T.previa}</div>\n<table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"background:#ECE8DB;\">\n<tr><td align=\"center\" style=\"padding:32px 16px;\">\n  <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"max-width:600px;background:#FFFFFF;\">\n    <tr><td style=\"background:#000117;padding:28px 40px;\">\n      <span style=\"font-family:${marca};font-weight:600;font-size:26px;line-height:1;color:#FFFFFF;letter-spacing:-0.5px;\">Praxia<span style=\"color:#F16449;\">.</span></span>\n    </td></tr>\n    <tr><td style=\"height:4px;line-height:4px;font-size:0;background:#F16449;\">&nbsp;</td></tr>\n    <tr><td style=\"padding:40px 40px 8px 40px;font-family:${fuente};color:#000117;\">\n      <p style=\"margin:0 0 20px 0;font-size:22px;line-height:30px;font-weight:700;\">${T.saludo}</p>\n      <p style=\"margin:0 0 16px 0;font-size:16px;line-height:26px;\">${T.p1}</p>\n      <p style=\"margin:0 0 28px 0;font-size:16px;line-height:26px;color:#2B2F3A;\">${T.p2}</p>\n    </td></tr>\n    <tr><td style=\"padding:0 40px 36px 40px;\">\n      <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\"><tr>\n        <td style=\"background:#000117;\">\n          <a href=\"${T.enlace}\" style=\"display:inline-block;padding:14px 26px;font-family:${fuente};font-size:15px;font-weight:600;color:#FFFFFF;text-decoration:none;\">${T.boton} &rarr;</a>\n        </td>\n      </tr></table>\n    </td></tr>\n    <tr><td style=\"padding:0 40px 36px 40px;font-family:${fuente};font-size:16px;line-height:24px;color:#000117;\">\n      ${T.firma}\n    </td></tr>\n    <tr><td style=\"padding:24px 40px;border-top:1px solid #E4E1D6;font-family:${fuente};font-size:12px;line-height:19px;color:#6D6E71;\">\n      ${T.baja}<br><br>\n      Praxia Customer Growth Management S.A.C. &middot; Lima, Perú &middot; <a href=\"https://trypraxia.tech/\" style=\"color:#6D6E71;\">trypraxia.tech</a>\n    </td></tr>\n  </table>\n</td></tr>\n</table>\n</body>\n</html>`;\n\nconst texto = [\n  T.saludo, '', T.p1, '', T.p2, '', `${T.boton}: ${T.enlace}`, '', T.firma, 'trypraxia.tech', '', T.baja,\n].join('\\n');\n\nreturn [{ json: { idioma, asunto: T.asunto, html, texto } }];\n"
+      },
+      "id": "b8e7d4f9-2c8e-4d2f-8b28-7e3a9c4d8f08",
+      "name": "Boletín: armar correo (idioma)",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        460,
+        -140
+      ]
     },
     {
       "parameters": {
         "fromEmail": "Praxia <contacto@trypraxia.tech>",
         "toEmail": "={{ $('Formulario de la web').item.json.body.correo }}",
-        "subject": "Ya estás en el boletín de Praxia",
-        "emailFormat": "text",
-        "text": "Hola:\n\nConfirmamos tu suscripción al boletín de Praxia. Te enviaremos nuestros insights sobre software e IA para empresas.\n\nSi no te suscribiste o prefieres dejar de recibirlo, escríbenos a contacto@trypraxia.tech y te damos de baja.\n\nSaludos,\nEl equipo de Praxia\ntrypraxia.tech",
-        "options": { "appendAttribution": false, "replyTo": "contacto@trypraxia.tech" }
+        "subject": "={{ $json.asunto }}",
+        "emailFormat": "both",
+        "text": "={{ $json.texto }}",
+        "options": {
+          "appendAttribution": false,
+          "replyTo": "contacto@trypraxia.tech"
+        },
+        "html": "={{ $json.html }}"
       },
       "id": "c3f2e9a4-7d3f-4e7a-9c73-2f8b4d9e3a03",
       "name": "Boletín: confirmación",
       "type": "n8n-nodes-base.emailSend",
       "typeVersion": 2.1,
-      "position": [460, -140],
+      "position": [
+        700,
+        -140
+      ],
       "credentials": {
-        "smtp": { "id": "REEMPLAZAR", "name": "Correo de Praxia (SMTP)" }
+        "smtp": {
+          "id": "REEMPLAZAR",
+          "name": "Correo de Praxia (SMTP)"
+        }
       }
     },
     {
       "parameters": {
         "respondWith": "noData",
-        "options": { "responseCode": 204 }
+        "options": {
+          "responseCode": 204
+        }
       },
       "id": "d4a3f0b5-8e4a-4f8b-8d84-3a9c5e0f4b04",
       "name": "Responder: boletín recibido",
       "type": "n8n-nodes-base.respondToWebhook",
       "typeVersion": 1.5,
-      "position": [700, -140]
+      "position": [
+        940,
+        -140
+      ]
     },
     {
       "parameters": {
@@ -86,21 +131,32 @@
       "name": "Aviso al equipo",
       "type": "n8n-nodes-base.emailSend",
       "typeVersion": 2.1,
-      "position": [460, 140],
+      "position": [
+        460,
+        140
+      ],
       "credentials": {
-        "smtp": { "id": "REEMPLAZAR", "name": "Correo de Praxia (SMTP)" }
+        "smtp": {
+          "id": "REEMPLAZAR",
+          "name": "Correo de Praxia (SMTP)"
+        }
       }
     },
     {
       "parameters": {
         "respondWith": "noData",
-        "options": { "responseCode": 204 }
+        "options": {
+          "responseCode": 204
+        }
       },
       "id": "f6c5b2d7-0a6c-4b0d-8f06-5c1e7a2b6d06",
       "name": "Responder: mensaje recibido",
       "type": "n8n-nodes-base.respondToWebhook",
       "typeVersion": 1.5,
-      "position": [700, 140]
+      "position": [
+        700,
+        140
+      ]
     },
     {
       "parameters": {
@@ -109,39 +165,105 @@
         "subject": "Recibimos tu mensaje",
         "emailFormat": "text",
         "text": "=Hola{{ $('Formulario de la web').item.json.body.nombre ? ', ' + $('Formulario de la web').item.json.body.nombre.split(' ')[0] : '' }}:\n\nRecibimos tu mensaje. Una persona del equipo de Praxia lo leerá y te responderá por correo o por WhatsApp.\n\nSi necesitas agregar algo, escríbenos a contacto@trypraxia.tech.\n\nSaludos,\nEl equipo de Praxia\ntrypraxia.tech",
-        "options": { "appendAttribution": false, "replyTo": "contacto@trypraxia.tech" }
+        "options": {
+          "appendAttribution": false,
+          "replyTo": "contacto@trypraxia.tech"
+        }
       },
       "id": "a7d6c3e8-1b7d-4c1e-9a17-6d2f8b3c7e07",
       "name": "A la persona: recibimos tu mensaje",
       "type": "n8n-nodes-base.emailSend",
       "typeVersion": 2.1,
-      "position": [940, 140],
+      "position": [
+        940,
+        140
+      ],
       "onError": "continueRegularOutput",
       "credentials": {
-        "smtp": { "id": "REEMPLAZAR", "name": "Correo de Praxia (SMTP)" }
+        "smtp": {
+          "id": "REEMPLAZAR",
+          "name": "Correo de Praxia (SMTP)"
+        }
       }
     }
   ],
   "connections": {
     "Formulario de la web": {
-      "main": [[{ "node": "¿Es el boletín?", "type": "main", "index": 0 }]]
+      "main": [
+        [
+          {
+            "node": "¿Es el boletín?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
     },
     "¿Es el boletín?": {
       "main": [
-        [{ "node": "Boletín: confirmación", "type": "main", "index": 0 }],
-        [{ "node": "Aviso al equipo", "type": "main", "index": 0 }]
+        [
+          {
+            "node": "Boletín: armar correo (idioma)",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Aviso al equipo",
+            "type": "main",
+            "index": 0
+          }
+        ]
       ]
     },
     "Boletín: confirmación": {
-      "main": [[{ "node": "Responder: boletín recibido", "type": "main", "index": 0 }]]
+      "main": [
+        [
+          {
+            "node": "Responder: boletín recibido",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
     },
     "Aviso al equipo": {
-      "main": [[{ "node": "Responder: mensaje recibido", "type": "main", "index": 0 }]]
+      "main": [
+        [
+          {
+            "node": "Responder: mensaje recibido",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
     },
     "Responder: mensaje recibido": {
-      "main": [[{ "node": "A la persona: recibimos tu mensaje", "type": "main", "index": 0 }]]
+      "main": [
+        [
+          {
+            "node": "A la persona: recibimos tu mensaje",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Boletín: armar correo (idioma)": {
+      "main": [
+        [
+          {
+            "node": "Boletín: confirmación",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
     }
   },
-  "settings": { "executionOrder": "v1" },
+  "settings": {
+    "executionOrder": "v1"
+  },
   "pinData": {}
 }

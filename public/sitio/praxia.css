@@ -1554,27 +1554,7 @@ html[lang="pt-BR"].mnav-open .burger::before { content: 'Fechar'; }
 .serv-foto img { width: 100%; height: 100%; object-fit: cover; display: block; }
 @media (max-width: 767px) { .serv-foto { aspect-ratio: 4 / 3; margin-top: 40px; } }
 
-/* Etiqueta «Imagen provisional» en todas las fotos (Álvaro, 16-dic): va hasta que se haga la sección de imágenes.
-   Para quitarla, borrar este bloque. */
-.band:has(.bg img) { position: relative; }
-.media:has(> img)::after, .hero-bg::after, .band:has(.bg img)::before {
-  content: 'Imagen provisional'; position: absolute; right: 10px; bottom: 10px; z-index: 3;
-  padding: 5px 8px; background: rgba(0, 1, 23, .72); color: #fff;
-  font: 500 10px/1 var(--sans); letter-spacing: .08em; text-transform: uppercase; white-space: nowrap; pointer-events: none;
-}
-html[lang="en"] .media:has(> img)::after, html[lang="en"] .hero-bg::after, html[lang="en"] .band:has(.bg img)::before { content: 'Placeholder image'; }
-html[lang="pt-BR"] .media:has(> img)::after, html[lang="pt-BR"] .hero-bg::after, html[lang="pt-BR"] .band:has(.bg img)::before { content: 'Imagem provisória'; }
-.hero-bg::after { bottom: auto; top: 112px; right: 24px; }
-@media (max-width: 767px) { .hero-bg::after { top: 84px; right: 16px; } }
-/* Las tarjetas de rubro (.tile) ya usan ::after para su degradé: ahí la etiqueta lo pisaba y tapaba la tarjeta entera con azul (18-dic). La etiqueta pasa a ::before */
-.tile.media:has(> img)::after { content: ''; inset: 0; padding: 0; z-index: auto; background: linear-gradient(180deg, rgba(0, 0, 0, 0) 40%, rgba(0, 0, 0, .72)); }
-.tile.media:has(> img)::before {
-  content: 'Imagen provisional'; position: absolute; right: 10px; top: 10px; z-index: 3;
-  padding: 5px 8px; background: rgba(0, 1, 23, .72); color: #fff;
-  font: 500 10px/1 var(--sans); letter-spacing: .08em; text-transform: uppercase; white-space: nowrap; pointer-events: none;
-}
-html[lang="en"] .tile.media:has(> img)::before { content: 'Placeholder image'; }
-html[lang="pt-BR"] .tile.media:has(> img)::before { content: 'Imagem provisória'; }
+/* La etiqueta «Imagen provisional» se quitó el 18-dic: las fotos de stock ya son las definitivas (Álvaro). */
 
 /* ── selector de idioma (16-dic): en el header va en la barra de arriba; en el menú móvil, ES · EN · PT */
 .drop a[aria-current] { font-weight: 600; }

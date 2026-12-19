@@ -122,6 +122,9 @@ export const POST: APIRoute = async (ctx) => {
   const campos = limpiarCampos(b.campos);
   const origen = limpiarOrigen(b.origen);
   const pagina = texto(b.pagina, 200);
+  // Idioma en que la persona veía la web (lang del <html>): con él, n8n responde en es, en o pt.
+  const idiomaWeb = texto(b.idioma, 10).toLowerCase();
+  const idioma = idiomaWeb.startsWith('en') ? 'en' : idiomaWeb.startsWith('pt') ? 'pt' : 'es';
 
   const claveCorreo = Object.keys(campos).find((k) => k.includes('correo'));
   const correo = (claveCorreo ? campos[claveCorreo] : '').toLowerCase();
@@ -189,6 +192,7 @@ export const POST: APIRoute = async (ctx) => {
           campos: Object.fromEntries(Object.entries(campos).filter(([k]) => !IDENTIDAD.has(k) || k === 'telefono')),
           origen,
           pagina,
+          idioma,
           recibido: new Date().toISOString(),
         }),
         signal: AbortSignal.timeout(8000),
