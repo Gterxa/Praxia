@@ -1,24 +1,27 @@
 /**
  * Libro de Reclamaciones: guarda cada hoja en Supabase «praxia-generals»
- * (schema praxia_web, migración en docs/web-nueva/supabase/) y recibe su número
+ * (schema praxia_web, migraciones en docs/web-nueva/supabase/) y recibe su número
  * correlativo por año. La numeración la hace la base, con bloqueo por fila: dos
  * hojas a la vez nunca salen con el mismo número.
  *
- * Usa la llave pública (anon) del proyecto, que ya viaja en el navegador del CRM:
- * con ella solo se puede registrar una hoja y marcar su copia, nunca leer hojas.
+ * Solo el servidor de la web puede registrar hojas: usa la llave de servicio del
+ * proyecto (variable secreta SUPABASE_SERVICE_ROLE_KEY en Vercel, la misma que tiene
+ * praxia-interno). La llave pública no tiene permiso sobre estas funciones.
  * Las hojas se revisan en el panel de Supabase (tabla praxia_web.libro_hojas).
  */
 import { getSecret } from 'astro:env/server';
 
 const URL_PRAXIA = 'https://jsqysebvhthnffmbjyzh.supabase.co';
-const LLAVE_PUBLICA =
-  'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImpzcXlzZWJ2aHRobmZmbWJqeXpoIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTEyMjU4OTUsImV4cCI6MjEwNjgwMTg5NX0.vaoA_Fi2R9eaBPfnEnpP4KFjLaXIv3wlO1XEOYSDKTI';
 
 const base = () => getSecret('LIBRO_SUPABASE_URL') || URL_PRAXIA;
-const llave = () => getSecret('LIBRO_SUPABASE_ANON_KEY') || LLAVE_PUBLICA;
+const llave = () => getSecret('SUPABASE_SERVICE_ROLE_KEY') ?? '';
+
+/** Sin la llave de servicio el Libro no puede guardar hojas: la página le pide a la persona que escriba al correo. */
+export const libroConfigurado = () => Boolean(llave());
 
 async function rpc(nombre: string, cuerpo: unknown): Promise<Response> {
   const k = llave();
+  if (!k) throw new Error('falta SUPABASE_SERVICE_ROLE_KEY');
   return fetch(`${base()}/rest/v1/rpc/${nombre}`, {
     method: 'POST',
     headers: { apikey: k, Authorization: `Bearer ${k}`, 'Content-Type': 'application/json' },

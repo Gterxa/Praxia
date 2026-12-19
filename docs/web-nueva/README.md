@@ -38,7 +38,8 @@ Para verlas: `npm run build` y servir `.vercel/output/static` con cualquier serv
 - `GHL_TOKEN` (ya existe): la integración privada necesita poder crear contactos, ponerles etiquetas y notas.
 - `N8N_CORREO_URL` y `N8N_CORREO_SECRETO` (secretas): las mismas, con los mismos valores, que tiene el proyecto
   `praxia-interno`. Con ellas salen los correos de los formularios y la copia del Libro (ver abajo).
-- El Libro de Reclamaciones no necesita variables: usa la llave pública de Supabase «praxia-generals», fija en `src/lib/libro.ts`.
+- `SUPABASE_SERVICE_ROLE_KEY` (secreta): la llave de servicio de Supabase «praxia-generals», la misma de `praxia-interno`.
+  Solo la usa el Libro de Reclamaciones, desde el servidor. Sin ella el Libro responde 503 y la página pide escribir al correo.
 - Los ID de medición (GA4, píxel de Meta y Clarity) van fijos en `public/sitio/sitio.js`; salen de `publicar.py`.
 
 ## Formularios y GoHighLevel
@@ -98,11 +99,11 @@ Las páginas de Astro que se conservan siguen cargándolas como antes, sin aviso
 - Después sale la copia a la persona y a contacto@. Si la copia a la persona salió, la hoja queda con `copia_enviada`;
   si no, la página le muestra su número y le avisa que no le llegó el correo (nunca promete un correo que no salió).
 - Las hojas se leen y se responden en el panel de Supabase (columnas `estado`, `respuesta`, `respondido_en`). La ley
-  pide guardarlas al menos 2 años. La llave pública solo puede registrar hojas y marcar su copia; no puede leerlas.
-- Freno de abuso en la base: más de 20 hojas en 10 minutos se rechazan. Sigue pendiente un CAPTCHA (Turnstile) si
+  pide guardarlas al menos 2 años. Solo el servidor (llave de servicio) puede registrar hojas; la llave pública no tiene permiso.
+- Freno de abuso: el formulario limita envíos por IP y por correo, y la base rechaza más de 20 hojas en 10 minutos. Sigue pendiente un CAPTCHA (Turnstile) si
   llega spam.
 - La hoja no se guarda en GoHighLevel, para no repartir el documento de identidad.
 - La dirección del proveedor en la hoja y en la política de privacidad queda como «Lima, Perú», sin la dirección
   completa (decisión de Álvaro, 19-dic). Constante `DOMICILIO_PROVEEDOR` de `src/lib/correo/plantillas.ts`.
-- Antiabuso de la copia (18-dic): a todo lo que escribe la persona se le quitan enlaces, correos y dominios, y los
+- Antiabuso de la copia (18-dic): a todo lo que escribe la persona se le quitan enlaces, correos, dominios y teléfonos (después de normalizar el texto con NFKC y borrar caracteres invisibles), y los
   campos de opciones solo aceptan sus opciones. Así el formulario no sirve para mandar enlaces a terceros desde contacto@.

@@ -22,7 +22,7 @@ import { getSecret } from 'astro:env/server';
 import { guardarContactoWeb, type ContactoWeb } from '../../lib/ghl';
 import { correoConfigurado, enviarCorreo } from '../../lib/correo/enviar';
 import { CORREO_EQUIPO, correoAvisoEquipo, correoBoletin, correoConfirmacion, hojaLibro, limpiarHoja } from '../../lib/correo/plantillas';
-import { marcarCopiaEnviada, registrarHoja } from '../../lib/libro';
+import { libroConfigurado, marcarCopiaEnviada, registrarHoja } from '../../lib/libro';
 
 export const prerender = false;
 
@@ -178,6 +178,10 @@ export const POST: APIRoute = async (ctx) => {
 
   // ── Libro de Reclamaciones ─────────────────────────────────────────────────
   if (tipo === 'reclamo') {
+    if (!libroConfigurado()) {
+      console.warn('[api/contacto] falta SUPABASE_SERVICE_ROLE_KEY: el Libro no puede guardar la hoja');
+      return new Response(null, { status: 503 });
+    }
     const hoja = limpiarHoja(campos, nombre, correo);
     const registrada = await registrarHoja(hoja);
     // Sin número no hay hoja: la página le pide a la persona que escriba al correo.
