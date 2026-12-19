@@ -911,6 +911,8 @@ h1, h2, h3, .t56b, .t52 { text-wrap: balance; }
 .rubros-d a:hover, .rubros-d a:focus-visible { border-color: var(--brand); color: #fff; }
 /* Portada con fotos de stock (18-dic): las fotos nuevas son más claras que las de IA, así que la capa sube y toma el azul noche para que el titular blanco se lea */
 .hero::after { background: linear-gradient(90deg, rgba(0, 1, 23, .78), rgba(0, 1, 23, .5) 55%, rgba(0, 1, 23, .22)), linear-gradient(180deg, rgba(0, 1, 23, .5), rgba(0, 1, 23, 0) 28%, rgba(0, 1, 23, 0) 68%, rgba(0, 1, 23, .55)); }
+/* Pie: los enlaces largos («Capacitación en IA y ciberseguridad») bajan a dos líneas; con alto fijo se encimaban con el siguiente (18-dic) */
+.ft-cols .cols li { height: auto; min-height: 25.5px; }
 
 /* Capa adaptable. Generada por gen_resp.py: no editar a mano (editar resp-mano.css). */
 /* Parte escrita a mano de la capa adaptable. gen_resp.py la reparte en los tres cortes. */
