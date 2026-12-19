@@ -1,23 +1,28 @@
 /**
  * POST /api/contacto: recibe los formularios del sitio nuevo (contacto, aliados,
- * boletín y la hoja del Libro de Reclamaciones; ver public/sitio/sitio.js) y los guarda en GoHighLevel con
- * guardarContactoWeb de src/lib/ghl.ts. Corre en el servidor, igual que
- * /api/funnel.
+ * boletín y la hoja del Libro de Reclamaciones; ver public/sitio/sitio.js).
  *
- * Si existe FORM_WEBHOOK_URL (variable secreta de Vercel), además reenvía el
- * mismo envío ya limpio a esa dirección: sirve para n8n o para la plataforma
- * interna, sin tocar esta función. Con FORM_WEBHOOK_SECRET, el reenvío lleva la
- * cabecera X-Praxia-Secret para que el receptor solo acepte lo que sale de acá.
- * El flujo de n8n listo para importar está en docs/web-nueva/n8n/.
+ * - Contacto, aliados y boletín se guardan en GoHighLevel (guardarContactoWeb de
+ *   src/lib/ghl.ts) y mandan sus correos: aviso al equipo y confirmación a la
+ *   persona, o la bienvenida al boletín, en el idioma en que veía la web.
+ * - La hoja del Libro se guarda en Supabase con su número (src/lib/libro.ts) y su
+ *   copia sale al instante a la persona y al equipo. No va a GHL, para no repartir
+ *   su documento.
  *
- * En local, sin llave ni webhook, responde 204 para poder recorrer el
- * formulario. En producción, sin ninguno de los dos, responde 503 y la página
- * le dice a la persona que escriba al correo: nunca se pierde un contacto en
- * silencio.
+ * Los correos salen por el flujo de n8n que ya usa la plataforma interna
+ * (src/lib/correo/enviar.ts; variables N8N_CORREO_URL y N8N_CORREO_SECRETO).
+ *
+ * En local responde 204 sin guardar ni enviar nada, para poder recorrer los
+ * formularios (el Libro devuelve el número PRUEBA-LOCAL). En producción, si no
+ * se pudo guardar ni avisar, responde 502 o 503 y la página le pide a la persona
+ * que escriba al correo: nunca se pierde un contacto en silencio.
  */
 import type { APIRoute } from 'astro';
 import { getSecret } from 'astro:env/server';
 import { guardarContactoWeb, type ContactoWeb } from '../../lib/ghl';
+import { correoConfigurado, enviarCorreo } from '../../lib/correo/enviar';
+import { CORREO_EQUIPO, correoAvisoEquipo, correoBoletin, correoConfirmacion, hojaLibro, limpiarHoja } from '../../lib/correo/plantillas';
+import { libroConfigurado, marcarCopiaEnviada, registrarHoja } from '../../lib/libro';
 
 export const prerender = false;
 
@@ -122,9 +127,9 @@ export const POST: APIRoute = async (ctx) => {
   const campos = limpiarCampos(b.campos);
   const origen = limpiarOrigen(b.origen);
   const pagina = texto(b.pagina, 200);
-  // Idioma en que la persona veía la web (lang del <html>): con él, n8n responde en es, en o pt.
+  // Idioma en que la persona veía la web (lang del <html>): los correos a la persona salen en es, en o pt.
   const idiomaWeb = texto(b.idioma, 10).toLowerCase();
-  const idioma = idiomaWeb.startsWith('en') ? 'en' : idiomaWeb.startsWith('pt') ? 'pt' : 'es';
+  const idioma: 'es' | 'en' | 'pt' = idiomaWeb.startsWith('en') ? 'en' : idiomaWeb.startsWith('pt') ? 'pt' : 'es';
 
   const claveCorreo = Object.keys(campos).find((k) => k.includes('correo'));
   const correo = (claveCorreo ? campos[claveCorreo] : '').toLowerCase();
@@ -163,60 +168,68 @@ export const POST: APIRoute = async (ctx) => {
     nota: lineas.join('\n').slice(0, 5000),
   };
 
-  const token = getSecret('GHL_TOKEN');
-  const webhook = getSecret('FORM_WEBHOOK_URL');
-  // La hoja del Libro necesita su número y su copia por correo, y eso lo hace n8n: sin webhook no se recibe
-  // y la página le pide a la persona que escriba al correo. Tampoco se guarda en GHL, para no repartir su documento.
-  if (tipo === 'reclamo' && !webhook) {
-    console.warn('[api/contacto] falta FORM_WEBHOOK_URL: el Libro de Reclamaciones no puede numerar la hoja');
-    return new Response(null, { status: 503 });
-  }
-  if (!token && !webhook) {
-    console.warn('[api/contacto] faltan GHL_TOKEN y FORM_WEBHOOK_URL: no se guardó', tipo);
-    return new Response(null, { status: import.meta.env.DEV ? 204 : 503 });
+  const recibido = new Date();
+
+  // En local no se guarda ni se envía nada real: así se recorren los formularios sin tocar GHL ni el Libro.
+  if (import.meta.env.DEV && !getSecret('FORMULARIOS_REALES_EN_LOCAL')) {
+    console.info('[api/contacto] local: no se guarda ni se envía', tipo);
+    return tipo === 'reclamo' ? Response.json({ numero: 'PRUEBA-LOCAL', copia: true }) : new Response(null, { status: 204 });
   }
 
-  let guardado = false;
-  let numero = '';
-  if (token && tipo !== 'reclamo') {
+  // ── Libro de Reclamaciones ─────────────────────────────────────────────────
+  if (tipo === 'reclamo') {
+    if (!libroConfigurado()) {
+      console.warn('[api/contacto] falta SUPABASE_SERVICE_ROLE_KEY: el Libro no puede guardar la hoja');
+      return new Response(null, { status: 503 });
+    }
+    const hoja = limpiarHoja(campos, nombre, correo);
+    const registrada = await registrarHoja(hoja);
+    // Sin número no hay hoja: la página le pide a la persona que escriba al correo.
+    if (!registrada) return new Response(null, { status: 502 });
+    const copia = hojaLibro(registrada.numero, registrada.creado, hoja);
+    const [aPersona] = await Promise.all([
+      enviarCorreo({ para: correo, ...copia, categoria: 'libro' }),
+      enviarCorreo({ para: CORREO_EQUIPO, ...copia, asunto: `[Equipo] ${copia.asunto}`, categoria: 'libro' }),
+    ]);
+    if (aPersona) await marcarCopiaEnviada(registrada);
+    else console.error('[api/contacto] la copia del Libro no salió', registrada.numero);
+    // La hoja ya quedó guardada; «copia» le dice a la página si debe prometer el correo o no.
+    return Response.json({ numero: registrada.numero, copia: aPersona }, { status: 200 });
+  }
+
+  // ── Contacto, aliados y boletín ────────────────────────────────────────────
+  const token = getSecret('GHL_TOKEN');
+  if (!token && !correoConfigurado()) {
+    console.warn('[api/contacto] faltan GHL_TOKEN y N8N_CORREO_URL: no se guardó', tipo);
+    return new Response(null, { status: 503 });
+  }
+
+  let enGhl = false;
+  if (token) {
     try {
       await guardarContactoWeb(token, contacto);
-      guardado = true;
+      enGhl = true;
     } catch (e) {
       // Sin datos de la persona en el log: solo el tipo y el error (método, ruta y estado).
       console.error('[api/contacto] ghl', tipo, e instanceof Error ? e.message : 'error');
     }
   }
-  if (webhook && /^https:\/\//.test(webhook)) {
-    // Con FORM_WEBHOOK_SECRET, el receptor (n8n con «Header Auth») rechaza lo que no venga de acá.
-    const secreto = getSecret('FORM_WEBHOOK_SECRET');
-    try {
-      const r = await fetch(webhook, {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json', ...(secreto ? { 'X-Praxia-Secret': secreto } : {}) },
-        // Los campos de nombre van sin limpiar solo dentro de «nota» (para el equipo); acá se quitan
-        // para que ninguna plantilla de correo hacia afuera los use por error.
-        body: JSON.stringify({
-          ...contacto,
-          campos: Object.fromEntries(Object.entries(campos).filter(([k]) => !IDENTIDAD.has(k) || k === 'telefono')),
-          origen,
-          pagina,
-          idioma,
-          recibido: new Date().toISOString(),
-        }),
-        signal: AbortSignal.timeout(8000),
-      });
-      if (r.ok && tipo === 'reclamo') {
-        // n8n responde { numero } cuando ya numeró la hoja y envió la copia.
-        const n = await r.json().catch(() => ({}));
-        numero = typeof n?.numero === 'string' ? n.numero.slice(0, 20) : '';
-        if (numero) guardado = true;
-      } else if (r.ok) guardado = true;
-      else console.error('[api/contacto] webhook', tipo, r.status);
-    } catch (e) {
-      console.error('[api/contacto] webhook', tipo, e instanceof Error ? e.name : 'error');
-    }
+
+  let avisado = false;
+  if (tipo === 'boletin') {
+    avisado = await enviarCorreo({ para: correo, ...correoBoletin(idioma), categoria: 'boletin' });
+  } else {
+    const [equipo] = await Promise.all([
+      enviarCorreo({
+        para: CORREO_EQUIPO,
+        ...correoAvisoEquipo({ tipo, nombre, correo, telefono: contacto.telefono ?? campos.telefono, empresa: contacto.empresa, nota: contacto.nota, recibido }),
+        categoria: tipo,
+      }),
+      enviarCorreo({ para: correo, ...correoConfirmacion(nombre, idioma), categoria: tipo }),
+    ]);
+    avisado = equipo;
   }
-  if (guardado && numero) return Response.json({ numero }, { status: 200 });
-  return new Response(null, { status: guardado ? 204 : 502 });
+
+  // Basta con que haya quedado en GHL o que el equipo lo haya recibido por correo.
+  return new Response(null, { status: enGhl || avisado ? 204 : 502 });
 };
