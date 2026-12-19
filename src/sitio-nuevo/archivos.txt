@@ -141,6 +141,7 @@ industrias/servicios-campo/index.html
 industrias/servicios-profesionales/index.html
 industrias/wellness/index.html
 legal/index.html
+libro-reclamaciones/index.html
 mapa-del-sitio/index.html
 nosotros/index.html
 og-praxia.png

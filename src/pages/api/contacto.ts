@@ -1,6 +1,6 @@
 /**
- * POST /api/contacto: recibe los formularios del sitio nuevo (contacto, aliados
- * y boletín; ver public/sitio/sitio.js) y los guarda en GoHighLevel con
+ * POST /api/contacto: recibe los formularios del sitio nuevo (contacto, aliados,
+ * boletín y la hoja del Libro de Reclamaciones; ver public/sitio/sitio.js) y los guarda en GoHighLevel con
  * guardarContactoWeb de src/lib/ghl.ts. Corre en el servidor, igual que
  * /api/funnel.
  *
@@ -21,7 +21,7 @@ import { guardarContactoWeb, type ContactoWeb } from '../../lib/ghl';
 
 export const prerender = false;
 
-const TIPOS = ['contacto', 'aliado', 'boletin'] as const;
+const TIPOS = ['contacto', 'aliado', 'boletin', 'reclamo'] as const;
 type Tipo = (typeof TIPOS)[number];
 
 /** Texto visible de cada campo en la nota de GHL. Lo que no esté acá sale con su clave. */
@@ -140,9 +140,11 @@ export const POST: APIRoute = async (ctx) => {
   const nombre = nombreSeguro(nombreCrudo);
   if (tipo !== 'boletin' && !nombre) return new Response(null, { status: 400 });
   if (tipo === 'contacto' && (!campos.empresa || !campos['como-podemos-ayudar'])) return new Response(null, { status: 400 });
+  if (tipo === 'reclamo' && ['numero-de-documento', 'domicilio', 'tipo-de-reclamacion', 'detalle', 'pedido'].some((k) => !campos[k]))
+    return new Response(null, { status: 400 });
 
   const lineas = [
-    tipo === 'contacto' ? 'Formulario de contacto de la web' : tipo === 'aliado' ? 'Formulario de aliados de la web' : 'Suscripción al boletín',
+    tipo === 'contacto' ? 'Formulario de contacto de la web' : tipo === 'aliado' ? 'Formulario de aliados de la web' : tipo === 'reclamo' ? 'Hoja del Libro de Reclamaciones' : 'Suscripción al boletín',
     ...Object.entries(campos)
       .filter(([k]) => k !== claveCorreo && !IDENTIDAD.has(k))
       .map(([k, v]) => `${ETIQUETA[k] ?? k}: ${v}`),
@@ -163,13 +165,20 @@ export const POST: APIRoute = async (ctx) => {
 
   const token = getSecret('GHL_TOKEN');
   const webhook = getSecret('FORM_WEBHOOK_URL');
+  // La hoja del Libro necesita su número y su copia por correo, y eso lo hace n8n: sin webhook no se recibe
+  // y la página le pide a la persona que escriba al correo. Tampoco se guarda en GHL, para no repartir su documento.
+  if (tipo === 'reclamo' && !webhook) {
+    console.warn('[api/contacto] falta FORM_WEBHOOK_URL: el Libro de Reclamaciones no puede numerar la hoja');
+    return new Response(null, { status: 503 });
+  }
   if (!token && !webhook) {
     console.warn('[api/contacto] faltan GHL_TOKEN y FORM_WEBHOOK_URL: no se guardó', tipo);
     return new Response(null, { status: import.meta.env.DEV ? 204 : 503 });
   }
 
   let guardado = false;
-  if (token) {
+  let numero = '';
+  if (token && tipo !== 'reclamo') {
     try {
       await guardarContactoWeb(token, contacto);
       guardado = true;
@@ -197,11 +206,17 @@ export const POST: APIRoute = async (ctx) => {
         }),
         signal: AbortSignal.timeout(8000),
       });
-      if (r.ok) guardado = true;
+      if (r.ok && tipo === 'reclamo') {
+        // n8n responde { numero } cuando ya numeró la hoja y envió la copia.
+        const n = await r.json().catch(() => ({}));
+        numero = typeof n?.numero === 'string' ? n.numero.slice(0, 20) : '';
+        if (numero) guardado = true;
+      } else if (r.ok) guardado = true;
       else console.error('[api/contacto] webhook', tipo, r.status);
     } catch (e) {
       console.error('[api/contacto] webhook', tipo, e instanceof Error ? e.name : 'error');
     }
   }
+  if (guardado && numero) return Response.json({ numero }, { status: 200 });
   return new Response(null, { status: guardado ? 204 : 502 });
 };

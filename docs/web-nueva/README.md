@@ -83,3 +83,11 @@ aviso al equipo: si ese correo falla, n8n devuelve error y la página le pide a 
 
 Las páginas nuevas cargan GA4, el píxel de Meta y Clarity solo después de «Aceptar todas» en el aviso de cookies.
 Las páginas de Astro que se conservan siguen cargándolas como antes, sin aviso (`src/scripts/analitica.ts`).
+
+## Libro de Reclamaciones (18-dic)
+
+- Encendido (`LIBRO = True` en el generador). La hoja va por `/api/contacto` con `tipo: 'reclamo'`.
+- Solo se recibe si existe `FORM_WEBHOOK_URL`: n8n numera la hoja (`000001-2026`, correlativo por año guardado en el flujo) y envía la copia en HTML a la persona, con copia oculta a contacto@trypraxia.tech. Sin n8n, la página pide escribir al correo.
+- La hoja no se guarda en GoHighLevel, para no repartir el documento de identidad. El registro es el correo que llega a contacto@.
+- Pendiente: la dirección del proveedor en la hoja dice «Lima, Perú» (constante `DOMICILIO_PROVEEDOR` del nodo «Libro: numerar y armar la hoja»). El reglamento pide la dirección.
+- El contador solo se guarda en ejecuciones de producción (flujo activo), no en pruebas manuales.
