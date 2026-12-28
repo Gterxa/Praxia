@@ -40,7 +40,7 @@ faq:
     respuesta: "Es buena práctica y en muchos países una obligación: que sepan para qué se usan sus datos y quién los trata. Tu aviso de privacidad debería decirlo."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Directora de una clínica leyendo un acuerdo de tratamiento de datos con un bolígrafo en la mano"
+portadaAlt: "Doctora revisando documentos en su escritorio"
 ---
 
 ## Por qué esta lista

@@ -40,7 +40,7 @@ faq:
     respuesta: "Para alquileres y usados, un celular actual con buena luz suele alcanzar. Para propiedades de alto valor conviene un fotógrafo. Lo importante es tener la secuencia completa de ambientes."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Sala amoblada con ventanal hacia un parque, fotografiada para una publicación inmobiliaria"
+portadaAlt: "Sala luminosa con sofá de cuero y cortinas claras"
 ---
 
 Publicar una propiedad el mismo día que la captas depende de dos cosas: que el asesor salga de la propiedad con fotos y una lista fija de datos, y que todas las versiones salgan de una sola ficha base aprobada una vez. Lo que atrasa no es subirla al portal: es escribirla cinco veces.

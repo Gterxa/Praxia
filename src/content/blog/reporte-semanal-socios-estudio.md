@@ -40,7 +40,7 @@ faq:
     respuesta: "Se define en el diagnóstico. Lo usual es un consolidado para socios y un resumen propio para cada abogado."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Reunión de socios de un estudio de abogados con un celular sobre la mesa mostrando el resumen semanal"
+portadaAlt: "Socios de un estudio de abogados en reunión"
 ---
 
 ## La reunión de socios sin números

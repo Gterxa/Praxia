@@ -43,7 +43,7 @@ faq:
     respuesta: "Dos o tres en la primera conversación, intercaladas con respuestas. El resto se completa en la visita o en el seguimiento."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Asesora inmobiliaria tomando notas en una libreta mientras conversa por teléfono con un interesado"
+portadaAlt: "Mujer hablando por teléfono mientras toma notas"
 ---
 
 Calificar un lead inmobiliario es saber, antes de la visita, para qué busca la propiedad, en qué plazo, cómo piensa pagar, qué zonas acepta y quién decide. Con esas cinco respuestas tu asesor sabe a quién atender primero y a quién dejar en seguimiento.

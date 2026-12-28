@@ -40,7 +40,7 @@ faq:
     respuesta: "Sí, si tu clínica lo hace hoy por otro medio, el aviso puede llegarle también para que lo tenga presente."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Paciente revisando en su laptop el portal de resultados de un laboratorio clínico"
+portadaAlt: "Tubos de muestras de sangre sobre una mesa de laboratorio"
 ---
 
 ## La pregunta más repetida de un laboratorio

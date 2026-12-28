@@ -35,7 +35,7 @@ faq:
     respuesta: "Siempre una persona de tu equipo. El sistema arma el borrador y señala lo que no cuadra; nada sale a la mina sin revisión."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Administrador de contrato revisando una hoja de valorización en dos monitores en una oficina de campamento minero"
+portadaAlt: "Ingeniero trabajando con planos en dos monitores"
 ---
 
 ## Por qué la valorización siempre sale tarde

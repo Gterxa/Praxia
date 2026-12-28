@@ -40,7 +40,7 @@ faq:
     respuesta: "Pocos y claros. Si tu equipo tiene que consultar una tabla para explicar qué incluye cada una, son demasiados."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Vestidor de un club de bienestar con lockers de madera y toallas dobladas"
+portadaAlt: "Toallas blancas enrolladas en una bandeja"
 ---
 
 Las membresías de un centro de bienestar se pierden por errores que se repiten: cobros que llegan sin aviso, beneficios que el miembro no sabe que tiene, ausencias que nadie nota, cancelaciones difíciles, ninguna opción de pausa, membresías confusas y bajas sin una sola pregunta. Corregir estos errores retiene más miembros que cualquier promoción de captación.

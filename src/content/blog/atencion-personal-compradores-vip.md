@@ -40,7 +40,7 @@ faq:
     respuesta: "Sí. En cualquier tienda hay clientes que compran mucho más que el promedio y merecen un trato distinto."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Platos de gres artesanal apilados sobre una mesa de comedor de madera"
+portadaAlt: "Asesor de una tienda de trajes mostrando prendas a un cliente"
 ---
 
 Dar atención personal a los compradores VIP de una tienda online es tratarlos como los trataría una buena boutique: reconocerlos, darles un asesor con nombre, recordar lo que les gusta y avisarles primero cuando llega algo para ellos. La automatización se encarga de que esa información esté ordenada y a mano; la conversación la lleva una persona de tu equipo.

@@ -37,7 +37,7 @@ faq:
     respuesta: "Mejor así. La queja pasa a una persona de tu equipo de inmediato, que tiene la oportunidad de resolverla antes de que termine en Google."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Paciente sonriendo mientras escribe una reseña en su celular a la salida de una clínica"
+portadaAlt: "Doctora sonriendo durante una consulta"
 ---
 
 ## Por qué las reseñas pesan tanto en salud

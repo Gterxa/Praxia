@@ -43,7 +43,7 @@ faq:
     respuesta: "Porque los tres estudios de este artículo necesitan cosas tan distintas que un precio de lista sería engañoso para dos de ellos."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Socio de un estudio tributario revisando una propuesta de servicio en su oficina"
+portadaAlt: "Abogado mayor revisando papeles en su oficina"
 ---
 
 ## Tres estudios, tres chatbots distintos

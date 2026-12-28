@@ -40,7 +40,7 @@ faq:
     respuesta: "Responder en el comentario con amabilidad e invitar al mensaje privado, donde se explica el valor o de qué depende."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Profesional de medicina estética revisando publicaciones en una tablet en su consultorio"
+portadaAlt: "Especialista en estética con una tablet"
 ---
 
 Un medspa puede tener redes constantes sin agencia si arma su contenido desde lo que ya sabe: sus tratamientos, sus temporadas y las preguntas que las pacientes hacen todos los días. Los textos se preparan con el tono del centro, la profesional revisa todo lo que habla de tratamientos y las fotos de antes y después se publican solo con autorización escrita. Lo que se automatiza es la preparación; la aprobación sigue siendo de tu equipo.

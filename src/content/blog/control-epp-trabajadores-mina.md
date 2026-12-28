@@ -35,7 +35,7 @@ faq:
     respuesta: "Puede llevar también el stock por talla y avisar cuando algo está por acabarse, si lo incluimos en el alcance."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Estante de almacén de campamento minero con cascos, respiradores y botas ordenados por talla"
+portadaAlt: "Casco amarillo y guantes de seguridad"
 ---
 
 ## Por qué el cuaderno no alcanza

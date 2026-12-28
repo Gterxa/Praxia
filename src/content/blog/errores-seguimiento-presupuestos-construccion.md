@@ -35,7 +35,7 @@ faq:
     respuesta: "Un último mensaje cordial que deje la puerta abierta y registrarlos como perdidos sin respuesta. Algunos vuelven meses después."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Ingeniero en su oficina mirando una pila de presupuestos impresos con notas adhesivas de colores"
+portadaAlt: "Notas adhesivas y un planificador sobre la mesa"
 ---
 
 ## Por qué se pierden los presupuestos

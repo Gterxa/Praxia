@@ -40,7 +40,7 @@ faq:
     respuesta: "Una persona del estudio, con frecuencia al inicio y después periódicamente, para detectar respuestas que haya que ajustar."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Clienta preocupada leyendo una carta notarial con el celular en la mano"
+portadaAlt: "Mujer leyendo una carta en su casa"
 ---
 
 ## Error 1: dar orientación legal

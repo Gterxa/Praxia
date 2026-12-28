@@ -43,7 +43,7 @@ faq:
     respuesta: "Cuando el comprador ya se mudó y sus observaciones están resueltas. Pedirlo antes, con pendientes abiertos, suele caer mal."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Técnico revisando la puerta de vidrio de una ducha en un departamento recién entregado"
+portadaAlt: "Técnico trabajando en una puerta de vidrio"
 ---
 
 La postventa inmobiliaria ordena lo que pasa después de la firma: entrega de llaves, observaciones, reparaciones, garantías y contacto en fechas que importan. Bien hecha, convierte al comprador en referido. Mal hecha, en el comentario que lee tu próximo interesado.

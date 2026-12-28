@@ -39,7 +39,7 @@ faq:
     respuesta: "Tienen que poder exportarse y ser tuyos por contrato. También las cuentas de WhatsApp para empresas y de las herramientas deben estar a nombre de tu concesionaria."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Dueño de concesionaria firmando un contrato de servicios en su oficina con vista al salón"
+portadaAlt: "Clienta y vendedor revisando un contrato junto a un auto"
 ---
 
 Antes de firmar con un proveedor de automatización, pide por escrito que se conecta a tu inventario y canales, que respeta tu marca, que separa ventas y taller, que los datos son tuyos, qué soporte tienes y cómo sales si quieres irte. Si algo de esto queda en promesas verbales, no está.

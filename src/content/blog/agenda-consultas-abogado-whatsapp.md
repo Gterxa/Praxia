@@ -40,7 +40,7 @@ faq:
     respuesta: "Se bloquea su agenda y los clientes afectados reciben un mensaje con nuevos horarios para elegir."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Abogada de inmigración preparando una videollamada con documentos del cliente abiertos en la pantalla"
+portadaAlt: "Dos profesionales en una videollamada frente a una laptop"
 ---
 
 ## El ida y vuelta que nadie extraña

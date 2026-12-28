@@ -40,7 +40,7 @@ faq:
     respuesta: "No para empezar. Publicaciones de texto bien escritas funcionan. Si algún abogado se anima a grabar, se suma después."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Abogado revisando en el celular un borrador de publicación sobre contratos de alquiler"
+portadaAlt: "Abogado con un libro frente a su biblioteca"
 ---
 
 ## Un tema, de punta a punta

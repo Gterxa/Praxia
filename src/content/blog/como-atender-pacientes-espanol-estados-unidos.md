@@ -40,7 +40,7 @@ faq:
     respuesta: "Se puede evaluar. Muchos pacientes latinos usan WhatsApp con su familia y lo prefieren, pero en el diagnóstico vemos qué canales usan tus pacientes."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Madre latina escribiendo en su celular en la sala de espera de una clínica familiar en Estados Unidos"
+portadaAlt: "Doctora conversando con una madre y su hija"
 ---
 
 ## Un paciente que tu clínica pierde sin darse cuenta

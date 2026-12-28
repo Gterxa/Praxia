@@ -43,7 +43,7 @@ faq:
     respuesta: "Pasan a otro flujo: documentos, cuotas de inicial, avances de obra y preparación de la entrega. Ya no reciben mensajes de venta."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Sala de ventas de un proyecto inmobiliario con maqueta de la torre y una pareja conversando con un asesor"
+portadaAlt: "Maqueta de un conjunto de edificios"
 ---
 
 Vender en preventa es mantener vivo el contacto con cada interesado durante meses con información que solo tiene el proyecto: avances de obra, cambios de etapa, unidades que se liberan. El que recibe esa información a tiempo vuelve a la sala de ventas; el que no, termina comprando en el proyecto de al lado.

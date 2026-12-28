@@ -39,7 +39,7 @@ faq:
     respuesta: "Revisa tus conversaciones de las últimas semanas y anota las que se repiten. Con veinte o treinta conversaciones ya aparece el patrón."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Cuadernos y lápices de papelería de autor sobre un escritorio con una lista de pendientes"
+portadaAlt: "Cuaderno, lápices y clips de colores sobre una mesa"
 ---
 
 Antes de automatizar cualquier parte de tu tienda online, conviene revisar que la base esté ordenada: datos del catálogo, políticas escritas, canales de empresa, una persona que reciba lo que se deriva, tus preguntas más frecuentes y una forma de medir el resultado. Si la base está desordenada, la automatización solo hace que el desorden vaya más rápido. Estos son veinte puntos agrupados en cinco bloques.

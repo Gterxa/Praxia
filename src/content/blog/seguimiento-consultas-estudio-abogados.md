@@ -40,7 +40,7 @@ faq:
     respuesta: "La automatización no negocia ni menciona montos. Si el cliente pregunta por pagos, la conversación pasa al abogado o a quien maneje los honorarios."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Abogada de familia respondiendo desde su escritorio un mensaje de una persona que consultó la semana anterior"
+portadaAlt: "Abogada hablando por teléfono en su oficina"
 ---
 
 ## La consulta que se pierde sin hacer ruido

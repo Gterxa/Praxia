@@ -39,7 +39,7 @@ faq:
     respuesta: "Sí. Cuando el asesor toma una conversación, la IA deja de responder en ella hasta que él la devuelva."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Asesora inmobiliaria revisando en su celular el resumen de su día antes de salir a una visita"
+portadaAlt: "Asesora inmobiliaria hablando por teléfono en una propiedad"
 ---
 
 La IA le quita al asesor inmobiliario lo repetitivo (contestar lo mismo, coordinar horarios, recordar a quién escribir, armar fichas) y le deja lo que vende: mostrar, leer al cliente, negociar y acompañar la firma. El resultado es más tiempo para visitas y cierres.

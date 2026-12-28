@@ -35,7 +35,7 @@ faq:
     respuesta: "Para la entrega final ayuda una buena foto, pero el contenido de proceso funciona bien con fotos de celular, si están bien encuadradas y con buena luz."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Collage de una cocina antes de la remodelación con muebles viejos y después con muebles nuevos e iluminación cálida"
+portadaAlt: "Cocina blanca recién remodelada"
 ---
 
 ## Tu mejor material ya existe

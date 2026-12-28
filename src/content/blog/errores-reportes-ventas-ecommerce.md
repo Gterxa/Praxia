@@ -40,7 +40,7 @@ faq:
     respuesta: "Quien toma decisiones con él. Cada persona, la parte que le toca."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Plantas en macetas listas para despacho en cajas de cartón con relleno protector"
+portadaAlt: "Macetas con plantas en una tienda"
 ---
 
 Los reportes de ventas de una tienda online fallan menos por falta de datos que por cómo se leen. Cifras sin comparación, ventas registradas que nunca se cobraron, devoluciones que no aparecen, reportes eternos que nadie lee y armados a mano que se dejan de hacer en la primera temporada alta. Estos errores llevan a decisiones equivocadas aunque los números estén ahí.

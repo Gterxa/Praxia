@@ -40,7 +40,7 @@ faq:
     respuesta: "Se le explica qué encontró el tasador que no se veía en las fotos. Si sigue sin acuerdo, puede comprar sin parte de pago o vender su auto por otro lado."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Tasador revisando el tablero de un sedán usado con una tablet en la mano"
+portadaAlt: "Técnico con una tablet de diagnóstico dentro de un auto"
 ---
 
 Recibir el auto en parte de pago por WhatsApp funciona si pides los datos y una serie fija de fotos, y el tasador da una estimación antes de la visita. La tasación final se confirma con el auto delante, pero el cliente llega con una idea de cuánto le alcanza y la negociación avanza ese mismo día.

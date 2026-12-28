@@ -43,7 +43,7 @@ faq:
     respuesta: "Sí, con el registro en un solo lugar ves cuántas se vendieron, cuántas se usaron y cuántas están por vencer."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Tarjeta de regalo de spa en un sobre de papel kraft con una ramita de eucalipto"
+portadaAlt: "Sobre de papel kraft con ramas de eucalipto"
 ---
 
 Las tarjetas de regalo de un spa se ordenan con un principio simple: un código único por tarjeta, registrado en un solo lugar, que se consulta al reservar. A partir de ahí, el resto se automatiza: la venta por WhatsApp, el mensaje a quien recibe el regalo explicando cómo reservar, el aviso antes del vencimiento y la validación del código cuando se usa.

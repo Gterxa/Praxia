@@ -35,7 +35,7 @@ faq:
     respuesta: "Pídele con amabilidad que las decisiones y consultas pasen por el residente o el canal de la empresa, y explícale por qué: evita malentendidos y trabajos mal hechos."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Cliente conversando con un maestro de obra en una construcción mientras el ingeniero residente observa desde atrás"
+portadaAlt: "Clientes con casco conversando en una obra"
 ---
 
 ## La mayoría de conflictos no son técnicos

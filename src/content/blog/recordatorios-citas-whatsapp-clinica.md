@@ -40,7 +40,7 @@ faq:
     respuesta: "Sí, al número que registraron para la cita. En pediatría o con adultos mayores suele ser el de quien acompaña."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Mamá revisando en su celular el recordatorio de la cita pediátrica de su hijo"
+portadaAlt: "Madre e hija mirando un celular en el sofá"
 ---
 
 ## Lo que buscas cuando buscas recordatorios

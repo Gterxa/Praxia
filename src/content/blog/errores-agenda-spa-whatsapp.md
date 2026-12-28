@@ -40,7 +40,7 @@ faq:
     respuesta: "Ayuda mucho. Si la agenda está en un programa conectado al WhatsApp, la reserva, la confirmación y la cancelación se anotan solas."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Cuaderno de reservas abierto junto a un celular con mensajes de clientas en una recepción de spa"
+portadaAlt: "Agenda abierta con un lapicero junto a una laptop"
 ---
 
 Llevar la agenda de un spa por WhatsApp a mano funciona mientras el spa es chico y una persona tiene todo en la cabeza. Cuando crece, aparecen los mismos errores: citas anotadas en un cuaderno que no coincide con la agenda, horarios ofrecidos que ya estaban tomados, reservas que se confirman tarde, cancelaciones que se pierden entre mensajes y una recepción que no puede faltar porque nadie más sabe cómo está el día.

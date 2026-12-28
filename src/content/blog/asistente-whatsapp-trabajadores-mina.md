@@ -35,7 +35,7 @@ faq:
     respuesta: "Sí, como canal adicional: registra el reporte con foto y ubicación y lo pasa de inmediato a tu área de seguridad. No reemplaza tus canales formales de reporte."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Trabajadora de servicios en campamento minero con uniforme y casco mirando su celular en un pasillo de módulos"
+portadaAlt: "Trabajador con casco y chaleco mirando su celular en la obra"
 ---
 
 ## Las preguntas que nadie tiene tiempo de contestar

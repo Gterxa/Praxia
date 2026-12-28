@@ -40,7 +40,7 @@ faq:
     respuesta: "La primera respuesta, la agenda, el pedido de documentos y el seguimiento. La reunión y la propuesta siguen siendo trabajo del abogado."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Dueño de una panadería reunido con un abogado laboral revisando documentos sobre la mesa"
+portadaAlt: "Panadero en su local con pan recién hecho"
 ---
 
 ## Los cinco puntos donde se pierde un cliente

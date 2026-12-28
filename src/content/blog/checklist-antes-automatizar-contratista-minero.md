@@ -35,7 +35,7 @@ faq:
     respuesta: "Se ajusta. Por eso conviene trabajar con alguien que siga contigo después de entregar, no con quien instala y desaparece."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Gerente de contratista minera en su oficina con una pizarra donde anotó procesos y tiempos con marcador"
+portadaAlt: "Excavadora trabajando en una cantera"
 ---
 
 ## Por qué hacer esta lista antes

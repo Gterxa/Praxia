@@ -37,7 +37,7 @@ faq:
     respuesta: "Precio, crédito no aprobado, parte de pago, compró otra marca, compró en otra concesionaria, postergó la compra y sin respuesta. Con eso alcanza para ver patrones."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Padre revisando el espacio del asiento trasero de un sedán con dos sillas infantiles en el salón"
+portadaAlt: "Asientos traseros de un auto"
 ---
 
 Los errores de seguimiento que más ventas le regalan a la competencia son dejar de escribir muy pronto, escribir sin nada nuevo, seguir solo a los calientes, no saber qué frenó a cada uno, depender de la memoria y no registrar por qué se perdió la venta. Los seis tienen corrección concreta.

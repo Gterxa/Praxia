@@ -40,7 +40,7 @@ faq:
     respuesta: "El reporte debería avisarte ese mismo día, no al siguiente, para revisar si es la tienda, la pasarela o los anuncios."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Juego de sábanas blancas dobladas junto a un celular con el resumen de ventas del día"
+portadaAlt: "Persona con una pila de telas dobladas"
 ---
 
 Un reporte diario de ventas para una tienda online no es un tablero lleno de gráficos: es un mensaje corto que llega cada mañana y te dice si ayer fue un día normal, qué se trabó y qué tienes que hacer hoy. Se arma con unas pocas cifras de tu tienda, tu pasarela y tu inventario, comparadas contra lo habitual, y llega solo a tu WhatsApp o tu correo.

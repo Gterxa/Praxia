@@ -37,7 +37,7 @@ faq:
     respuesta: "Marcando cada compra hecha después de un mensaje de seguimiento, con el enlace o el código del carrito."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Mesa de centro de madera de nogal en una sala con luz de tarde"
+portadaAlt: "Sala con mesa de centro y flores"
 ---
 
 Recuperar carritos abandonados puede traer ventas que ya estaban casi hechas, o puede espantar clientes y poner en riesgo tu número de WhatsApp. La diferencia está en evitar seis errores que se repiten en muchas tiendas: escribir sin permiso, insistir de más, regalar descuentos a todos, enlazar mal, no contestar cuando el cliente responde y no medir el resultado.

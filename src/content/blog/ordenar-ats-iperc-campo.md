@@ -35,7 +35,7 @@ faq:
     respuesta: "Tu supervisor de seguridad. El sistema verifica que el documento esté completo, no que el análisis de riesgos sea correcto."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Cuadrilla de mineros con lámparas en una labor subterránea firmando un formato en una tablet que sostiene el supervisor"
+portadaAlt: "Túnel de una mina subterránea"
 ---
 
 ## El problema: documentos que existen pero no sirven

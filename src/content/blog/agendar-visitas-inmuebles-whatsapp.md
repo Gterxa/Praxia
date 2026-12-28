@@ -43,7 +43,7 @@ faq:
     respuesta: "Se marca su ausencia y las visitas de ese día se reasignan a otro asesor o se reprograman con un mensaje al interesado."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Interesados conversando con una asesora frente a la puerta de una casa en venta"
+portadaAlt: "Pareja con un bebé conversando con un asesor en la entrada de una casa"
 ---
 
 Agendar visitas de inmuebles por WhatsApp funciona cuando el interesado puede elegir un horario libre del asesor en el mismo chat, recibir la ubicación al instante y confirmar el día anterior. Con eso la visita se cierra en dos mensajes y se cae mucho menos.

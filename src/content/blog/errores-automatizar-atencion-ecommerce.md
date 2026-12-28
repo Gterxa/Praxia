@@ -40,7 +40,7 @@ faq:
     respuesta: "Se corrigen. Lo más urgente es conectar los datos reales y abrir la salida a una persona; el tono se ajusta después."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Sartén de hierro sobre una mesa de cocina junto a una caja abierta de envío"
+portadaAlt: "Sartén de hierro con un huevo"
 ---
 
 La atención automática de una tienda online falla casi siempre por las mismas razones, y ninguna tiene que ver con la tecnología en sí: datos que no se actualizan, cero salida a una persona, un tono de call center, reclamos atendidos con textos automáticos, lanzarla sin probar, no revisarla después y medir lo que no importa. Estos son los siete errores y cómo evitarlos.

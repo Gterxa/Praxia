@@ -35,7 +35,7 @@ faq:
     respuesta: "No este. Al cliente se le manda un informe distinto, con fotos y en su lenguaje, sin costos ni notas internas."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Dueño de constructora leyendo en su celular un resumen semanal de obras, sentado en su camioneta frente a un edificio en construcción"
+portadaAlt: "Grúas junto a edificios en construcción"
 ---
 
 ## Para qué sirve

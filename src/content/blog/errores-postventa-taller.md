@@ -40,7 +40,7 @@ faq:
     respuesta: "Sí. Detecta problemas antes de que se conviertan en una reseña negativa y muestra al cliente que te importa."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Asesor de servicio mostrando en una tablet la foto de unas pastillas de freno gastadas"
+portadaAlt: "Mecánico revisando el disco de freno de un auto"
 ---
 
 Los errores de postventa que mandan clientes al mecánico de la esquina son el silencio mientras el auto está en el taller, los trabajos adicionales sin aprobación clara, las citas que no se respetan, el siguiente servicio olvidado, la entrega sin explicación y no preguntar cómo le fue. Casi todos se resuelven avisando a tiempo.

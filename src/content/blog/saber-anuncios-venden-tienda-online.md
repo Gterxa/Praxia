@@ -40,7 +40,7 @@ faq:
     respuesta: "Si el anuncio manda al chat, la conversación tiene que quedar marcada con su origen. Si no, esas ventas no aparecen en ninguna campaña."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Aretes dorados sobre una bandeja de cerámica junto a una laptop con gráficos de campañas"
+portadaAlt: "Laptop junto a reportes con gráficos"
 ---
 
 La forma de saber qué anuncios venden de verdad es cruzar cada campaña con los pedidos que se pagaron y no se devolvieron en tu tienda. Los resultados que muestra la plataforma de anuncios son una referencia, pero cuentan a su manera y no saben qué pasó después: si el pago se rechazó, si el pedido se canceló o si el cliente devolvió el producto. La decisión de qué campaña subir o bajar se toma con tus ventas reales.

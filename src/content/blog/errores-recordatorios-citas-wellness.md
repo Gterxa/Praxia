@@ -40,7 +40,7 @@ faq:
     respuesta: "Una línea amable, sí. Un párrafo de advertencias, no."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Estudio de pilates con máquinas reformer bajo luz de mañana"
+portadaAlt: "Estudio de pilates con máquinas reformer"
 ---
 
 Los recordatorios de citas bajan las inasistencias solo si se hacen bien. Muchos spas, medspas y estudios de bienestar mandan recordatorios y siguen con cabinas vacías, porque cometen errores que vuelven inútil el mensaje: que no se pueda responder, que llegue tarde, que suene a amenaza, que no ofrezca mover la cita o que las respuestas no lleguen a la agenda.

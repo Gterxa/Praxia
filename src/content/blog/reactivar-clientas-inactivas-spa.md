@@ -40,7 +40,7 @@ faq:
     respuesta: "Agradecer, disculparse si corresponde y pasar la conversación a una persona del equipo que la llame. Esa clienta vale el esfuerzo."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Camilla de masaje con aceites esenciales y una toalla enrollada bajo luz cálida"
+portadaAlt: "Frascos de aceites esenciales"
 ---
 
 Reactivar a las clientas que dejaron de venir a tu spa es una de las formas más rentables de llenar la agenda, porque ya te conocen. Funciona con un mensaje personal por WhatsApp que recuerda su último tratamiento y su terapeuta, ofrece un horario concreto y deja espacio para que cuente si algo salió mal. Lo que no funciona es la promoción masiva para toda la base.

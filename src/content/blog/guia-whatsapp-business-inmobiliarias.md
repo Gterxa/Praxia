@@ -40,7 +40,7 @@ faq:
     respuesta: "WhatsApp puede limitar números que mandan mensajes no deseados y reciben muchos reportes. Escribir solo a quien te dio su número y con mensajes relevantes evita ese riesgo."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Celular con el perfil de empresa de una inmobiliaria en WhatsApp y su catálogo de propiedades"
+portadaAlt: "Fachada de un edificio moderno de departamentos"
 ---
 
 La app gratuita de WhatsApp Business alcanza mientras tu inmobiliaria atiende desde un celular con una o dos personas. Cuando hay varios asesores, leads de varios portales y necesitas registro y respuesta a toda hora, conviene la versión para empresas, conectada a una bandeja compartida y a tus propiedades.

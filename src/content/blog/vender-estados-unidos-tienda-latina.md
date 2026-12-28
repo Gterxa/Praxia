@@ -40,7 +40,7 @@ faq:
     respuesta: "Conviene definir antes si hay devolución física, cambio o crédito en tienda, y quién paga el envío de vuelta. Sin eso, cada caso se negocia y se vuelve caro."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Cojín de alpaca tejido sobre un sofá junto a una caja de envío internacional"
+portadaAlt: "Hombre y mujer andinos con tejidos de colores"
 ---
 
 Atender a clientes en Estados Unidos desde una tienda en Lima, Bogotá o Ciudad de México funciona cuando la tienda se comporta como si estuviera allá: responde en el horario del cliente, en su idioma, con plazos y costos de envío claros y una política de cambios pensada para la distancia. Lo que más se pierde no es el envío: es la consulta que llega cuando tu equipo ya se fue.

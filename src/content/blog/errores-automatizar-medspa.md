@@ -39,7 +39,7 @@ faq:
     respuesta: "La profesional responsable del centro, además de la dirección. Ella define las reglas clínicas que el sistema tiene que respetar."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Consultorio de medicina estética con una profesional revisando una ficha en la pantalla"
+portadaAlt: "Especialista aplicando un tratamiento facial"
 ---
 
 Automatizar un medspa tiene un nivel más de cuidado que automatizar un spa de día o una tienda. Los errores no solo cuestan clientas: pueden poner en riesgo a una paciente o al centro. Los más graves son dejar que el sistema responda lo clínico, guardar datos de salud sin cuidado, prometer resultados, agendar sin reglas, mandar información sensible a la persona equivocada y encender todo sin la revisión de la profesional.

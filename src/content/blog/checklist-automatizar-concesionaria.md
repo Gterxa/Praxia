@@ -39,7 +39,7 @@ faq:
     respuesta: "No. Necesitas a alguien que conozca la operación y pueda decidir cómo se atiende. La parte técnica la hacemos nosotros."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Jefe de ventas recorriendo el salón de una concesionaria con una tablet y una lista de verificación"
+portadaAlt: "Asesora de ventas con un portapapeles en una concesionaria"
 ---
 
 La forma más útil de saber si tu concesionaria está lista para automatizar es revisar área por área: inventario, canales, salón, seminuevos, taller, marca y medición. Marca lo que ya tienes. Lo que falte no te descalifica: es el plan de las primeras semanas.

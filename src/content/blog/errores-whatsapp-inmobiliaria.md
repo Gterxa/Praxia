@@ -40,7 +40,7 @@ faq:
     respuesta: "Es un caso común. Se puede acordar que los leads que genera la inmobiliaria se atiendan desde su número y los propios del asesor sigan siendo suyos. Conviene dejarlo por escrito."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Varios celulares de asesores sobre una mesa de reuniones con chats de WhatsApp abiertos"
+portadaAlt: "Personas con celulares y papeles sobre una mesa"
 ---
 
 Los errores de WhatsApp que más le cuestan a una inmobiliaria son atender desde números personales, usar listas de difusión como seguimiento, reemplazar datos con audios y no guardar las conversaciones. Se ordenan pasando la atención a un número de la empresa, con registro y reglas claras.

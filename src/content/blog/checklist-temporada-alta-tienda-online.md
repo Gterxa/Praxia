@@ -39,7 +39,7 @@ faq:
     respuesta: "Cuando terminan las consultas de seguimiento y los cambios, que suele ser una o dos semanas después de la fecha fuerte."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Juguetes de madera envueltos en papel de regalo listos para despacho"
+portadaAlt: "Regalos envueltos en papel kraft con adornos de pino"
 ---
 
 La temporada alta de una tienda online, sea un Cyber, el Black Friday, el Día de la Madre o fin de año, se gana en las semanas previas. Este checklist reúne lo que conviene revisar antes, durante y después: stock, envíos, atención, pagos, cambios y la ola de seguimiento que llega cuando la campaña termina.

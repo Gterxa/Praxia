@@ -43,7 +43,7 @@ faq:
     respuesta: "Puede tomar el reclamo, pedir fotos si es un desperfecto y avisar al responsable. Las urgencias reales se derivan a un número de emergencia que tú defines."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Persona revisando departamentos en su celular desde el sofá un domingo en la noche"
+portadaAlt: "Hombre en el sofá de su casa revisando el celular"
 ---
 
 Para atender a quien escribe fuera de horario tienes tres caminos: turnos de asesores, un mensaje automático que promete respuesta o una IA que conversa con los datos de tus propiedades y agenda visitas. Solo la tercera resuelve la consulta en el momento sin poner a tu equipo a trabajar de noche.

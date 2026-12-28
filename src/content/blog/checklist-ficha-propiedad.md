@@ -40,7 +40,7 @@ faq:
     respuesta: "Se publica marcado como por confirmar, nunca se inventa. Y se consigue antes de la primera visita."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Departamento moderno con ventanal y luz natural fotografiado para la ficha de un portal inmobiliario"
+portadaAlt: "Sala con ventanal y luz natural"
 ---
 
 Una ficha de propiedad completa responde antes de que el interesado pregunte. Ubicación, metraje, ambientes, cochera, mantenimiento, antigüedad, mascotas, disponibilidad, situación legal básica y fotos en orden. Cada dato que falta se convierte en una consulta repetida que alguien de tu equipo tiene que contestar.

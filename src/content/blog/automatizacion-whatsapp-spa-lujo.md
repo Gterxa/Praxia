@@ -43,7 +43,7 @@ faq:
     respuesta: "La conversación pasa de inmediato a una persona de tu equipo, con la historia de la clienta a la vista. No se responde con textos automáticos."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Piscina termal de un spa de lujo con velas encendidas al atardecer"
+portadaAlt: "Piscina interior de un spa con sillones alrededor"
 ---
 
 Un spa de lujo puede automatizar su WhatsApp sin volverse frío si separa dos cosas: la información y la reserva, que se responden al instante y a cualquier hora, y la atención personal, que sigue en manos de tu equipo. La clienta que escribe a medianoche para regalar un ritual de pareja recibe respuesta en segundos, con el tono de tu casa, y al día siguiente tu concierge la llama para cuidar los detalles.

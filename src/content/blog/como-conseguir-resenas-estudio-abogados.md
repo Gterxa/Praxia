@@ -37,7 +37,7 @@ faq:
     respuesta: "No. La política de contenido de Google Maps prohíbe los incentivos a cambio de reseñas, y esas se retiran."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Cliente de un estudio laboral escribiendo una reseña en Google desde su celular"
+portadaAlt: "Clientes y abogado dándose la mano en una oficina"
 ---
 
 ## La reseña en un estudio no es como en un restaurante

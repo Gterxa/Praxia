@@ -37,7 +37,7 @@ faq:
     respuesta: "Los avisos salen solo cuando el abogado registra un cambio. Nada se informa a partir de una lectura automática del expediente."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Señora mayor leyendo tranquila en su celular un mensaje de su abogado sobre su trámite de pensión"
+portadaAlt: "Señora leyendo un mensaje en su celular"
 ---
 
 ## Error 1: el silencio después de la consulta

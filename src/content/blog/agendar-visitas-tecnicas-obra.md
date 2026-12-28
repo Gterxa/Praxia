@@ -35,7 +35,7 @@ faq:
     respuesta: "Sí. Los recorridos con el cliente se agendan igual, con el residente, y el recordatorio incluye las indicaciones de seguridad para entrar a obra."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Ingeniero con casco y cinta métrica midiendo un muro en el techo de una casa de un piso, con la dueña observando"
+portadaAlt: "Trabajadora con casco y chaleco midiendo una pared con cinta métrica"
 ---
 
 ## Por qué las visitas se caen

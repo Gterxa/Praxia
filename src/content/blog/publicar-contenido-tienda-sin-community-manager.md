@@ -40,7 +40,7 @@ faq:
     respuesta: "Esa persona encuentra el calendario, la guía de marca y el historial armados, y empieza desde ahí."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Bolsas de café tostado junto a una prensa francesa y un celular con publicaciones programadas"
+portadaAlt: "Prensa francesa, café en grano y molinillo"
 ---
 
 Publicar contenido de tu tienda sin community manager es posible si separas lo que es criterio de lo que es trabajo repetitivo. El criterio (qué se publica, qué foto va, qué tono usar ante un comentario delicado) sigue siendo tuyo. El trabajo repetitivo (armar el calendario, redactar textos, responder las preguntas de siempre en comentarios) se prepara solo y tú lo apruebas en un rato a la semana.

@@ -40,7 +40,7 @@ faq:
     respuesta: "Sí, si la agenda registra el estado de cada cita: confirmada, realizada, cambiada o perdida. Ese dato va al reporte diario."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Unidad de prueba de un SUV híbrido estacionada frente a la concesionaria esperando a un cliente"
+portadaAlt: "SUV rojo estacionado al aire libre"
 ---
 
 Las pruebas de manejo perdidas bajan cuando se agendan pronto, se confirman el día antes, se recuerdan con algo que haga valiosa la cita y el cliente puede cambiar el horario con un mensaje. La mayoría de compradores que no llegan no cambiaron de opinión: se les cruzó otra cosa y nadie les dio una forma fácil de avisar.

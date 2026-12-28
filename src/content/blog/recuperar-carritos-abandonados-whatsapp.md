@@ -40,7 +40,7 @@ faq:
     respuesta: "Se marca cada compra hecha después del mensaje. En tu reporte ves cuántos carritos se escribieron, cuántos respondieron y cuántos compraron."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Caja de quesos y vino con tarjeta escrita a mano junto a un celular con un mensaje de carrito"
+portadaAlt: "Tabla de quesos con dos copas y una botella de vino"
 ---
 
 Recuperar un carrito abandonado por WhatsApp funciona cuando el mensaje hace lo que haría un buen vendedor: se acerca al cliente que dudó, le recuerda lo que eligió y le pregunta qué le faltaba. La venta se cierra cuando alguien responde esa duda en el momento. Si el mensaje es un recordatorio frío con un botón de «comprar ahora», el resultado se parece al del correo que nadie abre.

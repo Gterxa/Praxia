@@ -40,7 +40,7 @@ faq:
     respuesta: "Sí. Muchas veces conviene empezar por avisar beneficios sin usar y renovaciones, y sumar el cobro automático después."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Tarjeta de membresía de un club de bienestar sobre una toalla doblada"
+portadaAlt: "Mujer con toalla frente a los lockers"
 ---
 
 El costo de automatizar las membresías de un centro de bienestar depende menos del número de clientas y más de cómo están armadas tus membresías: cuántos tipos hay, qué incluye cada una, cómo se cobran y qué tan conectadas están con tu agenda. Lo más valioso no suele ser el cobro automático, sino avisar a tiempo a la clienta que no está usando lo que paga, antes de que decida no renovar.

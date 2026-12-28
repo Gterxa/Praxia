@@ -43,7 +43,7 @@ faq:
     respuesta: "Sí, para los casos simples: dentro del plazo, prenda sin uso y talla nueva en stock. Lo demás llega a tu equipo."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Vestidos de lino colgados en un perchero con etiquetas de talla"
+portadaAlt: "Mujer mirando ropa en un perchero"
 ---
 
 Ordenar los cambios de talla en una tienda de ropa online es convertir un ida y vuelta de mensajes en un flujo de pocos pasos: el cliente pide el cambio, se revisa el pedido y el estado de la prenda, se confirma que la talla nueva existe, se reserva y se coordina el recojo y la entrega. Cuando cada paso tiene reglas claras, la mayoría de cambios se resuelve en minutos y queda registrado.

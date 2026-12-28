@@ -40,7 +40,7 @@ faq:
     respuesta: "La llamada funciona si alguien tiene tiempo de hacerlas todas. El mensaje llega a todas a la vez y la clienta responde cuando puede."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Sala de reflexología con sillones reclinables y una lámpara de sal encendida"
+portadaAlt: "Masaje de reflexología en los pies"
 ---
 
 Las inasistencias en un spa se reducen con una combinación simple: confirmar cada cita por WhatsApp el día anterior, permitir que la clienta mueva su hora en el mismo mensaje, llenar los huecos con una lista de espera y tener una política de cancelación clara desde la reserva. Ninguna de estas medidas sola hace la diferencia; juntas cambian la agenda.

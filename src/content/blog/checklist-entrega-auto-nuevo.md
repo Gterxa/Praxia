@@ -40,7 +40,7 @@ faq:
     respuesta: "Un mensaje a los pocos días preguntando cómo le va, y el recordatorio del primer servicio en su momento. Si tuvo alguna duda, se resuelve rápido."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Pareja recibiendo las llaves de una SUV nueva en el área de entregas de una concesionaria"
+portadaAlt: "Pareja con las llaves de su auto nuevo en la concesionaria"
 ---
 
 La entrega de un auto nuevo tiene tres momentos: antes, durante y después. Antes se confirma todo (documentos, pago, auto, cliente avisado). Durante se recorre el auto y se explica sin apuro. Después se escribe a los pocos días y se recuerda el primer servicio. Es el día que el cliente más recuerda de toda la compra.

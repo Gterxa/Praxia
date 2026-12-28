@@ -37,7 +37,7 @@ faq:
     respuesta: "Mejor antes de llegar, desde el celular. En recepción solo se confirma que está lista."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Mostrador de recepción de un spa de lujo con orquídeas blancas y luz tenue"
+portadaAlt: "Orquídeas blancas"
 ---
 
 En un spa de lujo, la experiencia empieza en la recepción. Si la clienta llega y la recepcionista está respondiendo el celular, si nadie recuerda que prefiere aceite sin aroma, si tiene que llenar una ficha en papel con el ritual a punto de empezar o si espera sin que nadie le explique por qué, la cabina tiene que remontar una mala primera impresión. Estos son los errores que más se repiten y cómo evitarlos.

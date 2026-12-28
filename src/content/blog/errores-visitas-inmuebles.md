@@ -40,7 +40,7 @@ faq:
     respuesta: "Con una nota corta del asesor o con la respuesta del interesado al mensaje posterior. Lo importante es que quede escrito qué le gustó y qué le frenó."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Pareja recorriendo una cocina pequeña durante la visita a una casa en venta"
+portadaAlt: "Pareja con un bebé conociendo una cocina con el asesor"
 ---
 
 Las visitas a inmuebles se pierden por cinco errores: llegar sin saber qué busca el interesado, mostrar algo que no calza, fallar en la logística, no preguntar al final y no escribir después. La visita se gana antes, durante y después del recorrido.

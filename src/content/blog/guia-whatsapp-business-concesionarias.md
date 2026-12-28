@@ -40,7 +40,7 @@ faq:
     respuesta: "Plantillas aprobadas por WhatsApp para los mensajes que inicias tú, como recordatorios de prueba de manejo o de servicio. Se arman una vez y se reutilizan."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Mostrador de recepción de una concesionaria con un celular mostrando conversaciones de ventas y taller"
+portadaAlt: "Asesora de ventas sonriendo junto a un auto rojo"
 ---
 
 En una concesionaria, WhatsApp funciona cuando hay un número de la empresa, una bandeja compartida con responsables por conversación, una IA que reconoce si el cliente busca auto nuevo, seminuevo o taller, y plantillas aprobadas para los recordatorios. Así nadie se queda sin respuesta y nadie responde dos veces.

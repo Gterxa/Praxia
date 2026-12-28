@@ -40,7 +40,7 @@ faq:
     respuesta: "Una vez al mes para conversar con cada terapeuta; semanalmente solo si estás ajustando turnos."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Terapeuta preparando aceites en una cabina de masajes antes de una sesión"
+portadaAlt: "Terapeuta dando un masaje de espalda"
 ---
 
 Medir el desempeño de las terapeutas de un spa es útil cuando se miran los números correctos y se usan para ayudar. La ocupación sola engaña, porque depende de los turnos que le tocaron a cada una. Lo que mejor muestra el trabajo de una terapeuta es si sus clientas vuelven a reservar con ella. Junto con las inasistencias, los paquetes renovados y las reseñas, eso arma un reporte justo que se conversa cada mes.

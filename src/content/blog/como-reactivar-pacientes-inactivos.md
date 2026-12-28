@@ -40,7 +40,7 @@ faq:
     respuesta: "Se le agradece, se le saca de la lista y se anota el motivo si lo dice. Esos motivos, juntos, te dicen mucho sobre qué mejorar."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Paciente mayor leyendo en su celular un mensaje de su centro oftalmológico"
+portadaAlt: "Oftalmóloga examinando la vista de un paciente"
 ---
 
 ## Tu base de pacientes ya vale plata

@@ -43,7 +43,7 @@ faq:
     respuesta: "Sí, si están cargados en el inventario. Un video corto del interior suele convencer más que diez fotos."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Celular mostrando una conversación de WhatsApp sobre un sedán híbrido frente al salón de una concesionaria"
+portadaAlt: "Sedán negro en el salón de una concesionaria"
 ---
 
 Un chatbot de WhatsApp para concesionaria tiene que conocer tu inventario real, distinguir si el cliente busca nuevo, seminuevo o taller, preguntar forma de pago y parte de pago, y agendar la prueba de manejo. Un menú de botones que no entiende «¿lo tienen en azul?» hace que el comprador escriba a otra tienda.

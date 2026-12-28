@@ -35,7 +35,7 @@ faq:
     respuesta: "El sistema prepara el resumen de días, horas y horas extra por trabajador en el formato que use tu contador o tu sistema de planillas."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Capataz con casco pasando lista a una cuadrilla de obreros al inicio de la jornada frente a un edificio en construcción"
+portadaAlt: "Cuadrilla de trabajadores con casco y chaleco"
 ---
 
 ## El tareo de memoria

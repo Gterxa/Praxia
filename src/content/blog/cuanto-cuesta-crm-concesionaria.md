@@ -40,7 +40,7 @@ faq:
     respuesta: "Pregúntalo antes de firmar: si puedes exportar clientes, cotizaciones e historial. En lo que armamos nosotros, queda por escrito que los datos son de tu concesionaria."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Pantalla de CRM con el historial de un cliente de concesionaria y su auto anterior"
+portadaAlt: "Asesora conversando con una clienta en una concesionaria"
 ---
 
 Un CRM para concesionaria cuesta la suscripción por usuario más cuatro cosas que no vienen en la licencia: integrar tus fuentes de leads, migrar tu base de clientes y del taller, configurar etapas y reglas, y lograr que los vendedores lo usen. La última es la que más falla.

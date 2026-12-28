@@ -40,7 +40,7 @@ faq:
     respuesta: "Que lo atienda una persona de inmediato, con el pedido a la vista y capacidad de resolver. En lujo, un reclamo bien resuelto fortalece la relación."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Frascos de perfume de nicho sobre una bandeja de mármol con luz cálida"
+portadaAlt: "Frascos de perfume sobre una mesa"
 ---
 
 Una tienda de lujo pierde clientes en WhatsApp por errores que en una boutique física nunca cometería: recibir al cliente con un menú de opciones, hacerlo esperar horas, mandarle la misma promoción que a todos, no reconocerlo aunque compre hace años o dejar que un mensaje automático responda su reclamo. Cada uno de estos errores le dice al cliente que es uno más, y eso es lo contrario de lo que paga.

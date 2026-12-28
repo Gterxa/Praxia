@@ -40,7 +40,7 @@ faq:
     respuesta: "Anotarlas al reservar, asignarles un responsable y revisarlas en el resumen del día para que nada falte."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Mostrador de recepción de un spa termal con flores frescas y una agenda abierta"
+portadaAlt: "Mostrador de recepción con arreglos de flores"
 ---
 
 La recepción de un spa de lujo es el primer y el último momento de la experiencia, y se prepara con el mismo cuidado que la cabina. Este checklist ordena lo que conviene revisar antes de abrir, al recibir a cada clienta, durante su visita y al despedirla, más lo que debería resolverse solo por WhatsApp para que la recepción no tenga que dividirse entre el celular y la persona que tiene enfrente.

@@ -35,7 +35,7 @@ faq:
     respuesta: "Tiene una vigencia que define quien la otorga. Anótala desde el día que te la dan y programa la renovación con tiempo."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Carpeta con separadores de colores etiquetados como legal, financiero, seguridad y experiencia sobre un escritorio"
+portadaAlt: "Archivadores ordenados sobre una mesa"
 ---
 
 ## Qué es y por qué te frena

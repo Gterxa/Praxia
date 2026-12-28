@@ -35,7 +35,7 @@ faq:
     respuesta: "Por eso nada sale a la mina sin revisión de tu equipo, sobre todo al principio. El sistema prepara, alguien de tu equipo aprueba."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Gerente de contratista minera conversando con su administrador frente a una laptop en una oficina con ventana a una planta concentradora"
+portadaAlt: "Faja transportadora descargando material en una cantera"
 ---
 
 ## La pregunta correcta

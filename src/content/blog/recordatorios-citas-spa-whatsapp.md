@@ -40,7 +40,7 @@ faq:
     respuesta: "Sí, en una línea corta y amable dentro del mismo mensaje. Recordarla a tiempo evita discusiones después."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Frascos de sales de baño y toallas blancas sobre una repisa de spa"
+portadaAlt: "Frasco de sales de baño con cuchara de madera"
 ---
 
 Un recordatorio de cita por WhatsApp funciona en un spa cuando hace dos cosas: confirma que la clienta va a llegar y, si no puede, le permite mover la cita en el mismo chat con tiempo suficiente para que otra clienta use ese horario. Enviado el día anterior, con los datos de la cita y una pregunta clara, convierte las inasistencias silenciosas en cambios avisados.

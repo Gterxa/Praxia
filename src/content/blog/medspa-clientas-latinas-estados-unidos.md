@@ -42,7 +42,7 @@ faq:
     respuesta: "La confianza y el trato cercano pesan mucho. Explicar con calma, dar tiempo para preguntar y no presionar suele funcionar mejor que la venta directa."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Sala de espera de un medspa con revistas en español e inglés y plantas tropicales"
+portadaAlt: "Mujer con bata y toalla durante su rutina de cuidado"
 ---
 
 Un medspa en Estados Unidos con clientas latinas tiene una oportunidad grande y una responsabilidad clara: que cada clienta se sienta entendida en su idioma, en su horario y en su forma de decidir. Eso significa responder en español cuando lo prefiere, tener los documentos clínicos revisados en los dos idiomas, atender por WhatsApp además del teléfono, explicar cada tratamiento con calma y cuidar la recomendación boca a boca, que en la comunidad latina mueve mucho.

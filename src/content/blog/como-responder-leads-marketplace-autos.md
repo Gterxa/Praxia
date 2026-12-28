@@ -43,7 +43,7 @@ faq:
     respuesta: "Sí. Sin precio, casi todas las consultas son para preguntarlo, y el que no puede pagarlo te hace perder tiempo."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Celular con una publicación de SUV seminuevo en Marketplace y varios mensajes sin leer"
+portadaAlt: "Vista aérea de un patio con autos estacionados"
 ---
 
 Los leads de Marketplace se responden bien con tres cosas: velocidad, un dato concreto que no estaba en el anuncio y una pregunta que obligue a avanzar. Después, la conversación va al WhatsApp de la concesionaria, donde queda registrada y se puede seguir.

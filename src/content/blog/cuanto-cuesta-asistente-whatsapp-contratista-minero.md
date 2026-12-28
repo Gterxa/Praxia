@@ -35,7 +35,7 @@ faq:
     respuesta: "El uso de WhatsApp crece con el volumen de mensajes. La parte de desarrollo no. En la cotización separamos las dos cosas."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Celular con un chat de WhatsApp abierto sobre una mesa de comedor de campamento minero junto a un casco y un termo"
+portadaAlt: "Trabajador secándose la frente en una pausa"
 ---
 
 ## Lo que mueve el costo

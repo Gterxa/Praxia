@@ -43,7 +43,7 @@ faq:
     respuesta: "Puede incluirlo. Conectar Instagram además de WhatsApp es una pieza más del armado."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Sauna de madera iluminada con batas blancas colgadas en la entrada"
+portadaAlt: "Interior de un sauna de madera"
 ---
 
 Un asistente de WhatsApp para un spa no tiene un precio de lista porque lo que se paga es lo que tiene que saber y hacer. Un asistente que solo responde preguntas sobre tu carta es una cosa; uno que además reserva en tu agenda, atiende en dos idiomas y conoce las preferencias de tus clientas habituales es otra. Entender esas diferencias te permite leer cualquier propuesta y saber qué estás comprando.

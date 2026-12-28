@@ -40,7 +40,7 @@ faq:
     respuesta: "Con pocos miembros, sí, revisando la asistencia a mano. Con muchos, nadie alcanza a mirarla cada semana, y ahí conviene automatizarlo."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Sala de yoga al amanecer con mats enrollados y luz entrando por ventanales"
+portadaAlt: "Clase de estiramiento en un estudio"
 ---
 
 Retener a los miembros de un centro de bienestar empieza mucho antes de la renovación. La mayoría de bajas se deciden en silencio, cuando el miembro deja de venir durante semanas y nadie lo nota. Por eso lo más efectivo es detectar esa ausencia a tiempo, escribirle con algo útil (los beneficios que no está usando, un horario que le sirva) y escuchar por qué se aleja.

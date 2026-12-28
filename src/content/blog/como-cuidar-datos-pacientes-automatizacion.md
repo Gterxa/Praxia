@@ -37,7 +37,7 @@ faq:
     respuesta: "Sí. Cada persona de tu equipo entra con su propio usuario y queda registro de los accesos."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Recepción de una clínica de salud mental tranquila, con una computadora con la pantalla bloqueada"
+portadaAlt: "Psicóloga tomando notas durante una sesión"
 ---
 
 ## Por qué en salud el cuidado es otro

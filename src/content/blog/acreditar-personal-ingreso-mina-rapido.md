@@ -35,7 +35,7 @@ faq:
     respuesta: "Actualiza tu lista de inmediato y revisa qué trabajadores quedan afectados. Si el control está digital, el sistema te dice quiénes son en segundos."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Garita de control de acceso a una unidad minera con una barrera y trabajadores esperando con sus carpetas"
+portadaAlt: "Mineros con casco trabajando entre rocas"
 ---
 
 ## Por qué la acreditación se demora

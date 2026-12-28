@@ -35,7 +35,7 @@ faq:
     respuesta: "Depende de tu contrato y tu cliente. Es una decisión comercial tuya; lo que sí hacemos es que las condiciones pactadas se apliquen bien en cada valorización."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Cliente y ingeniero revisando una valorización con fotos impresas sobre el capó de una camioneta frente a una casa en construcción"
+portadaAlt: "Ingenieros y clienta recorriendo una vivienda en obra"
 ---
 
 ## Dónde se atrasa el cobro

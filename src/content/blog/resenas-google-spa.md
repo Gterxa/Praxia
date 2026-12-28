@@ -40,7 +40,7 @@ faq:
     respuesta: "Google indica que la cantidad y la calificación de las reseñas influyen en el posicionamiento local, junto con otros factores como la relevancia y la distancia."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Celular mostrando estrellas de reseñas sobre una toalla de spa doblada"
+portadaAlt: "Mujer en bata usando su celular"
 ---
 
 Las reseñas en Google llegan cuando se piden en el momento correcto, a la clienta correcta y con el camino más corto. Para un spa, eso significa escribir por WhatsApp unas horas después de la cita, preguntar cómo se sintió y, si la respuesta es buena, enviar el enlace directo a tu perfil. Si la respuesta es un problema, la reseña espera: primero se atiende a la clienta.

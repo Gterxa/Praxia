@@ -35,7 +35,7 @@ faq:
     respuesta: "El residente o el gerente de proyectos, antes del primer día de trabajo, y el dueño da el visto bueno."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Terreno cercado con el cartel de obra recién colocado y un residente con un portapapeles revisando una lista"
+portadaAlt: "Excavadora moviendo tierra en el inicio de una obra"
 ---
 
 ## Por qué importa el primer día

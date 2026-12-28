@@ -43,7 +43,7 @@ faq:
     respuesta: "Depende del país y del tipo de operación. Lo útil es tener esa lista escrita y enviarla desde el inicio, para que el comprador vaya preparando lo que necesita del consulado."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Comprador en su casa en Estados Unidos haciendo una videollamada para ver un departamento en Latinoamérica"
+portadaAlt: "Pareja en una videollamada desde la sala de su casa"
 ---
 
 Para atender bien a un comprador latino que vive en Estados Unidos hay que responder en su horario, resolver a distancia lo que el comprador local resuelve visitando y tener lista la respuesta a sus preguntas de siempre: cómo pagar desde afuera, cómo firmar sin viajar y quién administra la propiedad si la alquila.

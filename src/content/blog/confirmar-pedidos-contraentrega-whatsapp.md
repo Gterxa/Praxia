@@ -40,7 +40,7 @@ faq:
     respuesta: "Se le pide una referencia o la ubicación por WhatsApp en la misma conversación, antes de que el pedido salga."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Paquete con mancuernas listo para despacho junto a una guía de envío contra entrega"
+portadaAlt: "Par de mancuernas sobre el piso"
 ---
 
 Confirmar los pedidos contra entrega por WhatsApp es escribirle a cada cliente apenas compra para que confirme qué pidió, dónde lo recibe, a qué hora hay alguien y cómo va a pagar, y despachar solo los que responden. Es una de las automatizaciones más simples y de las que más plata ahorran en tiendas de Latinoamérica, donde el pago contra entrega sigue siendo muy común.

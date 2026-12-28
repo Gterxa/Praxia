@@ -40,7 +40,7 @@ faq:
     respuesta: "Sí. Es lo más común y funciona bien una vez ordenadas."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Carpeta de plantillas de contratos laborales abierta en una pantalla con campos resaltados"
+portadaAlt: "Persona escribiendo en una laptop junto a un contrato"
 ---
 
 ## El estado real de las plantillas en un estudio

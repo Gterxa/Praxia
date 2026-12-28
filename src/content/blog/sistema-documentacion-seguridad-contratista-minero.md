@@ -35,7 +35,7 @@ faq:
     respuesta: "Los documentos quedan en tus propias cuentas, con un acuerdo de confidencialidad firmado. Si un día dejas de trabajar con nosotros, todo sigue siendo tuyo."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Estante de oficina en campamento minero con archivadores de colores etiquetados por cuadrilla y un casco encima"
+portadaAlt: "Mujer ordenando archivadores de colores en un estante"
 ---
 
 ## El problema no es tener los documentos: es saber cuándo vencen

@@ -40,7 +40,7 @@ faq:
     respuesta: "Sí, según el tiempo o el kilometraje estimado. Es una de las tareas que más clientes devuelve al taller."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Recepción de taller de concesionaria con un asesor de servicio recibiendo un auto temprano en la mañana"
+portadaAlt: "Asesora de servicio y cliente revisando el motor de un auto en el taller"
 ---
 
 Agendar citas de taller por WhatsApp funciona cuando el cliente manda su placa, recibe horarios según el servicio y la capacidad del taller, y después recibe recordatorio, avances y aviso de auto listo. El teléfono deja de sonar todo el día y el cliente vuelve al siguiente mantenimiento.

@@ -40,7 +40,7 @@ faq:
     respuesta: "Sí. En fechas de regalos sube la pregunta del plazo y el envoltorio. Conviene revisar las respuestas antes de cada temporada."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Lámpara colgante de ratán encendida sobre una mesa de comedor de madera"
+portadaAlt: "Lámpara colgante de ratán"
 ---
 
 Las preguntas que los clientes hacen antes de comprar en una tienda online se repiten mucho más de lo que parece, y la mayoría tiene respuesta en los datos que la tienda ya tiene. Esta guía las ordena en dos grupos: las que la atención puede responder sola, leyendo tu catálogo y tus políticas, y las que necesitan una persona. Con esa separación clara, automatizar la preventa deja de ser un salto al vacío.

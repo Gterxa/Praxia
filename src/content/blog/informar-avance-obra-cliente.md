@@ -35,7 +35,7 @@ faq:
     respuesta: "Sí. Con un cliente empresa el informe suele ser más formal y puede ir en PDF por correo; el contenido sale igual del parte diario."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Pareja revisando en una tablet fotos del avance de su casa en construcción, sentados en la sala de su departamento actual"
+portadaAlt: "Pareja en el sofá mirando una tablet"
 ---
 
 ## Por qué el cliente llama

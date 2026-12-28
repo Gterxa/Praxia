@@ -40,7 +40,7 @@ faq:
     respuesta: "Lo define el estudio según el tipo de proceso. En procesos largos, un mensaje periódico evita que el cliente sienta que lo olvidaron."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Cliente de un estudio laboral leyendo en su celular un mensaje con el estado de su proceso"
+portadaAlt: "Hombre leyendo un mensaje en su celular"
 ---
 
 ## La pregunta que más horas le cuesta a un estudio

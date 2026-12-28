@@ -40,7 +40,7 @@ faq:
     respuesta: "No. El diagnóstico sirve para completarlo juntos. Pero cada punto que traigas resuelto acorta el proyecto."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Reunión corta de un estudio de abogados con socios, asistente y abogados alrededor de una mesa"
+portadaAlt: "Equipo de abogados reunido alrededor de una mesa"
 ---
 
 ## Por qué una lista por rol

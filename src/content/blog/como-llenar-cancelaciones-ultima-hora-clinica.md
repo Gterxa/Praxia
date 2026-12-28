@@ -40,7 +40,7 @@ faq:
     respuesta: "Para consultas y controles cerca de la clínica, muchas veces sí. Para procedimientos con preparación, no: por eso conviene que esos tengan su propia regla."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Consultorio dental listo para atender con el sillón vacío y la luz encendida"
+portadaAlt: "Consultorio dental con el sillón vacío"
 ---
 
 ## Por qué casi nunca se llena un hueco hoy

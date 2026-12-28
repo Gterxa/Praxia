@@ -35,7 +35,7 @@ faq:
     respuesta: "Pídela al área de seguridad o de contratos de la mina. Muchas la comparten; si no, usa las observaciones de auditorías anteriores como base."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Jefa de seguridad de una contratista revisando legajos de personal con una lista de verificación en una oficina de campamento"
+portadaAlt: "Inspectora con casco blanco y un portapapeles"
 ---
 
 ## Cómo usar este checklist

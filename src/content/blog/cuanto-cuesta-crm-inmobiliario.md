@@ -40,7 +40,7 @@ faq:
     respuesta: "Antes de elegir, pregunta si puedes exportar contactos, propiedades e historial. Si la automatización la armamos nosotros, dejamos por escrito que los datos son tuyos."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Pantalla de un CRM con fichas de interesados y propiedades sobre el escritorio de una inmobiliaria"
+portadaAlt: "Asesora mostrando una laptop a una pareja"
 ---
 
 Un CRM inmobiliario cuesta la licencia más tres cosas que casi nunca aparecen en la cotización: cargar y ordenar tus datos, conectarlo con WhatsApp y tus portales, y lograr que tu equipo lo use todos los días. Esas tres deciden si el CRM sirve o termina abandonado.

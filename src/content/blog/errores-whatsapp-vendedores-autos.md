@@ -40,7 +40,7 @@ faq:
     respuesta: "Dándoles un canal de la concesionaria que les traiga leads ordenados y les facilite el trabajo. Cuando el canal les sirve, lo usan."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Pantalla de celular con la vista de una cámara de retroceso en el tablero de un auto"
+portadaAlt: "Pantalla en el tablero de un auto"
 ---
 
 Los errores de WhatsApp que más espantan compradores de autos son los audios largos, el catálogo completo, la presión falsa, el descuento por chat, los mensajes a deshoras desde el número personal y el silencio ante preguntas difíciles. Cada uno se corrige con una regla simple.

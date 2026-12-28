@@ -40,7 +40,7 @@ faq:
     respuesta: "Sí. El asistente no distingue días: responde igual un domingo que un martes."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Celular sobre una cama de noche con la pantalla mostrando mensajes de Instagram de una tienda deportiva"
+portadaAlt: "Mujer revisando su celular en la cama de noche"
 ---
 
 Para responder los DMs de Instagram fuera de horario, una tienda online tiene tres caminos: dejar un mensaje de ausencia, poner personas en turnos nocturnos o conectar un asistente que responda con la información de tu catálogo. El primero no vende, el segundo cuesta y desgasta, y el tercero responde lo repetitivo al instante y deja para la mañana solo lo que necesita una persona.

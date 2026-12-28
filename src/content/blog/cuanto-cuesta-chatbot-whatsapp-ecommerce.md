@@ -40,7 +40,7 @@ faq:
     respuesta: "Se puede, aunque muchas veces conviene empezar ya conectado al catálogo, porque migrar después implica rehacer gran parte."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Ropa de bebé de algodón doblada junto a un celular con una conversación de WhatsApp"
+portadaAlt: "Ropa de bebé doblada en una maleta"
 ---
 
 Un chatbot de WhatsApp para una tienda online puede ser cosas muy distintas, y por eso su costo varía tanto. Lo que más mueve el precio es si el bot solo muestra menús o entiende lo que el cliente escribe, si lee tu stock y tus pedidos en el momento, cuántas conversaciones maneja al mes y quién lo mantiene al día.

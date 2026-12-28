@@ -40,7 +40,7 @@ faq:
     respuesta: "No. Le quita el trabajo repetitivo para que recepción se dedique a lo que necesita a una persona: el paciente que está enfrente, las coordinaciones y los casos delicados."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Consultorio de otorrinolaringología con el equipo de examen y una tablet con la agenda del día"
+portadaAlt: "Médico examinando el oído de un paciente"
 ---
 
 ## La IA dejó de ser un menú con números

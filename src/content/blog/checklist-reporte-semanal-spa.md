@@ -40,7 +40,7 @@ faq:
     respuesta: "Puedes, pero si depende de copiar datos cada lunes, se deja de hacer. Lo ideal es que se arme solo desde la agenda y la caja."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Taza de té y una libreta con anotaciones junto a un celular con el resumen semanal de un spa"
+portadaAlt: "Libreta, celular y una taza de café sobre la mesa"
 ---
 
 El reporte semanal de un spa sirve si se lee en cinco minutos y termina en decisiones. Tiene que traer la ocupación por franja y terapeuta, las inasistencias, las ventas de servicios y paquetes, los paquetes y membresías por vencer, las clientas nuevas y las que volvieron, y las reseñas de la semana. Este checklist ordena qué incluir y cómo convertirlo en acción.

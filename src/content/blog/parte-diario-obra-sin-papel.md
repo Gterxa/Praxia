@@ -35,7 +35,7 @@ faq:
     respuesta: "Depende de cuántos campos definas. La idea es que sea un registro de pocos minutos, sobre todo si dicta por audio."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Zapatas de concreto recién vaciadas en una obra con una ingeniera tomando fotos con su celular"
+portadaAlt: "Ingenieras con casco revisando una pared en obra"
 ---
 
 ## Por qué el parte en papel no funciona con varias obras

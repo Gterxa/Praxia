@@ -37,7 +37,7 @@ faq:
     respuesta: "Conviene ser discreto: el mensaje va solo a la paciente, con su permiso, y sin detalles clínicos que no hagan falta."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Frascos de crema hidratante y protector solar en un tocador de medspa"
+portadaAlt: "Manos aplicándose crema"
 ---
 
 El seguimiento después de un tratamiento en un medspa funciona cuando la paciente no tiene que escribir primero. Un mensaje el mismo día con los cuidados por escrito, una pregunta unos días después sobre cómo se siente y un aviso antes del control hacen que se sienta acompañada. Y si responde con una molestia, la profesional se entera en el momento, no en la próxima cita.

@@ -39,7 +39,7 @@ faq:
     respuesta: "Se suman las reglas clínicas, las fichas y consentimientos y el cuidado de los datos de salud, todo definido con tu profesional responsable."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Libreta con una lista de pendientes sobre la recepción de un spa junto a una vela"
+portadaAlt: "Velas encendidas y toallas en un spa"
 ---
 
 Antes de automatizar la atención y las citas de tu spa, la base tiene que estar ordenada: una sola agenda, la carta escrita para clientas, las políticas por escrito, un WhatsApp del spa, reglas de derivación, el cuidado de los datos de salud si eres medspa y una forma de medir. Este checklist recorre cada punto, agrupado en seis bloques.

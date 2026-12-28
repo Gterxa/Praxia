@@ -35,7 +35,7 @@ faq:
     respuesta: "Lo que diga tu contrato. Conviene que el cliente tenga la liquidación con anticipación, para que la revise antes de la entrega."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Ingeniero entregando un juego de llaves y una carpeta a una pareja en la sala vacía de una casa recién terminada"
+portadaAlt: "Sala vacía de una casa recién terminada"
 ---
 
 ## La entrega define la recomendación

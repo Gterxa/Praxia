@@ -35,7 +35,7 @@ faq:
     respuesta: "Depende de las reglas de cada proceso. Algunos permiten subsanar y otros descalifican. Por eso conviene una revisión final con la lista de las bases en mano."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Equipo de una contratista reunido alrededor de una mesa con bases de licitación impresas, laptops y un cronograma en la pizarra"
+portadaAlt: "Equipo trabajando con documentos y laptops en una mesa"
 ---
 
 ## Por qué se presenta tarde o incompleto

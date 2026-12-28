@@ -35,7 +35,7 @@ faq:
     respuesta: "Alguien que conozca bien el contrato. Pero si los partes diarios están limpios, el armado es una suma y la revisión es lo que importa."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Hoja de valorización impresa con observaciones marcadas en rojo sobre un escritorio junto a un casco"
+portadaAlt: "Hoja con números y correcciones en rojo"
 ---
 
 ## La valorización hereda los errores del mes

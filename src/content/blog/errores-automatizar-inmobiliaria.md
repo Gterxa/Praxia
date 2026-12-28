@@ -39,7 +39,7 @@ faq:
     respuesta: "Que deje por escrito qué soporte incluye, por cuánto tiempo, cómo se piden ajustes y que los datos y conversaciones son de tu inmobiliaria."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Oficina de inmobiliaria con una pantalla apagada y un manual de sistema sin abrir sobre el escritorio"
+portadaAlt: "Oficina vacía con computadoras apagadas"
 ---
 
 Los errores que más arruinan un proyecto de automatización inmobiliaria son querer hacerlo todo a la vez, no ordenar los datos de las propiedades, dejar fuera a los asesores, permitir que la IA responda lo que no debe, no medir y elegir un proveedor que desaparece. Todos se evitan con un arranque chico, reglas escritas y acompañamiento.

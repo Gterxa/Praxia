@@ -38,7 +38,7 @@ faq:
     respuesta: "Entregando en el acta un canal oficial de postventa, que responda con un registro ordenado y avise a la persona responsable."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Ingeniero revisando con una linterna una mancha de humedad en el techo de un dormitorio, junto a la dueña de la casa"
+portadaAlt: "Técnico con casco revisando la pared de un departamento"
 ---
 
 ## Por qué la postventa importa tanto

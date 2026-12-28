@@ -43,7 +43,7 @@ faq:
     respuesta: "Se agendan las dos unidades en horarios seguidos, para que compare en la misma visita."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Cliente al volante de una SUV eléctrica durante una prueba de manejo con el vendedor de copiloto"
+portadaAlt: "Vendedor y clienta dentro de un auto híbrido durante una prueba"
 ---
 
 Agendar una prueba de manejo por WhatsApp funciona cuando el comprador elige un horario libre en el mismo chat, manda su licencia, y la concesionaria reserva la unidad de prueba para esa hora. El vendedor llega con el resumen del comprador y la prueba se confirma el día anterior.

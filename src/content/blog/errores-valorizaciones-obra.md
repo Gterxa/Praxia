@@ -35,7 +35,7 @@ faq:
     respuesta: "Pregunta qué partida le genera dudas, resuélvela con el residente y pide aprobar el resto mientras tanto."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Clienta revisando en su celular fotos de un techo recién vaciado mientras sostiene una hoja de valorización"
+portadaAlt: "Zanja de cimentación en una obra"
 ---
 
 ## Por qué la valorización tarda en convertirse en plata

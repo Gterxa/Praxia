@@ -35,7 +35,7 @@ faq:
     respuesta: "Sí, y es donde más valor tiene: registrar los incidentes menores permite ver patrones antes de que pase algo grave."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Camioneta de mina detenida en una rampa con conos de seguridad alrededor y un supervisor tomando fotos"
+portadaAlt: "Camión y conos de seguridad en una vía"
 ---
 
 ## Por qué el reporte llega tarde o incompleto

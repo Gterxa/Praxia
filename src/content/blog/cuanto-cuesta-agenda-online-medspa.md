@@ -43,7 +43,7 @@ faq:
     respuesta: "Sí. Se puede empezar sin adelantos y agregarlos cuando veas que las inasistencias lo justifican."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Equipo de depilación láser en una cabina de medspa con luz clara"
+portadaAlt: "Equipo láser en una cabina de estética"
 ---
 
 Una agenda online para un medspa cuesta más o menos según cuántas condiciones tiene que respetar cada reserva. No es lo mismo ofrecer horarios libres de un masaje que agendar una depilación láser que requiere evaluación previa, una profesional habilitada, el único equipo del centro y un intervalo mínimo desde la sesión anterior. Cada una de esas reglas es trabajo de armado y de prueba, y también es lo que evita errores caros.

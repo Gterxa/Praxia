@@ -40,7 +40,7 @@ faq:
     respuesta: "Sí. WhatsApp para empresas exige plantillas aprobadas para escribir primero a quien no te escribió recientemente, y limita los envíos masivos. Por eso se hace con la herramienta correcta y por tandas."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Pantalla con una lista de contactos antiguos de una inmobiliaria siendo ordenada por zona"
+portadaAlt: "Vista aérea de un barrio residencial"
 ---
 
 Reactivar leads antiguos es juntar la base dispersa, limpiarla, ordenarla por lo que buscaba cada uno y mandarle un mensaje corto que pregunte si sigue buscando con una oferta concreta. Los que responden van al asesor; el resto queda en un seguimiento espaciado.

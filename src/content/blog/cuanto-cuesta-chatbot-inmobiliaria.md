@@ -40,7 +40,7 @@ faq:
     respuesta: "El proyecto se arma por etapas y ves pruebas con conversaciones reales antes de encenderlo. Los hitos de pago se acuerdan por escrito al inicio."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Celular con un chat de inmobiliaria abierto junto a fotos impresas de terrenos y casas de campo"
+portadaAlt: "Casa de campo rodeada de terreno"
 ---
 
 Un chatbot para inmobiliaria cuesta según cuatro cosas: si es de botones o conversa con IA, de dónde lee tus propiedades, si agenda y registra o solo responde, y cuántas conversaciones atiende. Dos cotizaciones por «un chatbot» pueden ser trabajos que no se parecen en nada.

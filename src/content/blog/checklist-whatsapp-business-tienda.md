@@ -40,7 +40,7 @@ faq:
     respuesta: "WhatsApp puede limitar tu número. Por eso el permiso, la frecuencia y la relevancia de los mensajes importan tanto."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Ropa de yoga doblada en tonos pastel junto a un celular con el catálogo de WhatsApp"
+portadaAlt: "Persona doblando ropa sobre una mesa"
 ---
 
 El WhatsApp Business de una tienda online es su mostrador. Antes de pensar en automatizar, conviene que esté completo y ordenado: perfil de empresa, número dedicado, catálogo al día, respuestas a las preguntas frecuentes, etiquetas, permisos de los clientes y, si vas a automatizar, la conexión a la plataforma oficial de Meta. Este checklist recorre cada punto.

@@ -40,7 +40,7 @@ faq:
     respuesta: "Se guardan en la carpeta del caso en el sistema que el estudio ya usa, con acceso solo para quien trabaja ese caso, según lo que se acuerde por escrito."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Clienta de un estudio inmobiliario fotografiando un recibo con su celular para enviarlo a su abogado"
+portadaAlt: "Personas intercambiando documentos sobre una mesa"
 ---
 
 ## Por qué los casos se frenan por papeles

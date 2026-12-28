@@ -40,7 +40,7 @@ faq:
     respuesta: "No exactos. Una estimación razonable sirve para decidir por dónde empezar. Lo importante es medir mejor después, para comparar."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Gerente de una clínica frente a una pizarra con tres columnas escritas a mano: faltas, mensajes y presupuestos"
+portadaAlt: "Equipo de una clínica en reunión"
 ---
 
 ## La tentación de empezar por lo vistoso

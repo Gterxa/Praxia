@@ -40,7 +40,7 @@ faq:
     respuesta: "Para la parte administrativa de la preparación, sí: horarios de llegada, ayuno, acompañante, documentos. Las indicaciones clínicas específicas las da siempre el equipo médico."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Sala de procedimientos de un centro de endoscopía preparada para el primer paciente del día"
+portadaAlt: "Sala de operaciones preparada"
 ---
 
 ## El costo de un paciente mal preparado

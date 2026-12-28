@@ -39,7 +39,7 @@ faq:
     respuesta: "Sí. Cuando entra en un chat, la IA deja de responder ahí hasta que él la devuelva."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Vendedor de autos revisando su agenda del día en el celular junto a una SUV en el salón"
+portadaAlt: "Vendedor de autos con un portapapeles en el salón"
 ---
 
 Con IA, el vendedor de autos deja de partir su sábado entre el salón y el celular. La IA atiende a quien escribe, agenda, junta los datos de la parte de pago y le avisa quién está listo. El vendedor pasa el día donde se cierran las ventas: en la prueba de manejo y en la mesa de negociación.

@@ -40,7 +40,7 @@ faq:
     respuesta: "Sí, un recorrido corto del exterior e interior con el motor encendido ayuda mucho, sobre todo para compradores que no pueden visitar pronto."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Camioneta 4x4 seminueva fotografiada de tres cuartos en el patio de una concesionaria"
+portadaAlt: "Camioneta usada estacionada en la calle"
 ---
 
 El anuncio de un auto usado tiene que responder las preguntas del comprador antes de que las haga: año, versión, kilometraje con prueba, dueños, mantenimientos, detalles visibles, precio, parte de pago y financiamiento, más fotos en orden. Cada dato que falta es una consulta repetida o un comprador que se va desconfiando.

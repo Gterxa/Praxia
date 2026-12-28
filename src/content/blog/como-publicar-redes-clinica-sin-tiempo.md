@@ -40,7 +40,7 @@ faq:
     respuesta: "Lo que tarde en leer un borrador y corregir lo que haga falta. La idea es que sean minutos por semana, no tardes enteras."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Pediatra revisando en su celular un borrador de publicación entre consulta y consulta"
+portadaAlt: "Pediatra revisando a una niña con el estetoscopio"
 ---
 
 ## Por qué las redes de una clínica se quedan quietas

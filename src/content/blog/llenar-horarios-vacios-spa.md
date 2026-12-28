@@ -37,7 +37,7 @@ faq:
     respuesta: "Se ofrece un tratamiento que entre en ese tiempo. La agenda sabe cuánto dura cada servicio y propone los que encajan."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Piedras volcánicas calientes ordenadas sobre una toalla en una camilla de spa"
+portadaAlt: "Masaje con piedras calientes"
 ---
 
 Llenar los horarios vacíos de un spa se resuelve distinto según el tipo de hueco. El de último momento, por una cancelación, se llena avisando en minutos a una lista de espera. El que se repite cada semana, como los lunes en la mañana, se llena ofreciéndolo a clientas con sesiones pendientes y trabajando esa franja en particular. Rebajar precios es la última opción, no la primera.

@@ -40,7 +40,7 @@ faq:
     respuesta: "Cuando cambia un protocolo, entra un tratamiento nuevo o se suma una profesional."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Tablet con la agenda de un medspa sobre un escritorio blanco junto a un estetoscopio"
+portadaAlt: "Dermatóloga mostrando una tablet a su paciente"
 ---
 
 Abrir la agenda online de un medspa sin revisar sus reglas es invitar a reservas que después hay que mover: tratamientos sin evaluación previa, sesiones antes de tiempo, profesionales que no corresponden. Este checklist ordena lo que hay que tener listo antes de que reserve la primera paciente, en siete bloques.

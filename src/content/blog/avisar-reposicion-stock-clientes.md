@@ -40,7 +40,7 @@ faq:
     respuesta: "Lo que tenga sentido para tu producto. Para ropa de temporada, algunas semanas; para productos permanentes, más tiempo."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Suéteres de alpaca doblados en una repisa con etiquetas de tallas"
+portadaAlt: "Repisas de una tienda con ropa doblada"
 ---
 
 Avisar a tus clientes cuando vuelve un producto convierte el «se agotó» en una venta pendiente. La mecánica es simple: guardas a quien quería el producto, con la variante exacta, y le escribes por WhatsApp apenas se repone, con un enlace que lo deja a un paso de pagar. Lo difícil no es el mensaje, es tener la lista ordenada y el aviso conectado al stock real.

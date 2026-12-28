@@ -35,7 +35,7 @@ faq:
     respuesta: "Sí, en remoto. Adaptamos los formatos y listas a la norma chilena y a lo que pide tu mandante."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Camioneta de contratista con banderín de seguridad en un camino de tierra en el desierto, con una faena minera al fondo"
+portadaAlt: "Camino de tierra en el desierto de Atacama"
 ---
 
 ## El marco: norma común, mandantes distintos

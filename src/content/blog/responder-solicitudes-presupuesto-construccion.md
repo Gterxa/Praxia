@@ -41,7 +41,7 @@ faq:
     respuesta: "Decide tus zonas y responde con cordialidad a los que estén fuera. Un pedido lejano mal atendido te cuesta más que no tomarlo."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Terreno vacío cercado con una persona y un ingeniero con casco conversando y señalando los límites"
+portadaAlt: "Topógrafo midiendo un terreno"
 ---
 
 ## Lo que pasa del otro lado

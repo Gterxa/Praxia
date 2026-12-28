@@ -40,7 +40,7 @@ faq:
     respuesta: "Sí, si los mensajes nombran lo que vio y lo que busca cada comprador. Lo impersonal no es la automatización: es el mensaje genérico."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Familia en el jardín de una casa conversando con una asesora inmobiliaria"
+portadaAlt: "Pareja sentada en el jardín de una casa"
 ---
 
 El seguimiento a compradores de inmuebles funciona cuando cada mensaje trae algo útil para esa persona y la frecuencia sigue su plazo de compra. Escribir solo para preguntar «¿cómo va todo?» es lo que cansa y lo que hace que el comprador deje de responder.

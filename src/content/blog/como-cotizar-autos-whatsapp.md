@@ -43,7 +43,7 @@ faq:
     respuesta: "Puede armar la cotización con los precios de lista y las condiciones que tú cargas. Descuentos especiales y condiciones fuera de lo estándar los aprueba un vendedor."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Celular con una cotización de auto en PDF abierta sobre el escritorio de un vendedor"
+portadaAlt: "Vendedor atendiendo a dos clientes en su escritorio"
 ---
 
 Una cotización de auto por WhatsApp funciona cuando nombra la versión, el color y la forma de pago que pidió el cliente, explica qué incluye, tiene una vigencia clara y termina con un siguiente paso. El seguimiento empieza al día siguiente de enviarla.

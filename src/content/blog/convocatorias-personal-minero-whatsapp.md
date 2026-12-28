@@ -35,7 +35,7 @@ faq:
     respuesta: "En una carpeta de tu empresa, ordenados por convocatoria y por postulante, con sus datos de contacto."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Afiche de convocatoria de trabajo para mina pegado en un panel de una plaza de pueblo andino, con gente leyendo"
+portadaAlt: "Pueblo andino rodeado de cerros"
 ---
 
 ## El problema: la avalancha de mensajes

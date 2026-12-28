@@ -40,7 +40,7 @@ faq:
     respuesta: "Llegan las de seguimiento de pedidos. Prepara esas respuestas también, porque la ola de «¿dónde está mi pedido?» viene justo después."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Cajas apiladas en un almacén pequeño de tienda online durante una noche de ventas"
+portadaAlt: "Trabajador de almacén con cajas de cartón apiladas detrás"
 ---
 
 Atender una fecha fuerte como el Black Friday, el Cyber o el Día de la Madre sin que el chat colapse depende de lo que hagas antes, no durante. Si las preguntas más comunes ya tienen respuesta conectada a tu stock y tus envíos, y tu equipo sabe qué casos le tocan, la avalancha de mensajes se convierte en ventas en vez de en una bandeja que nadie alcanza a leer.

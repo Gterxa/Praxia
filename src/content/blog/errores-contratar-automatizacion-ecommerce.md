@@ -39,7 +39,7 @@ faq:
     respuesta: "En el diagnóstico revisamos qué quedó funcionando, qué se puede rescatar y qué conviene rehacer."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Dueño de una tienda de equipos de café revisando una propuesta impresa en su mostrador"
+portadaAlt: "Dueña de una cafetería en su mostrador"
 ---
 
 El miedo más común de un dueño de tienda al contratar a alguien para automatizar es que le cobren, le entreguen algo que no entiende y desaparezcan. Ese riesgo se previene antes de firmar, evitando errores concretos: aceptar sin alcance escrito, no preguntar por el costo mensual, no acordar el soporte, no saber de quién es lo construido, elegir por la demo y contratar a alguien que no explica lo que hace.

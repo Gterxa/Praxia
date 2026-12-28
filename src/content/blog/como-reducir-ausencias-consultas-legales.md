@@ -40,7 +40,7 @@ faq:
     respuesta: "Sí, y ahí la zona horaria es clave: el recordatorio dice la hora del cliente o aclara de qué ciudad es la hora."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Laptop de una abogada con una videollamada en espera y la silla del cliente vacía en la pantalla"
+portadaAlt: "Sala de reuniones vacía"
 ---
 
 ## Por qué faltan a una consulta legal

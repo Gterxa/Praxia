@@ -43,7 +43,7 @@ faq:
     respuesta: "Si tú lo prefieres, sí: muchas veces la reserva se cierra en Instagram y los recordatorios llegan por WhatsApp."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Cuencos tibetanos sobre un mat de yoga en una sala de bienestar con luz natural"
+portadaAlt: "Manos sosteniendo un cuenco tibetano"
 ---
 
 Un centro de bienestar puede responder Instagram sin vivir pegado al celular si conecta un asistente a su cuenta profesional que conozca sus clases, terapias, cupos y horarios. Contesta DMs, respuestas a historias y comentarios con preguntas en el momento, y cada conversación termina con una reserva o con una persona de tu equipo, nunca en el vacío.

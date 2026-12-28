@@ -35,7 +35,7 @@ faq:
     respuesta: "Pregúntalo. Muchos clientes privados comparten el motivo si se lo pides con respeto. Regístralo para el siguiente."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Sala de reuniones con una propuesta técnica impresa y anillada, planos de un edificio y una laptop con un cronograma"
+portadaAlt: "Arquitectas revisando el plano de un proyecto"
 ---
 
 ## Cómo funcionan los concursos privados

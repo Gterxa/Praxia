@@ -40,7 +40,7 @@ faq:
     respuesta: "Sí. Puede recibir un resumen mensual con los pagos de su propiedad, sin tener que preguntar a tu equipo."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Llaves de departamento y un celular con una constancia de transferencia sobre una mesa de entrada"
+portadaAlt: "Llave puesta en la puerta de un departamento"
 ---
 
 Automatizar la cobranza de alquileres es programar tres cosas: un recordatorio antes del vencimiento, la recepción y registro del comprobante por WhatsApp, y una escalera de avisos si el pago se atrasa. Tu equipo solo entra cuando un atraso pasa el límite que tú definiste.

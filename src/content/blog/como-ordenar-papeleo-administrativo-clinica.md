@@ -40,7 +40,7 @@ faq:
     respuesta: "Trabaja con documentos administrativos: órdenes, autorizaciones, constancias, comprobantes. Los informes médicos y resultados siguen en tu sistema clínico."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Archivador de una clínica con carpetas de pacientes y una pantalla con documentos digitalizados"
+portadaAlt: "Trabajadora de salud frente a un archivador"
 ---
 
 ## Cinco canales, ninguna carpeta

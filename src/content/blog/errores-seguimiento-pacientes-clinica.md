@@ -40,7 +40,7 @@ faq:
     respuesta: "Una persona de coordinación con nombre y horario definidos. Las respuestas administrativas se resuelven solas; las demás llegan a esa persona con el contexto completo."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Teléfono de una casa sobre una mesa con un mensaje de recordatorio de una clínica en la pantalla"
+portadaAlt: "Enfermera hablando por teléfono frente a su laptop"
 ---
 
 ## Error 1: el mensaje genérico

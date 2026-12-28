@@ -40,7 +40,7 @@ faq:
     respuesta: "La que esté firmada. En Praxia no anunciamos sellos que no tenemos: firmamos antes de empezar qué información usamos, para qué y quién accede."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Abogado penalista atendiendo una llamada urgente de madrugada en su oficina"
+portadaAlt: "Abogada trabajando de noche en su oficina"
 ---
 
 ## Seguir la información, paso a paso

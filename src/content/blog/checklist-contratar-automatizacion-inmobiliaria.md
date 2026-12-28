@@ -39,7 +39,7 @@ faq:
     respuesta: "Pregunta al proveedor cómo se revisan las conversaciones las primeras semanas, quién corrige y en cuánto tiempo. Eso tiene que estar en el acuerdo de soporte."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Dueño de inmobiliaria revisando un contrato de servicios con un bolígrafo en la mano"
+portadaAlt: "Hombre de negocios firmando un documento en su escritorio"
 ---
 
 Antes de contratar automatización para tu inmobiliaria, pide por escrito qué incluye, de quién son los datos, qué responde la IA y qué deriva, qué soporte tienes después y qué pasa si cambias de proveedor. Si un proveedor no responde esto con claridad, ya tienes tu respuesta.

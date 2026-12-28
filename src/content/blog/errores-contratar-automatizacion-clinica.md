@@ -40,7 +40,7 @@ faq:
     respuesta: "Sí, y suele ser buena idea: un proceso, una especialidad o una sede. Lo que aprendes ahí mejora el resto."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Gerente de un policlínico revisando un contrato de servicio en su escritorio"
+portadaAlt: "Dos médicos trabajando juntos en un consultorio"
 ---
 
 ## Error 1: comprar una herramienta en vez de resolver un problema

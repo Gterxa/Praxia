@@ -40,7 +40,7 @@ faq:
     respuesta: "Se agendan con el abogado de la materia principal, que después decide si involucra a otro colega."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Abogada revisando en la laptop una lista de consultas nuevas clasificadas por materia y ciudad"
+portadaAlt: "Abogada trabajando en su oficina con plantas y estantes"
 ---
 
 ## Por qué filtrar

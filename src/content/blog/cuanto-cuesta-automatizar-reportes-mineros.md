@@ -35,7 +35,7 @@ faq:
     respuesta: "Puede haberlo, por el soporte y los servicios que usa el sistema. Si aplica, va detallado en la cotización desde el inicio, sin sorpresas después."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Calculadora, casco y una carpeta de partes diarios sobre un escritorio en una oficina de empresa contratista minera"
+portadaAlt: "Mina a tajo abierto vista desde arriba"
 ---
 
 ## La respuesta corta

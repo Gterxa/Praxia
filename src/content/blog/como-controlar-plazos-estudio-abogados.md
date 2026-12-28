@@ -37,7 +37,7 @@ faq:
     respuesta: "Sí, si está bien llevada y es una sola. Muchas veces el primer paso es justamente unificar los registros que hoy están dispersos."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Calendario de pared de un estudio de litigios con fechas marcadas y un celular con una alerta de plazo"
+portadaAlt: "Calendario con una fecha límite marcada"
 ---
 
 ## El riesgo real

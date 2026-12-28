@@ -40,7 +40,7 @@ faq:
     respuesta: "Sí. Los pedidos, recordatorios, avisos a cada parte y el estado de la operación se automatizan. La revisión legal y la firma siguen siendo de personas."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Entrega de llaves de una casa entre una asesora y un comprador frente a la puerta principal"
+portadaAlt: "Entrega de llaves entre dos personas"
 ---
 
 El cierre de una compraventa se ordena por etapas: separación, documentos de cada parte, revisión legal, crédito si aplica, firma y entrega de llaves. Cada etapa con su lista, su responsable y una fecha límite calculada hacia atrás desde la firma.

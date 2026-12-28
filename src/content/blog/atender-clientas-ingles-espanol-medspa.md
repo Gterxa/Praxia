@@ -43,7 +43,7 @@ faq:
     respuesta: "No conviene. Las indicaciones y cuidados se escriben y revisan en cada idioma con tu profesional, y se envían según el idioma de la paciente."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Recepción de un medspa moderno con señalética en inglés y español"
+portadaAlt: "Recepcionista atendiendo a un cliente en el mostrador de una clínica estética"
 ---
 
 Atender en inglés y español en un medspa va más allá del trato: es que cada paciente entienda lo que se le explica, lo que firma y cómo cuidarse después. Funciona cuando la atención responde en el idioma en que escribe la paciente, envía fichas, consentimientos e indicaciones revisados en ese idioma, y pasa lo clínico a la profesional con un resumen en el idioma del equipo.

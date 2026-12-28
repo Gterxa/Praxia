@@ -43,7 +43,7 @@ faq:
     respuesta: "Sí. Trabajamos en remoto, por videollamada y WhatsApp, y tenemos experiencia con negocios latinos en Estados Unidos. La única sede de Praxia está en Lima."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Lote de un dealer en Estados Unidos con pickups usadas y un vendedor conversando en español con un cliente"
+portadaAlt: "Autos alineados en el patio de un dealer"
 ---
 
 Un dealer que atiende a la comunidad latina en Estados Unidos necesita responder en el idioma en que le escriben, por WhatsApp además de texto y llamada, fuera del horario laboral del cliente, y con respuestas claras a lo que más frena la compra: crédito, documentos y parte de pago. La IA hace esa primera atención y pasa al vendedor que habla español.

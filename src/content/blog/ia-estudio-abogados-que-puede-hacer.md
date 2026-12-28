@@ -40,7 +40,7 @@ faq:
     respuesta: "Depende de qué información pase, por qué herramienta y bajo qué acuerdo. Con lo mínimo por tarea, accesos por persona y todo firmado, el riesgo se controla."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Abogado comercial revisando un contrato impreso mientras una laptop muestra la agenda del día"
+portadaAlt: "Estatua dorada de la justicia"
 ---
 
 ## Seis ideas comunes, contrastadas

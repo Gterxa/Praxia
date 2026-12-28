@@ -35,7 +35,7 @@ faq:
     respuesta: "Las que cambian responsabilidades o plazos: entrega de terreno, inicio, paralizaciones, reinicio, recepción y entrega final. Más las que tu contrato pida."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Cuaderno de obra abierto con asientos manuscritos y firmas sobre una mesa de caseta, junto a un celular que lo fotografía"
+portadaAlt: "Casco, planos y documentos de obra sobre una mesa"
 ---
 
 ## Por qué el cuaderno no te respalda cuando debería

@@ -35,7 +35,7 @@ faq:
     respuesta: "El formulario guarda el registro y lo envía cuando hay conexión. Para obras en zonas alejadas, lo vemos en el diagnóstico."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Residente de obra con chaleco naranja dictando un audio en su celular frente a muros de ladrillo recién levantados"
+portadaAlt: "Dos trabajadores con casco conversando en una obra"
 ---
 
 ## Lo que buscas cuando buscas un software de parte diario

@@ -40,7 +40,7 @@ faq:
     respuesta: "Puede informar el paquete que indicó tu profesional. La recomendación clínica de cuántas sesiones hacen falta es siempre de la profesional."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Bandeja con instrumental estético estéril en un consultorio de medspa"
+portadaAlt: "Clienta sonriendo durante un tratamiento facial"
 ---
 
 Los paquetes de sesiones se venden bien en un medspa cuando responden a un plan real de tratamiento y se ofrecen en el momento correcto: después de la evaluación o de la primera sesión, cuando la paciente ya confía en la profesional y vio un primer resultado. Pero vender el paquete es la mitad. La otra mitad, la que define si la paciente vuelve a comprar, es que lo use completo.

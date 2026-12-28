@@ -40,7 +40,7 @@ faq:
     respuesta: "También pasa. Se le confirma al propietario igual que al interesado, y si cancela, el interesado recibe aviso con tiempo y otro horario."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Lobby de un edificio frente al mar con una asesora esperando junto al ascensor"
+portadaAlt: "Lobby de un edificio con escalera y paredes blancas"
 ---
 
 Las visitas a inmuebles se caen menos cuando el interesado confirma el día anterior, recibe un recordatorio el mismo día con la ubicación exacta y puede avisar fácil si no llega. La mayoría de ausencias no son mala fe: son olvido o un cambio de planes que nadie le dio la oportunidad de contar.

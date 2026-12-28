@@ -40,7 +40,7 @@ faq:
     respuesta: "Sí. La detección de quién no volvió, el envío de mensajes por tandas, la agenda y el registro de motivos se automatizan. La mejora del taller la hace tu equipo."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Mecánico revisando los frenos de una camioneta elevada en el taller de una concesionaria"
+portadaAlt: "Mecánico cambiando la llanta de una camioneta en el taller"
 ---
 
 Recuperar clientes de taller empieza por saber quién debía volver y no volvió. Después se les escribe con un motivo concreto para su auto, se agenda en el mismo chat y se escucha a quien cuenta por qué se fue. Esa última parte es la que hace que no se vuelvan a ir.

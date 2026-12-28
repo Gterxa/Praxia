@@ -35,7 +35,7 @@ faq:
     respuesta: "El administrador de cada contrato, con una revisión final del gerente. Lo importante es que sea siempre el mismo proceso, no que dependa de una persona."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Escritorio de administrador de contrato a fin de mes con partes diarios apilados, una laptop con una hoja de cálculo y un café"
+portadaAlt: "Persona con calculadora y laptop revisando cuentas"
 ---
 
 ## Cómo usar este checklist

@@ -40,7 +40,7 @@ faq:
     respuesta: "Resolverlo con criterio y, si se repite, sumarlo a la política para que la próxima vez no sea una excepción."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Vajilla de cerámica artesanal apilada con papel de embalaje y una caja abierta"
+portadaAlt: "Platos y tazas de cerámica apilados"
 ---
 
 Una política de cambios y devoluciones bien escrita es la base para atender rápido, evitar discusiones y, si quieres, automatizar la postventa. Tiene que responder en lenguaje simple el plazo, las condiciones, quién paga el envío, qué productos no se cambian, cómo se devuelve la plata, cómo funcionan las garantías y qué excepciones existen. Este checklist te ayuda a revisar que no falte nada.

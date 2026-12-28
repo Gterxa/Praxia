@@ -35,7 +35,7 @@ faq:
     respuesta: "Es justamente el caso que hay que evitar. Por eso el cruce se hace contra el turno completo, no solo contra el día de subida."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Calendario de pared en una oficina de campamento con fechas de rotación marcadas en colores y un casco colgado al lado"
+portadaAlt: "Minero con casco trabajando entre rocas"
 ---
 
 ## El error que se repite

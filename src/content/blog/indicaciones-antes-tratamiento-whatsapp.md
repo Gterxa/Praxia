@@ -40,7 +40,7 @@ faq:
     respuesta: "Sí. En un spa las indicaciones son más simples (qué traer, cuándo llegar, comer liviano), pero igual evitan malos momentos."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Mesa auxiliar de cabina estética con gafas protectoras y gel transparente"
+portadaAlt: "Paciente con gafas protectoras durante un tratamiento láser"
 ---
 
 Las indicaciones antes de un tratamiento llegan a tiempo cuando se envían por WhatsApp en el momento que cada tratamiento pide, en un mensaje corto con la lista concreta de lo que la clienta tiene que hacer y no hacer, y con la posibilidad de preguntar. Así la clienta llega preparada, la profesional no tiene que reprogramar y la cabina no queda vacía.

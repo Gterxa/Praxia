@@ -43,7 +43,7 @@ faq:
     respuesta: "Se pueden reconstruir con la agenda, o se empieza a medir antes de automatizar. Lo importante es tener un punto de partida para comparar."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Coordinadora de una clínica dermatológica revisando una lista impresa con casillas marcadas"
+portadaAlt: "Médico escribiendo en un portapapeles"
 ---
 
 ## Por qué una lista antes de empezar

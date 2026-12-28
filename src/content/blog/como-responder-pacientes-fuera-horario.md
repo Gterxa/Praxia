@@ -40,7 +40,7 @@ faq:
     respuesta: "Una lista de lo que pasó en la noche: citas reservadas, mensajes que esperan a una persona y cualquier urgencia que se derivó."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Celular sobre una mesa de noche con un mensaje de una clínica respondido a las 11 de la noche"
+portadaAlt: "Mujer usando el celular en la cama con la lámpara encendida"
 ---
 
 ## Quién escribe de noche

@@ -40,7 +40,7 @@ faq:
     respuesta: "Sí. Cada borrador queda guardado con la versión de la plantilla, los datos usados, quién lo revisó y cuándo."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Abogado notarial comparando un documento de identidad con los datos de un contrato en pantalla"
+portadaAlt: "Persona comparando documentos en su escritorio"
 ---
 
 ## Error 1: automatizar plantillas viejas

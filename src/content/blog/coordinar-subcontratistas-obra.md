@@ -35,7 +35,7 @@ faq:
     respuesta: "No. Recibe solo su programación, sus pendientes y lo que necesita para su trabajo."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Electricistas de un subcontratista pasando cables por tuberías en una losa de edificio en construcción"
+portadaAlt: "Dos personas instalando cables en una pared de ladrillo"
 ---
 
 ## Por qué los subcontratistas generan tantos problemas

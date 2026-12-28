@@ -43,7 +43,7 @@ faq:
     respuesta: "Eso tiene que estar en el acuerdo de mantenimiento: quién revisa, en cuánto tiempo y cómo te avisan."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Zapatillas blancas en una caja junto a una laptop con un gráfico de ventas"
+portadaAlt: "Zapatillas blancas dentro de su caja"
 ---
 
 Un reporte automático de ventas para una tienda online puede ser un correo con tres cifras o un sistema que cruza ventas, pagos, envíos, devoluciones y anuncios y te deja hacerle preguntas por WhatsApp. El costo depende de dónde estés entre esos dos extremos. Para entender una propuesta, mira cuántas fuentes se juntan, si se cruzan entre sí, qué alertas incluye y cómo lo vas a consultar.

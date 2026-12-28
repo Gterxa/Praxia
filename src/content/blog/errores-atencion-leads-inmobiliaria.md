@@ -40,7 +40,7 @@ faq:
     respuesta: "Algunos sí, con disciplina y reglas. Pero responder en minutos a toda hora y registrar cada conversación es muy difícil de sostener a mano con volumen."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Celular con varios chats sin leer de interesados en propiedades sobre el escritorio vacío de un asesor"
+portadaAlt: "Cartel de casa en venta"
 ---
 
 Los siete errores que más operaciones le cuestan a una inmobiliaria en la atención de leads son: responder tarde, contestar sin datos, no preguntar, repartir sin criterio, no ofrecer alternativas, mantener publicado lo vendido y no registrar la conversación. Todos tienen arreglo.

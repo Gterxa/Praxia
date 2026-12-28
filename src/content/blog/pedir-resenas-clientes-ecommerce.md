@@ -40,7 +40,7 @@ faq:
     respuesta: "Una vez por compra. Si no responde, no insistas."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Difusor de aromas con varillas sobre una mesa de noche junto a un celular"
+portadaAlt: "Difusor de aromas con varillas"
 ---
 
 La forma más efectiva de pedir reseñas en una tienda online es escribirle al cliente por WhatsApp unos días después de que recibió su pedido, preguntarle cómo le fue y, si está contento, enviarle un enlace directo para dejar su opinión. Si responde con un problema, la reseña espera: primero se resuelve lo que pasó.

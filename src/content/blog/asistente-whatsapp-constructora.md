@@ -38,7 +38,7 @@ faq:
     respuesta: "Reciben una respuesta cordial que explica qué tipo de obras haces, y quedan registrados por si su proyecto cambia más adelante."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Celular sobre la mesa de una cocina en remodelación con enchapes retirados y herramientas alrededor"
+portadaAlt: "Cocina en plena remodelación con herramientas en el piso"
 ---
 
 ## Dos tipos de mensajes, un solo celular

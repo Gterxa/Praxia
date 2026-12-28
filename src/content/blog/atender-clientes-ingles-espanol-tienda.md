@@ -40,7 +40,7 @@ faq:
     respuesta: "Se revisan en las pruebas. Las respuestas se escriben pensando en cada idioma, no traduciendo literalmente."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Aretes de aro dorados en una caja de regalo con una tarjeta en blanco"
+portadaAlt: "Persona sosteniendo una caja pequeña de joyería"
 ---
 
 Atender en inglés y español en una tienda online sin duplicar el equipo depende de que la atención siga al cliente: responda en el idioma en que escribe, lo acompañe si cambia a mitad de la conversación y mantenga las mismas políticas en los dos idiomas. Tu equipo puede seguir trabajando en español; los casos que necesitan una persona le llegan resumidos en su idioma.

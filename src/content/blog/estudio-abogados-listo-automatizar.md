@@ -40,7 +40,7 @@ faq:
     respuesta: "Sí. Si en el diagnóstico vemos que todavía no te conviene, te lo decimos y te indicamos qué ordenar mientras tanto."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Abogado joven en su escritorio revisando una lista de pendientes con pocas carpetas abiertas"
+portadaAlt: "Abogado joven trabajando en su escritorio"
 ---
 
 ## Automatizar no es para todos, todavía

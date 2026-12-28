@@ -43,7 +43,7 @@ faq:
     respuesta: "Con el mínimo de datos por chat, accesos por persona en el estudio y la indicación de que los detalles se conversan directamente con el abogado."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Trabajador latino escribiendo de noche en su celular a un estudio de abogados en Texas"
+portadaAlt: "Hombre escribiendo en el celular de noche en la ciudad"
 ---
 
 ## El cliente que no se anima a llamar

@@ -40,7 +40,7 @@ faq:
     respuesta: "Sí. Para escribir primero a quien no te escribió recientemente se usan plantillas aprobadas y hay límites de envío. Por eso se hace con la herramienta correcta y por tandas."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Vendedor revisando una lista de cotizaciones antiguas en la pantalla de su escritorio en la concesionaria"
+portadaAlt: "Asesora mostrando información a un cliente en la concesionaria"
 ---
 
 Reactivar leads fríos de una concesionaria es volver a escribir a quienes cotizaron y no compraron, con una ocasión real y un mensaje que nombre lo que querían. El que no compró hace meses muchas veces no perdió el interés: cambió su situación.

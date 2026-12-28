@@ -35,7 +35,7 @@ faq:
     respuesta: "Ayuda mucho, sobre todo si tiene fecha y hora. Muchas contratistas la toman al inicio y al final de cada turno como práctica."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Primer plano del horómetro de una excavadora en el tablero de cabina con la mano de un operador sosteniendo un celular"
+portadaAlt: "Excavadora amarilla en movimiento de tierras"
 ---
 
 ## Por qué se pierden horas

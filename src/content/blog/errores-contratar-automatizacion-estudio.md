@@ -40,7 +40,7 @@ faq:
     respuesta: "Pide una adenda con lo que falta, empezando por la reserva de información. Un proveedor serio no se va a negar."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Socios de un estudio corporativo revisando una propuesta de automatización en la sala de reuniones"
+portadaAlt: "Socios conversando en una sala de reuniones"
 ---
 
 ## Seis frases de una reunión de venta

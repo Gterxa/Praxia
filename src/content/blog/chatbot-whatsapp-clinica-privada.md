@@ -43,7 +43,7 @@ faq:
     respuesta: "Sí, y es donde más ayuda: el paciente dice qué necesita y el chatbot le muestra solo los horarios y requisitos de esa especialidad."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Paciente en su casa de noche escribiéndole por WhatsApp a una clínica de traumatología"
+portadaAlt: "Médico conversando con un paciente en el consultorio"
 ---
 
 ## La señal de que lo necesitas

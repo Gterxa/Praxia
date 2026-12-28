@@ -37,7 +37,7 @@ faq:
     respuesta: "Compara las faltas antes y después, por tipo de cita. Si no bajan, revisa esta lista: casi siempre es uno de estos errores."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Celular con un recordatorio de cita de una clínica ginecológica sobre un escritorio"
+portadaAlt: "Ginecóloga conversando con su paciente"
 ---
 
 ## Error 1: el recordatorio no se puede contestar

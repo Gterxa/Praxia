@@ -40,7 +40,7 @@ faq:
     respuesta: "Sí. Con fotos y datos del tasador, se arma el anuncio de cada canal y se avisa dónde actualizar cuando cambia el precio o se vende."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Patio de seminuevos de una concesionaria con autos alineados y etiquetas de precio en el parabrisas"
+portadaAlt: "Autos estacionados en fila de noche"
 ---
 
 Un seminuevo se vende más rápido cuando cada etapa tiene plazo: preparación, fotos, publicación el mismo día, respuesta en minutos, revisión de precio si no hay interés y un historial que genere confianza. El tiempo de patio no se pierde en una etapa grande: se acumula en varias pequeñas que nadie mide.

@@ -40,7 +40,7 @@ faq:
     respuesta: "No necesariamente. Si tu agenda o tu sistema médico guarda la fecha del próximo control, se lee de ahí. Si no, se registra en un lugar simple que tu equipo ya usa."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Paciente leyendo en el celular un aviso de su control anual mientras toma café"
+portadaAlt: "Hombre leyendo su celular en el desayuno"
 ---
 
 ## El paciente que no vuelve no se fue: se olvidó

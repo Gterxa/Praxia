@@ -43,7 +43,7 @@ faq:
     respuesta: "Puede pedirlo, y la solicitud llega a tu equipo con el pedido identificado. Si el paquete aún no salió, se cambia; si ya salió, se coordina con el courier."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Bolsas de café de especialidad listas para despacho con etiquetas de envío"
+portadaAlt: "Entrega de un paquete en la puerta de una casa"
 ---
 
 Para dejar de contestar a mano «¿dónde está mi pedido?», tu WhatsApp tiene que poder leer el estado real del envío en tu tienda y en tu courier, identificar al cliente por su número de orden, correo o teléfono, y responderle en segundos. Cuando el envío va bien, nadie de tu equipo se entera. Cuando algo falla, tu equipo recibe el caso ya armado.

@@ -35,7 +35,7 @@ faq:
     respuesta: "Por eso se prueba en una obra antes de extenderlo, y el alcance, los entregables y lo que pasa si algo no funciona quedan por escrito."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Dueño de constructora y su residente revisando juntos un celular en la caseta de una obra"
+portadaAlt: "Dos ingenieros con casco coordinando en la obra"
 ---
 
 ## Una constructora ya pagó una vez por algo que nadie usó

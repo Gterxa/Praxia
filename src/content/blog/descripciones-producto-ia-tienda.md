@@ -40,7 +40,7 @@ faq:
     respuesta: "Sí, siempre que la guía de marca esté bien hecha. En lujo, la revisión de una persona es todavía más importante."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Alfombras tejidas enrolladas en un taller con etiquetas de medidas"
+portadaAlt: "Persona enrollando una alfombra tejida"
 ---
 
 Las descripciones de producto escritas con IA venden cuando la IA trabaja con datos reales del producto, con una guía clara de cómo habla tu marca y con las preguntas que tus clientes hacen de verdad. Lo que se automatiza es la redacción; lo que no se automatiza es la revisión, porque un dato equivocado en una ficha se convierte en una consulta, una devolución o una mala reseña.

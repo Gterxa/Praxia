@@ -43,7 +43,7 @@ faq:
     respuesta: "Sí. El trato, el saludo y la firma se definen contigo. Muchas marcas de lujo prefieren el usted y así queda configurado."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Aretes de perla sobre un estuche de terciopelo con un celular mostrando mensajes de Instagram"
+portadaAlt: "Mujer con aretes y collar de perlas"
 ---
 
 Para una tienda de lujo, automatizar Instagram no es poner un bot que conteste «¡Hola! Elige una opción». Es tener a alguien en la puerta de la boutique a las 10 de la noche, que conoce cada pieza, habla como tu marca y sabe cuándo llamar a la asesora. Si la respuesta suena a call center, es peor que no responder.

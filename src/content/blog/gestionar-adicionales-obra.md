@@ -35,7 +35,7 @@ faq:
     respuesta: "Se gestionan igual: registro, presupuesto, aprobación y una línea aparte en la valorización."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Baño en obra gris con tuberías expuestas y un plano con anotaciones a mano pegado en la pared"
+portadaAlt: "Baño en remodelación con mayólica nueva"
 ---
 
 ## El adicional de palabra

@@ -35,7 +35,7 @@ faq:
     respuesta: "El mismo día, idealmente al cierre de cada turno. Una revisión automática que avise cuando algo no cuadra hace que la revisión humana sea corta."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Libreta de parte diario con anotaciones a lápiz y manchas de barro sobre el capó de una camioneta en mina"
+portadaAlt: "Dos trabajadores con casco y ropa naranja revisando un documento"
 ---
 
 ## Por qué importa tanto el parte diario

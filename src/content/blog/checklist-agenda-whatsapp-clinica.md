@@ -43,7 +43,7 @@ faq:
     respuesta: "Se actualiza en la agenda y, si hay pacientes afectados, reciben un mensaje con opciones para reprogramar."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Nutricionista en su consultorio con una balanza de composición corporal y la agenda abierta en la computadora"
+portadaAlt: "Nutricionista tomando notas con frutas sobre la mesa"
 ---
 
 ## Antes de abrir la reserva por WhatsApp

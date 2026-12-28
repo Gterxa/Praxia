@@ -43,7 +43,7 @@ faq:
     respuesta: "Sí. Lee los horarios libres del abogado de cada materia y agenda la primera consulta ahí mismo."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Abogado de un estudio corporativo leyendo en el celular una consulta nueva ya clasificada por materia"
+portadaAlt: "Abogado trabajando en su laptop junto a una estatua de la justicia"
 ---
 
 ## Cuándo un estudio necesita un chatbot

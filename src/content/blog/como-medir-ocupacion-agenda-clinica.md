@@ -40,7 +40,7 @@ faq:
     respuesta: "No. Basta con que la agenda registre las horas disponibles y la asistencia. Con eso, el cálculo se puede automatizar y llegar cada semana."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Calendario semanal de una clínica impreso en la pared con bloques marcados por especialista"
+portadaAlt: "Pasillo de una clínica con pacientes sentados"
 ---
 
 ## La fórmula

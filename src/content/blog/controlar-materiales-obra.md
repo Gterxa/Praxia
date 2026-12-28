@@ -35,7 +35,7 @@ faq:
     respuesta: "Si tu proveedor envía guías electrónicas o correos con el detalle, el sistema puede leerlos. Si no, la foto de la guía en obra es suficiente."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Camión descargando varillas de fierro en una obra mientras un almacenero cuenta con una guía de remisión en la mano"
+portadaAlt: "Obreros sobre la malla de fierro de una losa"
 ---
 
 ## De dónde salen los faltantes

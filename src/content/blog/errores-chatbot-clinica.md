@@ -40,7 +40,7 @@ faq:
     respuesta: "Una persona de tu clínica avisa cada cambio (horarios, médicos, convenios) y se actualiza en un solo lugar. En el acompañamiento de Praxia ese ajuste es parte del trabajo."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Médico de turno revisando en su celular un mensaje derivado por el chatbot de la clínica"
+portadaAlt: "Doctora revisando su celular en la clínica"
 ---
 
 ## Error 1: dejar que conteste temas médicos

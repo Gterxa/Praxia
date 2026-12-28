@@ -40,7 +40,7 @@ faq:
     respuesta: "Sí. Muchas concesionarias empiezan con la atención básica y suman agenda y seguimiento cuando ven resultados."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Familia mirando la tercera fila de asientos de una camioneta en el salón de una concesionaria"
+portadaAlt: "Madre e hija mirando una camioneta en el salón"
 ---
 
 Un chatbot para concesionaria cuesta según el nivel que necesitas: un menú de respuestas fijas, un asistente que lee tu inventario y entiende preguntas libres, o uno que además califica, agenda y hace seguimiento. A eso se suma el costo de uso mensual, que depende de cuántas conversaciones tienes.

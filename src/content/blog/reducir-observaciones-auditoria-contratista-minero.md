@@ -35,7 +35,7 @@ faq:
     respuesta: "Sí, y es lo que más reduce observaciones. Una revisión interna con la misma lista que usa la mina te muestra los huecos antes de que lleguen."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Auditor de seguridad con casco blanco revisando una carpeta junto a un supervisor de contratista en una oficina de mina"
+portadaAlt: "Ingenieros con casco revisando un plano"
 ---
 
 ## De dónde vienen las observaciones

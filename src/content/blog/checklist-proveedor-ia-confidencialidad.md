@@ -40,7 +40,7 @@ faq:
     respuesta: "No los tenemos y no los anunciamos. Lo que ofrecemos está en el contrato: qué datos usamos, para qué, quién accede y qué pasa al terminar."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Abogado de propiedad intelectual revisando un contrato con un proveedor de tecnología"
+portadaAlt: "Apretón de manos sobre un contrato"
 ---
 
 ## Por qué una lista distinta para un estudio

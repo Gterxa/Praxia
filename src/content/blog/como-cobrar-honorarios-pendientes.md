@@ -40,7 +40,7 @@ faq:
     respuesta: "Si tu sistema de facturación tiene cómo conectarse, el recordatorio sale cuando se emite la factura. Si no, se arma con un registro simple de vencimientos."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Asistente administrativa de un estudio revisando una lista de cuotas por vencer en la computadora"
+portadaAlt: "Persona con una calculadora revisando facturas"
 ---
 
 ## El problema de cobrar en un estudio

@@ -35,7 +35,7 @@ faq:
     respuesta: "Lo define la norma de tu país y lo que pida la mina en tu contrato. Pregúntalo a tu área legal o de seguridad y aplícalo a todo el archivo."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Bandeja de documentos en una caseta de mina con formatos de permisos de trabajo de distintas versiones mezclados"
+portadaAlt: "Archivadores llenos de papeles"
 ---
 
 ## El papel también es seguridad

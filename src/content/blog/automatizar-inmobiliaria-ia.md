@@ -42,7 +42,7 @@ faq:
     respuesta: "Al inicio, algunas horas para explicarnos cómo trabajan y revisar las pruebas. Después, lo normal es que el equipo gane tiempo, no que lo pierda."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Gerente de inmobiliaria en una reunión con su equipo revisando un tablero de procesos en la pared"
+portadaAlt: "Equipo reunido en una oficina frente a una pizarra"
 ---
 
 Automatizar una inmobiliaria con IA no es comprar un sistema que lo haga todo: es elegir la tarea que más operaciones te hace perder y resolverla primero. En casi todas las inmobiliarias con volumen esa tarea es la primera respuesta al lead.

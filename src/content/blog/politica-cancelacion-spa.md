@@ -37,7 +37,7 @@ faq:
     respuesta: "Conviene que la política diga que las emergencias se evalúan caso a caso. Lo importante es que no se vuelva la regla."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Piedras calientes y una vela encendida sobre una camilla de spa"
+portadaAlt: "Bandeja con velas, aceites y hierbas de spa"
 ---
 
 Una política de cancelación funciona en un spa cuando la clienta la conoce desde que reserva, la entiende en dos líneas y ve que se aplica igual a todas. Si la descubre cuando se le cobra, siempre hay discusión. Si se aplica a algunas sí y a otras no, pierde fuerza. Bien comunicada, la política no espanta: la mayoría de clientas la encuentra razonable.

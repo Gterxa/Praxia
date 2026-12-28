@@ -41,7 +41,7 @@ faq:
     respuesta: "Que el reporte lo muestre y que tu equipo decida: pedir confirmación más temprano, darle solo ciertos horarios o pedir un adelanto. La decisión es de la clínica, no de la automatización."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Sala de fisioterapia vacía a primera hora de la mañana con una camilla preparada"
+portadaAlt: "Fisioterapeuta trabajando con la rodilla de un paciente"
 ---
 
 ## Paso 1: mide antes de cambiar nada

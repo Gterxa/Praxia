@@ -40,7 +40,7 @@ faq:
     respuesta: "Ayuda, pero no es obligatorio para empezar. Lo esencial es que cada lead tenga etapa, responsable y próxima fecha en un lugar que todos vean."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Vendedor de concesionaria haciendo una llamada de seguimiento junto a una pickup en el salón"
+portadaAlt: "Vendedor entregando las llaves de un auto"
 ---
 
 El seguimiento de leads en una concesionaria funciona cuando cada lead tiene vendedor, etapa y fecha de próximo contacto, y los mensajes de rutina salen solos. El vendedor entra cuando el comprador responde con interés o cuando hay que negociar.

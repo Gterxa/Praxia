@@ -40,7 +40,7 @@ faq:
     respuesta: "Solo las personas que tú autorices, normalmente la profesional y la dirección médica. Se guardan separados de las conversaciones generales."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Mano de una paciente leyendo un documento en el celular en la sala de espera de una clínica estética"
+portadaAlt: "Especialista y paciente revisando juntas un documento"
 ---
 
 Manejar los consentimientos informados de un medspa en digital significa que la paciente recibe el documento antes de su cita, lo lee en su celular con calma, lo acepta o lo firma en el formato que tu asesor legal definió, y queda guardado en su historia con fecha, hora y versión del texto. La profesional lo ve antes de empezar y la recepción deja de perseguir firmas en papel.

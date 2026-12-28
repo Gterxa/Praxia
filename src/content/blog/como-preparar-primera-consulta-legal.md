@@ -40,7 +40,7 @@ faq:
     respuesta: "Se le dice al cliente que los detalles delicados los converse directamente en la reunión. Por chat basta con un resumen general."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Abogada de familia leyendo una sentencia en su escritorio antes de una reunión con una clienta"
+portadaAlt: "Abogada leyendo un documento en su escritorio"
 ---
 
 ## La diferencia entre dos primeras consultas

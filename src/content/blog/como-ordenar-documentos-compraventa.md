@@ -40,7 +40,7 @@ faq:
     respuesta: "Sí. La lista, los pedidos, los recordatorios y el archivo se automatizan. La revisión legal sigue en manos de tu notario o abogado."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Mesa de notaría con carpetas de compraventa, un sello y un bolígrafo"
+portadaAlt: "Sello de madera sobre un documento"
 ---
 
 Ordenar los documentos de una compraventa requiere cuatro cosas: una lista por tipo de operación, pedirle a cada parte solo lo suyo, una carpeta por operación y un estado visible de lo que falta. Con eso la firma deja de depender de la memoria de alguien.

@@ -40,7 +40,7 @@ faq:
     respuesta: "Sí, y es una buena forma de empezar: es el caso más repetido y el más fácil de dejar en reglas."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Casaca de montaña doblada junto a una bolsa de devolución y una etiqueta de courier"
+portadaAlt: "Persona sacando ropa doblada de una caja"
 ---
 
 El costo de automatizar los cambios y devoluciones de una tienda online depende de cuatro cosas: qué tan compleja es tu política, si hay que conectar el courier, quién aprueba cada caso y cuántas solicitudes llegan al mes. No existe un precio estándar porque una tienda de café y una de ropa con muchas tallas viven devoluciones muy distintas. Lo que sí puedes hacer es entender qué mueve el costo antes de pedir propuestas.

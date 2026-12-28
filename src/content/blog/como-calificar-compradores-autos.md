@@ -43,7 +43,7 @@ faq:
     respuesta: "Sí. La IA las hace dentro de la conversación, de a una, y registra las respuestas en la ficha del lead para el vendedor."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Pickup 4x4 de trabajo estacionada frente a un campo de cultivo"
+portadaAlt: "Camioneta de trabajo junto a pacas de paja"
 ---
 
 Calificar a un comprador de autos es saber, antes de la visita, para qué usará el auto, cómo va a pagar, si deja otro en parte de pago, para cuándo lo necesita y quién más decide. Con eso, el vendedor sabe a quién darle su tarde y llega preparado para cerrar.

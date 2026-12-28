@@ -40,7 +40,7 @@ faq:
     respuesta: "Avisar al cliente con tacto y rapidez, y ofrecer alternativas: otra financiera, más inicial, otro modelo. El vendedor lleva esa conversación."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Asesor de financiamiento revisando un expediente de crédito vehicular en su escritorio"
+portadaAlt: "Cliente y asesora leyendo un documento en una concesionaria"
 ---
 
 El expediente de financiamiento de un auto se ordena con una lista por tipo de cliente, pedidos claros al comprador, una revisión antes de enviarlo a la financiera y avisos en cada paso. El expediente incompleto vuelve rebotado, y cada rebote es un día más con el cliente esperando su auto.

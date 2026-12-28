@@ -43,7 +43,7 @@ faq:
     respuesta: "No. Responde con los valores o las reglas que tú definas. El valor de un tratamiento que depende de la evaluación lo da la profesional."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Consultorio de medicina estética con sillón blanco y luz suave"
+portadaAlt: "Consultorio de estética con sillón y equipos"
 ---
 
 Responder «¿cuánto cuesta?» en un medspa sin espantar a la paciente es un equilibrio: ni esquivar la pregunta ni lanzar un número sin contexto. Lo que mejor funciona es dar el valor cuando el tratamiento lo tiene fijo, explicar de qué depende cuando varía según la evaluación, y cerrar siempre con un siguiente paso concreto, como un horario para evaluarse.

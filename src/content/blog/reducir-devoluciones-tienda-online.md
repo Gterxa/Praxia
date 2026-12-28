@@ -40,7 +40,7 @@ faq:
     respuesta: "Primero identifícalos con el registro. Después decide una regla clara para ellos; sin datos, es fácil castigar a buenos clientes por error."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Camisas oxford dobladas sobre una mesa de sastrería con una cinta métrica"
+portadaAlt: "Sastre tomando medidas con una cinta métrica"
 ---
 
 Reducir las devoluciones de una tienda online empieza por saber por qué ocurren. Con el motivo de cada devolución registrado, aparecen patrones que se corrigen en la ficha del producto, en la tabla de tallas o en la conversación antes de la compra. La meta no es llegar a cero, es eliminar las devoluciones evitables, que son las que más plata se comen en envíos de ida y vuelta.

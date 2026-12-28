@@ -35,7 +35,7 @@ faq:
     respuesta: "Sí. Puede preguntar por WhatsApp su próxima subida y bajada y recibe la respuesta con la fecha y el punto de embarque."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Bus de personal minero estacionado al amanecer con trabajadores subiendo sus maletas y un supervisor con una lista"
+portadaAlt: "Bus al amanecer con pasajeros en la vereda"
 ---
 
 ## El problema no es el calendario

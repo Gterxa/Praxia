@@ -35,7 +35,7 @@ faq:
     respuesta: "Influye. Un trabajador que no sabe cuándo baja o al que cambian el turno sin avisar tiene menos razones para quedarse."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Bus de personal minero con varios asientos vacíos estacionado en un terminal de madrugada"
+portadaAlt: "Bus vacío con asientos azules"
 ---
 
 ## El costo de un asiento vacío

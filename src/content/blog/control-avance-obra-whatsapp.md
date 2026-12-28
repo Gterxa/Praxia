@@ -35,7 +35,7 @@ faq:
     respuesta: "Sí. Cada registro se guarda por obra, fecha y partida, con sus fotos, y puedes pedir el resumen de cualquier periodo."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Celular sostenido frente a un edificio en obra gris con andamios, mostrando un chat con fotos de avance"
+portadaAlt: "Edificio en construcción cubierto de andamios"
 ---
 
 ## Tus residentes ya reportan por WhatsApp

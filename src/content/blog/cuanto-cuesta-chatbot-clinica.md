@@ -43,7 +43,7 @@ faq:
     respuesta: "Sí. Recibes una propuesta con el alcance detallado y un solo precio fijo. El sistema queda en tu nube y el código es tuyo al pago total. Muchas clínicas empiezan solo con la atención de noche y fin de semana."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Directora de una clínica materno infantil revisando una propuesta en la laptop junto a su celular"
+portadaAlt: "Especialista haciendo una ecografía"
 ---
 
 ## La respuesta corta

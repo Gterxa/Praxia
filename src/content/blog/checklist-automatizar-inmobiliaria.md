@@ -42,7 +42,7 @@ faq:
     respuesta: "No. Necesitas a alguien que conozca la operación y pueda tomar decisiones sobre cómo se atiende. La parte técnica la hacemos nosotros."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Libreta con una lista de verificación junto a llaves y planos en el escritorio de una inmobiliaria"
+portadaAlt: "Casco, planos de una vivienda y un juego de llaves"
 ---
 
 Antes de automatizar tu inmobiliaria conviene revisar cinco frentes: propiedades, canales de leads, equipo, límites de la IA y medición. Marca lo que ya tienes; lo que falte es exactamente lo que se resuelve al inicio del proyecto.

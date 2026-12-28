@@ -40,7 +40,7 @@ faq:
     respuesta: "Se les puede escribir una vez con algo genuinamente relevante. Si no responden, se respeta y se los deja de contactar."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Reloj de pulsera de lujo y una pulsera de oro rosa sobre un estuche de cuero"
+portadaAlt: "Reloj de pulsera con correa de cuero negro"
 ---
 
 La recompra en una tienda online de lujo se construye con memoria y trato personal: saber qué compró cada cliente, para quién y en qué fecha, y escribirle solo cuando hay algo que de verdad le importa. Es lo que hace un buen vendedor de boutique, y lo que casi ninguna tienda online hace, porque la información queda dispersa entre pedidos, chats y la cabeza de alguien.

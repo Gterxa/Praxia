@@ -35,7 +35,7 @@ faq:
     respuesta: "Es una herramienta financiera que algunas contratistas usan. No es parte de lo que hacemos; para eso conviene hablar con tu contador o tu banco."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Gerente de contratista revisando en su laptop una lista de facturas con estados de pago en una oficina"
+portadaAlt: "Camión minero reflejado en el agua"
 ---
 
 ## Dónde se va el tiempo

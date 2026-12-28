@@ -35,7 +35,7 @@ faq:
     respuesta: "Se guardan en tu nube, ordenadas por obra y fecha. El espacio necesario depende de cuántas fotos tomen; lo estimamos contigo."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Mesa de caseta de obra con un cuaderno de partes en papel al lado de un celular con un formulario digital abierto"
+portadaAlt: "Dos ingenieros con casco y un portapapeles en la obra"
 ---
 
 ## Por qué no hay un número fijo

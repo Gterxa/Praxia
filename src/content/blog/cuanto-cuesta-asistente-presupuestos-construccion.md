@@ -35,7 +35,7 @@ faq:
     respuesta: "Se atienden en el momento. La visita queda agendada y tu equipo recibe el pedido ordenado a primera hora."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Ingeniero civil en una oficina pequeña con un celular lleno de notificaciones y un plano de vivienda sobre el escritorio"
+portadaAlt: "Plano de una vivienda con lentes y lapicero"
 ---
 
 ## Lo que mueve el costo

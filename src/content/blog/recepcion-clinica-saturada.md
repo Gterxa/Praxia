@@ -37,7 +37,7 @@ faq:
     respuesta: "La atención al paciente presente, las conversaciones delicadas, las coordinaciones complejas con aseguradoras y todo lo que necesita criterio."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Mostrador de recepción de una clínica con fila de pacientes y el teléfono sonando"
+portadaAlt: "Pacientes esperando en la recepción de una clínica"
 ---
 
 ## Los síntomas

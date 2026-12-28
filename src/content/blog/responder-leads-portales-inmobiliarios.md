@@ -43,7 +43,7 @@ faq:
     respuesta: "Cuando cada lead se registra con su fuente, el reporte te muestra cuántos de cada portal llegan a visita y a cierre, no solo cuántos entran."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Pantalla de un portal inmobiliario en una laptop junto a un celular recibiendo un mensaje de WhatsApp"
+portadaAlt: "Laptop, celular y libreta sobre un escritorio"
 ---
 
 La forma de ganarle a la competencia con los leads de portales inmobiliarios es sacarlos del portal apenas llegan y escribirle al interesado por WhatsApp en minutos, nombrando la propiedad y proponiendo una visita. No requiere cambiar de portal: requiere que nadie tenga que estar mirando el correo para que pase.

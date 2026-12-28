@@ -35,7 +35,7 @@ faq:
     respuesta: "La norma aplica a las actividades de construcción. Lo que cambia con el tamaño de la obra son algunas exigencias, como el personal de prevención; revisa la norma para tu caso."
 fecha: 2026-11-10
 actualizado: 2026-12-28
-portadaAlt: "Andamio de obra con baranda y rodapié, con un cartel de seguridad y trabajadores con arnés al fondo"
+portadaAlt: "Trabajadores en una plataforma suspendida en la fachada"
 ---
 
 ## Qué es la G.050
