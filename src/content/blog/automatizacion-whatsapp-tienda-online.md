@@ -11,6 +11,7 @@ tldr:
   - "Lo que se automatiza primero son las preguntas repetidas con respuesta en tu catálogo, no las conversaciones delicadas."
   - "La respuesta tiene que salir de los datos reales de tu tienda; un texto fijo se desactualiza en una semana."
   - "Si hoy contestas todo tú en cinco minutos, todavía no lo necesitas: primero crece el volumen."
+  - "En una tienda mediana, el valor está en conectar WhatsApp con el sistema de pedidos, stock y envíos."
 conversacion:
   negocio: "Cerámica Huaco Studio"
   mensajes:
@@ -42,7 +43,12 @@ faq:
   - pregunta: "¿Se puede usar el mismo número para atender y para vender?"
     respuesta: "Sí. El mismo número contesta dudas, comparte enlaces de compra, informa el estado del pedido y recibe cambios. Todo queda en el mismo historial del cliente."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Vajilla de cerámica celeste con borde plateado"
+fuentes:
+  - titulo: "TXC: atención al cliente automática en una marca de moda"
+    fuente: "WhatsApp Business"
+    url: "https://whatsappbusiness.com/es-la/resources/success-stories/txc/"
 ---
 
 Automatizar el WhatsApp de tu tienda online es lograr que cada pregunta de un cliente reciba una respuesta correcta en minutos, a cualquier hora, sin que alguien de tu equipo tenga que escribirla. Vale la pena cuando tu tienda ya vende todos los días y el chat se volvió el lugar donde se ganan o se pierden ventas.
@@ -90,10 +96,14 @@ Si ves que las consultas respondidas rápido compran más que las que esperaron 
 
 La primera diferencia la nota quien atendía el chat. Deja de responder la misma duda de talla treinta veces y se dedica a los casos que piden criterio: un cliente indeciso entre dos piezas, una empresa que quiere regalos corporativos, un reclamo. La segunda la nota el dueño: por primera vez puede ver qué preguntas se repiten, qué productos generan dudas y en qué momento del día llegan las conversaciones que terminan en compra.
 
-Esa información sirve para mejorar las fichas de producto y para decidir cuándo publicar. Si quieres ver el proceso completo de atención para tiendas, lo explicamos en [atención de preventa para ecommerce](/soluciones/ecommerce/atencion).
+Esa información sirve para mejorar las fichas de producto y para decidir cuándo publicar.
 
 ## Cómo se pone en marcha
 
 El orden que seguimos con una tienda es simple. Primero leemos varias semanas de tus conversaciones reales para entender qué preguntan tus clientes y cómo les contesta tu equipo. Después conectamos tu tienda para que las respuestas salgan de tu stock, tus envíos y tus políticas. Luego tu equipo prueba con casos reales y corrige el tono, y recién ahí se enciende. Las primeras semanas revisamos contigo las conversaciones para ajustar lo que haga falta.
 
-Si todavía estás comparando opciones, te puede servir ver la diferencia entre un [bot de botones y un asistente con IA](/comparativas/bot-botones-vs-asistente-ia-tienda-online), o calcular con tus propios números [cuánto te cuestan las consultas sin responder](/calculadoras/perdida-consultas-sin-responder-tienda).
+## El piloto de una marca de moda
+
+TXC probó un asistente en WhatsApp con cerca del 10 % de su volumen durante 60 días. Según la empresa, [el 93 % de las consultas se resolvió sin pasar a una persona](https://whatsappbusiness.com/es-la/resources/success-stories/txc/). Empezar con una parte fue lo inteligente. En una tienda mediana, haz igual: elige un tipo de consulta, conéctala al sistema de pedidos, mide dos meses y recién entonces amplía a cambios, stock y postventa.
+
+Para verlo conectado con las demás áreas, revisa lo que construimos para [marcas que venden en línea](/industrias/ecommerce/) y el servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

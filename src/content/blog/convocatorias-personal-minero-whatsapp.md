@@ -11,6 +11,7 @@ tldr:
   - "Los requisitos claros en el aviso filtran antes de que alguien escriba."
   - "Las preguntas de filtro se hacen igual para todos, con las mismas reglas."
   - "Cada postulante recibe respuesta, incluso los que no pasan, y queda registrado para la próxima."
+  - "Una contratista mediana llena puestos más rápido con un sistema que guarda a cada postulante y sus documentos."
 conversacion:
   negocio: "Perforación Diamantina Huancavelica"
   mensajes:
@@ -34,7 +35,12 @@ faq:
   - pregunta: "¿Dónde quedan los CV y documentos?"
     respuesta: "En una carpeta de tu empresa, ordenados por convocatoria y por postulante, con sus datos de contacto."
 fecha: 2026-11-10
-portadaAlt: "Afiche de convocatoria de trabajo para mina pegado en un panel de una plaza de pueblo andino, con gente leyendo"
+actualizado: 2026-12-28
+portadaAlt: "Pueblo andino rodeado de cerros"
+fuentes:
+  - titulo: "Empleo directo en la minería peruana por tipo de empleador"
+    fuente: "Energiminas, con datos del Minem"
+    url: "https://energiminas.com/2025/07/18/mineria-empleo-de-manera-directa-un-total-de-256-134-trabajadores-en-mayo/"
 ---
 
 ## El problema: la avalancha de mensajes
@@ -76,4 +82,14 @@ Los que no cumplen reciben un mensaje cordial que explica por qué y quedan regi
 
 La entrevista, la evaluación técnica y la decisión de contratar siguen siendo de tu equipo. El asistente hace el trabajo repetitivo para que tu gente tenga tiempo para lo que importa.
 
-Cuando el postulante es contratado, sus documentos pasan directo a su legajo y arranca la [acreditación para ingreso a mina](/blog/acreditar-personal-ingreso-mina-rapido). Revisa el proceso en [convocatorias y presencia para contratistas mineros](/soluciones/mineria/contenido).
+Cuando el postulante es contratado, sus documentos pasan directo a su legajo y arranca la [acreditación para ingreso a mina](/blog/acreditar-personal-ingreso-mina-rapido).
+
+## El postulante de hoy es la base para el próximo contrato
+
+Una contratista que gana un contrato grande necesita gente en semanas. Quien ya guardó a los postulantes anteriores por puesto, experiencia, licencias y disponibilidad arranca con ventaja. Vale la pena anotar también quién trabajó antes, en qué unidad y si se recomienda volver a llamarlo. Operaciones pide el perfil, recursos humanos filtra sobre la base y seguridad revisa los documentos sin pedirlos de nuevo.
+
+## El tamaño del problema en cifras
+
+En mayo de 2025, las empresas contratistas y conexas generaron [el 71.2 % del empleo directo en la minería peruana](https://energiminas.com/2025/07/18/mineria-empleo-de-manera-directa-un-total-de-256-134-trabajadores-en-mayo/). Todas buscan a los mismos operadores, perforistas y mecánicos. Por eso una contratista mediana no puede manejar sus convocatorias desde el celular de una persona: necesita un sistema que guarde a cada postulante con su experiencia y sus documentos, y que le responda por WhatsApp antes de que acepte en otra empresa.
+
+Praxia construye este proceso para [contratistas mineras](/industrias/mineria/): revisa el servicio de [ventas y marketing con IA](/servicios/ventas-marketing/).

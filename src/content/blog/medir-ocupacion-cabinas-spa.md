@@ -11,6 +11,7 @@ tldr:
   - "Una ocupación promedio buena puede esconder mañanas vacías y tardes saturadas."
   - "Las inasistencias tienen que contarse aparte: la cabina estaba reservada, pero no se usó."
   - "El dato sirve para decidir turnos, promociones de franja y cuándo abrir otra cabina."
+  - "Con varias cabinas y sedes, la ocupación se mide en un sistema con horas reales, no a ojo."
 conversacion:
   negocio: "Sándalo Spa & Wellness"
   mensajes:
@@ -39,7 +40,12 @@ faq:
   - pregunta: "¿Cada cuánto lo reviso?"
     respuesta: "Una vez por semana alcanza para tomar decisiones. El reporte diario sirve para lo urgente."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Zona de piscina de un spa con tumbonas"
+fuentes:
+  - titulo: "Pagar por no ir al gimnasio"
+    fuente: "American Economic Review"
+    url: "https://www.aeaweb.org/articles?id=10.1257/aer.96.3.694"
 ---
 
 Medir la ocupación de las cabinas de tu spa es comparar las horas que cada cabina se usó con las horas que estuvo disponible, separando por día de la semana y franja horaria. El promedio solo no dice mucho: lo valioso es ver dónde están los huecos que se repiten y cuántas horas se pierden por citas que no llegaron. Con ese dato, las decisiones de turnos, promociones y crecimiento dejan de ser corazonadas.
@@ -101,8 +107,14 @@ Si hoy tu agenda está en papel, no esperes a tener un sistema para medir. Toma 
 
 ## Del dato a la acción
 
-El dato sirve si alguien lo mira. Por eso lo práctico es recibirlo en un reporte semanal corto por WhatsApp, con la ocupación por franja, las inasistencias y una o dos observaciones. Lo explicamos en [el reporte semanal de tu spa](/soluciones/wellness/reportes). Para llenar los huecos que aparezcan, sigue con [cómo llenar los horarios vacíos de tu spa](/blog/llenar-horarios-vacios-spa).
+El dato sirve si alguien lo mira. Por eso lo práctico es recibirlo en un reporte semanal corto por WhatsApp, con la ocupación por franja, las inasistencias y una o dos observaciones. Para llenar los huecos que aparezcan, sigue con [cómo llenar los horarios vacíos de tu spa](/blog/llenar-horarios-vacios-spa).
 
 ## Ocupación por terapeuta
 
 Además de las cabinas, conviene medir la ocupación de cada terapeuta. Puede haber cabinas libres porque falta personal en ciertos turnos, o terapeutas esperando porque todas las cabinas están ocupadas. Con los dos números juntos se ve cuál es el cuello de botella real, y la decisión cambia: contratar, mover turnos o habilitar otro espacio.
+
+## El dato que nadie había mirado en los gimnasios
+
+El estudio de los 7,752 socios de gimnasio mostró algo que los dueños no veían: [la gente creía que iría mucho más de lo que iba](https://www.aeaweb.org/articles?id=10.1257/aer.96.3.694). Con las cabinas ocurre algo parecido, se sienten llenas porque el sábado lo están. Un spa mediano necesita un sistema que mida horas disponibles contra horas atendidas, por cabina, sede y franja, para decidir con el dato y no con la impresión del fin de semana.
+
+Para verlo conectado con las demás áreas, revisa lo que construimos para [centros de bienestar con varias sedes](/industrias/wellness/) y el servicio de [integración de sistemas](/servicios/integracion-sistemas/).

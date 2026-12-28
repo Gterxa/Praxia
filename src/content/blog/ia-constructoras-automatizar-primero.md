@@ -11,6 +11,7 @@ tldr:
   - "La IA entiende audios y fotos: tus residentes no tienen que escribir más."
   - "Lo técnico (cálculo, diseño, criterio de obra) sigue siendo de tus ingenieros."
   - "Prueba en una obra, mide y recién extiende."
+  - "Una constructora mediana empieza por el sistema que captura los datos de obra; la IA viene encima."
 conversacion:
   negocio: "Constructora Salazar Benítez"
   mensajes:
@@ -32,9 +33,14 @@ faq:
   - pregunta: "¿Mis datos de costos quedan seguros?"
     respuesta: "Quedan en tus cuentas y bajo acuerdo de confidencialidad. El alcance de lo que procesa el sistema se define por escrito."
   - pregunta: "¿Necesito contratar a alguien de tecnología?"
-    respuesta: "No para empezar. Lo armamos, te lo explicamos sin jerga y seguimos contigo para los ajustes."
+    respuesta: "No para empezar. Si algo no funciona como se entregó, lo corregimos en los primeros 30 días; los cambios de alcance se cotizan aparte."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Trabajador con casco y chaleco en una obra"
+fuentes:
+  - titulo: "BIM obligatorio en obras públicas desde agosto de 2026"
+    fuente: "Ministerio de Economía y Finanzas del Perú"
+    url: "https://www.gob.pe/institucion/mef/noticias/1363801-mef-50-entidades-publicas-implementaran-metodologia-bim-para-mejorar-la-ejecucion-y-transparencia-de-obras-publicas"
 ---
 
 ## Empieza por donde se pierde plata
@@ -68,6 +74,10 @@ La primera semana se elige la obra y el residente, y se copia su formato de part
 
 ## Lo que pedimos y lo que dejamos
 
-Te pedimos tus formatos y un residente con ganas de probar. Te dejamos tres alcances por escrito, explicados sin jerga, y el compromiso de seguir ajustando cuando abras una obra nueva o cambies algo.
+Te pedimos tus formatos y un residente con ganas de probar. Cada propuesta de Praxia tiene un precio fijo según el alcance, por escrito y con lo que incluye y lo que no. El código y los datos son tuyos al pago total. Si algo no funciona como se entregó, lo corregimos en los primeros 30 días; los cambios de alcance se cotizan aparte.
 
-Antes de decidir, revisa el [checklist antes de automatizar tu constructora](/blog/checklist-antes-automatizar-constructora) o la página de [constructoras](/soluciones/constructoras).
+## Hacia dónde va la obra pública
+
+Desde agosto de 2026, el Perú exige [BIM en proyectos del Gobierno Nacional y de los gobiernos regionales](https://www.gob.pe/institucion/mef/noticias/1363801-mef-50-entidades-publicas-implementaran-metodologia-bim-para-mejorar-la-ejecucion-y-transparencia-de-obras-publicas), en los tipos de obra que define la norma, para integrar información técnica, presupuesto y cronograma. La señal es clara: se valora al que trabaja con datos conectados. Una constructora mediana no tiene que empezar por el modelo. Puede empezar por un sistema de partes diarios y valorizaciones, que alimentan todo lo demás, y dejar la IA para resumir y alertar.
+
+Lee también el [checklist antes de automatizar tu constructora](/blog/checklist-antes-automatizar-constructora). El alcance de este trabajo está en la página para [constructoras](/industrias/constructoras/) y en la de [sistema integral a medida](/servicios/sistema-integral-medida/).

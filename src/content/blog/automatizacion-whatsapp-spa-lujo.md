@@ -11,6 +11,7 @@ tldr:
   - "La clienta escribe de noche o desde otro país; si la respuesta tarda, reserva en el hotel de al lado."
   - "Lo que se automatiza es la información y la reserva; el trato personal sigue en manos de tu equipo."
   - "El tono se escribe con tu casa: cómo saluda, cómo nombra los rituales, qué nunca diría."
+  - "En un spa mediano, el sistema se ocupa de lo repetido y le muestra al equipo la ficha de cada clienta."
 conversacion:
   negocio: "Alba Thermae Spa"
   mensajes:
@@ -42,7 +43,12 @@ faq:
   - pregunta: "¿Qué pasa si una clienta escribe molesta?"
     respuesta: "La conversación pasa de inmediato a una persona de tu equipo, con la historia de la clienta a la vista. No se responde con textos automáticos."
 fecha: 2026-11-10
-portadaAlt: "Piscina termal de un spa de lujo con velas encendidas al atardecer"
+actualizado: 2026-12-28
+portadaAlt: "Piscina interior de un spa con sillones alrededor"
+fuentes:
+  - titulo: "El CEO de Klarna, sobre los límites de atender solo con IA"
+    fuente: "CNBC"
+    url: "https://www.cnbc.com/2025/05/14/klarna-ceo-says-ai-helped-company-shrink-workforce-by-40percent.html"
 ---
 
 Un spa de lujo puede automatizar su WhatsApp sin volverse frío si separa dos cosas: la información y la reserva, que se responden al instante y a cualquier hora, y la atención personal, que sigue en manos de tu equipo. La clienta que escribe a medianoche para regalar un ritual de pareja recibe respuesta en segundos, con el tono de tu casa, y al día siguiente tu concierge la llama para cuidar los detalles.
@@ -95,4 +101,14 @@ En ciudades como Miami, Houston o Los Ángeles, muchas clientas escriben en espa
 
 ## Por dónde empezar
 
-Lo usual es empezar por las consultas y las reservas, porque ahí se nota en la agenda de la misma semana. Después se suma la confirmación del día anterior y el seguimiento de las clientas que no volvieron. Si quieres ver el proceso completo, mira [consultas de spa respondidas a cualquier hora](/soluciones/wellness/atencion) y, para comparar con contratar más personal, [recepcionista o asistente con IA en un spa](/comparativas/recepcionista-vs-asistente-ia-spa).
+Lo usual es empezar por las consultas y las reservas, porque ahí se nota en la agenda de la misma semana. Después se suma la confirmación del día anterior y el seguimiento de las clientas que no volvieron.
+
+## La misma casa en todas las sedes
+
+Una clienta frecuente espera que la segunda sede la conozca. Para eso sus preferencias, alergias declaradas, terapeuta habitual y paquetes vigentes deben estar en una ficha que todos los locales consultan. La concierge de cada sede mantiene su trato y trabaja con la misma información. La gerencia puede ver qué clientas visitan más de un local y qué rituales se piden donde todavía no se ofrecen.
+
+## La marca que corrigió el rumbo
+
+Klarna, una empresa de pagos, presumió en 2024 que su asistente atendía dos tercios de los chats. Un año después, su director general reconoció que [apoyarse demasiado en la IA había bajado la calidad y volvió a buscar personas](https://www.cnbc.com/2025/05/14/klarna-ceo-says-ai-helped-company-shrink-workforce-by-40percent.html). Para un spa de lujo la lección vale doble. En una operación mediana, el sistema se ocupa de horarios, recordatorios y datos; la bienvenida, la queja y la petición especial siguen siendo de tu equipo.
+
+Para verlo conectado con las demás áreas, revisa lo que construimos para [centros de bienestar con varias sedes](/industrias/wellness/) y el servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

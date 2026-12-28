@@ -11,6 +11,7 @@ tldr:
   - "Si el paciente no puede llegar a una persona cuando lo pide, el chatbot se vuelve un muro."
   - "Un horario o un seguro desactualizado genera más molestia que no tener chatbot."
   - "Un chatbot que nadie revisa después de encenderlo empeora cada semana."
+  - "Con varias áreas involucradas, el chatbot falla si no está conectado al sistema y no sabe cuándo callar."
 conversacion:
   negocio: "Clínica Cardiológica Pulso"
   mensajes:
@@ -39,12 +40,17 @@ faq:
   - pregunta: "¿Quién actualiza la información del chatbot?"
     respuesta: "Una persona de tu clínica avisa cada cambio (horarios, médicos, convenios) y se actualiza en un solo lugar. En el acompañamiento de Praxia ese ajuste es parte del trabajo."
 fecha: 2026-11-10
-portadaAlt: "Médico de turno revisando en su celular un mensaje derivado por el chatbot de la clínica"
+actualizado: 2026-12-28
+portadaAlt: "Doctora revisando su celular en la clínica"
+fuentes:
+  - titulo: "Retiran un chatbot de salud que dio consejos dañinos"
+    fuente: "NPR"
+    url: "https://www.npr.org/sections/health-shots/2023/06/08/1181131532/eating-disorder-helpline-chatbot-disabled"
 ---
 
 ## Error 1: dejar que conteste temas médicos
 
-Es el error que puede convertir una herramienta útil en un problema serio. Un chatbot que «orienta» sobre síntomas o recomienda qué tomar puede equivocarse, y en salud una respuesta equivocada tiene consecuencias. La regla es simple y no tiene excepciones: síntomas, medicamentos, resultados y dudas clínicas pasan a una persona. Como en el ejemplo de la clínica cardiológica, el chatbot no responde la pregunta médica: da la indicación de emergencia que la clínica aprobó y avisa al médico de turno.
+Es el error que puede convertir una herramienta útil en un problema serio. Un chatbot que «orienta» sobre síntomas o recomienda qué tomar puede equivocarse, y en salud una respuesta equivocada tiene consecuencias. La regla es simple y no tiene excepciones: síntomas, medicamentos, resultados y dudas clínicas pasan a una persona. El chatbot no responde la pregunta médica: da la indicación de emergencia que la clínica aprobó y avisa al médico de turno.
 
 ## Error 2: no ofrecer nunca a una persona
 
@@ -76,10 +82,20 @@ Sin medir, no sabes si el chatbot ayuda o estorba. Tres números alcanzan: tiemp
 
 ## Cómo evitarlos desde el diseño
 
-Todos estos errores se previenen antes de encender: definiendo qué contesta y qué no, con qué información, a quién deriva y quién lo revisa. Así lo trabajamos en [atención a pacientes para clínicas](/soluciones/clinicas/atencion). Si estás evaluando proveedores, la [comparativa entre chatbot y recepcionista](/comparativas/chatbot-vs-recepcionista-clinica) ayuda a ver qué hace mejor cada uno.
+Todos estos errores se previenen antes de encender: definiendo qué contesta y qué no, con qué información, a quién deriva y quién lo revisa.
 
 ## Un caso que conviene evitar
 
 Imagina una clínica que encendió su chatbot un viernes, sin probarlo con conversaciones reales. El sábado un paciente preguntó si podía tomar ibuprofeno antes de su cirugía y el chatbot, que no tenía una regla para eso, intentó responder con información general. El lunes la clínica tuvo que llamar al paciente para corregir la indicación. Nadie salió lastimado, pero la confianza quedó tocada.
 
 Ese tipo de situación no se arregla con un chatbot «más inteligente». Se arregla con reglas: toda mención de medicamentos pasa a una persona, siempre, y se prueba antes de encender con preguntas difíciles que el equipo médico propone. Las pruebas de la semana previa son la parte más importante del proyecto.
+
+## Error 8: que cada sede tenga el suyo
+
+Cuando cada local contrata su propia solución, el paciente recibe respuestas distintas sobre precios, seguros y horarios de la misma clínica. Además nadie puede medir el conjunto. Conviene una sola base de información aprobada, con las diferencias por sede marcadas, y un responsable central que revise las conversaciones cada semana. Los jefes de sede proponen cambios y dirección médica aprueba lo que roza un tema de salud.
+
+## El error de contestar todo
+
+El chatbot de la organización NEDA llegó a recomendar [un déficit de calorías, un consejo riesgoso para alguien con un trastorno alimentario](https://www.npr.org/sections/health-shots/2023/06/08/1181131532/eating-disorder-helpline-chatbot-disabled). La organización no lo buscaba; faltaba un límite. En una clínica mediana, el sistema debe responder horarios, sedes, seguros y requisitos, y negarse a interpretar síntomas. Pruébalo tú con preguntas incómodas antes de que lo haga un paciente.
+
+Praxia construye este proceso para [clínicas privadas](/industrias/clinicas/): revisa el servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

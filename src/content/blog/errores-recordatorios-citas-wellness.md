@@ -11,6 +11,7 @@ tldr:
   - "El momento importa: la misma mañana es tarde para llenar el hueco."
   - "El tono de amenaza espanta; el tono de servicio hace que la clienta avise."
   - "Si las respuestas no actualizan la agenda, alguien tiene que hacerlo a mano."
+  - "Con cientos de citas al mes, el sistema prueba textos, mide respuestas y corrige por sede."
 conversacion:
   negocio: "Kaia Wellness Studio"
   mensajes:
@@ -39,7 +40,12 @@ faq:
   - pregunta: "¿Pongo la política de cancelación en el recordatorio?"
     respuesta: "Una línea amable, sí. Un párrafo de advertencias, no."
 fecha: 2026-11-10
-portadaAlt: "Estudio de pilates con máquinas reformer bajo luz de mañana"
+actualizado: 2026-12-28
+portadaAlt: "Estudio de pilates con máquinas reformer"
+fuentes:
+  - titulo: "Ensayo clínico: el texto del recordatorio y las faltas a citas"
+    fuente: "PLOS ONE"
+    url: "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0137306"
 ---
 
 Los recordatorios de citas bajan las inasistencias solo si se hacen bien. Muchos spas, medspas y estudios de bienestar mandan recordatorios y siguen con cabinas vacías, porque cometen errores que vuelven inútil el mensaje: que no se pueda responder, que llegue tarde, que suene a amenaza, que no ofrezca mover la cita o que las respuestas no lleguen a la agenda.
@@ -64,7 +70,7 @@ Un recordatorio a las 8 de la mañana para una cita a las 10 llega cuando ya no 
 
 ## 4. No ofrecer reprogramar
 
-Si la respuesta a «no puedo» es «ok, gracias por avisar», la clienta queda sin cita y el spa sin reserva. Si en cambio recibe dos horarios alternativos en el momento, como en el ejemplo de esta página, la cita se mueve y la clienta sigue.
+Si la respuesta a «no puedo» es «ok, gracias por avisar», la clienta queda sin cita y el spa sin reserva. Si en cambio recibe dos horarios alternativos en el momento, la cita se mueve y la clienta sigue.
 
 **Mejor:** responder a la cancelación con horarios concretos de la misma terapeuta.
 
@@ -115,3 +121,13 @@ La clienta que viene por primera vez falla más que la habitual: no conoce el lu
 Si tus recordatorios hoy salen por SMS o correo, el cambio con más impacto es pasarlos a un mensaje que se pueda responder y conectarlo a la agenda. Con eso resuelves de una vez los errores 1, 4 y 5. Después ajusta el horario de envío y el tono, y por último separa los textos por tipo de tratamiento. En pocas semanas deberías ver más cancelaciones avisadas con tiempo y menos cabinas vacías sin explicación.
 
 Para hacerlo bien desde el principio, lee [recordatorios de citas por WhatsApp para spas](/blog/recordatorios-citas-spa-whatsapp) y, para el paso a paso completo, [cómo reducir las inasistencias en tu spa](/blog/reducir-inasistencias-spa).
+
+## 10. Confirmar la cita y no avisar al equipo
+
+En una empresa con varias sedes, la respuesta de la clienta debe llegar a quien prepara la cabina, a la terapeuta y al local correcto. Si confirma y cambia de sede en el mismo mensaje, las dos agendas tienen que moverse juntas. Un resumen al cierre con las citas de mañana, confirmadas y en duda, permite que cada administradora ajuste turnos antes de que el equipo salga de casa.
+
+## Cambiar una frase cambió el resultado
+
+Un ensayo en hospitales de Londres probó varios textos de recordatorio. El que mencionaba lo que costaba la cita perdida [dejó las faltas en 8.4 %, frente a 11.1 % del mensaje habitual](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0137306). No era un centro wellness, así que no copies la cifra: copia el método. En una empresa mediana, el sistema permite probar dos versiones por sede y quedarse con la que más clientas confirman.
+
+Lo construimos a medida para [centros de bienestar con varias sedes](/industrias/wellness/), dentro de nuestro servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

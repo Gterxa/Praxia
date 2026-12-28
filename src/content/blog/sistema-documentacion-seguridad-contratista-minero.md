@@ -11,6 +11,7 @@ tldr:
   - "El sistema tiene que avisar con anticipación, no mostrar una lista en rojo cuando ya es tarde."
   - "Los formatos de campo deben llenarse completos, con firma y foto, antes de empezar la tarea."
   - "La prueba de fuego es la auditoría: si encuentras cualquier documento en minutos, funciona."
+  - "Para varias unidades y áreas, el sistema correcto es el que usa el supervisor en campo y entiende la oficina."
 conversacion:
   negocio: "Servicios Integrales Chavín"
   mensajes:
@@ -34,7 +35,15 @@ faq:
   - pregunta: "¿Mis datos quedan en un servidor de ustedes?"
     respuesta: "Los documentos quedan en tus propias cuentas, con un acuerdo de confidencialidad firmado. Si un día dejas de trabajar con nosotros, todo sigue siendo tuyo."
 fecha: 2026-11-10
-portadaAlt: "Estante de oficina en campamento minero con archivadores de colores etiquetados por cuadrilla y un casco encima"
+actualizado: 2026-12-28
+portadaAlt: "Mujer ordenando archivadores de colores en un estante"
+fuentes:
+  - titulo: "Las Bambas digitaliza su sistema de seguridad y homologa a sus contratistas"
+    fuente: "Energiminas"
+    url: "https://energiminas.com/2023/02/24/las-bambas-culminara-digitalizacion-de-su-sistema-de-seguridad-y-salud-ocupacional-en-2024"
+  - titulo: "Reglamento de Seguridad y Salud Ocupacional en Minería, D. S. 024-2016-EM"
+    fuente: "Diario Oficial El Peruano"
+    url: "https://busquedas.elperuano.pe/dispositivo/NL/1409579-1"
 ---
 
 ## El problema no es tener los documentos: es saber cuándo vencen
@@ -70,4 +79,14 @@ Ningún sistema decide si un trabajador está apto ni reemplaza el análisis de 
 
 Empezamos por leer lo que tienes, como esté, y armamos el legajo de cada trabajador. Configuramos las alertas con los requisitos de cada mina con la que trabajas. Llevamos al celular los formatos de campo que hoy se llenan en papel. Y lo probamos con una cuadrilla durante una rotación completa antes de extenderlo.
 
-El detalle del proceso está en [documentación de seguridad para contratistas mineros](/soluciones/mineria/documentos). Si quieres saber qué influye en la inversión, lee [de qué depende el costo de un sistema de documentos de seguridad](/blog/cuanto-cuesta-sistema-documentos-seguridad-minera).
+Si quieres saber qué influye en la inversión, lee [de qué depende el costo de un sistema de documentos de seguridad](/blog/cuanto-cuesta-sistema-documentos-seguridad-minera).
+
+## Permisos por área y por unidad
+
+En una empresa con varios contratos, no todos deben ver todo. Los resultados médicos son datos sensibles y corresponden a salud ocupacional; al supervisor le basta saber si la persona está apta. Cada unidad ve a su personal, la gerencia ve el conjunto y el auditor recibe solo la muestra que pidió. Pregunta por este manejo de permisos antes de elegir, porque agregarlo después suele obligar a rehacer el sistema.
+
+## Qué buscó Las Bambas en su plataforma
+
+Al digitalizar su gestión de seguridad, Las Bambas pidió [una plataforma flexible y amigable, al alcance de todos los usuarios, basada en la estructura de la ISO 45001](https://energiminas.com/2023/02/24/las-bambas-culminara-digitalizacion-de-su-sistema-de-seguridad-y-salud-ocupacional-en-2024). Es un buen criterio para elegir. En una contratista mediana, el supervisor de campo tiene que poder cargar un documento desde el celular, y seguridad tiene que verlo ordenado por unidad. Si el sistema solo lo entiende la oficina, el papel vuelve.
+
+Praxia construye este proceso para [contratistas mineras](/industrias/mineria/): revisa el servicio de [automatización del trabajo administrativo](/servicios/automatizacion-back-office/).

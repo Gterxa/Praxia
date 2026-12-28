@@ -11,6 +11,7 @@ tldr:
   - "Una programación semanal compartida evita que dos especialidades se pisen."
   - "El avance del subcontratista se registra igual que el tuyo: con foto y fecha."
   - "Pagar contra avance aprobado protege a los dos y evita discusiones al final."
+  - "Con muchos subcontratistas en paralelo, el sistema muestra quién espera a quién y desde cuándo."
 conversacion:
   negocio: "Constructora Velarde Tello"
   mensajes:
@@ -34,7 +35,12 @@ faq:
   - pregunta: "¿El subcontratista ve toda la obra?"
     respuesta: "No. Recibe solo su programación, sus pendientes y lo que necesita para su trabajo."
 fecha: 2026-11-10
-portadaAlt: "Electricistas de un subcontratista pasando cables por tuberías en una losa de edificio en construcción"
+actualizado: 2026-12-28
+portadaAlt: "Dos personas instalando cables en una pared de ladrillo"
+fuentes:
+  - titulo: "Completing Crossrail, resumen del informe"
+    fuente: "National Audit Office del Reino Unido"
+    url: "https://www.nao.org.uk/wp-content/uploads/2019/05/Completing-Crossrail-Summary.pdf"
 ---
 
 ## Por qué los subcontratistas generan tantos problemas
@@ -79,4 +85,12 @@ El subcontratista presenta su avance, el residente lo verifica con el parte y se
 
 La programación semanal enviada a cada subcontratista por WhatsApp, la confirmación de asistencia, el registro de su avance en el parte diario, el control de sus documentos y el aviso a administración cuando un hito queda aprobado. Todo queda guardado en la carpeta de la obra.
 
-Revisa [documentos de obra ordenados para constructoras](/soluciones/constructoras/documentos) o lee los [errores más comunes en el control de obra](/blog/errores-control-obra).
+## Una ficha por subcontratista para toda la empresa
+
+Con varias obras, el mismo subcontratista puede ir bien en una y mal en otra sin que nadie lo note. Una ficha única junta sus contratos, avances aprobados, pagos, retenciones, documentos de seguridad y observaciones de calidad. Antes de adjudicarle otra obra, la gerencia revisa su historial. Y antes de pagarle, administración confirma que el avance está aprobado y sus documentos siguen vigentes.
+
+## La lección de los 36 contratos de Crossrail
+
+En Crossrail había 36 contratos principales y [no se exigió a cada contratista que manejara sus cruces con los otros](https://www.nao.org.uk/wp-content/uploads/2019/05/Completing-Crossrail-Summary.pdf). El cliente terminó pagando por retrasos que un contratista le causaba a otro. En una constructora mediana los cruces son más simples, gasfitero, electricista, acabados, pero el efecto es el mismo. Un sistema con frentes, fechas y avisos compartidos hace visible quién espera a quién.
+
+Lee también los [errores más comunes en el control de obra](/blog/errores-control-obra). El alcance de este trabajo está en la página para [constructoras](/industrias/constructoras/) y en la de [automatización del trabajo administrativo](/servicios/automatizacion-back-office/).

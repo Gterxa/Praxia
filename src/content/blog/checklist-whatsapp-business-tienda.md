@@ -11,6 +11,7 @@ tldr:
   - "Un número dedicado a la tienda, no el celular personal del dueño."
   - "El permiso del cliente para recibir mensajes es la base de cualquier seguimiento."
   - "Para automatizar en serio se necesita la plataforma oficial de WhatsApp para empresas."
+  - "En una tienda mediana, el número debe estar conectado al sistema, con permisos y varias personas atendiendo."
 conversacion:
   negocio: "Fibra Viva Ropa de Yoga"
   mensajes:
@@ -39,7 +40,15 @@ faq:
   - pregunta: "¿Qué pasa si me bloquean muchos clientes?"
     respuesta: "WhatsApp puede limitar tu número. Por eso el permiso, la frecuencia y la relevancia de los mensajes importan tanto."
 fecha: 2026-11-10
-portadaAlt: "Ropa de yoga doblada en tonos pastel junto a un celular con el catálogo de WhatsApp"
+actualizado: 2026-12-28
+portadaAlt: "Persona doblando ropa sobre una mesa"
+fuentes:
+  - titulo: "Política de mensajería de WhatsApp Business"
+    fuente: "WhatsApp"
+    url: "https://whatsappbusiness.com/policy/"
+  - titulo: "Precios de la Plataforma de WhatsApp Business"
+    fuente: "Meta"
+    url: "https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing"
 ---
 
 El WhatsApp Business de una tienda online es su mostrador. Antes de pensar en automatizar, conviene que esté completo y ordenado: perfil de empresa, número dedicado, catálogo al día, respuestas a las preguntas frecuentes, etiquetas, permisos de los clientes y, si vas a automatizar, la conexión a la plataforma oficial de Meta. Este checklist recorre cada punto.
@@ -129,3 +138,13 @@ Aunque todavía no automatices nada, empieza a anotar tres datos: cuántas conve
 ## El mostrador también se limpia
 
 Un WhatsApp con cientos de conversaciones sin leer, sin etiquetas y con mensajes de hace meses sin respuesta es como una tienda física con cajas en el piso. Dedica un rato a la semana a cerrar lo pendiente y archivar lo resuelto.
+
+## Si varias áreas escriben al mismo cliente
+
+En una marca con ventas, atención, despacho y marketing, el cliente ve un solo nombre y espera una sola voz. Acuerden qué área puede iniciar mensajes, cuáles tienen prioridad y cuántos promocionales se permiten por mes. Cada conversación debería mostrar el pedido relacionado y quién la atiende ahora. Los permisos por cargo importan: no todo el personal necesita exportar la base de contactos.
+
+## Las dos reglas que conviene leer completas
+
+La política de WhatsApp pide [permiso previo y respetar a quien no quiere recibir más mensajes](https://whatsappbusiness.com/policy/). La tarifa de Meta dice que [se paga por mensaje entregado y que los del cliente no se cobran](https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing). Entre las dos definen cómo debe trabajar tu canal. En una tienda mediana, el sistema lleva el registro de permisos, separa avisos de promociones y muestra el consumo por campaña.
+
+Lo construimos a medida para [marcas que venden en línea](/industrias/ecommerce/), dentro de nuestro servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

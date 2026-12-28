@@ -11,6 +11,7 @@ tldr:
   - "Insistir más de dos veces hace que bloqueen el número de la clínica, y con eso se pierden también los recordatorios."
   - "El diagnóstico no va en el mensaje: el celular del paciente lo pueden ver otras personas."
   - "Si las respuestas no tienen un responsable en la clínica, el seguimiento genera expectativas que nadie cumple."
+  - "En una clínica mediana, el sistema asigna cada respuesta de un paciente a una persona y a un plazo."
 conversacion:
   negocio: "Clínica Urológica Delta"
   mensajes:
@@ -39,7 +40,12 @@ faq:
   - pregunta: "¿Quién atiende las respuestas?"
     respuesta: "Una persona de coordinación con nombre y horario definidos. Las respuestas administrativas se resuelven solas; las demás llegan a esa persona con el contexto completo."
 fecha: 2026-11-10
-portadaAlt: "Teléfono de una casa sobre una mesa con un mensaje de recordatorio de una clínica en la pantalla"
+actualizado: 2026-12-28
+portadaAlt: "Enfermera hablando por teléfono frente a su laptop"
+fuentes:
+  - titulo: "Mensajes automáticos después del alta hospitalaria"
+    fuente: "JAMA Network Open"
+    url: "https://doi.org/10.1001/jamanetworkopen.2022.38293"
 ---
 
 ## Error 1: el mensaje genérico
@@ -52,7 +58,7 @@ Cuando un paciente no responde, la tentación es escribirle otra vez, y otra. El
 
 ## Error 3: datos médicos en el chat
 
-El celular de un paciente lo pueden ver su pareja, sus hijos o sus compañeros de trabajo. Un mensaje que menciona un diagnóstico, un resultado o un tratamiento delicado puede exponerlo. Como en el ejemplo de la clínica urológica, muchas personas prefieren que por WhatsApp solo lleguen fechas y horarios. La regla por defecto debería ser esa, y cualquier detalle adicional, solo con permiso expreso.
+El celular de un paciente lo pueden ver su pareja, sus hijos o sus compañeros de trabajo. Un mensaje que menciona un diagnóstico, un resultado o un tratamiento delicado puede exponerlo. Muchas personas prefieren que por WhatsApp solo lleguen fechas y horarios. La regla por defecto debería ser esa, y cualquier detalle adicional, solo con permiso expreso.
 
 ## Error 4: respuestas sin dueño
 
@@ -82,8 +88,18 @@ Revisa veinte mensajes de seguimiento enviados el último mes y pregúntate: ¿n
 
 ## Un buen seguimiento, en resumen
 
-Un mensaje personal, en el momento correcto, con una salida fácil, que respeta la privacidad del paciente y cuyas respuestas tienen dueño. Así está armado el proceso de [controles y tratamientos pendientes](/soluciones/clinicas/seguimiento). Y si quieres el detalle de cómo se escribe ese mensaje, está en [seguimiento de pacientes por WhatsApp que los hace volver](/blog/seguimiento-pacientes-whatsapp-clinica).
+Un mensaje personal, en el momento correcto, con una salida fácil, que respeta la privacidad del paciente y cuyas respuestas tienen dueño. Y si quieres el detalle de cómo se escribe ese mensaje, está en [seguimiento de pacientes por WhatsApp que los hace volver](/blog/seguimiento-pacientes-whatsapp-clinica).
 
 ## Una última trampa: el seguimiento que depende de una sola persona
 
 En muchas clínicas, todo el seguimiento vive en la cabeza o en la libreta de una coordinadora muy buena. Funciona mientras ella está. Cuando sale de vacaciones o deja la clínica, el seguimiento desaparece con ella. Llevar las fechas y las respuestas a un sistema que cualquiera del equipo puede ver no es desconfiar de esa persona: es proteger su trabajo y a los pacientes que dependen de él.
+
+## Error 8: tres áreas escribiéndole al mismo paciente
+
+Laboratorio avisa un resultado, la especialidad recuerda un control y marketing manda una campaña, todo el mismo día. Cada mensaje tiene sentido por separado y juntos cansan. En una clínica con varias áreas hace falta una regla común: un historial único de mensajes por paciente, prioridad para lo asistencial y un límite para lo comercial. Con eso el paciente siente que le habla una sola clínica.
+
+## Un seguimiento que sí escuchaba
+
+En el estudio publicado en JAMA Network Open, los pacientes que recibieron mensajes después del alta [tuvieron menos reingresos y visitas a urgencias en 30 días](https://doi.org/10.1001/jamanetworkopen.2022.38293). La clave no era el mensaje, sino que alguien leía la respuesta. En una clínica mediana, el error es mandar y olvidar. El sistema debe asignar cada respuesta que necesita atención a una persona, con un plazo, y marcar las que nadie abrió.
+
+Praxia construye este proceso para [clínicas privadas](/industrias/clinicas/): revisa el servicio de [CRM a medida](/servicios/crm-medida/).

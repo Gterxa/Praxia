@@ -11,6 +11,7 @@ tldr:
   - "Funciona cuando permite reprogramar respondiendo, sin llamar."
   - "El momento importa: el día anterior para casi todo, y un aviso más temprano para tratamientos con preparación."
   - "Cada respuesta actualiza la agenda; nadie tiene que pasar los cambios a mano."
+  - "Con cientos de citas al mes, el recordatorio debe salir del sistema de agenda y volver a él con la respuesta."
 conversacion:
   negocio: "Jardín de Sal Spa"
   mensajes:
@@ -39,7 +40,12 @@ faq:
   - pregunta: "¿Se puede recordar también la política de cancelación?"
     respuesta: "Sí, en una línea corta y amable dentro del mismo mensaje. Recordarla a tiempo evita discusiones después."
 fecha: 2026-11-10
-portadaAlt: "Frascos de sales de baño y toallas blancas sobre una repisa de spa"
+actualizado: 2026-12-28
+portadaAlt: "Frasco de sales de baño con cuchara de madera"
+fuentes:
+  - titulo: "Vitaldent: citas y recordatorios por WhatsApp"
+    fuente: "WhatsApp Business"
+    url: "https://whatsappbusiness.com/es-la/resources/success-stories/vitaldent/"
 ---
 
 Un recordatorio de cita por WhatsApp funciona en un spa cuando hace dos cosas: confirma que la clienta va a llegar y, si no puede, le permite mover la cita en el mismo chat con tiempo suficiente para que otra clienta use ese horario. Enviado el día anterior, con los datos de la cita y una pregunta clara, convierte las inasistencias silenciosas en cambios avisados.
@@ -92,4 +98,14 @@ El recordatorio libera horarios; la lista de espera los vuelve a llenar. Cuando 
 
 ## Cómo saber si funciona
 
-Compara las inasistencias de un mes antes de los recordatorios con las de un mes después, y cuenta cuántas cancelaciones llegaron con tiempo para reubicar. Si quieres ponerle número a lo que te cuesta hoy cada cita que no llega, usa la [calculadora de inasistencias para spas](/calculadoras/perdida-inasistencias-spa). Y para el proceso completo, mira [agenda, confirmaciones y lista de espera](/soluciones/wellness/citas).
+Compara las inasistencias de un mes antes de los recordatorios con las de un mes después, y cuenta cuántas cancelaciones llegaron con tiempo para reubicar.
+
+## El recordatorio dentro de una operación con varios locales
+
+En una cadena, el mensaje debe indicar la sede con claridad, porque quien visita dos locales se equivoca de puerta. La respuesta actualiza la agenda de ese local y libera cabina y terapeuta si cancela. Con el mismo sistema en todas las sedes se compara la tasa de confirmación. Si una se queda atrás usando el mismo texto, conviene revisar cómo se registran los teléfonos al reservar.
+
+## Lo que muestran las clínicas que ya lo hacen
+
+Vitaldent, con 390 clínicas en España, reportó que al pasar de SMS a WhatsApp [el 90 % de las citas quedó confirmado](https://whatsappbusiness.com/es-la/resources/success-stories/vitaldent/). La cifra la publica la empresa junto con Meta. En un spa mediano el efecto depende de tu clientela, pero la mecánica se mantiene: un aviso que se puede contestar vale más que uno que solo informa. El sistema debe mover la cita en la agenda cuando ella responde.
+
+Mira qué construimos para [centros de bienestar con varias sedes](/industrias/wellness/) y cómo funciona nuestro servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

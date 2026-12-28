@@ -11,6 +11,7 @@ tldr:
   - "Si el paciente responde y nadie mueve la agenda, el recordatorio no sirvió de nada."
   - "La sede equivocada es una de las causas más tontas y frecuentes de llegar tarde o no llegar."
   - "No todas las citas necesitan el mismo recordatorio: primeras consultas y procedimientos piden más."
+  - "Con varias especialidades, el sistema permite cambiar texto, hora y canal según el tipo de cita."
 conversacion:
   negocio: "Clínica Ginecológica Lirio"
   mensajes:
@@ -36,7 +37,12 @@ faq:
   - pregunta: "¿Cómo sé si mis recordatorios funcionan?"
     respuesta: "Compara las faltas antes y después, por tipo de cita. Si no bajan, revisa esta lista: casi siempre es uno de estos errores."
 fecha: 2026-11-10
-portadaAlt: "Celular con un recordatorio de cita de una clínica ginecológica sobre un escritorio"
+actualizado: 2026-12-28
+portadaAlt: "Ginecóloga conversando con su paciente"
+fuentes:
+  - titulo: "Ensayo clínico: el texto del recordatorio y las faltas a citas"
+    fuente: "PLOS ONE"
+    url: "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0137306"
 ---
 
 ## Error 1: el recordatorio no se puede contestar
@@ -61,7 +67,7 @@ El paciente lee las dos primeras líneas. Lo importante va ahí.
 
 ## Error 5: no distingue la sede
 
-En clínicas con varias sedes, el paciente que va a la equivocada llega tarde o no llega. Como en el ejemplo, una aclaración simple («en San Isidro, no en Miraflores») evita el problema, sobre todo si el paciente se atendió antes en la otra sede.
+En clínicas con varias sedes, el paciente que va a la equivocada llega tarde o no llega. Una aclaración simple («en San Isidro, no en Miraflores») evita el problema, sobre todo si el paciente se atendió antes en la otra sede.
 
 ## Error 6: nadie lee las respuestas
 
@@ -82,7 +88,7 @@ Toma los recordatorios que manda tu clínica hoy y responde:
 - ¿Alguien ve las respuestas en el momento?
 - ¿Las primeras consultas reciben algo distinto?
 
-Cada «no» es una fuga. La forma de corregirlas todas a la vez está en [agenda y recordatorios para tu clínica](/soluciones/clinicas/citas), y el mensaje ideal, en [recordatorios que sí bajan las faltas](/blog/recordatorios-citas-whatsapp-clinica).
+Cada «no» es una fuga.
 
 ## Un error que no parece error: el horario de envío
 
@@ -91,3 +97,13 @@ Mandar todos los recordatorios a la misma hora para simplificar suena razonable,
 ## Error extra: no medir
 
 Sin comparar las faltas antes y después, nadie sabe si los recordatorios funcionan. Anota cuántas citas se perdieron el mes previo al cambio y repite la cuenta el mes siguiente, separando por tipo de cita. Así sabrás qué ajustar.
+
+## Error 8: recordar una cita que otra área ya cambió
+
+Pasa en clínicas donde la agenda y los recordatorios viven en sistemas separados. El especialista canceló, admisión lo anotó, y aun así el paciente recibe el aviso y llega. El recordatorio debe leer la agenda real en el momento de salir. También conviene que incluya lo que otra área necesita, como la orden, la autorización del seguro o un examen previo, para que el paciente no viaje en vano.
+
+## Avisar es bueno, avisar bien es mejor
+
+Todos los pacientes del ensayo de Londres recibieron un recordatorio y aun así [las faltas variaron entre 8.4 % y 11.1 % según el texto](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0137306). El error común es dar el mensaje por resuelto. En una clínica mediana, el sistema debe permitir cambiar el contenido, la hora y el canal por especialidad, y mostrar qué combinación funciona, en vez de repetir por años el texto que venía de fábrica.
+
+Lee también [recordatorios que sí bajan las faltas](/blog/recordatorios-citas-whatsapp-clinica). Para verlo conectado con las demás áreas, revisa lo que construimos para [clínicas privadas](/industrias/clinicas/) y el servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

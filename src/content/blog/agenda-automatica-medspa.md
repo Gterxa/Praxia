@@ -11,6 +11,7 @@ tldr:
   - "La agenda automática respeta esas reglas para que nadie reserve un tratamiento que todavía no le corresponde."
   - "La ficha de salud llega antes de la cita, y la profesional la lee con tiempo."
   - "La confirmación del día anterior deja espacio para reubicar a otra paciente si alguien no puede ir."
+  - "Con varias cabinas, equipos y sedes, la agenda tiene que ser un sistema que conozca las reglas de cada servicio."
 conversacion:
   negocio: "Clínica Brisa Estética"
   mensajes:
@@ -42,7 +43,12 @@ faq:
   - pregunta: "¿Puede cobrar un adelanto al reservar?"
     respuesta: "Sí, si tu medspa trabaja así. El enlace de pago llega con la reserva y la cita se confirma al recibirlo."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Cabina de un medspa con camilla y ventanal"
+fuentes:
+  - titulo: "VIO Med Spa: mensajes automáticos en 28 locales"
+    fuente: "Zenoti"
+    url: "https://www.zenoti.com/resources/vio-med-spa"
 ---
 
 Una agenda automática para un medspa es más que un calendario en línea: tiene que saber qué tratamientos necesitan evaluación previa, qué profesional puede hacer cada uno, qué equipo usa y cuánto tiempo debe pasar entre sesiones. Con esas reglas cargadas, la paciente reserva por WhatsApp a cualquier hora, recibe su ficha antes de llegar y confirma el día anterior, y tu recepción solo interviene en los casos que piden criterio.
@@ -92,4 +98,10 @@ Los medspas en ciudades con mucha población latina reciben reservas en español
 
 Para armar la agenda necesitamos tu lista de tratamientos con duración y profesional, las reglas de evaluación previa e intervalos que define tu equipo médico, tu ficha de salud y tus políticas de cancelación y adelantos. Después se prueba con tu recepción, que es quien mejor detecta cuando una regla no está bien puesta.
 
-Para ver el proceso completo de citas en wellness, mira [agenda, confirmaciones y lista de espera para spas](/soluciones/wellness/citas). Si te estás preguntando por el costo, lee [de qué depende el costo de una agenda online para medspa](/blog/cuanto-cuesta-agenda-online-medspa).
+Si te estás preguntando por el costo, lee [de qué depende el costo de una agenda online para medspa](/blog/cuanto-cuesta-agenda-online-medspa).
+
+## Lo que consiguió una cadena de 28 locales
+
+VIO Med Spa, con 28 locales en Estados Unidos, unió agenda y mensajes automáticos en una plataforma. El proveedor publicó que [bajó 35 % las inasistencias y ahorró más de 45 horas al mes](https://www.zenoti.com/resources/vio-med-spa) entre mayo y septiembre de 2022. Es su resultado y lo cuenta quien le vendió el software, así que tómalo como referencia. Para un medspa mediano, lo útil es la causa: un solo sistema con cabinas, equipos, profesionales y avisos.
+
+Lo construimos a medida para [centros de bienestar con varias sedes](/industrias/wellness/), dentro de nuestro servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

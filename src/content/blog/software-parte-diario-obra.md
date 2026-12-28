@@ -11,6 +11,7 @@ tldr:
   - "Fotos con fecha y hora, personal, avance por partida, materiales e incidencias: eso es lo mínimo."
   - "El parte tiene que alimentar la valorización y el informe al cliente sin copiar datos."
   - "Si tienes varias obras, lo que más vale es el resumen diario de todas en un solo lugar."
+  - "Para una empresa con varias obras, el software debe funcionar en el celular del maestro y en la reunión de gerencia."
 conversacion:
   negocio: "Constructora Quiroz Benavente"
   mensajes:
@@ -34,7 +35,12 @@ faq:
   - pregunta: "¿Funciona si en obra no hay buena señal?"
     respuesta: "El formulario guarda el registro y lo envía cuando hay conexión. Para obras en zonas alejadas, lo vemos en el diagnóstico."
 fecha: 2026-11-10
-portadaAlt: "Residente de obra con chaleco naranja dictando un audio en su celular frente a muros de ladrillo recién levantados"
+actualizado: 2026-12-28
+portadaAlt: "Dos trabajadores con casco conversando en una obra"
+fuentes:
+  - titulo: "Construction Disconnected: en qué se va el tiempo en obra"
+    fuente: "Autodesk y FMI"
+    url: "https://www.autodesk.com/blogs/construction/construction-disconnected-fmi-report/"
 ---
 
 ## Lo que buscas cuando buscas un software de parte diario
@@ -65,7 +71,7 @@ Hay muchos programas de gestión de obra en el mercado, algunos muy completos. L
 
 ## Software de mercado o flujo armado a tu medida
 
-Un programa de mercado te da muchas funciones estándar, con su propia lógica. Un flujo armado sobre WhatsApp y formularios simples hace solo lo que tu constructora necesita, con tus formatos. Lo comparamos en [software de construcción o automatización a medida](/comparativas/software-construccion-vs-automatizacion-medida).
+Un programa de mercado te da muchas funciones estándar, con su propia lógica. Un flujo armado sobre WhatsApp y formularios simples hace solo lo que tu constructora necesita, con tus formatos.
 
 En Praxia armamos lo segundo. El residente registra por WhatsApp o en un formulario corto, el sistema ordena la información por obra y partida, y tú recibes cada noche el resumen de todas tus obras.
 
@@ -78,4 +84,12 @@ En Praxia armamos lo segundo. El residente registra por WhatsApp o en un formula
 
 Si llevas una sola obra y estás ahí todos los días, todavía puedes con una libreta ordenada.
 
-Revisa el proceso completo en [parte diario y avance para constructoras](/soluciones/constructoras/reportes) o mira [de qué depende el costo del control de obra digital](/blog/cuanto-cuesta-control-obra-digital).
+## Preguntas adicionales para una empresa con varias obras
+
+Antes de elegir, confirma cinco cosas: si compara obras entre sí, si respeta tus códigos de partida, si maneja permisos por obra y por cargo, si entrega los datos a tu contabilidad sin volver a digitarlos y si funciona cuando la obra se queda sin señal. Pregunta también de quién es la información el día que dejes de usarlo y en qué formato te la devuelven.
+
+## Con qué criterio elegirlo
+
+Si el personal de obra pasa [más de 14 horas por semana en tareas no productivas](https://www.autodesk.com/blogs/construction/construction-disconnected-fmi-report/), un software que agrega otra pantalla que llenar empeora el problema. Antes de elegir, pide que el maestro registre un día real delante de ti. En una constructora mediana, el buen sistema toma lo que ya se hace, audio, foto o mensaje, y lo convierte en avance, consumo y horas sin volver a digitar.
+
+Te puede servir [de qué depende el costo del control de obra digital](/blog/cuanto-cuesta-control-obra-digital). Para verlo conectado con las demás áreas, revisa lo que construimos para [constructoras](/industrias/constructoras/) y el servicio de [integración de sistemas](/servicios/integracion-sistemas/).

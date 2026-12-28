@@ -11,6 +11,7 @@ tldr:
   - "La frecuencia sale del plazo del comprador: semanal si se muda pronto, mensual si compra el próximo año."
   - "Cada etapa tiene su mensaje: después de la consulta, después de la visita, mientras espera el crédito."
   - "Cuando el comprador responde con interés, el asesor entra en el momento."
+  - "Con muchos asesores, el sistema recuerda cada promesa hecha al comprador y avisa si nadie la cumplió."
 conversacion:
   negocio: "Punto Fijo Propiedades"
   mensajes:
@@ -39,7 +40,12 @@ faq:
   - pregunta: "¿Puedo automatizar el seguimiento sin perder el trato personal?"
     respuesta: "Sí, si los mensajes nombran lo que vio y lo que busca cada comprador. Lo impersonal no es la automatización: es el mensaje genérico."
 fecha: 2026-11-10
-portadaAlt: "Familia en el jardín de una casa conversando con una asesora inmobiliaria"
+actualizado: 2026-12-28
+portadaAlt: "Pareja sentada en el jardín de una casa"
+fuentes:
+  - titulo: "Lomas de Angelópolis: respuesta inmediata a interesados"
+    fuente: "WhatsApp Business"
+    url: "https://whatsappbusiness.com/es-la/resources/success-stories/lomas-de-angelopolis/"
 ---
 
 El seguimiento a compradores de inmuebles funciona cuando cada mensaje trae algo útil para esa persona y la frecuencia sigue su plazo de compra. Escribir solo para preguntar «¿cómo va todo?» es lo que cansa y lo que hace que el comprador deje de responder.
@@ -89,4 +95,14 @@ Si ya compró o dejó de buscar, que pueda decirlo en un mensaje y deje de recib
 
 El seguimiento automatizado guarda lo que busca cada comprador, lo que vio, lo que le gustó y lo que le frenó. Con eso, cuando entra una propiedad que calza o cambia algo relevante, le escribe con un mensaje que nombra su caso. Si responde con interés, el asesor recibe un aviso con el historial completo y entra él.
 
-El asesor deja de llevar listas en la cabeza y dedica su tiempo a los compradores que están respondiendo. Mira cómo funciona en [seguimiento de compradores para inmobiliarias](/soluciones/inmobiliarias/seguimiento). Si tienes una base vieja de interesados que nunca recibieron seguimiento, lee [cómo reactivar leads antiguos](/blog/como-reactivar-leads-antiguos-inmobiliaria).
+El asesor deja de llevar listas en la cabeza y dedica su tiempo a los compradores que están respondiendo. Si tienes una base vieja de interesados que nunca recibieron seguimiento, lee [cómo reactivar leads antiguos](/blog/como-reactivar-leads-antiguos-inmobiliaria).
+
+## El seguimiento que sobrevive a la rotación de asesores
+
+En los equipos comerciales grandes, los asesores cambian y la decisión del comprador toma meses. Si la historia está en el celular de quien se fue, la empresa vuelve a empezar. Un historial por cliente, con las unidades que vio, sus objeciones y la fecha del próximo contacto, permite reasignar la cartera el mismo día. El jefe de ventas ve qué compradores avanzados llevan semanas sin noticias.
+
+## Constancia sin insistencia
+
+La reducción de 33 % en el ciclo de venta que reportó [Lomas de Angelópolis](https://whatsappbusiness.com/es-la/resources/success-stories/lomas-de-angelopolis/) salió de responder al instante, no de presionar. Un comprador que recibe la respuesta que pidió avanza solo. En una inmobiliaria mediana, el sistema puede distinguir a quien pidió el plano, a quien espera el crédito y a quien dijo que no, para que cada mensaje tenga un motivo y los demás no reciban nada.
+
+Para verlo conectado con las demás áreas, revisa lo que construimos para [inmobiliarias](/industrias/inmobiliarias/) y el servicio de [CRM a medida](/servicios/crm-medida/).

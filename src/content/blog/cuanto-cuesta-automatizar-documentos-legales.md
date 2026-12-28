@@ -11,6 +11,7 @@ tldr:
   - "Los documentos con muchas variantes por caso cuestan más que los de estructura fija."
   - "Pedir los datos al cliente de forma guiada por WhatsApp suma valor, y también alcance."
   - "Conviene empezar por los tres o cuatro documentos que más se repiten en tu estudio."
+  - "En un estudio mediano, el precio depende de cuántas plantillas y áreas entran al sistema."
 conversacion:
   negocio: "Estudio Flores Arrendamientos"
   mensajes:
@@ -36,7 +37,12 @@ faq:
   - pregunta: "¿Qué pasa cuando cambia una norma y hay que actualizar una plantilla?"
     respuesta: "El abogado responsable actualiza la plantilla y desde ese momento los borradores salen con la versión nueva. Cómo se piden esos cambios queda escrito en el acompañamiento."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Libros de derecho abiertos sobre un escritorio de madera"
+fuentes:
+  - titulo: "Santamarina + Steta: seis meses de evaluación antes de adoptar IA"
+    fuente: "Harvey"
+    url: "https://www.harvey.ai/customers/santamarina-steta"
 ---
 
 ## No hay precio de lista, y hay una razón
@@ -81,9 +87,7 @@ Si una propuesta promete «automatizar todos tus documentos» sin listar cuáles
 
 ## Por etapas
 
-Para la mayoría de estudios conviene una primera etapa con los documentos más repetidos. En pocas semanas se nota el cambio en las horas del equipo, y lo que se aprende sirve para sumar el resto. En Praxia te damos tres caminos en el diagnóstico (completo, recomendado y el que entra en tu presupuesto) con lo que incluye cada uno y en cuánto tiempo se recupera. Y seguimos contigo después de entregar, porque las plantillas cambian con el tiempo.
-
-El proceso completo está en [documentos legales desde tu plantilla, revisados por un abogado](/soluciones/abogados/documentos). Si te preguntas si vale la pena frente a seguir con tus modelos de Word, lee [plantillas de Word o automatización](/comparativas/plantillas-word-vs-automatizacion-documentos).
+Para la mayoría de estudios conviene una primera etapa con los documentos más repetidos. En pocas semanas se nota el cambio en las horas del equipo, y lo que se aprende sirve para sumar el resto. La propuesta va por escrito, con alcance cerrado y un precio fijo desglosado. Al pago total eres dueño del código y de los datos, sin cobro por usuario. Durante los primeros 30 días en operación corregimos sin cobro adicional lo que no funcione como se entregó, y lo nuevo se cotiza aparte.
 
 ## Un costo escondido que se reduce
 
@@ -98,3 +102,9 @@ Hay un beneficio que no aparece en ninguna propuesta: el tiempo que el estudio p
 - ¿Por qué canal llegan hoy los datos de los clientes?
 
 Con esas respuestas, cualquier propuesta se vuelve comparable, y el diagnóstico es mucho más corto. Si alguna pregunta no tiene respuesta, ya encontraste algo para ordenar, automatices o no.
+
+## Qué parte del ahorro es real
+
+El proveedor de Santamarina + Steta publica un ahorro de [6 a 10 horas por abogado a la semana](https://www.harvey.ai/customers/santamarina-steta). Tómalo con cautela: es una firma con más de 34 áreas de práctica y lo cuenta quien vende la herramienta. En un estudio mediano, mide cuánto tarda hoy un contrato típico, desde el pedido hasta la firma. Con ese tiempo puedes decidir si la inversión en un sistema de documentos se paga y con qué plantillas empezar.
+
+El alcance de este trabajo está en la página para [estudios de abogados](/industrias/legal/) y en la de [automatización del trabajo administrativo](/servicios/automatizacion-back-office/).

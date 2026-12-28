@@ -11,6 +11,7 @@ tldr:
   - "Cada transcripción a mano es una oportunidad de error que nadie ve hasta la valorización."
   - "Las paradas sin hora, causa y evidencia se te imputan."
   - "Revisar el mismo día cuesta minutos; revisar a fin de mes cuesta días y plata."
+  - "Con varios frentes por día, el sistema detecta el reporte que falta antes de que lo note la mina."
 conversacion:
   negocio: "Chancado y Zarandeo Andahuaylas"
   mensajes:
@@ -34,7 +35,12 @@ faq:
   - pregunta: "¿Cada cuánto debería revisarse el parte?"
     respuesta: "El mismo día, idealmente al cierre de cada turno. Una revisión automática que avise cuando algo no cuadra hace que la revisión humana sea corta."
 fecha: 2026-11-10
-portadaAlt: "Libreta de parte diario con anotaciones a lápiz y manchas de barro sobre el capó de una camioneta en mina"
+actualizado: 2026-12-28
+portadaAlt: "Dos trabajadores con casco y ropa naranja revisando un documento"
+fuentes:
+  - titulo: "Digitalización de la perforación en Cuajone y Toquepala, trabajo técnico TT-248"
+    fuente: "PERUMIN 37"
+    url: "https://perumin.com/perumin37/public/uploads/shares/programas-doc/foro-tis/totems/Mineria_4.0/TT-248%20Miner%C3%ADa%204.0.pdf"
 ---
 
 ## Por qué importa tanto el parte diario
@@ -84,3 +90,13 @@ Si el administrador que consolida los partes se enferma o renuncia, la valorizac
 | Dependencia de una persona | Valorización paralizada | Consolidado automático |
 
 Si quieres el detalle de cómo armarlo bien, lee [cómo armar el parte diario de horas máquina](/blog/parte-diario-horas-maquina-mina). Si estás evaluando herramientas, revisa [qué debe hacer un software de reportes diarios](/blog/software-reportes-diarios-contratista-minero).
+
+## El octavo error: nadie en la oficina lo usa el mismo día
+
+Un parte perfecto que se lee a fin de mes llega tarde para corregir. En una contratista con varias unidades conviene que alguien revise cada mañana las diferencias: equipos con horas muy bajas, paradas sin causa o guardias sin parte. Mantenimiento recibe las fallas, operaciones los bajos rendimientos y valorizaciones lo que falta sustentar. Ahí el parte deja de ser un requisito y ayuda a decidir.
+
+## Hasta una operación grande partió del reporte manual
+
+Southern Copper describió así su punto de partida en perforación: [reportes manuales al cierre de cada turno y datos de años que no se habían podido usar por falta de integración](https://perumin.com/perumin37/public/uploads/shares/programas-doc/foro-tis/totems/Mineria_4.0/TT-248%20Miner%C3%ADa%204.0.pdf). Si le pasaba a una de las mineras más grandes del país, no es raro que le pase a tu empresa. La diferencia es que una contratista mediana puede corregirlo más rápido con un sistema: un parte desde el celular que alimenta a la vez operaciones, equipos y valorizaciones.
+
+Mira qué construimos para [contratistas mineras](/industrias/mineria/) y cómo funciona nuestro servicio de [integración de sistemas](/servicios/integracion-sistemas/).

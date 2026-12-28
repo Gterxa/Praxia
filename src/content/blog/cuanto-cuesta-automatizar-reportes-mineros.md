@@ -5,12 +5,13 @@ tipo: "cuanto-cuesta"
 titulo: "¿Cuánto cuesta automatizar los reportes de un contratista minero? De qué depende"
 seoTitulo: "Cuánto cuesta automatizar reportes mineros: de qué depende"
 seoDescripcion: "Lo que mueve el costo de automatizar el parte diario y la valorización de un contratista minero: frentes, formatos, equipos y conexión con la mina."
-respuesta: "El costo de automatizar los reportes de un contratista minero depende de cuántos frentes y formatos distintos manejas, de si el parte alimenta también la valorización y de con qué sistemas hay que conectarlo. No hay un precio de lista: se calcula sobre tu operación en el diagnóstico, con tres opciones de alcance."
+respuesta: "El costo de automatizar los reportes de un contratista minero depende de cuántos frentes y formatos distintos manejas, de si el parte alimenta también la valorización y de con qué sistemas hay que conectarlo. No hay un precio de lista: se calcula sobre tu operación en el diagnóstico, con precio fijo según el alcance."
 tldr:
   - "Lo que más mueve el costo es la cantidad de formatos distintos: cada mina pide el suyo."
   - "Automatizar solo el parte diario es un alcance; que alimente la valorización es otro."
   - "Conectarse a la plataforma de la mina o a tu sistema contable suma trabajo."
   - "El retorno se mide en horas de transcripción ahorradas y en valorizaciones que salen antes."
+  - "En una empresa mediana, pesa más conectar las áreas en un sistema que diseñar el reporte final."
 conversacion:
   negocio: "Mantenimiento Electromecánico Rímac"
   mensajes:
@@ -34,7 +35,12 @@ faq:
   - pregunta: "¿Hay un costo mensual?"
     respuesta: "Puede haberlo, por el soporte y los servicios que usa el sistema. Si aplica, va detallado en la cotización desde el inicio, sin sorpresas después."
 fecha: 2026-11-10
-portadaAlt: "Calculadora, casco y una carpeta de partes diarios sobre un escritorio en una oficina de empresa contratista minera"
+actualizado: 2026-12-28
+portadaAlt: "Mina a tajo abierto vista desde arriba"
+fuentes:
+  - titulo: "Digitalización de la perforación en Cuajone y Toquepala, trabajo técnico TT-248"
+    fuente: "PERUMIN 37"
+    url: "https://perumin.com/perumin37/public/uploads/shares/programas-doc/foro-tis/totems/Mineria_4.0/TT-248%20Miner%C3%ADa%204.0.pdf"
 ---
 
 ## La respuesta corta
@@ -61,18 +67,18 @@ Hay cosas que no deberían sumar al costo: cambiar tu forma de trabajar para que
 
 La pregunta útil no es cuánto cuesta, sino cuánto te cuesta hoy no tenerlo. Dos números te ayudan:
 
-1. **Horas de transcripción.** Cuántas personas de tu equipo pasan datos de libretas y fotos a Excel, y cuántas horas a la semana. Puedes estimarlo con la [calculadora de horas de papeleo](/calculadoras/horas-papeleo-contratista-minero).
+1. **Horas de transcripción.** Cuántas personas de tu equipo pasan datos de libretas y fotos a Excel, y cuántas horas a la semana.
 2. **Días de atraso de la valorización.** Cuántos días después del cierre sale tu valorización, y qué significa eso para tu caja.
 
 Con esos dos datos, en el diagnóstico calculamos en cuánto tiempo recuperas lo invertido para cada una de las opciones.
 
-## Las tres opciones que vas a recibir
+## Tres tamaños de proyecto
 
-Siempre te presentamos tres alcances, con lo que incluye cada uno y su retorno estimado:
+La propuesta va por escrito, con alcance cerrado y un precio fijo desglosado. Al pago total eres dueño del código y de los datos, sin cobro por usuario.
 
-- **El completo:** parte diario, valorización, alertas y resúmenes para todos los frentes.
-- **El que de verdad te recomendamos:** lo que resuelve tu dolor principal con el mejor retorno.
-- **El que entra en tu presupuesto:** un primer frente o solo el parte diario, para empezar y crecer después.
+- **Alcance completo:** parte diario, valorización, alertas y resúmenes para todos los frentes.
+- **Alcance intermedio:** lo que resuelve tu dolor principal con el mejor retorno.
+- **Alcance inicial:** un primer frente o solo el parte diario, para empezar y crecer después.
 
 Todo va por escrito, con contrato y factura. Y lo explicamos sin jerga, las veces que haga falta.
 
@@ -82,4 +88,14 @@ Todo va por escrito, con contrato y factura. Y lo explicamos sin jerga, las vece
 - Cuántos frentes, equipos y supervisores tienes.
 - Qué sistemas usas hoy (aunque sea solo Excel y WhatsApp).
 
-Con eso, el diagnóstico es corto y la cotización llega con números concretos. Antes de eso, puedes leer [qué debe hacer un software de reportes diarios](/blog/software-reportes-diarios-contratista-minero) o revisar el proceso completo en [reportes para contratistas mineros](/soluciones/mineria/reportes).
+Con eso, el diagnóstico es corto y la cotización llega con números concretos.
+
+## El reporte suelto y el sistema completo son dos inversiones
+
+Automatizar el parte de un contrato es un alcance corto. Lograr que ese parte alimente valorización, mantenimiento, planilla y almacén de todas tus unidades es un sistema de la empresa, y se cotiza de otra manera. Muchas contratistas hacen lo primero y descubren después que no se conecta con nada. Aunque empieces por una unidad, pide que el diseño contemple las demás desde el primer día.
+
+## Qué hay detrás de un reporte en tiempo real
+
+El trabajo de Southern Copper en Cuajone y Toquepala separa la solución en cinco partes: [extraer el dato, enviarlo, transformarlo, generar el reporte y aplicar IA](https://perumin.com/perumin37/public/uploads/shares/programas-doc/foro-tis/totems/Mineria_4.0/TT-248%20Miner%C3%ADa%204.0.pdf). Tenía equipos de varias marcas y una red privada, algo que una contratista mediana casi nunca necesita. Pero el esquema sirve para leer una propuesta: si solo te cotizan el tablero final y nadie explica de dónde sale el dato, falta la mitad del sistema.
+
+Lee también [qué debe hacer un software de reportes diarios](/blog/software-reportes-diarios-contratista-minero). Lo construimos a medida para [contratistas mineras](/industrias/mineria/), dentro de nuestro servicio de [integración de sistemas](/servicios/integracion-sistemas/).

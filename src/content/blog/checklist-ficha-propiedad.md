@@ -11,6 +11,7 @@ tldr:
   - "Las fotos van en una secuencia fija para que el interesado recorra la propiedad en orden."
   - "El título describe la propiedad con datos, no con adjetivos."
   - "La ficha completa también es la base de lo que responde la IA."
+  - "Con cientos de inmuebles, un sistema mantiene una sola ficha verificada para la web, los portales y los asesores."
 conversacion:
   negocio: "Vista Lago Propiedades"
   mensajes:
@@ -39,7 +40,12 @@ faq:
   - pregunta: "¿Qué hago si el propietario no tiene un dato?"
     respuesta: "Se publica marcado como por confirmar, nunca se inventa. Y se consigue antes de la primera visita."
 fecha: 2026-11-10
-portadaAlt: "Departamento moderno con ventanal y luz natural fotografiado para la ficha de un portal inmobiliario"
+actualizado: 2026-12-28
+portadaAlt: "Sala con ventanal y luz natural"
+fuentes:
+  - titulo: "Sanción a dos inmobiliarias por fallas y entrega incumplida"
+    fuente: "Caretas"
+    url: "https://caretas.pe/nacional/indecopi-sanciona-a-dos-inmobiliarias-por-entregar-edificio-con-fallas-y-no-cumplir-con-entrega-de-lote/"
 ---
 
 Una ficha de propiedad completa responde antes de que el interesado pregunte. Ubicación, metraje, ambientes, cochera, mantenimiento, antigüedad, mascotas, disponibilidad, situación legal básica y fotos en orden. Cada dato que falta se convierte en una consulta repetida que alguien de tu equipo tiene que contestar.
@@ -66,7 +72,7 @@ Una ficha de propiedad completa responde antes de que el interesado pregunte. Ub
 - [ ] Áreas comunes del edificio.
 - [ ] Cercanía a lo que importa en esa zona: colegios, universidades, transporte, centros comerciales.
 
-En el ejemplo de esta página, las dos preguntas del interesado (depósito y gimnasio) se responden al instante porque están en la ficha. Si no estuvieran, la conversación se cortaría ahí hasta que un asesor averigüe.
+Las dos preguntas del interesado (depósito y gimnasio) se responden al instante porque están en la ficha. Si no estuvieran, la conversación se cortaría ahí hasta que un asesor averigüe.
 
 ## Situación legal y condiciones
 
@@ -106,4 +112,12 @@ Fotos horizontales, con luz natural, sin objetos personales a la vista y con tod
 - [ ] Está anotado dónde está publicada, para darla de baja el día que se cierra.
 - [ ] El precio se actualiza en todos los canales a la vez.
 
-Si quieres que las fichas salgan así de completas sin depender de cada asesor, revisa [contenido para inmobiliarias](/soluciones/inmobiliarias/contenido) y [cómo publicar propiedades más rápido](/blog/como-publicar-propiedades-mas-rapido).
+## Una ficha para todas las áreas
+
+En una inmobiliaria con muchas unidades, la ficha la usan ventas para ofrecer, marketing para publicar, legal para el contrato y finanzas para el precio. Si marketing copia los datos a un anuncio y luego cambia el precio, el anuncio queda desactualizado. Lo mejor es que los portales, la web y las cotizaciones lean de la misma ficha y que cada cambio de precio o estado deje registrado quién lo hizo.
+
+## Lo que dice la ficha también obliga
+
+En el caso del edificio Qalma, Indecopi comprobó que se instalaron [equipos sanitarios distintos a los que ofrecía el contrato](https://caretas.pe/nacional/indecopi-sanciona-a-dos-inmobiliarias-por-entregar-edificio-con-fallas-y-no-cumplir-con-entrega-de-lote/), y eso fue parte de la sanción. Una ficha con un dato equivocado abre la misma puerta. En una inmobiliaria mediana, con muchos inmuebles y asesores, el sistema debe tomar metraje, acabados y cargas de una sola fuente, y mostrar quién la verificó y cuándo.
+
+Sigue con [cómo publicar propiedades más rápido](/blog/como-publicar-propiedades-mas-rapido). Para verlo conectado con las demás áreas, revisa lo que construimos para [inmobiliarias](/industrias/inmobiliarias/) y el servicio de [ventas y marketing con IA](/servicios/ventas-marketing/).

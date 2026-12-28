@@ -11,6 +11,7 @@ tldr:
   - "Reprogramar tiene que ser tan fácil como confirmar, o la clienta prefiere desaparecer."
   - "Las reservas hechas con mucha anticipación fallan más y piden un aviso extra."
   - "La política de cancelación funciona cuando se dice al reservar, no cuando se cobra."
+  - "En un spa con varias sedes, un sistema muestra dónde y en qué servicio se concentran las faltas."
 conversacion:
   negocio: "Loto Blanco Spa"
   mensajes:
@@ -39,7 +40,15 @@ faq:
   - pregunta: "¿Llamar por teléfono funciona mejor que WhatsApp?"
     respuesta: "La llamada funciona si alguien tiene tiempo de hacerlas todas. El mensaje llega a todas a la vez y la clienta responde cuando puede."
 fecha: 2026-11-10
-portadaAlt: "Sala de reflexología con sillones reclinables y una lámpara de sal encendida"
+actualizado: 2026-12-28
+portadaAlt: "Masaje de reflexología en los pies"
+fuentes:
+  - titulo: "Contacto por WhatsApp con IA e inasistencias en un hospital de Valparaíso"
+    fuente: "Universidad de Valparaíso"
+    url: "https://congresospye.uv.cl/files/e-poster/dia1/CIAE_402/1584.pdf"
+  - titulo: "VIO Med Spa: mensajes automáticos en 28 locales"
+    fuente: "Zenoti"
+    url: "https://www.zenoti.com/resources/vio-med-spa"
 ---
 
 Las inasistencias en un spa se reducen con una combinación simple: confirmar cada cita por WhatsApp el día anterior, permitir que la clienta mueva su hora en el mismo mensaje, llenar los huecos con una lista de espera y tener una política de cancelación clara desde la reserva. Ninguna de estas medidas sola hace la diferencia; juntas cambian la agenda.
@@ -57,7 +66,7 @@ Fíjate que solo la última se resuelve con un recordatorio simple. Las otras tr
 
 ## Paso 1: mide antes de cambiar nada
 
-Toma la agenda del último mes y marca cada cita: llegó, canceló con tiempo, o no llegó o canceló tarde. Separa por terapeuta, día de la semana y anticipación de la reserva. Muchas veces aparece un patrón: las inasistencias se concentran en ciertas franjas o en reservas hechas con mucha anticipación. Ese patrón dice dónde poner el esfuerzo. Para ponerle número a lo que se pierde, usa la [calculadora de inasistencias para spas](/calculadoras/perdida-inasistencias-spa).
+Toma la agenda del último mes y marca cada cita: llegó, canceló con tiempo, o no llegó o canceló tarde. Separa por terapeuta, día de la semana y anticipación de la reserva. Muchas veces aparece un patrón: las inasistencias se concentran en ciertas franjas o en reservas hechas con mucha anticipación. Ese patrón dice dónde poner el esfuerzo.
 
 ## Paso 2: confirma el día anterior, por WhatsApp
 
@@ -100,4 +109,12 @@ Las clientas que vienen por primera vez fallan más que las habituales, porque t
 - Usar un SMS o correo que no se puede responder.
 - Endurecer la política sin facilitar el aviso: la clienta deja de reservar.
 
-Para ver cómo funciona todo junto, mira [agenda, confirmaciones y lista de espera para spas](/soluciones/wellness/citas).
+## Paso 8: ponerle cifra por sede
+
+Una hora de cabina vacía tiene un valor distinto en cada local, según su alquiler, su equipo y sus tarifas. Calcula las horas perdidas al mes por sede y multiplícalas por su ingreso promedio por hora. Ese número ordena las prioridades: quizá el local con más faltas no sea el que más pierde. También sirve para decidir dónde pedir adelanto y dónde basta con confirmar mejor.
+
+## Dos resultados que apuntan al mismo lado
+
+Un hospital público de Valparaíso cambió las llamadas por WhatsApp con IA y sus inasistencias bajaron [de 14.7 % a 9.7 % entre 2024 y 2025](https://congresospye.uv.cl/files/e-poster/dia1/CIAE_402/1584.pdf). En el mundo del bienestar, VIO Med Spa publicó [35 % menos de faltas](https://www.zenoti.com/resources/vio-med-spa) con mensajes automáticos. Ninguno garantiza tu número. En un spa mediano, empieza por medir tus faltas por sede y servicio, y deja que el sistema muestre el cambio.
+
+Praxia construye este proceso para [centros de bienestar con varias sedes](/industrias/wellness/): revisa el servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

@@ -11,6 +11,7 @@ tldr:
   - "Una recepcionista que atiende el celular y a la clienta a la vez no atiende bien a ninguna."
   - "Las preferencias de la clienta habitual tienen que estar a la vista, no en la memoria de alguien."
   - "Todo lo administrativo que se puede hacer antes de llegar, se hace antes."
+  - "En un spa con varias sedes, el sistema registra lo que recepción no alcanzó a contestar."
 conversacion:
   negocio: "Alma de Agua Spa"
   mensajes:
@@ -36,7 +37,12 @@ faq:
   - pregunta: "¿Las fichas de salud se llenan en recepción?"
     respuesta: "Mejor antes de llegar, desde el celular. En recepción solo se confirma que está lista."
 fecha: 2026-11-10
-portadaAlt: "Mostrador de recepción de un spa de lujo con orquídeas blancas y luz tenue"
+actualizado: 2026-12-28
+portadaAlt: "Orquídeas blancas"
+fuentes:
+  - titulo: "Informe Legal Trends: 500 estudios puestos a prueba"
+    fuente: "Clio"
+    url: "https://www.clio.com/about/press/clio-latest-legal-trends-report/"
 ---
 
 En un spa de lujo, la experiencia empieza en la recepción. Si la clienta llega y la recepcionista está respondiendo el celular, si nadie recuerda que prefiere aceite sin aroma, si tiene que llenar una ficha en papel con el ritual a punto de empezar o si espera sin que nadie le explique por qué, la cabina tiene que remontar una mala primera impresión. Estos son los errores que más se repiten y cómo evitarlos.
@@ -45,13 +51,13 @@ En un spa de lujo, la experiencia empieza en la recepción. Si la clienta llega 
 
 La recepcionista recibe a una clienta mientras el WhatsApp del spa no para de sonar. Mira el celular, responde a medias, vuelve a la clienta. Ninguna de las dos queda bien atendida.
 
-**Mejor:** que las consultas y reservas rutinarias del chat se resuelvan solas, y que la recepcionista solo intervenga en lo que la necesita, cuando tiene un momento. Lo comparamos en [recepcionista o asistente con IA en un spa](/comparativas/recepcionista-vs-asistente-ia-spa).
+**Mejor:** que las consultas y reservas rutinarias del chat se resuelvan solas, y que la recepcionista solo intervenga en lo que la necesita, cuando tiene un momento.
 
 ## 2. Preferencias olvidadas
 
 La clienta viene por quinta vez y le preguntan de nuevo qué presión prefiere o si es alérgica a algún aceite. En un spa de lujo, eso le dice que nadie la recuerda.
 
-**Mejor:** preferencias anotadas en su historia y confirmadas antes de la cita, como en el ejemplo de esta página.
+**Mejor:** preferencias anotadas en su historia y confirmadas antes de la cita.
 
 ## 3. Fichas en papel al llegar
 
@@ -108,3 +114,13 @@ Una reserva para una despedida de soltera o un aniversario llega por WhatsApp, l
 | Sin después | «Fui una más» | Próxima cita y seguimiento |
 
 Para ver cómo se cuida la experiencia desde el primer mensaje, lee la [guía de experiencia de cliente en un spa de lujo por WhatsApp](/blog/experiencia-cliente-spa-lujo-whatsapp) y el [checklist de recepción de un spa de lujo](/blog/checklist-recepcion-spa-lujo).
+
+## 10. Lo que pasó en otra sede no aparece
+
+Una clienta tuvo una mala experiencia en un local y visita otro, donde la reciben como si nada. En una cadena, la recepción debería ver los comentarios, compensaciones y preferencias registrados en cualquier sede. No hace falta mencionarlo, basta con atender ese detalle. La gerencia puede seguir además cuántos casos quedan abiertos por local y cuánto demora en resolverse cada uno.
+
+## El silencio que nadie registra
+
+En una prueba con 500 estudios de abogados en Estados Unidos, [el 48 % resultó casi imposible de contactar por teléfono](https://www.clio.com/about/press/clio-latest-legal-trends-report/). Eran negocios caros, con recepción y buena imagen. A un spa de lujo mediano puede pasarle sin enterarse, porque la llamada perdida no deja rastro. Un sistema que registre llamadas y mensajes sin respuesta, por sede y por hora, muestra el problema antes que una reseña.
+
+Para verlo conectado con las demás áreas, revisa lo que construimos para [centros de bienestar con varias sedes](/industrias/wellness/) y el servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

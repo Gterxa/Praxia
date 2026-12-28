@@ -11,6 +11,7 @@ tldr:
   - "El acta de entrega de terreno marca el inicio del plazo y el estado en que recibiste el lugar."
   - "Planos vigentes, versión por versión, desde el día uno."
   - "Cronograma, formato de parte diario e informe al cliente definidos antes de la primera semana."
+  - "En una empresa con varias obras, el sistema arranca cada una con la misma lista, los mismos responsables y los mismos datos."
 conversacion:
   negocio: "Constructora Ccahuana Ingenieros"
   mensajes:
@@ -34,7 +35,12 @@ faq:
   - pregunta: "¿Quién revisa este checklist?"
     respuesta: "El residente o el gerente de proyectos, antes del primer día de trabajo, y el dueño da el visto bueno."
 fecha: 2026-11-10
-portadaAlt: "Terreno cercado con el cartel de obra recién colocado y un residente con un portapapeles revisando una lista"
+actualizado: 2026-12-28
+portadaAlt: "Excavadora moviendo tierra en el inicio de una obra"
+fuentes:
+  - titulo: "Completing Crossrail, resumen del informe"
+    fuente: "National Audit Office del Reino Unido"
+    url: "https://www.nao.org.uk/wp-content/uploads/2019/05/Completing-Crossrail-Summary.pdf"
 ---
 
 ## Por qué importa el primer día
@@ -90,4 +96,12 @@ En Perú, revisa [la norma G.050 y los papeles de seguridad en obra](/blog/segur
 
 Con una obra al año, esta lista se lleva en papel. Con varias obras en paralelo, conviene que cada obra nueva nazca con su carpeta, su lista de verificación, su formato de parte diario y su informe al cliente ya configurados, y que el sistema te muestre solo lo que falta.
 
-Revisa [documentos de obra ordenados](/soluciones/constructoras/documentos) o el [checklist de entrega de obra](/blog/checklist-entrega-obra).
+## Qué debe quedar creado en el sistema el día uno
+
+En una constructora mediana, el inicio también es administrativo. Antes de la primera compra conviene que existan el centro de costo de la obra, el presupuesto cargado por partida, los aprobadores de compra con su límite, el almacén de obra y la lista de personal autorizado. Si la obra arranca sin eso, los primeros gastos se registran en cualquier lado y el comparativo contra presupuesto nace torcido.
+
+## El plan que faltó en Crossrail
+
+La auditoría británica de Crossrail, el tren que cruza Londres, encontró que la empresa a cargo [no exigió a cada contratista que coordinara sus interfaces con los demás y tuvo que compensarlos por retrasos ajenos](https://www.nao.org.uk/wp-content/uploads/2019/05/Completing-Crossrail-Summary.pdf). Eso se define al inicio, no a mitad de camino. En una constructora mediana, el sistema debe arrancar con responsables, hitos y puntos de cruce entre subcontratistas cargados desde el primer día.
+
+Para seguir, lee el [checklist de entrega de obra](/blog/checklist-entrega-obra). Mira qué construimos para [constructoras](/industrias/constructoras/) y cómo funciona nuestro servicio de [automatización del trabajo administrativo](/servicios/automatizacion-back-office/).

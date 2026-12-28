@@ -10,6 +10,7 @@ tldr:
   - "El dato más importante para el cliente es el último día para comprar y recibir a tiempo."
   - "La atención tiene que estar lista para un volumen muy superior al normal, a cualquier hora."
   - "La semana después de la campaña también es temporada alta: seguimiento y cambios."
+  - "Con almacén, atención y courier bajo presión, un sistema común evita prometer fechas imposibles."
 conversacion:
   negocio: "Juguetería Trompo Azul"
   mensajes:
@@ -38,7 +39,12 @@ faq:
   - pregunta: "¿Cuándo termina la temporada alta?"
     respuesta: "Cuando terminan las consultas de seguimiento y los cambios, que suele ser una o dos semanas después de la fecha fuerte."
 fecha: 2026-11-10
-portadaAlt: "Juguetes de madera envueltos en papel de regalo listos para despacho"
+actualizado: 2026-12-28
+portadaAlt: "Regalos envueltos en papel kraft con adornos de pino"
+fuentes:
+  - titulo: "Multa a una tienda por departamentos por no entregar compras hechas en internet"
+    fuente: "Diario Oficial El Peruano"
+    url: "https://elperuano.pe/noticia/120521-indecopi-sanciona-demoras-en-la-entrega-de-productos-vendidos-por-internet"
 ---
 
 La temporada alta de una tienda online, sea un Cyber, el Black Friday, el Día de la Madre o fin de año, se gana en las semanas previas. Este checklist reúne lo que conviene revisar antes, durante y después: stock, envíos, atención, pagos, cambios y la ola de seguimiento que llega cuando la campaña termina.
@@ -59,7 +65,7 @@ La temporada alta de una tienda online, sea un Cyber, el Black Friday, el Día d
 - [ ] **Capacidad de despacho:** quién empaca, cuántos pedidos por día pueden salir.
 - [ ] **Plan si el courier se atrasa:** mensaje para clientes y alternativa.
 
-El dato del último día es el que más pregunta el cliente en temporada de regalos, como en el ejemplo de esta página. Tenerlo claro por destino y en cada respuesta evita compras que llegan tarde y se devuelven.
+El dato del último día es el que más pregunta el cliente en temporada de regalos. Tenerlo claro por destino y en cada respuesta evita compras que llegan tarde y se devuelven.
 
 ## Semanas antes: atención
 
@@ -110,3 +116,13 @@ Si tuvieras que preparar un solo mensaje para la temporada, que sea el del pago 
 ## Guarda el resumen
 
 Lo que aprendas en esta campaña vale oro para la siguiente: a qué hora llegó el pico de consultas, qué producto se agotó primero, qué pregunta no estaba prevista, qué courier cumplió y cuál no. Escribe ese resumen apenas termine la temporada, en una página, y empieza la próxima preparación con esa página en la mano.
+
+## Antes de empezar: la reunión de todas las áreas
+
+En una marca con varios equipos, marketing suele cerrar la campaña antes de que operaciones confirme su capacidad. Una reunión corta con marketing, compras, almacén, courier, finanzas y atención evita promesas imposibles. Que cada área diga su límite diario: pedidos que puede preparar, recojos disponibles, consultas que puede atender. El límite más bajo es el que define cuánto conviene vender por día o qué hay que reforzar.
+
+## Qué pasa cuando no llega el pedido
+
+En 2021, Indecopi multó con S/ 13,200 a una tienda por departamentos que [no acató la orden de entregar, en 15 días, compras por internet que ya estaban vencidas](https://elperuano.pe/noticia/120521-indecopi-sanciona-demoras-en-la-entrega-de-productos-vendidos-por-internet). En temporada alta, ese riesgo se multiplica por cada pedido prometido. En una tienda mediana, el sistema debe calcular la fecha con el stock y la capacidad real del courier, y dejar de ofrecer «llega antes de Navidad» cuando ya no es cierto.
+
+Mira qué construimos para [marcas que venden en línea](/industrias/ecommerce/) y cómo funciona nuestro servicio de [sistema integral a medida](/servicios/sistema-integral-medida/).

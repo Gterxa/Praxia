@@ -11,6 +11,7 @@ tldr:
   - "La demora casi siempre está en reescribir la misma información para cada portal y red."
   - "Una ficha base con datos obligatorios alimenta todas las versiones."
   - "Una sola aprobación antes de publicar mantiene la calidad sin frenar el proceso."
+  - "Con decenas de captaciones al mes, el sistema arma el aviso y lo publica igual en todos los portales."
 conversacion:
   negocio: "Praxia para Plaza Alta Propiedades"
   mensajes:
@@ -39,7 +40,12 @@ faq:
   - pregunta: "¿Las fotos del celular sirven?"
     respuesta: "Para alquileres y usados, un celular actual con buena luz suele alcanzar. Para propiedades de alto valor conviene un fotógrafo. Lo importante es tener la secuencia completa de ambientes."
 fecha: 2026-11-10
-portadaAlt: "Sala amoblada con ventanal hacia un parque, fotografiada para una publicación inmobiliaria"
+actualizado: 2026-12-28
+portadaAlt: "Sala luminosa con sofá de cuero y cortinas claras"
+fuentes:
+  - titulo: "CarMax: resúmenes de reseñas con IA"
+    fuente: "Microsoft"
+    url: "https://www.microsoft.com/en/customers/story/1501304071775762777-carmax-retailer-azure-openai-service"
 ---
 
 Publicar una propiedad el mismo día que la captas depende de dos cosas: que el asesor salga de la propiedad con fotos y una lista fija de datos, y que todas las versiones salgan de una sola ficha base aprobada una vez. Lo que atrasa no es subirla al portal: es escribirla cinco veces.
@@ -85,6 +91,14 @@ Una propiedad vendida o alquilada que sigue publicada genera consultas que termi
 
 ## Cómo se automatiza
 
-El asesor manda fotos y datos por WhatsApp. La automatización revisa que estén los datos obligatorios y pide los que faltan, arma la ficha base con el tono de tu inmobiliaria y prepara las versiones para cada canal. Un coordinador aprueba y se publica. En el ejemplo de esta página, todo el proceso toma unos minutos desde que el asesor manda los datos.
+El asesor manda fotos y datos por WhatsApp. La automatización revisa que estén los datos obligatorios y pide los que faltan, arma la ficha base con el tono de tu inmobiliaria y prepara las versiones para cada canal. Un coordinador aprueba y se publica. Por ejemplo, todo el proceso toma unos minutos desde que el asesor manda los datos.
 
-Más detalle en [contenido para inmobiliarias](/soluciones/inmobiliarias/contenido), y la lista de lo que no puede faltar en el [checklist de ficha de propiedad](/blog/checklist-ficha-propiedad).
+## Publicar un proyecto completo, no una unidad
+
+Con un edificio de cien departamentos, el trabajo está en mantener vivos los anuncios. Los precios suben por etapa de avance, algunas tipologías se agotan y otras necesitan impulso. Si las publicaciones se alimentan del inventario, una unidad separada sale de los portales el mismo día. Marketing puede comparar además qué tipología recibe consultas y avisar a comercial cuáles no se están moviendo.
+
+## Cinco mil páginas en meses
+
+CarMax, que vende autos, tenía el mismo problema que una inmobiliaria: muchas fichas y poco equipo. Con IA completó en pocos meses [los resúmenes de 5,000 páginas, con revisión editorial](https://www.microsoft.com/en/customers/story/1501304071775762777-carmax-retailer-azure-openai-service). Para una inmobiliaria mediana, el sistema puede armar el texto con los datos de la captación y dejarlo listo para aprobar. La revisión no se salta: un metraje mal puesto se convierte en reclamo.
+
+Sigue con el [checklist de ficha de propiedad](/blog/checklist-ficha-propiedad). El alcance de este trabajo está en la página para [inmobiliarias](/industrias/inmobiliarias/) y en la de [ventas y marketing con IA](/servicios/ventas-marketing/).

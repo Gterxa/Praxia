@@ -11,6 +11,7 @@ tldr:
   - "El aviso sale a varios pacientes a la vez y el horario se asigna al primero que confirma."
   - "Los demás reciben un mensaje de que ya se tomó, para que nadie llegue a un horario ocupado."
   - "Los procedimientos con preparación tienen su propia lista, porque no se pueden llenar con cualquiera."
+  - "Con varias especialidades, el sistema ofrece la hora libre a quien espera por ese mismo servicio."
 conversacion:
   negocio: "Clínica Dental Puerto Azul"
   mensajes:
@@ -39,7 +40,12 @@ faq:
   - pregunta: "¿Sirve si la cancelación es una hora antes?"
     respuesta: "Para consultas y controles cerca de la clínica, muchas veces sí. Para procedimientos con preparación, no: por eso conviene que esos tengan su propia regla."
 fecha: 2026-11-10
-portadaAlt: "Consultorio dental listo para atender con el sillón vacío y la luz encendida"
+actualizado: 2026-12-28
+portadaAlt: "Consultorio dental con el sillón vacío"
+fuentes:
+  - titulo: "Departamento de Salud de Maceió: citas por WhatsApp"
+    fuente: "WhatsApp Business"
+    url: "https://whatsappbusiness.com/es-la/resources/success-stories/municipal-health-department-maceio/"
 ---
 
 ## Por qué casi nunca se llena un hueco hoy
@@ -89,7 +95,7 @@ Cuando un paciente adelanta su cita, libera la que tenía más adelante. Ese seg
 - Que recepción pregunte, al reservar, si el paciente quiere estar en lista de espera.
 - Las reglas de prioridad escritas, aunque sean simples.
 
-La lista de espera funciona mejor junto con los recordatorios, porque estos son los que generan las cancelaciones a tiempo. El proceso completo está en [agenda y recordatorios para clínicas](/soluciones/clinicas/citas), y los pasos para bajar faltas en [cómo reducir las inasistencias](/blog/como-reducir-inasistencias-clinica).
+La lista de espera funciona mejor junto con los recordatorios, porque estos son los que generan las cancelaciones a tiempo.
 
 ## Qué pasa cuando la lista está vacía
 
@@ -98,3 +104,13 @@ Habrá días en que se libere un horario y nadie en la lista lo pueda tomar. Ah�
 ## Cómo hacer crecer la lista
 
 La lista de espera crece cuando se ofrece en el momento justo: cuando el paciente pide un horario que no está. Recepción, o la atención por WhatsApp, puede decir «el doctor no tiene nada hasta el jueves, pero si quieres te anoto y te aviso si se libera algo antes». La mayoría de pacientes acepta, porque no le cuesta nada. Con el tiempo, cada especialista con agenda llena tiene una lista activa de personas dispuestas a venir antes.
+
+## La lista de espera compartida entre sedes
+
+Con varias sedes, el hueco de una puede servirle al paciente que espera en otra, si acepta trasladarse. Para ofrecerlo hace falta una lista única con especialidad, sede preferida, días posibles y seguro. También conviene avisar a las áreas que dependen de la cita: si se libera un procedimiento, quedan libres la sala, el equipo y el asistente. Ese espacio vale más que el de una consulta.
+
+## Miles de cupos que volvieron a usarse
+
+En Maceió, el sistema de salud de la ciudad contó que los avisos por WhatsApp [permitieron recuperar miles de citas](https://whatsappbusiness.com/es-la/resources/success-stories/municipal-health-department-maceio/) que de otro modo se habrían perdido. El paciente que avisa con tiempo le regala el cupo a otro. En una clínica mediana, el sistema debe facilitar esa cancelación y ofrecer la hora a quien espera por la misma especialidad, con un tiempo límite para responder.
+
+Lee también [cómo reducir las inasistencias](/blog/como-reducir-inasistencias-clinica). Praxia construye este proceso para [clínicas privadas](/industrias/clinicas/): revisa el servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

@@ -11,6 +11,7 @@ tldr:
   - "Ten a la mano lo que siempre piden: legajos, capacitaciones, formatos de campo e inspecciones."
   - "Un documento que tardas una hora en encontrar transmite desorden, aunque exista."
   - "Haz tu propia auditoría interna antes de que llegue la de la mina."
+  - "En una contratista mediana, el sistema debe seguir cada observación hasta cerrarla y compararla entre unidades."
 conversacion:
   negocio: "Ventilación y Servicios Mina Raura"
   mensajes:
@@ -34,7 +35,12 @@ faq:
   - pregunta: "¿Sirve hacer una auditoría interna?"
     respuesta: "Sí, y es lo que más reduce observaciones. Una revisión interna con la misma lista que usa la mina te muestra los huecos antes de que lleguen."
 fecha: 2026-11-10
-portadaAlt: "Auditor de seguridad con casco blanco revisando una carpeta junto a un supervisor de contratista en una oficina de mina"
+actualizado: 2026-12-28
+portadaAlt: "Ingenieros con casco revisando un plano"
+fuentes:
+  - titulo: "Las Bambas digitaliza su sistema de seguridad y homologa a sus contratistas"
+    fuente: "Energiminas"
+    url: "https://energiminas.com/2023/02/24/las-bambas-culminara-digitalizacion-de-su-sistema-de-seguridad-y-salud-ocupacional-en-2024"
 ---
 
 ## De dónde vienen las observaciones
@@ -75,4 +81,12 @@ Si tus ATS e IPERC se llenan completos y se archivan el mismo día, desaparece u
 
 Un sistema que guarda cada documento en su lugar, avisa antes de cada vencimiento y genera en minutos el paquete que pide el auditor (por trabajador, por puesto o por periodo) convierte la auditoría en un trámite. Tu equipo de seguridad llega preparado y puede concentrarse en lo que de verdad importa: las condiciones en campo.
 
-Usa el [checklist de auditoría de seguridad para contratistas](/blog/checklist-auditoria-seguridad-contratista-minero) para tu revisión interna, o revisa [documentación de seguridad](/soluciones/mineria/documentos).
+## Medir las observaciones como cualquier otro indicador
+
+La gerencia suele enterarse de las auditorías por el informe final. Sirve más seguir tres números por unidad: observaciones abiertas, días que llevan sin levantarse y cuántas son repetidas. Una observación repetida dice que se corrigió el papel y no la causa. Con el historial de todas las operaciones se decide qué procedimiento cambiar a nivel de empresa y qué supervisor necesita apoyo.
+
+## Qué mira el que audita
+
+Las Bambas describió su sistema de seguridad como un ciclo que va [de las metas y los indicadores a los reportes, las auditorías y las acciones correctivas](https://energiminas.com/2023/02/24/las-bambas-culminara-digitalizacion-de-su-sistema-de-seguridad-y-salud-ocupacional-en-2024). En ese ciclo, una observación repetida dice que la corrección anterior no se cerró. Una contratista mediana baja sus observaciones cuando el sistema asigna cada una a un responsable, con fecha y evidencia, y no la deja en el acta hasta la próxima visita.
+
+Para seguir, lee el [checklist de auditoría de seguridad para contratistas](/blog/checklist-auditoria-seguridad-contratista-minero). Praxia construye este proceso para [contratistas mineras](/industrias/mineria/): revisa el servicio de [automatización del trabajo administrativo](/servicios/automatizacion-back-office/).

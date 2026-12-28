@@ -11,6 +11,7 @@ tldr:
   - "Pide la aprobación con una fecha concreta, no con un «cuando pueda»."
   - "Factura el mismo día que te aprueban: cada día sin factura es un día más sin cobrar."
   - "Un recordatorio antes de la fecha de pago funciona mejor que un reclamo después."
+  - "Una constructora mediana cobra antes cuando el sistema junta metrados, fotos y conformidades desde el primer día del mes."
 conversacion:
   negocio: "Construcciones Gamarra Lozada"
   mensajes:
@@ -34,7 +35,12 @@ faq:
   - pregunta: "¿Conviene cobrar adelantado parte de la obra?"
     respuesta: "Depende de tu contrato y tu cliente. Es una decisión comercial tuya; lo que sí hacemos es que las condiciones pactadas se apliquen bien en cada valorización."
 fecha: 2026-11-10
-portadaAlt: "Cliente y ingeniero revisando una valorización con fotos impresas sobre el capó de una camioneta frente a una casa en construcción"
+actualizado: 2026-12-28
+portadaAlt: "Ingenieros y clienta recorriendo una vivienda en obra"
+fuentes:
+  - titulo: "Obras paralizadas en el Perú y sus causas"
+    fuente: "La República, con datos de la Contraloría"
+    url: "https://larepublica.pe/economia/2025/09/18/obras-paralizadas-superan-los-s44000-millones-en-el-peru-a-junio-del-2025-hnews-1199736"
 ---
 
 ## Dónde se atrasa el cobro
@@ -80,4 +86,12 @@ Los adicionales aprobados van en su propia línea, con su aprobación escrita ad
 
 El borrador de la valorización con el avance y las fotos del periodo, el envío al cliente, el recordatorio de la fecha de aprobación, el aviso a administración cuando se aprueba y el recordatorio de pago. Las conversaciones difíciles siguen siendo tuyas.
 
-Lee los [errores más comunes en valorizaciones de obra](/blog/errores-valorizaciones-obra) o revisa [seguimiento de presupuestos y cobros](/soluciones/constructoras/seguimiento).
+## Quién ve la valorización además de obra
+
+Una valorización pendiente afecta a más de un área. Tesorería la necesita para proyectar pagos, compras para negociar plazos con proveedores y gerencia para decidir si puede arrancar otra obra. Por eso conviene que cada valorización tenga un estado visible para todos (en corte, enviada, observada, aprobada, facturada, cobrada) y los días que lleva en cada uno. Ahí se ve en qué paso se queda la plata.
+
+## Por qué se detienen las obras en el Perú
+
+Según la Contraloría, la primera causa de paralización de obras públicas es [el incumplimiento contractual, con 25.1 %, seguido por la falta de recursos, con 21.3 %](https://larepublica.pe/economia/2025/09/18/obras-paralizadas-superan-los-s44000-millones-en-el-peru-a-junio-del-2025-hnews-1199736). El contrato pesa tanto como la caja. En una obra privada pasa algo parecido: la valorización se traba por un sustento incompleto. Una constructora mediana cobra mejor cuando su sistema junta metrados, fotos, conformidades y plazos en el mismo expediente.
+
+Para seguir, lee los [errores más comunes en valorizaciones de obra](/blog/errores-valorizaciones-obra). El alcance de este trabajo está en la página para [constructoras](/industrias/constructoras/) y en la de [CRM a medida](/servicios/crm-medida/).

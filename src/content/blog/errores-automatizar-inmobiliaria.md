@@ -10,6 +10,7 @@ tldr:
   - "La IA responde tan bien como los datos de las propiedades que lee."
   - "Si los asesores no participan desde el inicio, buscan cómo saltarse el sistema."
   - "El proveedor que entrega y desaparece deja un sistema que nadie sabe ajustar."
+  - "Una inmobiliaria mediana falla cuando automatiza un área y las demás siguen trabajando fuera del sistema."
 conversacion:
   negocio: "Galería Hábitat Inmobiliaria"
   mensajes:
@@ -30,7 +31,7 @@ conversacion:
       hora: "21:36"
 faq:
   - pregunta: "¿Qué pasa si la IA responde algo incorrecto a un interesado?"
-    respuesta: "Por eso se limita a responder con los datos cargados y deriva lo que no sabe, como en el ejemplo. Además, en las primeras semanas se revisan conversaciones para corregir cualquier respuesta que no corresponda."
+    respuesta: "Por eso se limita a responder con los datos cargados y deriva lo que no sabe. Además, en las primeras semanas se revisan conversaciones para corregir cualquier respuesta que no corresponda."
   - pregunta: "¿Cómo convenzo a mis asesores de usar el sistema?"
     respuesta: "Involucrándolos desde el diseño: que digan qué preguntas se repiten y qué les quita tiempo. Si el sistema les trae leads ordenados, lo adoptan."
   - pregunta: "¿Cuánto tiempo hay que esperar para ver resultados?"
@@ -38,7 +39,12 @@ faq:
   - pregunta: "¿Qué debo exigirle al proveedor después de la entrega?"
     respuesta: "Que deje por escrito qué soporte incluye, por cuánto tiempo, cómo se piden ajustes y que los datos y conversaciones son de tu inmobiliaria."
 fecha: 2026-11-10
-portadaAlt: "Oficina de inmobiliaria con una pantalla apagada y un manual de sistema sin abrir sobre el escritorio"
+actualizado: 2026-12-28
+portadaAlt: "Oficina vacía con computadoras apagadas"
+fuentes:
+  - titulo: "Zillow cierra su negocio de compra de casas"
+    fuente: "Zillow Group, ante la SEC"
+    url: "https://www.sec.gov/Archives/edgar/data/1617640/000161764021000085/q32021991.htm"
 ---
 
 Los errores que más arruinan un proyecto de automatización inmobiliaria son querer hacerlo todo a la vez, no ordenar los datos de las propiedades, dejar fuera a los asesores, permitir que la IA responda lo que no debe, no medir y elegir un proveedor que desaparece. Todos se evitan con un arranque chico, reglas escritas y acompañamiento.
@@ -65,19 +71,19 @@ Si los asesores se enteran del sistema el día que se enciende, lo ven como una 
 
 Negociar precio, opinar sobre la situación legal de una propiedad, prometer plazos de entrega o aprobar condiciones especiales. Son temas donde un error cuesta caro y que tienen que pasar por una persona.
 
-**Mejor:** escribir la lista de lo que la IA responde y lo que siempre deriva, y que ante la duda derive. En el ejemplo de esta página, la IA no tiene confirmado si el departamento tiene balcón y prefiere pasarlo al asesor antes que inventar.
+**Mejor:** escribir la lista de lo que la IA responde y lo que siempre deriva, y que ante la duda derive. Por ejemplo, la IA no tiene confirmado si el departamento tiene balcón y prefiere pasarlo al asesor antes que inventar.
 
 ## 5. No medir antes de empezar
 
 Si no sabes cuánto tardaba tu equipo en responder, cuántos leads pasaban a visita o cuántas visitas se caían, no vas a poder saber si la automatización funcionó. Queda la impresión, que no alcanza para decidir si sigues invirtiendo.
 
-**Mejor:** registrar tres o cuatro números antes de empezar y compararlos después. El [reporte para inmobiliarias](/soluciones/inmobiliarias/reportes) los genera solo.
+**Mejor:** registrar tres o cuatro números antes de empezar y compararlos después. El reporte para inmobiliarias los genera solo.
 
 ## 6. Elegir un proveedor que entrega y desaparece
 
 Es el miedo más común de los dueños de negocio, con razón. El proveedor instala, cobra y deja de responder. Al mes cambian las propiedades, aparecen preguntas nuevas, algo deja de funcionar, y nadie en tu equipo sabe ajustarlo.
 
-**Mejor:** exigir por escrito qué soporte incluye, cómo se piden ajustes, que el equipo reciba explicación sin jerga y que los datos sean tuyos. En Praxia lo dejamos funcionando, seguimos contigo y te explicamos cada parte hasta que tu equipo la entienda.
+**Mejor:** exigir por escrito qué soporte incluye, cómo se piden ajustes, que el equipo reciba explicación sin jerga y que los datos sean tuyos. Durante los primeros 30 días en operación corregimos sin cobro adicional lo que no funcione como se entregó, y lo nuevo se cotiza aparte.
 
 ## Resumen
 
@@ -91,3 +97,13 @@ Es el miedo más común de los dueños de negocio, con razón. El proveedor inst
 | Proveedor ausente | Soporte y propiedad de datos por escrito |
 
 Antes de elegir proveedor, revisa el [checklist para contratar automatización inmobiliaria](/blog/checklist-contratar-automatizacion-inmobiliaria).
+
+## 7. Automatizar ventas y dejar igual el resto
+
+Si ventas separa el doble y legal sigue armando contratos a mano, el atasco solo cambia de lugar. Antes de empezar, mira cuántas operaciones puede procesar cada área por semana. En una inmobiliaria con varios proyectos conviene planificar las etapas juntas: atención, separación, contrato y cobranza. No hace falta construir todo de golpe, basta con saber qué área recibe el volumen que se va a generar.
+
+## Dejarle a la máquina la decisión equivocada
+
+Zillow despidió a cerca del 25 % de su personal al cerrar su compra de casas, después de [pagar por muchas de ellas más de lo que valdrían al venderlas](https://www.sec.gov/Archives/edgar/data/1617640/000161764021000085/q32021991.htm). Su error no fue usar tecnología, sino dejarle una apuesta que no podía acertar siempre. En una inmobiliaria mediana, usa el sistema para responder, ordenar y avisar. Deja precio, negociación y aprobación en manos de tu gente.
+
+Lo construimos a medida para [inmobiliarias](/industrias/inmobiliarias/), dentro de nuestro servicio de [integración de sistemas](/servicios/integracion-sistemas/).

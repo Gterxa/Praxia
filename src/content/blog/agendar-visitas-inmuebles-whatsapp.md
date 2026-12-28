@@ -5,12 +5,13 @@ tipo: "intencion"
 titulo: "Agendar visitas de inmuebles por WhatsApp sin cadena de llamadas"
 seoTitulo: "Agendar visitas de inmuebles por WhatsApp, automático"
 seoDescripcion: "Cómo dejar que el interesado elija horario de visita por WhatsApp, reciba la ubicación y confirme el día antes, sin que el asesor coordine a mano."
-respuesta: "Para agendar visitas de inmuebles por WhatsApp sin perder tiempo, el interesado tiene que ver los horarios libres del asesor y elegir uno en el mismo chat, recibir la ubicación al instante y confirmar el día anterior. Con eso, la visita se cierra en un par de mensajes y se cae mucho menos."
+respuesta: "Para agendar visitas de inmuebles por WhatsApp sin perder tiempo, el interesado tiene que ver los horarios libres del asesor y elegir uno en el mismo chat, recibir la ubicación al instante y confirmar el día anterior. Con eso, la visita se cierra en un par de mensajes y hay menos cancelaciones de último momento."
 tldr:
   - "Coordinar una visita a mano puede tomar diez mensajes y medio día; con horarios a la vista, toma dos."
   - "El interesado elige entre horarios reales, que ya consideran traslados y la ventana del propietario."
   - "La ubicación, el nombre del asesor y cómo entrar al edificio llegan solos."
   - "La confirmación del día anterior evita que el asesor espere a alguien que no viene."
+  - "Con varios proyectos y asesores, el sistema cruza agenda, llaves y disponibilidad antes de confirmar la visita."
 conversacion:
   negocio: "Lomas del Río Bienes Raíces"
   mensajes:
@@ -42,10 +43,15 @@ faq:
   - pregunta: "¿Qué pasa si el asesor se enferma o tiene una emergencia?"
     respuesta: "Se marca su ausencia y las visitas de ese día se reasignan a otro asesor o se reprograman con un mensaje al interesado."
 fecha: 2026-11-10
-portadaAlt: "Interesados conversando con una asesora frente a la puerta de una casa en venta"
+actualizado: 2026-12-28
+portadaAlt: "Pareja con un bebé conversando con un asesor en la entrada de una casa"
+fuentes:
+  - titulo: "Lomas de Angelópolis: respuesta inmediata a interesados"
+    fuente: "WhatsApp Business"
+    url: "https://whatsappbusiness.com/es-la/resources/success-stories/lomas-de-angelopolis/"
 ---
 
-Agendar visitas de inmuebles por WhatsApp funciona cuando el interesado puede elegir un horario libre del asesor en el mismo chat, recibir la ubicación al instante y confirmar el día anterior. Con eso la visita se cierra en dos mensajes y se cae mucho menos.
+Agendar visitas de inmuebles por WhatsApp funciona cuando el interesado puede elegir un horario libre del asesor en el mismo chat, recibir la ubicación al instante y confirmar el día anterior. Con eso la visita se cierra en dos mensajes y hay menos cancelaciones de último momento.
 
 ## Cómo se coordina hoy una visita
 
@@ -81,7 +87,7 @@ Si el interesado no contesta, el asesor recibe un aviso y decide: va igual, llam
 
 La visita no termina cuando el interesado se va. Un mensaje unas horas después preguntando qué le pareció abre dos caminos: si le gustó, el asesor sabe que hay que avanzar; si no, el interesado dice qué le faltó y eso permite ofrecerle otra propiedad esa misma semana.
 
-Esa información alimenta el [seguimiento de compradores](/soluciones/inmobiliarias/seguimiento) y el [reporte de tu inmobiliaria](/soluciones/inmobiliarias/reportes).
+Esa información alimenta el seguimiento de compradores y el reporte de tu inmobiliaria.
 
 ## Qué necesitas para empezar
 
@@ -90,4 +96,14 @@ Esa información alimenta el [seguimiento de compradores](/soluciones/inmobiliar
 - Un número de WhatsApp de la inmobiliaria.
 - Las zonas que cubre cada asesor.
 
-Con eso armamos la agenda, la probamos con visitas reales y la encendemos cuando tu equipo se siente cómodo. La página de [agenda de visitas para inmobiliarias](/soluciones/inmobiliarias/citas) tiene el detalle del servicio.
+Con eso armamos la agenda, la probamos con visitas reales y la encendemos cuando tu equipo se siente cómodo.
+
+## Con varios proyectos y varias salas de venta
+
+En una inmobiliaria con varios proyectos, la visita se reserva contra tres agendas: la del asesor, la de la sala de ventas y la del departamento piloto. Si falta una, dos familias llegan a la misma hora. Ayuda que la gerencia vea también qué pasa después: visitas por proyecto, separaciones por cada diez visitas y proyectos con mucha demanda y pocos espacios. Ese dato decide dónde reforzar el equipo.
+
+## Una visita agendada de noche, sin vendedores
+
+Lomas de Angelópolis, en México, cuenta que su asistente [respondió las preguntas de un interesado durante la noche, tomó sus datos y programó la cita sin que interviniera el equipo](https://whatsappbusiness.com/es-la/resources/success-stories/lomas-de-angelopolis/). En tres meses reportó seis veces más citas. Una inmobiliaria mediana puede apuntar a lo mismo si el sistema ve la agenda real de cada asesor y la disponibilidad del inmueble. Sin esas dos conexiones, agenda visitas que después hay que mover.
+
+Praxia construye este proceso para [inmobiliarias](/industrias/inmobiliarias/): revisa el servicio de [CRM a medida](/servicios/crm-medida/).

@@ -11,6 +11,7 @@ tldr:
   - "Doce fotos en un orden fijo muestran el auto completo sin que nadie tenga que pedir más."
   - "Mostrar un defecto menor con foto genera más confianza que esconderlo."
   - "Precio, parte de pago y financiamiento en el anuncio filtran consultas."
+  - "Con seminuevos en varias sedes, un sistema único de fichas evita precios y datos distintos para el mismo auto."
 conversacion:
   negocio: "Seminuevos Valle Alto"
   mensajes:
@@ -39,7 +40,12 @@ faq:
   - pregunta: "¿Conviene un video?"
     respuesta: "Sí, un recorrido corto del exterior e interior con el motor encendido ayuda mucho, sobre todo para compradores que no pueden visitar pronto."
 fecha: 2026-11-10
-portadaAlt: "Camioneta 4x4 seminueva fotografiada de tres cuartos en el patio de una concesionaria"
+actualizado: 2026-12-28
+portadaAlt: "Camioneta usada estacionada en la calle"
+fuentes:
+  - titulo: "CarMax: resúmenes de reseñas con IA"
+    fuente: "Microsoft"
+    url: "https://www.microsoft.com/en/customers/story/1501304071775762777-carmax-retailer-azure-openai-service"
 ---
 
 El anuncio de un auto usado tiene que responder las preguntas del comprador antes de que las haga: año, versión, kilometraje con prueba, dueños, mantenimientos, detalles visibles, precio, parte de pago y financiamiento, más fotos en orden. Cada dato que falta es una consulta repetida o un comprador que se va desconfiando.
@@ -64,7 +70,7 @@ El anuncio de un auto usado tiene que responder las preguntas del comprador ante
 - [ ] Revisión de ingreso de la concesionaria, si se hizo.
 - [ ] Garantía de seminuevos, si la ofreces, y qué cubre.
 
-En el ejemplo de esta página, el comprador pregunta por mantenimientos y llantas, y las dos respuestas ya están en el anuncio. Eso convierte una consulta en una visita.
+Por ejemplo, un comprador pregunta por mantenimientos y llantas, y las dos respuestas ya están en el anuncio. Eso convierte una consulta en una visita.
 
 ## Condiciones de venta
 
@@ -106,4 +112,12 @@ Más las fotos de cualquier detalle visible. Luz natural, auto limpio, fondo des
 - [ ] Al cambiar el precio, se cambia en todos los canales.
 - [ ] Al venderse, se da de baja el mismo día en todos lados.
 
-Para que cada anuncio salga así sin depender de cada persona, revisa [contenido para concesionarias](/soluciones/concesionarias/contenido) y [cómo vender seminuevos más rápido](/blog/como-vender-autos-seminuevos-mas-rapido).
+## Cuando el stock de usados está en varias sedes
+
+Cada usado inmoviliza capital desde el día que entra. En un grupo conviene ver todos juntos con sus días en stock, el gasto de preparación acumulado, la sede donde están y las consultas recibidas. Un auto con veinte consultas y ninguna visita tiene un problema de anuncio o de precio. Otro sin consultas quizá se venda mejor en otra ciudad, y moverlo a tiempo sale más barato que rebajarlo.
+
+## Miles de fichas escritas con IA y revisadas por personas
+
+CarMax usó IA para resumir reseñas en 5,000 páginas de autos, un trabajo que [a mano habría tomado unos once años](https://www.microsoft.com/en/customers/story/1501304071775762777-carmax-retailer-azure-openai-service). Su equipo editorial siguió revisando los textos. Esa combinación es la que conviene en un grupo mediano con seminuevos en varias sedes: el sistema arma la ficha con los datos del ingreso y del taller, y una persona confirma que el auto es como se describe.
+
+Para seguir, lee [cómo vender seminuevos más rápido](/blog/como-vender-autos-seminuevos-mas-rapido). El alcance de este trabajo está en la página para [concesionarias](/industrias/concesionarias/) y en la de [ventas y marketing con IA](/servicios/ventas-marketing/).

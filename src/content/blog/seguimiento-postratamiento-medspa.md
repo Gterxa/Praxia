@@ -11,6 +11,7 @@ tldr:
   - "Los cuidados posteriores llegan por escrito el mismo día, no solo de palabra al salir."
   - "Cualquier respuesta que suene a molestia o reacción va directo a la profesional."
   - "El mismo seguimiento lleva a la siguiente sesión o al control en la fecha indicada."
+  - "Con cientos de tratamientos al mes, el sistema pregunta en los días que tocan y ordena lo urgente."
 conversacion:
   negocio: "Nívea Estética Médica"
   mensajes:
@@ -36,7 +37,12 @@ faq:
   - pregunta: "¿El mensaje puede decir qué tratamiento se hizo?"
     respuesta: "Conviene ser discreto: el mensaje va solo a la paciente, con su permiso, y sin detalles clínicos que no hagan falta."
 fecha: 2026-11-10
-portadaAlt: "Frascos de crema hidratante y protector solar en un tocador de medspa"
+actualizado: 2026-12-28
+portadaAlt: "Manos aplicándose crema"
+fuentes:
+  - titulo: "Mensajes automáticos después del alta hospitalaria"
+    fuente: "JAMA Network Open"
+    url: "https://doi.org/10.1001/jamanetworkopen.2022.38293"
 ---
 
 El seguimiento después de un tratamiento en un medspa funciona cuando la paciente no tiene que escribir primero. Un mensaje el mismo día con los cuidados por escrito, una pregunta unos días después sobre cómo se siente y un aviso antes del control hacen que se sienta acompañada. Y si responde con una molestia, la profesional se entera en el momento, no en la próxima cita.
@@ -73,7 +79,7 @@ Además de cuidar a la paciente, el seguimiento tiene tres efectos. Baja las que
 
 ## La privacidad de la paciente
 
-Los mensajes de seguimiento tratan información de salud. Se envían solo con el permiso de la paciente, a su número, y las respuestas se guardan con acceso restringido. Las reglas sobre datos de salud cambian según el país o el estado, así que conviene revisarlas con tu asesor legal. Lo detallamos en [fichas y consentimientos digitales para medspas](/soluciones/wellness/documentos).
+Los mensajes de seguimiento tratan información de salud. Se envían solo con el permiso de la paciente, a su número, y las respuestas se guardan con acceso restringido. Las reglas sobre datos de salud cambian según el país o el estado, así que conviene revisarlas con tu asesor legal.
 
 ## Cómo se conecta con la siguiente sesión
 
@@ -86,3 +92,13 @@ Con el tiempo, las respuestas de las pacientes forman un registro valioso para t
 ## Antes de empezar
 
 Reúne con tu profesional, para cada tratamiento, los cuidados posteriores, los días clave de seguimiento y las señales de alerta. Con esa lista se escriben los mensajes, se revisan con ella y se prueban antes de que lleguen a una paciente real. Para las indicaciones previas, mira [cómo enviar las indicaciones antes de un tratamiento](/blog/indicaciones-antes-tratamiento-whatsapp).
+
+## Dirección médica con vista de todas las sedes
+
+Las respuestas de las pacientes son información clínica y de calidad. En una cadena, la dirección médica debería ver cuántas molestias se reportan por tratamiento, equipo y profesional, sin esperar una queja formal. Una diferencia entre sedes puede señalar un equipo mal calibrado o una técnica que conviene revisar. El acceso a esas respuestas se limita al personal clínico, y administración ve solo cifras sin nombres.
+
+## Mensajes después del alta, medidos en un hospital
+
+En Pensilvania, un programa envió mensajes automáticos durante 30 días a pacientes dados de alta. [El grupo que los recibió tuvo menos probabilidades de volver al hospital](https://doi.org/10.1001/jamanetworkopen.2022.38293), y las respuestas preocupantes pasaban a una persona del equipo. Era un estudio de un solo programa de salud. Un medspa mediano puede tomar la estructura: sistema que pregunta en días fijos, y profesional que atiende lo que no se ve normal.
+
+El alcance de este trabajo está en la página para [centros de bienestar con varias sedes](/industrias/wellness/) y en la de [automatización del trabajo administrativo](/servicios/automatizacion-back-office/).

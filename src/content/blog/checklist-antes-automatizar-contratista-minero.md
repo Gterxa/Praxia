@@ -11,6 +11,7 @@ tldr:
   - "Los formatos de cada mina son el punto de partida, no un detalle."
   - "Mide el antes: sin eso, no sabrás si valió la pena."
   - "Define quién revisa lo que el sistema prepara antes de que salga a la mina."
+  - "En una empresa mediana, el sistema se ordena por áreas: operaciones, seguridad, recursos humanos y administración."
 conversacion:
   negocio: "Obras Civiles Mineras Chalhuanca"
   mensajes:
@@ -34,7 +35,12 @@ faq:
   - pregunta: "¿Qué pasa si la mina cambia sus formatos después?"
     respuesta: "Se ajusta. Por eso conviene trabajar con alguien que siga contigo después de entregar, no con quien instala y desaparece."
 fecha: 2026-11-10
-portadaAlt: "Gerente de contratista minera en su oficina con una pizarra donde anotó procesos y tiempos con marcador"
+actualizado: 2026-12-28
+portadaAlt: "Excavadora trabajando en una cantera"
+fuentes:
+  - titulo: "Asistente virtual con IA en Antamina (AVA), trabajo técnico TT-338"
+    fuente: "PERUMIN 37"
+    url: "https://perumin.com/perumin37/public/uploads/shares/programas-doc/foro-tis/salas/Mineria_4.0/TT-338%20Miner%C3%ADa%204.0.pdf"
 ---
 
 ## Por qué hacer esta lista antes
@@ -90,4 +96,14 @@ Los procesos que más vemos en contratistas mineros:
 
 ## Con esto, el diagnóstico es corto
 
-Si llegas al diagnóstico con esta lista, en una conversación podemos decirte qué automatizar primero, qué no conviene tocar todavía y qué retorno esperar de cada opción. Puedes empezar midiendo con la [calculadora de horas de papeleo](/calculadoras/horas-papeleo-contratista-minero) o leyendo [qué automatizar primero en una contratista minera](/blog/ia-contratistas-mineros-automatizar-primero).
+Si llegas al diagnóstico con esta lista, en una conversación podemos decirte qué automatizar primero, qué no conviene tocar todavía y qué retorno esperar de cada opción.
+
+## 7. Las áreas que tienen que estar en la mesa
+
+En una contratista mediana, el proyecto se traba cuando un área se entera al final. Es útil sentar desde el inicio a operaciones, seguridad, recursos humanos, mantenimiento, almacén y administración, y que cada una diga qué dato entrega y cuál necesita recibir. También hay que nombrar a un responsable con autoridad para decidir cuando dos áreas quieren cosas distintas. Sin esa persona, las reuniones se repiten.
+
+## Lo que hizo Antamina antes de encender su asistente
+
+El asistente AVA de Antamina no salió de un día para otro. El equipo documentó [diez etapas, una marcha blanca de tres semanas con 201 consultas y la participación de ciberseguridad desde el inicio](https://perumin.com/perumin37/public/uploads/shares/programas-doc/foro-tis/salas/Mineria_4.0/TT-338%20Miner%C3%ADa%204.0.pdf). Para una contratista mediana la lista es más corta, pero el orden es el mismo: definir el problema, juntar la información correcta, probar con un grupo y recién abrir el sistema a todas las cuadrillas.
+
+Lee también [qué automatizar primero en una contratista minera](/blog/ia-contratistas-mineros-automatizar-primero). El alcance de este trabajo está en la página para [contratistas mineras](/industrias/mineria/) y en la de [integración de sistemas](/servicios/integracion-sistemas/).

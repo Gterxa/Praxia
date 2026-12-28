@@ -11,6 +11,7 @@ tldr:
   - "Las preguntas de los DMs se repiten: horarios, precios, qué incluye, para quién es."
   - "Un comentario sin respuesta lo ven todos los que pasan por la publicación."
   - "El objetivo de cada conversación es una reserva, no una charla eterna."
+  - "Con varias profesionales y clases, el sistema responde con horarios reales y pasa los casos sensibles a una persona."
 conversacion:
   negocio: "Sattva Centro de Bienestar"
   mensajes:
@@ -42,7 +43,12 @@ faq:
   - pregunta: "¿Pasa la conversación a WhatsApp?"
     respuesta: "Si tú lo prefieres, sí: muchas veces la reserva se cierra en Instagram y los recordatorios llegan por WhatsApp."
 fecha: 2026-11-10
-portadaAlt: "Cuencos tibetanos sobre un mat de yoga en una sala de bienestar con luz natural"
+actualizado: 2026-12-28
+portadaAlt: "Manos sosteniendo un cuenco tibetano"
+fuentes:
+  - titulo: "Retiran un chatbot de salud que dio consejos dañinos"
+    fuente: "NPR"
+    url: "https://www.npr.org/sections/health-shots/2023/06/08/1181131532/eating-disorder-helpline-chatbot-disabled"
 ---
 
 Un centro de bienestar puede responder Instagram sin vivir pegado al celular si conecta un asistente a su cuenta profesional que conozca sus clases, terapias, cupos y horarios. Contesta DMs, respuestas a historias y comentarios con preguntas en el momento, y cada conversación termina con una reserva o con una persona de tu equipo, nunca en el vacío.
@@ -92,4 +98,12 @@ No debería mandar mensajes a todas tus seguidoras para vender un taller. Instag
 
 La persona que dirige el centro deja de contestar «¿es para principiantes?» veinte veces por semana y recupera tiempo para lo que hace mejor. Las clases se llenan con más anticipación porque las reservas se cierran cuando la clienta tiene el interés, no al día siguiente. Y aparece información útil: qué publicaciones generan más preguntas, qué clases se piden y no existen, en qué horarios hay demanda que no estás cubriendo.
 
-Esa información sirve para decidir qué contenido publicar, lo que desarrollamos en [publicaciones y reseñas para spas sin agencia](/soluciones/wellness/contenido). Para el proceso de atención completo, mira [consultas de spa respondidas a cualquier hora](/soluciones/wellness/atencion).
+## Una cuenta, varias sedes
+
+Muchas cadenas manejan una sola cuenta de Instagram para todos los locales. La primera pregunta útil es qué sede le queda mejor a la persona, porque de ahí dependen horarios, clases y precios. La conversación pasa luego a ese equipo con lo ya respondido. La gerencia ve cuántas consultas llegan de zonas donde no tiene local, un dato valioso al momento de elegir la próxima apertura.
+
+## Cuando un chatbot dio consejos que no debía
+
+En 2023, una organización estadounidense de ayuda en trastornos alimentarios [retiró su chatbot después de que diera consejos para bajar de peso](https://www.npr.org/sections/health-shots/2023/06/08/1181131532/eating-disorder-helpline-chatbot-disabled). Un centro de bienestar recibe por Instagram preguntas igual de sensibles. En una empresa mediana, el sistema debe tener temas prohibidos, respuestas revisadas y un paso inmediato a una persona cuando alguien menciona una condición de salud.
+
+Lo construimos a medida para [centros de bienestar con varias sedes](/industrias/wellness/), dentro de nuestro servicio de [ventas y marketing con IA](/servicios/ventas-marketing/).

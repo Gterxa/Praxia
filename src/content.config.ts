@@ -172,6 +172,8 @@ const blog = defineCollection({
     ciudad: ciudad.optional(),
     proceso: z.enum(PROCESOS).optional(),
     tipo: z.enum(['intencion', 'cuanto-cuesta', 'como', 'errores', 'checklist', 'guia']),
+    /** Páginas de terceros que respaldan los datos y el caso con el que se compara. */
+    fuentes: z.array(z.object({ titulo: z.string(), fuente: z.string(), url: z.url() })).min(1),
   }),
 });
 

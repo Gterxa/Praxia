@@ -11,6 +11,7 @@ tldr:
   - "Mandar fotos sin preguntar nada deja al asesor sin saber si el lead va en serio."
   - "Una propiedad vendida que sigue publicada genera frustración y trabajo inútil."
   - "Si la conversación no queda registrada, el lead se pierde cuando el asesor se va."
+  - "Con varios canales de entrada, un sistema muestra cada lead sin atender, venga del portal que venga."
 conversacion:
   negocio: "Solar Propiedades"
   mensajes:
@@ -39,7 +40,12 @@ faq:
   - pregunta: "¿Se pueden corregir estos errores sin automatizar?"
     respuesta: "Algunos sí, con disciplina y reglas. Pero responder en minutos a toda hora y registrar cada conversación es muy difícil de sostener a mano con volumen."
 fecha: 2026-11-10
-portadaAlt: "Celular con varios chats sin leer de interesados en propiedades sobre el escritorio vacío de un asesor"
+actualizado: 2026-12-28
+portadaAlt: "Cartel de casa en venta"
+fuentes:
+  - titulo: "Informe Legal Trends: 500 estudios puestos a prueba"
+    fuente: "Clio"
+    url: "https://www.clio.com/about/press/clio-latest-legal-trends-report/"
 ---
 
 Los siete errores que más operaciones le cuestan a una inmobiliaria en la atención de leads son: responder tarde, contestar sin datos, no preguntar, repartir sin criterio, no ofrecer alternativas, mantener publicado lo vendido y no registrar la conversación. Todos tienen arreglo.
@@ -72,7 +78,7 @@ Leads que llegan a un correo compartido y los toma quien los ve primero. Resulta
 
 Si la propiedad consultada ya no está o no calza, la conversación termina en «lo siento, ya se vendió». El interesado buscaba algo parecido y tú probablemente lo tienes.
 
-**Cómo corregirlo:** cuando la propiedad no está o no calza, ofrecer dos o tres parecidas en la misma respuesta, como en el ejemplo de esta página.
+**Cómo corregirlo:** cuando la propiedad no está o no calza, ofrecer dos o tres parecidas en la misma respuesta.
 
 ## 6. Mantener publicadas propiedades vendidas
 
@@ -98,4 +104,12 @@ Si la conversación vive solo en el WhatsApp personal del asesor, nadie más sab
 | Publicaciones vencidas | Baja el mismo día del cierre |
 | Sin registro | Número y registro de la inmobiliaria |
 
-Si quieres ver cuánto te cuesta el primer error con tus números, usa la [calculadora de leads perdidos](/calculadoras/leads-perdidos-inmobiliaria). Para la solución completa, revisa [atención de leads para inmobiliarias](/soluciones/inmobiliarias/atencion).
+## 8. Dos asesores de la misma empresa con precios distintos
+
+Pasa cuando cada proyecto maneja su propia lista y el interesado escribe por dos canales. Recibe dos precios y desconfía de ambos. Se evita con un precio vigente por unidad, descuentos con aprobador y un aviso cuando el mismo teléfono ya está siendo atendido por otra persona. En una empresa con varias salas, esa última regla previene además las discusiones por la comisión.
+
+## Casi la mitad no contestó el teléfono
+
+Clio probó a 500 estudios de abogados como cliente encubierto: [solo el 40 % contestó las llamadas, contra 56 % en 2019](https://www.clio.com/about/press/clio-latest-legal-trends-report/). Los servicios de alto valor suelen creer que el cliente insistirá. No insiste. Una inmobiliaria mediana puede hacerse la misma prueba un sábado por la tarde y revisar en su sistema qué pasó con ese lead: quién lo tomó, cuánto tardó y qué le ofreció.
+
+El alcance de este trabajo está en la página para [inmobiliarias](/industrias/inmobiliarias/) y en la de [recepcionistas con IA](/servicios/recepcionistas-ia/).

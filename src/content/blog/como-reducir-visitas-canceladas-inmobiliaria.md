@@ -10,7 +10,8 @@ tldr:
   - "La visita que se cae sin aviso cuesta el traslado del asesor y la hora que pudo usar con otro interesado."
   - "La mayoría de ausencias se previenen con dos mensajes: confirmación del día anterior y recordatorio el mismo día."
   - "Darle al interesado una forma fácil de cancelar es mejor que enterarse en la puerta."
-  - "Una visita bien calificada y agendada pronto se cae mucho menos que una agendada para dentro de diez días."
+  - "Una visita bien calificada y agendada pronto tiene menos motivos para caerse que una agendada para dentro de diez días."
+  - "Con muchas visitas por semana, el sistema confirma con comprador, propietario y asesor sin llamadas de ida y vuelta."
 conversacion:
   negocio: "Brisa Marina Inmuebles"
   mensajes:
@@ -39,7 +40,12 @@ faq:
   - pregunta: "¿Y si el que cancela es el propietario?"
     respuesta: "También pasa. Se le confirma al propietario igual que al interesado, y si cancela, el interesado recibe aviso con tiempo y otro horario."
 fecha: 2026-11-10
-portadaAlt: "Lobby de un edificio frente al mar con una asesora esperando junto al ascensor"
+actualizado: 2026-12-28
+portadaAlt: "Lobby de un edificio con escalera y paredes blancas"
+fuentes:
+  - titulo: "Ensayo clínico: el texto del recordatorio y las faltas a citas"
+    fuente: "PLOS ONE"
+    url: "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0137306"
 ---
 
 Las visitas a inmuebles se caen menos cuando el interesado confirma el día anterior, recibe un recordatorio el mismo día con la ubicación exacta y puede avisar fácil si no llega. La mayoría de ausencias no son mala fe: son olvido o un cambio de planes que nadie le dio la oportunidad de contar.
@@ -67,7 +73,7 @@ Un mensaje simple con día, hora y dirección, que pida confirmar, cambiar o can
 
 ### 3. Recuerda el mismo día
 
-Unas horas antes, otro mensaje corto con la ubicación, el nombre del asesor y cómo entrar. En el ejemplo de esta página, ese mensaje permite que la interesada avise que llega tarde en vez de no llegar.
+Unas horas antes, otro mensaje corto con la ubicación, el nombre del asesor y cómo entrar. Ese mensaje permite que la interesada avise que llega tarde en vez de no llegar.
 
 ### 4. Haz fácil cancelar
 
@@ -79,7 +85,7 @@ Dirección exacta con mapa, referencia, si hay estacionamiento, a quién pregunt
 
 ### 6. Califica antes de agendar
 
-Una visita con alguien que sabe para qué busca, para cuándo y cómo pagará se cae mucho menos. Más detalle en [cómo calificar leads inmobiliarios](/blog/como-calificar-leads-inmobiliarios).
+Una visita con alguien que sabe para qué busca, para cuándo y cómo pagará tiene menos motivos para caerse. Más detalle en [cómo calificar leads inmobiliarios](/blog/como-calificar-leads-inmobiliarios).
 
 ## El flujo completo de mensajes
 
@@ -95,4 +101,14 @@ Una visita con alguien que sabe para qué busca, para cuándo y cómo pagará se
 
 Todos estos mensajes salen solos según la agenda de cada asesor. Si el interesado cambia el horario, se ofrecen opciones libres y se actualiza la agenda. Si cancela, el horario se libera. Si no responde, el asesor recibe un aviso. El asesor no escribe ninguno de estos mensajes: solo se entera de lo que cambia.
 
-Para ver el servicio completo, revisa la [agenda de visitas para inmobiliarias](/soluciones/inmobiliarias/citas). Y si quieres saber qué otras cosas hacen que una visita no termine en venta, lee [errores en las visitas a inmuebles](/blog/errores-visitas-inmuebles).
+Y si quieres saber qué otras cosas hacen que una visita no termine en venta, lee [errores en las visitas a inmuebles](/blog/errores-visitas-inmuebles).
+
+## Lo que ve un jefe con veinte asesores
+
+La tasa de cancelación por asesor, por proyecto y por canal cuenta historias distintas. Un asesor con muchas visitas caídas quizá agenda sin calificar. Un proyecto con muchas puede tener mala señalización o un acceso complicado. Un portal con muchas trae curiosos. Con el dato separado, cada causa tiene su responsable: el jefe de ventas, el encargado del proyecto o marketing.
+
+## El recordatorio, puesto a prueba
+
+En un ensayo con pacientes de Londres, cambiar el texto del recordatorio bajó las faltas [de 11.1 % a 8.4 %; el que funcionó decía cuánto costaba la cita perdida](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0137306). La visita a un inmueble no es una consulta médica, pero la idea se puede probar: un mensaje concreto, con dirección, hora y el asesor que espera. En una inmobiliaria mediana, el sistema lo envía y mide cuál versión reduce más cancelaciones.
+
+Mira qué construimos para [inmobiliarias](/industrias/inmobiliarias/) y cómo funciona nuestro servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

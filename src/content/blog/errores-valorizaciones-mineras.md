@@ -11,6 +11,7 @@ tldr:
   - "Las paradas sin evidencia son la fuente más común de recortes."
   - "Aplicar mal una condición del contrato (mínimos, tarifas, reajustes) genera rechazo inmediato."
   - "El formato y la forma de presentación también se revisan, no solo los números."
+  - "En una contratista mediana, el sistema debe validar metrados y tarifas antes de que la valorización salga."
 conversacion:
   negocio: "Relleno Hidráulico Andino"
   mensajes:
@@ -34,7 +35,12 @@ faq:
   - pregunta: "¿Quién debería armar la valorización?"
     respuesta: "Alguien que conozca bien el contrato. Pero si los partes diarios están limpios, el armado es una suma y la revisión es lo que importa."
 fecha: 2026-11-10
-portadaAlt: "Hoja de valorización impresa con observaciones marcadas en rojo sobre un escritorio junto a un casco"
+actualizado: 2026-12-28
+portadaAlt: "Hoja con números y correcciones en rojo"
+fuentes:
+  - titulo: "Cómo una hoja de cálculo dejó fuera 15,841 resultados en Inglaterra"
+    fuente: "The Guardian"
+    url: "https://www.theguardian.com/politics/2020/oct/05/how-excel-may-have-caused-loss-of-16000-covid-tests-in-england"
 ---
 
 ## La valorización hereda los errores del mes
@@ -84,3 +90,13 @@ Un error de un mes que no se corrigió se repite en el siguiente, o se acumula e
 | Arrastre | Revisión del mes anterior antes de cerrar el actual |
 
 Para el proceso completo, lee [automatizar las valorizaciones mineras](/blog/automatizar-valorizaciones-mineras) y [cómo cobrarlas a tiempo](/blog/cobrar-valorizaciones-mineras-tiempo).
+
+## Quién responde por cada línea
+
+En una empresa con varias áreas, la valorización junta datos ajenos: horas de operaciones, disponibilidad de mantenimiento, metrados de topografía y tarifas de contratos. Cuando la minera observa una línea, se pierde tiempo averiguando de quién es. Asignar un responsable por tipo de dato y guardar el origen de cada cifra permite responder con el documento correcto, sin rearmar todo el expediente del mes.
+
+## Un error de formato que nadie notó
+
+Los 15,841 resultados que faltaron en el conteo de Inglaterra en 2020 [se perdieron al pasar de un archivo a otro](https://www.theguardian.com/politics/2020/oct/05/how-excel-may-have-caused-loss-of-16000-covid-tests-in-england), no en el laboratorio. En una valorización pasa algo parecido cuando el parte se copia a una hoja, la hoja a otra y esa a la carta para la mina. Cada copia es una oportunidad de perder horas trabajadas. Para una contratista mediana, el arreglo es que el dato se escriba una vez y el sistema lo lleve hasta el final.
+
+Mira qué construimos para [contratistas mineras](/industrias/mineria/) y cómo funciona nuestro servicio de [integración de sistemas](/servicios/integracion-sistemas/).

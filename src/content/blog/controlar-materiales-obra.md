@@ -11,6 +11,7 @@ tldr:
   - "La foto de la guía de remisión, con las cantidades recibidas, es el registro mínimo."
   - "Comparar consumo contra presupuesto por partida te avisa de desperdicios a tiempo."
   - "El pedido de reposición sale antes de que el material se acabe y pare la cuadrilla."
+  - "Con varios almacenes de obra, un sistema une pedido, guía y consumo, y avisa antes de que falte."
 conversacion:
   negocio: "Constructora Tupac Yupanqui"
   mensajes:
@@ -34,7 +35,12 @@ faq:
   - pregunta: "¿Puedo conectarlo con mi proveedor?"
     respuesta: "Si tu proveedor envía guías electrónicas o correos con el detalle, el sistema puede leerlos. Si no, la foto de la guía en obra es suficiente."
 fecha: 2026-11-10
-portadaAlt: "Camión descargando varillas de fierro en una obra mientras un almacenero cuenta con una guía de remisión en la mano"
+actualizado: 2026-12-28
+portadaAlt: "Obreros sobre la malla de fierro de una losa"
+fuentes:
+  - titulo: "Construction Disconnected: en qué se va el tiempo en obra"
+    fuente: "Autodesk y FMI"
+    url: "https://www.autodesk.com/blogs/construction/construction-disconnected-fmi-report/"
 ---
 
 ## De dónde salen los faltantes
@@ -83,4 +89,12 @@ Cada vez que material sale de una obra a otra, se registra. Si no, el inventario
 
 Comparar la guía contra el pedido cuando el residente manda la foto, registrar el material en su obra, sumar consumos del parte diario, avisar cuando una partida consume de más y cuando un material está por acabarse. El conteo físico sigue siendo de tu gente en obra.
 
-Revisa [cómo hacer el parte diario sin papel](/blog/parte-diario-obra-sin-papel) o el proceso en [parte diario y avance para constructoras](/soluciones/constructoras/reportes).
+## El recorrido completo, del pedido a la factura
+
+En una empresa con oficina de compras y almacenes por obra, el control se logra comparando tres documentos: la orden de compra, la guía recibida y la factura del proveedor. Cuando los tres coinciden, administración paga. Cuando no, alguien tiene que explicar la diferencia antes del pago. También conviene ver el stock de todas las obras juntas, porque lo que sobra en una suele estar pidiéndose en otra.
+
+## Lo que cuesta corregir tarde
+
+En Estados Unidos, el estudio de FMI y Autodesk calculó que las actividades no productivas en obra costaron [más de 177 mil millones de dólares en mano de obra solo en 2018](https://www.autodesk.com/blogs/construction/construction-disconnected-fmi-report/), y el retrabajo está entre ellas. Un material que falta o que llegó distinto termina ahí. Para una constructora mediana, un sistema que cruce pedido, guía, almacén y partida avisa del faltante cuando todavía se puede comprar.
+
+Te puede servir [cómo hacer el parte diario sin papel](/blog/parte-diario-obra-sin-papel). Lo construimos a medida para [constructoras](/industrias/constructoras/), dentro de nuestro servicio de [integración de sistemas](/servicios/integracion-sistemas/).

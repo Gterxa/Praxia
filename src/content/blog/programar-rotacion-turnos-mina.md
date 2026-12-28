@@ -11,6 +11,7 @@ tldr:
   - "Pide confirmación explícita días antes, no asumas que el trabajador vio el mensaje."
   - "Cruza la lista del bus con los vencimientos de documentos antes de cerrarla."
   - "Ten una lista de reemplazos lista desde antes, no la armes el día del embarque."
+  - "Con regímenes distintos por unidad, un sistema de turnos muestra los huecos semanas antes del embarque."
 conversacion:
   negocio: "Construcciones Mineras Apurímac"
   mensajes:
@@ -34,7 +35,12 @@ faq:
   - pregunta: "¿El trabajador puede ver su calendario?"
     respuesta: "Sí. Puede preguntar por WhatsApp su próxima subida y bajada y recibe la respuesta con la fecha y el punto de embarque."
 fecha: 2026-11-10
-portadaAlt: "Bus de personal minero estacionado al amanecer con trabajadores subiendo sus maletas y un supervisor con una lista"
+actualizado: 2026-12-28
+portadaAlt: "Bus al amanecer con pasajeros en la vereda"
+fuentes:
+  - titulo: "Empleo directo en la minería peruana por tipo de empleador"
+    fuente: "Energiminas, con datos del Minem"
+    url: "https://energiminas.com/2025/07/18/mineria-empleo-de-manera-directa-un-total-de-256-134-trabajadores-en-mayo/"
 ---
 
 ## El problema no es el calendario
@@ -76,4 +82,12 @@ Los cambios entre trabajadores pasan siempre. Que se pidan por escrito y se refl
 
 Todo lo anterior se hace hoy por llamadas y mensajes uno por uno, muchas veces de noche. Un sistema conectado al calendario manda los avisos, recibe las confirmaciones por WhatsApp, cruza con los documentos y le presenta al supervisor la lista de faltantes con sus posibles reemplazos. El supervisor solo decide.
 
-Revisa el proceso completo en [exámenes, inducciones y subidas a mina](/soluciones/mineria/citas) y lee los [errores más comunes en la gestión de turnos](/blog/errores-gestion-turnos-mina).
+## La rotación como dato central de la empresa
+
+De la rotación dependen el transporte, el campamento, la alimentación, la planilla y los exámenes médicos. En una contratista con cientos de personas conviene que sea la fuente y que las demás áreas lean de ahí. La gerencia puede ver además la cobertura por puesto crítico: si hay dos operadores para un equipo que necesita tres, se sabe con semanas de anticipación y no la madrugada de la subida.
+
+## Un mercado donde siete de cada diez puestos son de contratistas
+
+El boletín minero de mayo de 2025 registró que [las contratistas y conexas concentraban el 71.2 % de los puestos directos](https://energiminas.com/2025/07/18/mineria-empleo-de-manera-directa-un-total-de-256-134-trabajadores-en-mayo/). Con esa demanda, reemplazar a alguien de un día para otro es difícil. Una contratista mediana necesita que su sistema de rotación avise con semanas de anticipación quién tiene el examen por vencer, quién pidió permiso y qué puesto queda sin relevo, para buscar gente con tiempo.
+
+Lee también los [errores más comunes en la gestión de turnos](/blog/errores-gestion-turnos-mina). Praxia construye este proceso para [contratistas mineras](/industrias/mineria/): revisa el servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

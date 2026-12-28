@@ -11,6 +11,7 @@ tldr:
   - "Confirmar antes de despachar filtra pedidos falsos, impulsivos o con datos errados."
   - "La dirección y el horario se validan en la misma conversación, no el día de la entrega."
   - "Los pedidos sin confirmar esperan; no salen con la esperanza de que alguien esté."
+  - "Con cientos de pedidos contra entrega, el sistema confirma antes de despachar y separa los dudosos."
 conversacion:
   negocio: "Fiera Fitness Store"
   mensajes:
@@ -39,7 +40,12 @@ faq:
   - pregunta: "¿Y si la dirección es confusa?"
     respuesta: "Se le pide una referencia o la ubicación por WhatsApp en la misma conversación, antes de que el pedido salga."
 fecha: 2026-11-10
-portadaAlt: "Paquete con mancuernas listo para despacho junto a una guía de envío contra entrega"
+actualizado: 2026-12-28
+portadaAlt: "Par de mancuernas sobre el piso"
+fuentes:
+  - titulo: "Recordatorios por mensaje para asistir a citas de salud"
+    fuente: "Cochrane"
+    url: "https://www.cochrane.org/CD007458/COMMUN_mobile-phone-messaging-reminders-for-attendance-at-healthcare-appointments"
 ---
 
 Confirmar los pedidos contra entrega por WhatsApp es escribirle a cada cliente apenas compra para que confirme qué pidió, dónde lo recibe, a qué hora hay alguien y cómo va a pagar, y despachar solo los que responden. Es una de las automatizaciones más simples y de las que más plata ahorran en tiendas de Latinoamérica, donde el pago contra entrega sigue siendo muy común.
@@ -89,7 +95,7 @@ El mensaje de confirmación es una buena oportunidad para ofrecer, sin presión,
 - Cuántos de los despachados volvieron sin entregarse, antes y después de confirmar.
 - Cuántos clientes eligieron pagar por adelantado cuando se les ofreció.
 
-Si después de unas semanas los pedidos que vuelven bajan, la confirmación se está pagando sola. Este proceso es parte de la [atención de preventa para tiendas online](/soluciones/ecommerce/atencion), y conecta con el [«¿dónde está mi pedido?» automático](/blog/automatizar-donde-esta-mi-pedido) para los días siguientes.
+Si después de unas semanas los pedidos que vuelven bajan, la confirmación se está pagando sola.
 
 ## El tono del mensaje
 
@@ -98,3 +104,13 @@ La confirmación no debería sonar a sospecha. «Necesitamos verificar tu pedido
 ## Clientes que repiten el problema
 
 Algunos clientes acumulan pedidos que no reciben o no pagan. Con el registro de confirmaciones y entregas, se pueden identificar y pedirles pago anticipado para sus próximas compras. Es una regla que conviene escribir y aplicar igual a todos, para que no parezca un trato arbitrario.
+
+## El dato que le sirve a operaciones y a finanzas
+
+Con cientos de pedidos contra entrega al día, conviene mirar los rechazos por zona, producto, courier y campaña. Una zona con muchos puede pasar a pago anticipado. Una campaña con muchos trae curiosos. Finanzas necesita además conciliar lo que el courier cobró con lo que depositó, pedido por pedido. Si la confirmación, la entrega y el depósito comparten el número de orden, esa conciliación se vuelve sencilla.
+
+## Confirmar funciona cuando es fácil responder
+
+Una revisión de Cochrane con ocho ensayos mostró que [un recordatorio por mensaje mejora la asistencia tanto como una llamada](https://www.cochrane.org/CD007458/COMMUN_mobile-phone-messaging-reminders-for-attendance-at-healthcare-appointments). Eran citas médicas. La entrega contra pago también es una cita: alguien tiene que estar y querer recibir. En una tienda mediana, el sistema confirma dirección, monto y horario antes de despachar, y separa los pedidos sin respuesta para que una persona decida qué hacer.
+
+Lee también el [«¿dónde está mi pedido?» automático](/blog/automatizar-donde-esta-mi-pedido). Lo construimos a medida para [marcas que venden en línea](/industrias/ecommerce/), dentro de nuestro servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

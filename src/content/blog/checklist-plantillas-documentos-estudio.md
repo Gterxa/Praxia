@@ -11,6 +11,7 @@ tldr:
   - "Cada dato que cambia entre clientes se marca: nombre, documento, dirección, montos, fechas."
   - "Las cláusulas que a veces van y a veces no se anotan con la regla que decide cuándo."
   - "Cada plantilla tiene un abogado responsable que la actualiza cuando cambia una norma."
+  - "Con muchos abogados, un sistema con una sola versión vigente evita modelos viejos en cada computadora."
 conversacion:
   negocio: "Estudio Salas Laboral Empresarial"
   mensajes:
@@ -39,7 +40,12 @@ faq:
   - pregunta: "¿Las plantillas pueden estar en Word?"
     respuesta: "Sí. Es lo más común y funciona bien una vez ordenadas."
 fecha: 2026-11-10
-portadaAlt: "Carpeta de plantillas de contratos laborales abierta en una pantalla con campos resaltados"
+actualizado: 2026-12-28
+portadaAlt: "Persona escribiendo en una laptop junto a un contrato"
+fuentes:
+  - titulo: "Barros & Errázuriz: IA con reglas de confidencialidad"
+    fuente: "Harvey"
+    url: "https://www.harvey.ai/customers/barros-errazuriz"
 ---
 
 ## El estado real de las plantillas en un estudio
@@ -73,7 +79,7 @@ En casi todos los estudios, la carpeta de modelos es un archivo histórico más 
 ## 4. Variantes
 
 - [ ] Si un documento tiene versiones muy distintas (arrendamiento de vivienda o comercial; contrato a plazo fijo o indeterminado), tratarlas como plantillas separadas.
-- [ ] Definir la pregunta que decide qué variante usar, como en el ejemplo: ¿es a plazo fijo?, ¿cuál es la causa?
+- [ ] Definir la pregunta que decide qué variante usar: ¿es a plazo fijo?, ¿cuál es la causa?
 
 ## 5. Responsable
 
@@ -95,7 +101,7 @@ En casi todos los estudios, la carpeta de modelos es un archivo histórico más 
 
 ## Qué viene después
 
-Con las plantillas ordenadas, la automatización se arma rápido: el cliente entrega sus datos de forma guiada, el borrador sale de la versión vigente y el abogado revisa. El proceso completo está en [documentos legales desde tu plantilla, revisados por un abogado](/soluciones/abogados/documentos). Y para no caer en los tropiezos típicos, lee [errores al automatizar documentos legales](/blog/errores-automatizar-documentos-legales).
+Con las plantillas ordenadas, la automatización se arma rápido: el cliente entrega sus datos de forma guiada, el borrador sale de la versión vigente y el abogado revisa. Y para no caer en los tropiezos típicos, lee [errores al automatizar documentos legales](/blog/errores-automatizar-documentos-legales).
 
 ## Un consejo práctico
 
@@ -118,3 +124,13 @@ Una carpeta única, con permisos de edición solo para los responsables, y una n
 ## Lo que gana el estudio aunque no automatice
 
 Una biblioteca ordenada ayuda a cualquier abogado nuevo a trabajar desde el primer día con los modelos correctos, reduce el tiempo de revisión entre colegas y deja al estudio preparado para cuando quiera automatizar. Es trabajo que se hace una vez y rinde por años.
+
+## Gobernar las plantillas entre varias áreas
+
+Con varias áreas de práctica, una cláusula común (confidencialidad, solución de controversias, protección de datos) aparece en decenas de modelos. Si cada equipo la edita por su lado, el estudio firma versiones distintas de la misma idea. Conviene mantener esas cláusulas una sola vez, con un socio responsable, y que los modelos las tomen de ahí. Cuando cambia la norma, se actualiza un texto y no cuarenta.
+
+## Del modelo suelto al estándar de la firma
+
+Barros & Errázuriz, en Chile, contó que sus abogados [gastaban demasiado tiempo en investigación repetitiva y en estandarizar plantillas](https://www.harvey.ai/customers/barros-errazuriz). Le ocurre a cualquier estudio que creció guardando modelos en la computadora de cada uno. En un estudio mediano, el sistema debe tener una sola versión vigente por documento, con dueño y fecha de revisión, para que nadie copie una cláusula derogada de un caso de hace tres años.
+
+El alcance de este trabajo está en la página para [estudios de abogados](/industrias/legal/) y en la de [automatización del trabajo administrativo](/servicios/automatizacion-back-office/).

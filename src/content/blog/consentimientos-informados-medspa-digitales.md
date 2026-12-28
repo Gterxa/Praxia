@@ -11,6 +11,7 @@ tldr:
   - "Enviado antes de la cita, la paciente lo lee tranquila y llega con sus preguntas."
   - "Cada aceptación queda registrada con fecha, hora y versión del texto."
   - "Las reglas cambian por país y estado: el texto y el formato los valida tu asesor legal."
+  - "En un medspa mediano, el sistema impide atender sin el consentimiento correcto y guarda cada versión firmada."
 conversacion:
   negocio: "Ánfora Medicina Estética"
   mensajes:
@@ -39,7 +40,12 @@ faq:
   - pregunta: "¿Quién puede ver los consentimientos firmados?"
     respuesta: "Solo las personas que tú autorices, normalmente la profesional y la dirección médica. Se guardan separados de las conversaciones generales."
 fecha: 2026-11-10
-portadaAlt: "Mano de una paciente leyendo un documento en el celular en la sala de espera de una clínica estética"
+actualizado: 2026-12-28
+portadaAlt: "Especialista y paciente revisando juntas un documento"
+fuentes:
+  - titulo: "Multas de la autoridad de datos personales en 2023"
+    fuente: "Ministerio de Justicia y Derechos Humanos del Perú"
+    url: "https://www.gob.pe/institucion/minjus/noticias/893316-autoridad-nacional-de-proteccion-de-datos-personales-impuso-multas-por-mas-de-s-7-6-millones-durante-el-2023"
 ---
 
 Manejar los consentimientos informados de un medspa en digital significa que la paciente recibe el documento antes de su cita, lo lee en su celular con calma, lo acepta o lo firma en el formato que tu asesor legal definió, y queda guardado en su historia con fecha, hora y versión del texto. La profesional lo ve antes de empezar y la recepción deja de perseguir firmas en papel.
@@ -66,7 +72,7 @@ Este es el punto que no se salta: la validez de un consentimiento digital depend
 
 ## Las preguntas de la paciente valen
 
-Cuando el consentimiento llega antes, la paciente lo lee y aparecen preguntas. Eso es bueno. En el ejemplo de esta página, la paciente pregunta por los efectos mencionados y la doctora le responde antes de la cita. La paciente llega más tranquila, la conversación en el consultorio es más corta y el consentimiento cumple su función.
+Cuando el consentimiento llega antes, la paciente lo lee y aparecen preguntas. Eso es bueno. Por ejemplo, una paciente pregunta por los efectos mencionados y la doctora le responde antes de la cita. La paciente llega más tranquila, la conversación en el consultorio es más corta y el consentimiento cumple su función.
 
 El asistente nunca responde esas preguntas por su cuenta: las pasa a la profesional. Las dudas sobre riesgos o efectos son clínicas.
 
@@ -90,8 +96,18 @@ Menos tiempo de recepción persiguiendo firmas, menos papel, consentimientos que
 
 ## Cómo empezar
 
-Reúne tus consentimientos actuales, uno por tratamiento, y revísalos con tu asesor para confirmar el formato de aceptación que necesitas. Con eso se arma el flujo. Para ver cómo encaja con la ficha de salud y las indicaciones, mira [fichas y consentimientos digitales para medspas](/soluciones/wellness/documentos), y para las indicaciones previas, [cómo enviar las indicaciones antes de un tratamiento](/blog/indicaciones-antes-tratamiento-whatsapp).
+Reúne tus consentimientos actuales, uno por tratamiento, y revísalos con tu asesor para confirmar el formato de aceptación que necesitas. Con eso se arma el flujo.
 
 ## Pacientes que hablan otro idioma
 
 En medspas con pacientes que hablan inglés y español, el consentimiento tiene que estar en el idioma que la paciente entiende. Un documento en un idioma que no domina no cumple su función. Si tu centro atiende en los dos idiomas, cada consentimiento necesita su versión revisada en cada idioma, y la paciente recibe la que corresponde según cómo se comunica con el centro. Lo desarrollamos en [cómo atender en inglés y español en un medspa](/blog/atender-clientas-ingles-espanol-medspa).
+
+## Controlar versiones en una cadena
+
+Con varios locales y profesionales, el riesgo es que circulen textos distintos del mismo consentimiento. La dirección médica y legal deben aprobar una versión por tratamiento, y el sistema debe usar solo la vigente y guardar cuál firmó cada paciente. La gerencia puede revisar, sin abrir datos clínicos, cuántas citas de mañana siguen sin firma en cada sede. El acceso al documento queda para el equipo autorizado.
+
+## Datos de salud y permisos en la mira
+
+En 2023, la autoridad peruana de datos personales [fiscalizó a 336 entidades e impuso multas por más de S/ 7.6 millones](https://www.gob.pe/institucion/minjus/noticias/893316-autoridad-nacional-de-proteccion-de-datos-personales-impuso-multas-por-mas-de-s-7-6-millones-durante-el-2023). Un consentimiento informado contiene justo la información más delicada: antecedentes, medicación, fotos. En un medspa mediano, el sistema debe guardar qué versión firmó cada clienta, quién puede verla y para qué se autorizó el uso de imágenes, separado del permiso para mandar promociones.
+
+Lee también [cómo enviar las indicaciones antes de un tratamiento](/blog/indicaciones-antes-tratamiento-whatsapp). El alcance de este trabajo está en la página para [centros de bienestar con varias sedes](/industrias/wellness/) y en la de [automatización del trabajo administrativo](/servicios/automatizacion-back-office/).

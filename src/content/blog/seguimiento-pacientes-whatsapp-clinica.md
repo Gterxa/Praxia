@@ -11,6 +11,7 @@ tldr:
   - "En tratamientos por sesiones, el paciente recibe la siguiente cita antes de terminar la actual."
   - "Después de un procedimiento, una pregunta simple detecta a tiempo al paciente que no está bien."
   - "Coordinación ve la lista de quién no respondió y decide a quién llamar."
+  - "Con muchos pacientes en control, el sistema envía las preguntas del médico y muestra primero lo urgente."
 conversacion:
   negocio: "Centro de Fertilidad y Ginecología Aurora"
   mensajes:
@@ -39,7 +40,12 @@ faq:
   - pregunta: "¿Necesito un sistema nuevo?"
     respuesta: "No necesariamente. Si tu agenda o tu sistema médico guarda la fecha del próximo control, se lee de ahí. Si no, se registra en un lugar simple que tu equipo ya usa."
 fecha: 2026-11-10
-portadaAlt: "Paciente leyendo en el celular un aviso de su control anual mientras toma café"
+actualizado: 2026-12-28
+portadaAlt: "Hombre leyendo su celular en el desayuno"
+fuentes:
+  - titulo: "Mensajes automáticos después del alta hospitalaria"
+    fuente: "JAMA Network Open"
+    url: "https://doi.org/10.1001/jamanetworkopen.2022.38293"
 ---
 
 ## El paciente que no vuelve no se fue: se olvidó
@@ -72,7 +78,7 @@ Si tu clínica no tiene esa costumbre, el primer paso del proyecto es ese, no la
 
 ## Cómo encaja con lo demás
 
-El seguimiento usa la misma agenda que los recordatorios y el mismo WhatsApp que la atención. Por eso conviene pensarlo junto. El detalle del proceso está en [seguimiento de pacientes para clínicas](/soluciones/clinicas/seguimiento), y si tienes muchos pacientes que no vienen hace tiempo, lee [cómo reactivar pacientes inactivos](/blog/como-reactivar-pacientes-inactivos).
+El seguimiento usa la misma agenda que los recordatorios y el mismo WhatsApp que la atención. Por eso conviene pensarlo junto.
 
 ## Cómo suena un buen mensaje, y cómo suena uno malo
 
@@ -91,3 +97,13 @@ También importa la frecuencia. Un aviso cuando toca y, si no hay respuesta, un 
 - El permiso del paciente para escribirle por WhatsApp, pedido al registrarlo.
 
 Con esas cinco cosas, el seguimiento se arma en poco tiempo y empieza a mostrar resultados apenas llegan las primeras fechas de control.
+
+## El seguimiento cuando el paciente pasa por varias especialidades
+
+Un mismo paciente puede tener un control con cardiología, una serie de fisioterapia y un examen anual pendiente. Si cada área lleva su lista, recibirá avisos desordenados o ninguno. Un plan único por paciente, con la fecha, el área responsable y el motivo indicado por el profesional, permite agrupar citas en un mismo día. La gerencia ve cuántos controles indicados se cumplen y en qué especialidad se pierden más.
+
+## Treinta días de mensajes, medidos
+
+El programa de Pensilvania escribía a los pacientes [con menor frecuencia a medida que pasaban los 30 días desde el alta](https://doi.org/10.1001/jamanetworkopen.2022.38293), y derivaba al consultorio lo que lo necesitaba. Los resultados fueron buenos, en un solo sistema de salud. En una clínica mediana, el médico define el calendario y las preguntas, y el sistema las envía, ordena las respuestas y muestra primero a quien no se siente bien.
+
+Lee también [cómo reactivar pacientes inactivos](/blog/como-reactivar-pacientes-inactivos). El alcance de este trabajo está en la página para [clínicas privadas](/industrias/clinicas/) y en la de [CRM a medida](/servicios/crm-medida/).

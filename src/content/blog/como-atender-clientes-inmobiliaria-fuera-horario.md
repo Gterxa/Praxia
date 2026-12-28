@@ -11,6 +11,7 @@ tldr:
   - "El mensaje de «te respondemos el lunes» no evita que el interesado le escriba a otra inmobiliaria."
   - "Los turnos nocturnos funcionan, pero desgastan al equipo y no cubren todas las horas."
   - "Una IA puede responder datos, calificar y agendar a cualquier hora, y dejar lo demás para la mañana."
+  - "En una inmobiliaria mediana, el sistema atiende de noche y deja cada caso listo para el asesor correcto."
 conversacion:
   negocio: "Rincón Verde Propiedades"
   mensajes:
@@ -42,7 +43,12 @@ faq:
   - pregunta: "¿Funciona también para inquilinos actuales que escriben de noche?"
     respuesta: "Puede tomar el reclamo, pedir fotos si es un desperfecto y avisar al responsable. Las urgencias reales se derivan a un número de emergencia que tú defines."
 fecha: 2026-11-10
-portadaAlt: "Persona revisando departamentos en su celular desde el sofá un domingo en la noche"
+actualizado: 2026-12-28
+portadaAlt: "Hombre en el sofá de su casa revisando el celular"
+fuentes:
+  - titulo: "Lomas de Angelópolis: respuesta inmediata a interesados"
+    fuente: "WhatsApp Business"
+    url: "https://whatsappbusiness.com/es-la/resources/success-stories/lomas-de-angelopolis/"
 ---
 
 Para atender a quien escribe fuera de horario tienes tres caminos: turnos de asesores, un mensaje automático que promete respuesta o una IA que conversa con los datos de tus propiedades y agenda visitas. Solo la tercera resuelve la consulta en el momento sin poner a tu equipo a trabajar de noche.
@@ -80,7 +86,7 @@ Para esas, la IA toma los datos, le dice al interesado cuándo lo contactarán y
 
 ## Ajustar los horarios de visita a cuándo puede el interesado
 
-El ejemplo de esta página muestra algo que se repite: muchos interesados solo pueden visitar después del trabajo o el fin de semana. Si tus asesores solo muestran propiedades de lunes a viernes en horario de oficina, pierdes a ese público. Algunas inmobiliarias asignan uno o dos asesores a horarios extendidos ciertos días, y la IA ofrece esos horarios a quien los necesita.
+Muchos interesados solo pueden visitar después del trabajo o el fin de semana. Si tus asesores solo muestran propiedades de lunes a viernes en horario de oficina, pierdes a ese público. Algunas inmobiliarias asignan uno o dos asesores a horarios extendidos ciertos días, y la IA ofrece esos horarios a quien los necesita.
 
 ## Cómo empezar
 
@@ -89,4 +95,14 @@ El ejemplo de esta página muestra algo que se repite: muchos interesados solo p
 3. Carga los datos de tus propiedades en un formato que se pueda leer.
 4. Define los horarios de visita disponibles, incluidos los extendidos.
 
-Más detalle en [atención de leads para inmobiliarias](/soluciones/inmobiliarias/atencion). Si atiendes también a compradores que viven en otro país y escriben con diferencia horaria, lee [cómo atender compradores latinos en Estados Unidos](/blog/como-atender-compradores-latinos-estados-unidos).
+Si atiendes también a compradores que viven en otro país y escriben con diferencia horaria, lee [cómo atender compradores latinos en Estados Unidos](/blog/como-atender-compradores-latinos-estados-unidos).
+
+## El reparto de la mañana siguiente
+
+Con varios proyectos y muchos asesores, la noche deja una pila de conversaciones avanzadas. La regla de reparto importa tanto como la respuesta: por proyecto, por zona, por turno o por carga actual. Quien pidió visita para hoy va primero. El jefe de ventas necesita ver cuántas de esas conversaciones fueron tomadas antes de las diez, porque una buena atención nocturna se pierde si nadie continúa.
+
+## El interesado que escribió de madrugada
+
+El asistente de Lomas de Angelópolis atendía [mensajes fuera del horario y cerca del 30 % de las conversaciones de anuncios sin ayuda](https://whatsappbusiness.com/es-la/resources/success-stories/lomas-de-angelopolis/), según la desarrolladora. No reemplazó a sus 13 vendedores: les dejó la conversación lista para la mañana. En una inmobiliaria mediana, ese es el objetivo. El sistema responde lo que sabe, no inventa precios ni disponibilidad, y entrega al asesor un resumen a primera hora.
+
+Praxia construye este proceso para [inmobiliarias](/industrias/inmobiliarias/): revisa el servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

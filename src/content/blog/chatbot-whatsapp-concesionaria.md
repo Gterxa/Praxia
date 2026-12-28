@@ -11,6 +11,7 @@ tldr:
   - "El chatbot tiene que leer tu inventario, no repetir un texto fijo."
   - "Las tres conversaciones de una concesionaria (nuevos, seminuevos, taller) necesitan caminos distintos."
   - "Precio final, descuentos y crédito pasan siempre al vendedor."
+  - "Un grupo con varias marcas necesita que el chatbot lea su sistema de stock y precios, no un texto fijo."
 conversacion:
   negocio: "Andes Motor Group"
   mensajes:
@@ -42,7 +43,12 @@ faq:
   - pregunta: "¿El chatbot puede mandar fotos y videos de los autos?"
     respuesta: "Sí, si están cargados en el inventario. Un video corto del interior suele convencer más que diez fotos."
 fecha: 2026-11-10
-portadaAlt: "Celular mostrando una conversación de WhatsApp sobre un sedán híbrido frente al salón de una concesionaria"
+actualizado: 2026-12-28
+portadaAlt: "Sedán negro en el salón de una concesionaria"
+fuentes:
+  - titulo: "Stellantis: calificación de interesados con IA"
+    fuente: "WhatsApp Business"
+    url: "https://whatsappbusiness.com/es-la/resources/success-stories/stellantis/"
 ---
 
 Un chatbot de WhatsApp para concesionaria tiene que conocer tu inventario real, distinguir si el cliente busca nuevo, seminuevo o taller, preguntar forma de pago y parte de pago, y agendar la prueba de manejo. Un menú de botones que no entiende «¿lo tienen en azul?» hace que el comprador escriba a otra tienda.
@@ -78,7 +84,7 @@ Obligar a todos a pasar por «Presiona 1 para ventas, 2 para taller» funciona p
 - **Negociar.** Descuentos, bonos y condiciones especiales los decide un vendedor.
 - **Aprobar crédito.** Puede explicar los pasos y pedir documentos, no decir que está aprobado.
 - **Tasar en firme.** Puede dar una estimación si así lo decides, pero la tasación final la hace el tasador viendo el auto.
-- **Prometer plazos que no controla.** Si la entrega depende de fábrica, lo confirma el vendedor, como en el ejemplo de esta página.
+- **Prometer plazos que no controla.** Si la entrega depende de fábrica, lo confirma el vendedor.
 
 ## Lo que gana tu equipo
 
@@ -95,4 +101,12 @@ El gerente ve cuántas consultas entraron, de qué canal y cuántas terminaron e
 - ¿Qué pasa cuando el cliente pide hablar con un vendedor fuera de horario?
 - ¿De quién son las conversaciones y los datos?
 
-Para entender qué mueve el precio, lee [cuánto cuesta un chatbot para concesionaria](/blog/cuanto-cuesta-chatbot-concesionaria), y si estás dudando entre botones e IA, revisa la [comparativa entre chatbot de botones e IA](/comparativas/chatbot-botones-vs-ia-concesionaria). El servicio completo está en [atención para concesionarias](/soluciones/concesionarias/atencion).
+## En un grupo con varias marcas o empresas
+
+El cliente escribe por un auto y no sabe que la marca pertenece a una razón social y el taller a otra. El asistente debe entenderlo y derivar bien, con el inventario y las políticas de cada empresa. Conviene que el cliente tenga una ficha única en el grupo: quien compró en una marca y hace servicio en otra es el mismo, y tratarlo como desconocido desperdicia una relación.
+
+## De un menú rígido a una conversación útil
+
+Stellantis, fabricante de Jeep, tenía en WhatsApp un menú que mandaba cualquier pregunta técnica a una persona. Al cambiarlo por un asistente con IA, reportó que [los pases a ventas bien calificados subieron de 30 % a 58 %, con menos de 1 % de errores en datos concretos](https://whatsappbusiness.com/es-la/resources/success-stories/stellantis/). En una concesionaria mediana, eso exige que el sistema lea versiones, stock y precios vigentes. Sin esa conexión, el chatbot vuelve a ser un menú.
+
+Te puede servir [cuánto cuesta un chatbot para concesionaria](/blog/cuanto-cuesta-chatbot-concesionaria). Para verlo conectado con las demás áreas, revisa lo que construimos para [concesionarias](/industrias/concesionarias/) y el servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

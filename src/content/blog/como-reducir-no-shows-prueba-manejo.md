@@ -11,6 +11,7 @@ tldr:
   - "Cuanto más lejos se agenda la prueba, más probable es que el cliente no llegue."
   - "El recordatorio funciona mejor si dice qué estará listo para él."
   - "Facilitar el cambio de horario recupera citas que, si no, simplemente se pierden."
+  - "Con varias unidades de demostración, el sistema confirma, reprograma y libera el auto sin llamadas."
 conversacion:
   negocio: "Distribuidora Automotriz Prado"
   mensajes:
@@ -39,7 +40,12 @@ faq:
   - pregunta: "¿Puedo medir cuántas pruebas se pierden?"
     respuesta: "Sí, si la agenda registra el estado de cada cita: confirmada, realizada, cambiada o perdida. Ese dato va al reporte diario."
 fecha: 2026-11-10
-portadaAlt: "Unidad de prueba de un SUV híbrido estacionada frente a la concesionaria esperando a un cliente"
+actualizado: 2026-12-28
+portadaAlt: "SUV rojo estacionado al aire libre"
+fuentes:
+  - titulo: "Recordatorios por mensaje para asistir a citas de salud"
+    fuente: "Cochrane"
+    url: "https://www.cochrane.org/CD007458/COMMUN_mobile-phone-messaging-reminders-for-attendance-at-healthcare-appointments"
 ---
 
 Las pruebas de manejo perdidas bajan cuando se agendan pronto, se confirman el día antes, se recuerdan con algo que haga valiosa la cita y el cliente puede cambiar el horario con un mensaje. La mayoría de compradores que no llegan no cambiaron de opinión: se les cruzó otra cosa y nadie les dio una forma fácil de avisar.
@@ -70,7 +76,7 @@ Un mensaje con día, hora, modelo y vendedor, que pida confirmar. Convierte una 
 
 ### 3. Recuerda qué estará listo para él
 
-El recordatorio no dice solo «te esperamos». Dice qué estará preparado: la unidad cargada, la simulación de crédito que pidió, el tasador para su auto. En el ejemplo de esta página, el mensaje menciona la simulación, y cuando la clienta cambia la cita, se la mandan antes para que la revise.
+El recordatorio no dice solo «te esperamos». Dice qué estará preparado: la unidad cargada, la simulación de crédito que pidió, el tasador para su auto. El mensaje menciona la simulación, y cuando la clienta cambia la cita, se la mandan antes para que la revise.
 
 ### 4. Haz fácil cambiar
 
@@ -91,4 +97,14 @@ Un mensaje amable, sin reproche, ofreciendo otro horario. Muchas pruebas perdida
 | Si no llega | Mensaje ese día ofreciendo otro horario |
 | Después de la prueba | Qué le pareció y siguiente paso |
 
-Todos estos mensajes se automatizan desde la agenda. El vendedor solo se entera de lo que cambia. Detalle en [citas para concesionarias](/soluciones/concesionarias/citas).
+Todos estos mensajes se automatizan desde la agenda. El vendedor solo se entera de lo que cambia.
+
+## El dato que marketing necesita de las pruebas fallidas
+
+En una concesionaria grande, las pruebas a las que nadie llega se atribuyen al vendedor. Al separarlas por canal, sede y anticipación puede verse otra causa: una campaña que promete algo que no se ofrece o un local lejos de quienes consultan. Compartir ese detalle entre marketing y ventas cambia la conversación. También ayuda a decidir cuántas unidades de demostración necesita cada sede en fin de semana.
+
+## Lo que ya se probó con citas de salud
+
+Una revisión de Cochrane juntó ocho ensayos con 6,615 participantes y concluyó que [los recordatorios por mensaje mejoran la asistencia y funcionan igual que una llamada](https://www.cochrane.org/CD007458/COMMUN_mobile-phone-messaging-reminders-for-attendance-at-healthcare-appointments). Son citas médicas, no pruebas de manejo, pero el comportamiento se parece: la persona se olvida o le cambia el día. En una concesionaria mediana, el sistema manda el aviso, permite reprogramar con un toque y libera la unidad para otro cliente.
+
+Mira qué construimos para [concesionarias](/industrias/concesionarias/) y cómo funciona nuestro servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

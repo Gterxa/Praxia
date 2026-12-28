@@ -11,6 +11,7 @@ tldr:
   - "El cobro sorpresa convierte a un miembro que dudaba en uno que se va molesto."
   - "Los beneficios que nadie recuerda no generan valor percibido."
   - "Una pausa bien ofrecida salva membresías que una cancelación pierde para siempre."
+  - "Con cientos de miembros, solo un sistema puede avisar a tiempo quién dejó de venir."
 conversacion:
   negocio: "Arena Club de Bienestar"
   mensajes:
@@ -39,7 +40,12 @@ faq:
   - pregunta: "¿Cuántos tipos de membresía conviene tener?"
     respuesta: "Pocos y claros. Si tu equipo tiene que consultar una tabla para explicar qué incluye cada una, son demasiados."
 fecha: 2026-11-10
-portadaAlt: "Vestidor de un club de bienestar con lockers de madera y toallas dobladas"
+actualizado: 2026-12-28
+portadaAlt: "Toallas blancas enrolladas en una bandeja"
+fuentes:
+  - titulo: "Pagar por no ir al gimnasio"
+    fuente: "American Economic Review"
+    url: "https://www.aeaweb.org/articles?id=10.1257/aer.96.3.694"
 ---
 
 Las membresías de un centro de bienestar se pierden por errores que se repiten: cobros que llegan sin aviso, beneficios que el miembro no sabe que tiene, ausencias que nadie nota, cancelaciones difíciles, ninguna opción de pausa, membresías confusas y bajas sin una sola pregunta. Corregir estos errores retiene más miembros que cualquier promoción de captación.
@@ -70,7 +76,7 @@ Para cancelar hay que ir en persona, llenar un formulario y esperar un mes. El m
 
 ## 5. Sin opción de pausa
 
-Un viaje, una lesión, un embarazo, una temporada de trabajo intenso. El miembro no quiere irse, pero no puede venir. Si la única opción es cancelar, cancela, y volver después le cuesta más. En el ejemplo de esta página, un miembro que pensaba cancelar por un viaje elige pausar cuando se lo ofrecen.
+Un viaje, una lesión, un embarazo, una temporada de trabajo intenso. El miembro no quiere irse, pero no puede venir. Si la única opción es cancelar, cancela, y volver después le cuesta más. Por ejemplo, un miembro que pensaba cancelar por un viaje elige pausar cuando se lo ofrecen.
 
 **Mejor:** una regla de pausa escrita y ofrecida cuando el motivo de la baja es temporal.
 
@@ -114,4 +120,12 @@ Un miembro que lleva años pagando su membresía recibe los mismos mensajes que 
 
 Si tuvieras que corregir solo uno de estos errores este mes, que sea el tercero: detectar a quien se aleja. Es el que más bajas evita, porque llega antes de que el miembro decida irse. Después, el aviso previo al cobro y la pausa. Los demás se ordenan con el tiempo.
 
-Para el lado positivo, lee [cómo retener a los miembros de un centro de bienestar](/blog/retener-miembros-centro-bienestar), y para el proceso completo, [paquetes, membresías y clientas que vuelven](/soluciones/wellness/seguimiento).
+## 10. No mirar las bajas por sede
+
+El total de miembros puede mantenerse estable mientras un local pierde gente y otro compensa. Separar altas, pausas y bajas por sede, plan y antigüedad muestra el problema a tiempo. Si las bajas de un local se concentran en el tercer mes, conviene revisar clases, horarios y equipo de ese lugar. Finanzas necesita el mismo detalle para proyectar los ingresos recurrentes de la empresa.
+
+## Pagar sin ir, medido en 7,752 personas
+
+Dos economistas siguieron a 7,752 socios de gimnasios y encontraron que quienes pagaban una mensualidad de más de 70 dólares [iban 4.3 veces al mes y gastaban más de 17 por visita, cuando podían pagar 10](https://www.aeaweb.org/articles?id=10.1257/aer.96.3.694). El socio que no va termina yéndose. En un centro mediano, el sistema debe avisar cuando alguien deja de asistir, no cuando ya pidió la baja.
+
+Lee también [cómo retener a los miembros de un centro de bienestar](/blog/retener-miembros-centro-bienestar). Para verlo conectado con las demás áreas, revisa lo que construimos para [centros de bienestar con varias sedes](/industrias/wellness/) y el servicio de [CRM a medida](/servicios/crm-medida/).

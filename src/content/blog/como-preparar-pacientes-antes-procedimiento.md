@@ -11,6 +11,7 @@ tldr:
   - "El texto lo escribe y aprueba el área médica; la automatización solo lo envía a tiempo."
   - "Las dudas administrativas se contestan solas; las médicas pasan siempre a enfermería."
   - "Un procedimiento suspendido por mala preparación se pierde dos veces: hoy y cuando hay que repetirlo."
+  - "Con muchos tipos de examen, el sistema envía la preparación correcta y avisa a enfermería si falta confirmar."
 conversacion:
   negocio: "Centro de Endoscopía Digestiva Vital"
   mensajes:
@@ -33,13 +34,18 @@ faq:
   - pregunta: "¿Quién escribe las indicaciones?"
     respuesta: "El área médica de tu clínica. La automatización envía exactamente ese texto, sin cambiarlo ni resumirlo, en los momentos que definan."
   - pregunta: "¿Qué pasa si el paciente pregunta por su medicación?"
-    respuesta: "La pregunta pasa a enfermería o al médico, como en el ejemplo. La automatización nunca responde dudas sobre medicamentos."
+    respuesta: "La pregunta pasa a enfermería o al médico. La automatización nunca responde dudas sobre medicamentos."
   - pregunta: "¿Se puede confirmar que el paciente leyó las indicaciones?"
     respuesta: "Se le puede pedir que responda «leído» o «entendido». Si no responde, recepción lo ve en su lista y decide si llamarlo."
   - pregunta: "¿Sirve para cirugías?"
     respuesta: "Para la parte administrativa de la preparación, sí: horarios de llegada, ayuno, acompañante, documentos. Las indicaciones clínicas específicas las da siempre el equipo médico."
 fecha: 2026-11-10
-portadaAlt: "Sala de procedimientos de un centro de endoscopía preparada para el primer paciente del día"
+actualizado: 2026-12-28
+portadaAlt: "Sala de operaciones preparada"
+fuentes:
+  - titulo: "Mensajes, llamadas y apps para preparar una colonoscopia: metaanálisis en red"
+    fuente: "Journal of Medical Internet Research"
+    url: "https://doi.org/10.2196/19915"
 ---
 
 ## El costo de un paciente mal preparado
@@ -77,8 +83,6 @@ Cada mensaje dice una sola cosa, lo que toca ese día. Así el paciente no tiene
 
 Elige el procedimiento que más se suspende por mala preparación. Pide al área médica que escriba las indicaciones en pasos cortos, uno por momento. Define a quién pasan las dudas médicas y en qué horario. Con eso se arma el primer calendario de mensajes, se prueba con unos pacientes y se ajusta. Después se suman los demás procedimientos, uno por uno.
 
-Las indicaciones son parte de cómo se ordenan los [documentos de la clínica](/soluciones/clinicas/documentos), junto con las órdenes y los avisos de resultados. Para la parte de la cita misma, está [agenda y recordatorios para clínicas](/soluciones/clinicas/citas).
-
 ## Pacientes mayores y acompañantes
 
 Muchos procedimientos los hacen adultos mayores, que a veces no leen bien la pantalla o dependen de un familiar para organizarse. En esos casos conviene registrar un segundo número, el del acompañante, para que también reciba las indicaciones. El mensaje se escribe pensando en quien lo va a leer: «Mañana tu mamá no puede desayunar desde las 10 de la noche» es más claro para un hijo que una indicación en tercera persona.
@@ -88,3 +92,13 @@ También ayuda que los mensajes tengan letra grande en lo importante y que evite
 ## Medir si funciona
 
 El indicador es simple: cuántos procedimientos se suspenden o se reprograman por mala preparación. Si tu clínica no lo registra hoy, conviene empezar a anotarlo antes de automatizar, para comparar después. Cada procedimiento que deja de suspenderse es tiempo de especialista y de sala que se recupera.
+
+## Quién más necesita saber que el paciente está listo
+
+Un procedimiento reúne a varias áreas: sala, anestesia, laboratorio, farmacia y convenios. Si el paciente avisa que no hizo el ayuno o falta la autorización del seguro, todas deberían saberlo antes de preparar la sala. Un tablero del día siguiente con los pendientes por paciente permite reprogramar a tiempo y ofrecer el espacio a otra persona. La decisión de seguir o no siempre es del profesional.
+
+## 23 ensayos sobre preparación
+
+Una revisión publicada en 2021 comparó [23 ensayos con 7,969 pacientes y encontró que los mensajes, las llamadas y las apps mejoran el cumplimiento de la preparación para una colonoscopia](https://doi.org/10.2196/19915). Es un procedimiento concreto, y tus especialistas deciden qué aplica en los demás. En una clínica mediana, el sistema envía cada indicación en su momento, según el tipo de examen, y avisa a enfermería si el paciente no confirmó el ayuno.
+
+Para verlo conectado con las demás áreas, revisa lo que construimos para [clínicas privadas](/industrias/clinicas/) y el servicio de [automatización del trabajo administrativo](/servicios/automatizacion-back-office/).

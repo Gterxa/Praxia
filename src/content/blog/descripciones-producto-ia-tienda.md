@@ -11,6 +11,7 @@ tldr:
   - "La guía de tu marca evita que todas las fichas suenen igual a las de cualquier tienda."
   - "Una buena ficha responde las dudas que hoy llegan al chat: medida, calce, material, cuidado."
   - "Siempre revisa antes de publicar: un material equivocado es una devolución segura."
+  - "Con cientos de productos, el sistema toma los datos del catálogo y una persona aprueba cada texto."
 conversacion:
   negocio: "Tramas del Sur Alfombras"
   mensajes:
@@ -39,7 +40,15 @@ faq:
   - pregunta: "¿Sirve para tiendas de lujo?"
     respuesta: "Sí, siempre que la guía de marca esté bien hecha. En lujo, la revisión de una persona es todavía más importante."
 fecha: 2026-11-10
-portadaAlt: "Alfombras tejidas enrolladas en un taller con etiquetas de medidas"
+actualizado: 2026-12-28
+portadaAlt: "Persona enrollando una alfombra tejida"
+fuentes:
+  - titulo: "CarMax: resúmenes de reseñas con IA"
+    fuente: "Microsoft"
+    url: "https://www.microsoft.com/en/customers/story/1501304071775762777-carmax-retailer-azure-openai-service"
+  - titulo: "Contenido generado con IA en la Búsqueda"
+    fuente: "Google"
+    url: "https://developers.google.com/search/blog/2023/02/google-search-and-ai-content"
 ---
 
 Las descripciones de producto escritas con IA venden cuando la IA trabaja con datos reales del producto, con una guía clara de cómo habla tu marca y con las preguntas que tus clientes hacen de verdad. Lo que se automatiza es la redacción; lo que no se automatiza es la revisión, porque un dato equivocado en una ficha se convierte en una consulta, una devolución o una mala reseña.
@@ -71,7 +80,7 @@ Una ficha que vende suele tener este orden:
 
 ## El paso que no se salta: la revisión
 
-En el ejemplo de esta página, la IA escribió que una alfombra era de lana pura porque así venía en la planilla del proveedor. El dueño sabía que la base era de algodón. Ese tipo de error solo lo detecta alguien que conoce el producto. Por eso el flujo sano es: la IA redacta, una persona revisa y aprueba, y recién ahí se publica.
+Por ejemplo, la IA escribió que una alfombra era de lana pura porque así venía en la planilla del proveedor. El dueño sabía que la base era de algodón. Ese tipo de error solo lo detecta alguien que conoce el producto. Por eso el flujo sano es: la IA redacta, una persona revisa y aprueba, y recién ahí se publica.
 
 La revisión se vuelve más rápida con el tiempo, porque cada corrección mejora la guía y los datos que usa la IA en las siguientes fichas.
 
@@ -89,8 +98,18 @@ Una preocupación común es si Google castiga el contenido escrito con IA. Googl
 
 ## Del chat a la ficha
 
-Cuando la atención por chat y el contenido trabajan juntos, aparecen mejoras que nadie habría pensado. Si diez clientes preguntaron esta semana si una mochila entra en el avión, esa respuesta va a la ficha. Si muchos preguntan por el tamaño real de un producto, toca una foto con referencia. Lo explicamos en [fichas de producto, posts y comentarios al día](/soluciones/ecommerce/contenido).
+Cuando la atención por chat y el contenido trabajan juntos, aparecen mejoras que nadie habría pensado. Si diez clientes preguntaron esta semana si una mochila entra en el avión, esa respuesta va a la ficha. Si muchos preguntan por el tamaño real de un producto, toca una foto con referencia.
 
 ## Para empezar
 
 Elige diez productos que más preguntas generan en el chat y reescribe sus fichas con este método. Mide durante unas semanas si bajan las consultas sobre esos productos y las devoluciones por «no era lo que esperaba». Si funciona, extiende el método al resto del catálogo. Para el resto del contenido de tu tienda, lee [cómo publicar contenido sin community manager](/blog/publicar-contenido-tienda-sin-community-manager).
+
+## Con miles de productos y varios equipos
+
+A esa escala, la dificultad está en los datos: compras tiene la composición, almacén las medidas y marketing las fotos. Conviene una ficha maestra por producto de la que salgan la web, los marketplaces y los catálogos. La IA redacta a partir de ella y marca lo que falta en lugar de inventarlo. Un responsable por categoría aprueba, y cada cambio de composición actualiza todos los canales.
+
+## Cinco mil textos y un editor que decide
+
+CarMax resumió con IA las opiniones de clientes para 5,000 páginas, y su equipo editorial [aprobó alrededor del 80 % de los textos](https://www.microsoft.com/en/customers/story/1501304071775762777-carmax-retailer-azure-openai-service). El otro 20 % se corrigió. Ese dato ayuda a planificar. En una tienda mediana, el sistema toma medidas, materiales y fotos del catálogo, propone la descripción y espera el visto bueno. [Google valora el contenido útil](https://developers.google.com/search/blog/2023/02/google-search-and-ai-content), sea quien sea que lo escriba.
+
+Para verlo conectado con las demás áreas, revisa lo que construimos para [marcas que venden en línea](/industrias/ecommerce/) y el servicio de [ventas y marketing con IA](/servicios/ventas-marketing/).

@@ -10,6 +10,7 @@ tldr:
   - "El orden lo define la plata: primero lo que hoy hace perder más operaciones."
   - "La IA contesta, agenda, recuerda y ordena; tus asesores muestran, negocian y cierran."
   - "Empezar por un solo proceso permite medir el cambio antes de seguir."
+  - "En una inmobiliaria mediana, el sistema une ventas, legal, cobranza y postventa alrededor del mismo inmueble."
 conversacion:
   negocio: "Grupo Cedro Inmobiliario"
   mensajes:
@@ -41,7 +42,12 @@ faq:
   - pregunta: "¿Cuánto tiempo de mi equipo requiere?"
     respuesta: "Al inicio, algunas horas para explicarnos cómo trabajan y revisar las pruebas. Después, lo normal es que el equipo gane tiempo, no que lo pierda."
 fecha: 2026-11-10
-portadaAlt: "Gerente de inmobiliaria en una reunión con su equipo revisando un tablero de procesos en la pared"
+actualizado: 2026-12-28
+portadaAlt: "Equipo reunido en una oficina frente a una pizarra"
+fuentes:
+  - titulo: "Lomas de Angelópolis: respuesta inmediata a interesados"
+    fuente: "WhatsApp Business"
+    url: "https://whatsappbusiness.com/es-la/resources/success-stories/lomas-de-angelopolis/"
 ---
 
 Automatizar una inmobiliaria con IA no es comprar un sistema que lo haga todo: es elegir la tarea que más operaciones te hace perder y resolverla primero. En casi todas las inmobiliarias con volumen esa tarea es la primera respuesta al lead.
@@ -68,7 +74,7 @@ La IA agrega algo que antes no existía: puede conversar. No solo manda un mensa
 
 El orden no lo define la tecnología, lo define la plata. Pregúntate qué tarea, si mañana se hiciera perfecta, te traería más operaciones este trimestre.
 
-1. **Primera respuesta al lead.** Si tus leads esperan horas, todo lo demás pierde valor. Es lo que más rápido se nota. Detalle en [atención de leads para inmobiliarias](/soluciones/inmobiliarias/atencion).
+1. **Primera respuesta al lead.** Si tus leads esperan horas, todo lo demás pierde valor. Es lo que más rápido se nota.
 2. **Agenda de visitas.** Una vez que respondes rápido, el cuello de botella pasa a la coordinación de visitas.
 3. **Seguimiento.** Con más visitas, necesitas que nadie se olvide de los compradores que no decidieron.
 4. **Reporte.** Con los tres anteriores funcionando, los datos ya existen y el reporte sale solo.
@@ -84,9 +90,9 @@ Tu caso puede ser distinto. Si tu problema es que captas propiedades y tardas un
 
 **Todo queda por escrito.** Qué se entrega, en qué plazo, qué incluye y qué no. Contrato y factura, como cualquier proveedor serio.
 
-**No te quedas solo.** Lo dejamos funcionando y seguimos contigo. Si tu equipo no entiende algo, se le explica sin jerga, las veces que haga falta.
+**Garantía por escrito.** Durante los primeros 30 días en operación corregimos sin cobro adicional lo que no funcione como se entregó, y lo nuevo se cotiza aparte. Si tu equipo no entiende algo, se le explica sin jerga, las veces que haga falta.
 
-**Te damos opciones.** El sistema completo, lo que de verdad te recomendamos para empezar y lo que entra en tu presupuesto. Tú decides.
+**Precio fijo.** Cada propuesta de Praxia tiene un precio fijo según el alcance, por escrito y con lo que incluye y lo que no. El código y los datos son tuyos al pago total.
 
 ## Señales de que tu inmobiliaria está lista
 
@@ -96,3 +102,13 @@ Tu caso puede ser distinto. Si tu problema es que captas propiedades y tardas un
 - Ya te pasó que un asesor se fue con su cartera.
 
 Si trabajas solo con pocas propiedades, probablemente todavía no lo necesitas. Si te reconoces en la lista, el siguiente paso es revisar [cuánto cuesta automatizar una inmobiliaria](/blog/cuanto-cuesta-automatizar-inmobiliaria) y qué decide ese número.
+
+## Del lead a la entrega: el recorrido que conecta áreas
+
+En una empresa con varios proyectos, el lead es solo el inicio. Marketing lo trae, ventas lo atiende, legal prepara el contrato, cobranza sigue las cuotas y postventa entrega. Automatizar un tramo ayuda, y lo que más alivia a la gerencia es que la unidad tenga un único estado visible para todos. Así nadie ofrece un departamento separado ni redacta un contrato con un precio que ya cambió.
+
+## Dónde empezó una desarrolladora con volumen
+
+Lomas de Angelópolis vende entre 60 y 70 lotes al mes con 13 personas en ventas. Empezó por el cuello de botella: mensajes sin contestar mientras el equipo estaba en citas. Según la empresa, [su ciclo de venta se acortó 33 %](https://whatsappbusiness.com/es-la/resources/success-stories/lomas-de-angelopolis/). Una inmobiliaria mediana puede seguir el mismo orden: respuesta y citas primero, después documentos y cobranza, siempre dentro de un sistema que comparta la información entre áreas.
+
+Praxia construye este proceso para [inmobiliarias](/industrias/inmobiliarias/): revisa el servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

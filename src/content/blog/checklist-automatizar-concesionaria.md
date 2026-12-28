@@ -10,6 +10,7 @@ tldr:
   - "El inventario al día es la base de todo lo que la IA responde."
   - "Las reglas de comunicación de la marca se revisan antes, no después."
   - "Saber tus números de hoy permite medir si la automatización funcionó."
+  - "Una concesionaria mediana debe ordenar datos y responsables por área antes de encender el sistema."
 conversacion:
   negocio: "Grupo Automotor Brisas"
   mensajes:
@@ -38,7 +39,12 @@ faq:
   - pregunta: "¿Necesito a alguien técnico en mi equipo?"
     respuesta: "No. Necesitas a alguien que conozca la operación y pueda decidir cómo se atiende. La parte técnica la hacemos nosotros."
 fecha: 2026-11-10
-portadaAlt: "Jefe de ventas recorriendo el salón de una concesionaria con una tablet y una lista de verificación"
+actualizado: 2026-12-28
+portadaAlt: "Asesora de ventas con un portapapeles en una concesionaria"
+fuentes:
+  - titulo: "AutoNation y el ataque informático a CDK Global"
+    fuente: "SecurityWeek"
+    url: "https://www.securityweek.com/autonation-says-cdk-global-ransomware-attack-impacted-earnings/"
 ---
 
 La forma más útil de saber si tu concesionaria está lista para automatizar es revisar área por área: inventario, canales, salón, seminuevos, taller, marca y medición. Marca lo que ya tienes. Lo que falte no te descalifica: es el plan de las primeras semanas.
@@ -97,6 +103,16 @@ La forma más útil de saber si tu concesionaria está lista para automatizar es
 | Seminuevos | La publicación se automatiza rápido | Se define el flujo de ingreso |
 | Taller | Agenda y recordatorios de servicio | Se arma la capacidad y el historial |
 
-En el ejemplo de esta página, la IA puede ofrecer un modelo de otra sucursal porque el inventario de las dos está en un solo lugar. Eso sale del primer bloque del checklist.
+Así la IA puede ofrecer un modelo de otra sucursal, si el inventario de las dos está en un solo lugar. Eso sale del primer bloque del checklist.
 
 Para elegir proveedor con criterio, sigue con el [checklist para contratar automatización en una concesionaria](/blog/checklist-contratar-automatizacion-concesionaria), y para los errores típicos, [errores al automatizar una concesionaria](/blog/errores-automatizar-concesionaria).
+
+## La conexión entre áreas
+
+Después de revisar cada área, revisa los pasos entre ellas. Anota cómo se entera taller de que se vendió un auto con accesorios, cómo sabe ventas que un cliente de taller está por renovar, quién descuenta el repuesto usado y cómo llega todo eso a facturación. Si la respuesta es una llamada o una hoja que alguien reenvía, ese traspaso es candidato a ser el primer proyecto.
+
+## Una pregunta que dejó el ataque a CDK
+
+El ataque de 2024 a CDK Global afectó [ventas, taller, inventario y atención al cliente a la vez](https://www.securityweek.com/autonation-says-cdk-global-ransomware-attack-impacted-earnings/) en AutoNation, porque todo pasaba por la misma plataforma. Agrega esta línea a tu lista: ¿qué haríamos mañana si el sistema no abre? Una concesionaria mediana debe saber qué datos puede exportar, quién tiene las contraseñas y cómo se atiende un sábado sin conexión.
+
+Para verlo conectado con las demás áreas, revisa lo que construimos para [concesionarias](/industrias/concesionarias/) y el servicio de [sistema integral a medida](/servicios/sistema-integral-medida/).

@@ -11,6 +11,7 @@ tldr:
   - "En materias delicadas, muchos clientes prefieren no dejar rastro público, y hay que respetarlo."
   - "Ni para defenderse de una reseña injusta puede el estudio mencionar datos del caso."
   - "Dar algo a cambio de una reseña está prohibido por las reglas de Google."
+  - "En un estudio mediano, el sistema pide la reseña al cerrar el caso y cuida lo que se responde."
 conversacion:
   negocio: "Estudio Morales Laboral"
   mensajes:
@@ -36,7 +37,12 @@ faq:
   - pregunta: "¿Puedo regalar una consulta a cambio de una reseña?"
     respuesta: "No. La política de contenido de Google Maps prohíbe los incentivos a cambio de reseñas, y esas se retiran."
 fecha: 2026-11-10
-portadaAlt: "Cliente de un estudio laboral escribiendo una reseña en Google desde su celular"
+actualizado: 2026-12-28
+portadaAlt: "Clientes y abogado dándose la mano en una oficina"
+fuentes:
+  - titulo: "Acuerdo con Elite Dental por revelar datos de pacientes en reseñas"
+    fuente: "Departamento de Salud de EE. UU."
+    url: "https://www.hhs.gov/hipaa/for-professionals/compliance-enforcement/agreements/elite/index.html"
 ---
 
 ## La reseña en un estudio no es como en un restaurante
@@ -56,7 +62,7 @@ En la mayoría de negocios, pedir una reseña es simple. En un estudio, la rese�
 
 ## El momento
 
-El mejor momento es el que el cliente elige sin saberlo: cuando escribe para agradecer. En el ejemplo, Javier escribió feliz porque le depositaron su liquidación. Ese mensaje es la puerta: un agradecimiento de vuelta, el enlace y una aclaración que le quita la duda de cuánto exponerse.
+El mejor momento es el que el cliente elige sin saberlo: cuando escribe para agradecer. Por ejemplo, un cliente escribe feliz porque le depositaron su liquidación. Ese mensaje es la puerta: un agradecimiento de vuelta, el enlace y una aclaración que le quita la duda de cuánto exponerse.
 
 Para el enlace, tu Perfil de Empresa en Google permite [crear un enlace para solicitar reseñas](https://support.google.com/business/answer/3474122?hl=es) que abre directamente la ventana para escribir. Y una regla que no se negocia: la [política de contenido de Google Maps](https://support.google.com/contributionpolicy/answer/7400114?hl=es) prohíbe dar descuentos o servicios a cambio de una reseña.
 
@@ -78,12 +84,22 @@ Con las reseñas positivas, igual: agradecer sin agregar nada que el cliente no 
 - Las positivas pueden tener un borrador de agradecimiento para aprobar.
 - Las negativas las responde siempre un socio, con el criterio de arriba.
 
-Forma parte de [contenido y reseñas para tu estudio](/soluciones/abogados/contenido). Para la otra mitad de la presencia, lee [cómo publicar contenido legal en redes](/blog/como-publicar-contenido-legal-redes).
+Para la otra mitad de la presencia, lee [cómo publicar contenido legal en redes](/blog/como-publicar-contenido-legal-redes).
 
 ## Reseñas y referidos van juntos
 
-En los estudios, la mayoría de clientes nuevos llega por recomendación. Una reseña es una recomendación por escrito, visible para cualquiera. Por eso el momento en que un cliente agradece es también el mejor para pedirle que, si conoce a alguien con un problema parecido, le pase el contacto del estudio. Las dos cosas se piden con la misma suavidad y en el mismo mensaje, o en dos mensajes separados por unos días.
+En los estudios, muchos clientes nuevos llegan por recomendación. Una reseña es una recomendación por escrito, visible para cualquiera. Por eso el momento en que un cliente agradece es también el mejor para pedirle que, si conoce a alguien con un problema parecido, le pase el contacto del estudio. Las dos cosas se piden con la misma suavidad y en el mismo mensaje, o en dos mensajes separados por unos días.
 
 ## Qué hacer los primeros meses
 
 Responde primero las reseñas que ya existen, positivas y negativas, con el criterio de confidencialidad. Después activa el pedido para las materias donde corresponde. Y revisa cada mes si las reseñas nuevas mencionan algo que se repite: tiempo de respuesta, claridad, trato. Son pistas concretas de qué cuidar.
+
+## Quién decide a qué cliente se le pide
+
+En una firma con varias áreas, el mismo cliente puede haber cerrado bien un tema y tener otro en pleno conflicto. Antes de pedir la reseña hay que mirar la relación completa. Conviene que el socio responsable apruebe el envío y que ciertas materias queden excluidas por regla. Si el estudio atiende empresas, una referencia autorizada por escrito suele servir más que una reseña pública.
+
+## Contestar una reseña también tiene límites
+
+En Estados Unidos, una clínica dental pagó 10,000 dólares porque [reveló datos de pacientes al responder en una página de reseñas](https://www.hhs.gov/hipaa/for-professionals/compliance-enforcement/agreements/elite/index.html). Un abogado tiene un deber de reserva igual de serio: hasta confirmar que alguien fue cliente puede ser un problema. En un estudio mediano, el sistema puede pedir la reseña al cerrar un asunto y proponer una respuesta neutra, que un socio aprueba antes de publicarla.
+
+El alcance de este trabajo está en la página para [estudios de abogados](/industrias/legal/) y en la de [ventas y marketing con IA](/servicios/ventas-marketing/).

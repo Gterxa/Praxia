@@ -11,6 +11,7 @@ tldr:
   - "Mostrar algo que no calza quema la confianza para la siguiente visita."
   - "La pregunta del final («¿qué te pareció?») vale más que todo el recorrido."
   - "El mensaje de esa misma tarde decide si hay segunda visita."
+  - "Con varios asesores, el sistema evita visitas sin llaves, sin aviso al dueño o con el inmueble ya separado."
 conversacion:
   negocio: "Arce Propiedades"
   mensajes:
@@ -39,7 +40,12 @@ faq:
   - pregunta: "¿Cómo registro lo que pasó en cada visita?"
     respuesta: "Con una nota corta del asesor o con la respuesta del interesado al mensaje posterior. Lo importante es que quede escrito qué le gustó y qué le frenó."
 fecha: 2026-11-10
-portadaAlt: "Pareja recorriendo una cocina pequeña durante la visita a una casa en venta"
+actualizado: 2026-12-28
+portadaAlt: "Pareja con un bebé conociendo una cocina con el asesor"
+fuentes:
+  - titulo: "QuintoAndar: coordinar con propietarios por WhatsApp"
+    fuente: "WhatsApp Business"
+    url: "https://whatsappbusiness.com/es-la/resources/success-stories/quintoandar/"
 ---
 
 Las visitas a inmuebles se pierden por cinco errores: llegar sin saber qué busca el interesado, mostrar algo que no calza, fallar en la logística, no preguntar al final y no escribir después. La visita se gana antes, durante y después del recorrido.
@@ -64,7 +70,7 @@ Mostrar un departamento de dos dormitorios a quien necesita tres «por si acaso 
 
 El asesor llega tarde, el conserje no sabe de la visita, la llave no abre, la propiedad habitada está desordenada porque nadie avisó al propietario. Cada uno de estos detalles le resta valor a la propiedad.
 
-**Corrección:** confirmar con el interesado y con el propietario el día antes, avisar al conserje, llegar antes. La parte de confirmaciones se automatiza; ver [agenda de visitas para inmobiliarias](/soluciones/inmobiliarias/citas).
+**Corrección:** confirmar con el interesado y con el propietario el día antes, avisar al conserje, llegar antes.
 
 ### Error: hablar más de lo que se escucha
 
@@ -84,7 +90,7 @@ La visita termina con «cualquier cosa me avisas». El asesor se va sin saber si
 
 Si nadie le escribe al interesado después de la visita, la propiedad se mezcla con las otras cinco que vio esa semana. Si alguien le escribe, tiene la oportunidad de decir lo que no dijo frente al asesor.
 
-**Corrección:** un mensaje unas horas después preguntando qué le pareció. En el ejemplo de esta página, la interesada dice algo que no mencionó en la visita (la cocina es chica) y eso abre una segunda propiedad que sí le calza.
+**Corrección:** un mensaje unas horas después preguntando qué le pareció. Por ejemplo, una interesada dice algo que no mencionó en la visita (la cocina es chica) y eso abre una segunda propiedad que sí le calza.
 
 ### Error: no registrar lo que se aprendió
 
@@ -103,3 +109,13 @@ Lo que le gustó y lo que le frenó a cada interesado es la base del seguimiento
 | Después | Sin registro | Anotar qué le gustó y qué no |
 
 Para lo que sigue, revisa [cómo hacer seguimiento a compradores](/blog/como-hacer-seguimiento-compradores-inmuebles).
+
+## Convertir lo que se oye en la visita en información
+
+En una empresa con muchos asesores, cada semana se escuchan decenas de objeciones que nadie junta. Si todas anotan el motivo con las mismas categorías (precio, distribución, ruido, estacionamiento, ubicación), la gerencia descubre qué frena a cada proyecto. Esa información le sirve a marketing para el mensaje, a comercial para el precio y al equipo de diseño para el siguiente edificio.
+
+## El propietario también es parte de la visita
+
+El tramo más lento que encontró QuintoAndar no era el inquilino, sino [coordinar con el dueño la inspección del inmueble](https://whatsappbusiness.com/es-la/resources/success-stories/quintoandar/). Avisos sin respuesta terminaban en retrasos y llamadas. Con las visitas pasa igual: llaves que no aparecen, dueño que no sabía. En una inmobiliaria mediana, el sistema debe confirmar con las dos partes y avisar al asesor antes de que cruce la ciudad.
+
+Mira qué construimos para [inmobiliarias](/industrias/inmobiliarias/) y cómo funciona nuestro servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

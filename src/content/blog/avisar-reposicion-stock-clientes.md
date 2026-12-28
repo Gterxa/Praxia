@@ -11,6 +11,7 @@ tldr:
   - "El aviso tiene que ser de la variante exacta: talla, color o medida que pidió."
   - "WhatsApp funciona mejor que el correo porque el cliente compra desde el mismo mensaje."
   - "La lista de espera también te dice qué reponer primero y en qué cantidad."
+  - "En una tienda con muchas tallas y colores, el sistema guarda cada pedido de aviso y escribe al entrar el stock."
 conversacion:
   negocio: "Andes Knit Tejidos"
   mensajes:
@@ -39,7 +40,15 @@ faq:
   - pregunta: "¿Cuánto tiempo guardo a alguien en la lista?"
     respuesta: "Lo que tenga sentido para tu producto. Para ropa de temporada, algunas semanas; para productos permanentes, más tiempo."
 fecha: 2026-11-10
-portadaAlt: "Suéteres de alpaca doblados en una repisa con etiquetas de tallas"
+actualizado: 2026-12-28
+portadaAlt: "Repisas de una tienda con ropa doblada"
+fuentes:
+  - titulo: "Política de mensajería de WhatsApp Business"
+    fuente: "WhatsApp"
+    url: "https://whatsappbusiness.com/policy/"
+  - titulo: "Sanción a dos universidades por mensajes publicitarios sin consentimiento"
+    fuente: "Ministerio de Justicia y Derechos Humanos del Perú"
+    url: "https://www.gob.pe/institucion/minjus/noticias/1239735-minjusdh-sanciona-a-dos-universidades-por-emplear-datos-personales-para-fines-publicitarios-sin-consentimiento"
 ---
 
 Avisar a tus clientes cuando vuelve un producto convierte el «se agotó» en una venta pendiente. La mecánica es simple: guardas a quien quería el producto, con la variante exacta, y le escribes por WhatsApp apenas se repone, con un enlace que lo deja a un paso de pagar. Lo difícil no es el mensaje, es tener la lista ordenada y el aviso conectado al stock real.
@@ -78,7 +87,7 @@ Si vuelven pocas unidades y la lista es larga, conviene avisar por tandas. Prime
 
 ## Lo que la lista te enseña
 
-La lista de espera es también información de compras. Si cincuenta personas esperan la talla M de un modelo y cinco la XL, ya sabes cómo repartir el próximo pedido al proveedor. Si un color tiene una lista larga y otro ninguna, también. Cruzar esa lista con tu reporte de ventas es una de las formas más simples de comprar mejor. Lo explicamos en [el reporte diario de tu tienda online](/soluciones/ecommerce/reportes).
+La lista de espera es también información de compras. Si cincuenta personas esperan la talla M de un modelo y cinco la XL, ya sabes cómo repartir el próximo pedido al proveedor. Si un color tiene una lista larga y otro ninguna, también. Cruzar esa lista con tu reporte de ventas es una de las formas más simples de comprar mejor.
 
 ## Productos de lujo y piezas únicas
 
@@ -94,4 +103,14 @@ Cuenta cuántas personas había en la lista, cuántas recibieron el aviso y cuá
 
 ## Cómo encaja con el resto del seguimiento
 
-El aviso de reposición es una de las tres piezas del seguimiento que más venden en una tienda online, junto con el carrito abandonado y la recompra. Si quieres ver las tres juntas, mira [carritos, recompra y avisos de reposición](/soluciones/ecommerce/seguimiento). Si tu problema principal son los carritos, sigue con [cómo recuperar carritos abandonados por WhatsApp](/blog/recuperar-carritos-abandonados-whatsapp).
+El aviso de reposición es una de las tres piezas del seguimiento que más venden en una tienda online, junto con el carrito abandonado y la recompra. Si tu problema principal son los carritos, sigue con [cómo recuperar carritos abandonados por WhatsApp](/blog/recuperar-carritos-abandonados-whatsapp).
+
+## La lista de espera como dato para compras
+
+En una marca con muchas referencias, saber que ciento veinte personas esperan una talla cambia una orden de compra. Ese número debería llegar a quien planifica, junto con las ventas y el stock en tránsito. También importa el reparto: si la mercadería entra a varios almacenes y tiendas, conviene reservar primero lo que ya tiene demanda registrada. Así el aviso sale con unidades reales detrás.
+
+## Avisar solo a quien lo pidió
+
+WhatsApp exige que la persona [haya dado su número y su permiso para recibir mensajes](https://whatsappbusiness.com/policy/) antes de que la empresa le escriba. En el Perú, dos universidades fueron [multadas por no respetar algo parecido](https://www.gob.pe/institucion/minjus/noticias/1239735-minjusdh-sanciona-a-dos-universidades-por-emplear-datos-personales-para-fines-publicitarios-sin-consentimiento). Un aviso de reposición cumple de forma natural, porque el cliente lo pidió. En una tienda mediana, el sistema guarda ese pedido por talla y color, avisa al entrar el stock y no usa el número para nada más.
+
+Praxia construye este proceso para [marcas que venden en línea](/industrias/ecommerce/): revisa el servicio de [integración de sistemas](/servicios/integracion-sistemas/).

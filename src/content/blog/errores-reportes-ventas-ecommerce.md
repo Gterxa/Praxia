@@ -11,6 +11,7 @@ tldr:
   - "La venta que importa es la pagada y no devuelta, no la registrada."
   - "Un reporte que nadie lee no sirve, por completo que sea."
   - "Si depende de que alguien lo arme a mano, en temporada alta deja de existir."
+  - "Con varias áreas usando el reporte, el sistema debe explicar cada cifra hasta el pedido."
 conversacion:
   negocio: "Bosque Urbano Plantas"
   mensajes:
@@ -39,7 +40,12 @@ faq:
   - pregunta: "¿Quién debería recibir el reporte?"
     respuesta: "Quien toma decisiones con él. Cada persona, la parte que le toca."
 fecha: 2026-11-10
-portadaAlt: "Plantas en macetas listas para despacho en cajas de cartón con relleno protector"
+actualizado: 2026-12-28
+portadaAlt: "Macetas con plantas en una tienda"
+fuentes:
+  - titulo: "Cómo una hoja de cálculo dejó fuera 15,841 resultados en Inglaterra"
+    fuente: "The Guardian"
+    url: "https://www.theguardian.com/politics/2020/oct/05/how-excel-may-have-caused-loss-of-16000-covid-tests-in-england"
 ---
 
 Los reportes de ventas de una tienda online fallan menos por falta de datos que por cómo se leen. Cifras sin comparación, ventas registradas que nunca se cobraron, devoluciones que no aparecen, reportes eternos que nadie lee y armados a mano que se dejan de hacer en la primera temporada alta. Estos errores llevan a decisiones equivocadas aunque los números estén ahí.
@@ -58,7 +64,7 @@ Una venta registrada no es plata en la cuenta. Hay pagos rechazados, transferenc
 
 ## 3. Ignorar las devoluciones
 
-En el ejemplo de esta página, una tienda de plantas vendió más que nunca, pero las devoluciones por plantas dañadas en los envíos a provincia se comieron buena parte del crecimiento. Sin cruzar ventas con devoluciones, el dueño habría seguido empujando ventas a provincia con el mismo empaque.
+Por ejemplo, una tienda de plantas vendió más que nunca, pero las devoluciones por plantas dañadas en los envíos a provincia se comieron buena parte del crecimiento. Sin cruzar ventas con devoluciones, el dueño habría seguido empujando ventas a provincia con el mismo empaque.
 
 **Mejor:** mostrar devoluciones por producto, por destino y por motivo, al lado de las ventas.
 
@@ -110,4 +116,12 @@ El error final es tener un buen reporte y no cambiar nada. Si cada semana muestr
 | Armado a mano | Desaparece cuando más importa | Automático |
 | Para todos | Cada uno busca lo suyo | A cada persona su parte |
 
-Para armar uno que funcione, lee [cómo armar un reporte diario de ventas](/blog/reporte-diario-ventas-tienda-online), y para el proceso completo, [el reporte diario de tu tienda online](/soluciones/ecommerce/reportes).
+## 10. Sumar canales sin separar su margen
+
+Una marca que vende en su web, en marketplaces y en tiendas puede crecer en ventas y ganar menos, porque cada canal tiene comisiones, envíos y devoluciones distintas. El reporte de gerencia debería mostrar el margen por canal después de esos descuentos. Finanzas valida las reglas de cálculo una vez y luego se aplican siempre igual. Con eso se decide dónde poner el siguiente lote de mercadería.
+
+## Cuando el total parece correcto
+
+Los 15,841 casos que Inglaterra dejó de reportar [se perdieron porque el archivo no avisó que estaba lleno](https://www.theguardian.com/politics/2020/oct/05/how-excel-may-have-caused-loss-of-16000-covid-tests-in-england). El error de un reporte de ventas suele ser así de silencioso: pedidos cancelados que siguen sumando, devoluciones del mes pasado, la comisión que nadie restó. En una tienda mediana, el sistema debe explicar cada cifra y permitir abrirla hasta el pedido, para que la reunión no se gaste en discutir el número.
+
+Sigue con [cómo armar un reporte diario de ventas](/blog/reporte-diario-ventas-tienda-online). Mira qué construimos para [marcas que venden en línea](/industrias/ecommerce/) y cómo funciona nuestro servicio de [integración de sistemas](/servicios/integracion-sistemas/).

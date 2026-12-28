@@ -10,6 +10,7 @@ tldr:
   - "Conectar el inventario y el sistema de taller es lo que más trabajo técnico pide."
   - "Cada proceso que se suma (atención, seguimiento, agenda, seminuevos, reporte) tiene su propio armado."
   - "La comparación útil es contra lo que pierdes hoy en leads y cotizaciones sin seguimiento."
+  - "En una concesionaria mediana, la inversión depende de cuántas áreas y sedes conecta el sistema."
 conversacion:
   negocio: "Concesionaria Montecarlo"
   mensajes:
@@ -30,7 +31,7 @@ conversacion:
       hora: "20:54"
 faq:
   - pregunta: "¿Por qué no hay precios publicados?"
-    respuesta: "Porque una concesionaria con un local y una marca necesita un trabajo muy distinto a un grupo con varias sucursales. Preferimos darte un presupuesto que corresponda a tu operación, con tres opciones para elegir."
+    respuesta: "Porque una concesionaria con un local y una marca necesita un trabajo muy distinto a un grupo con varias sucursales. Preferimos darte un presupuesto que corresponda a tu operación, con precio fijo según el alcance."
   - pregunta: "¿Qué costos mensuales existen?"
     respuesta: "WhatsApp para empresas cobra por conversaciones y los modelos de IA por uso. Si eliges acompañamiento posterior, también se cotiza. Todo se detalla por escrito antes de empezar."
   - pregunta: "¿Se puede empezar por una sola sucursal?"
@@ -38,7 +39,12 @@ faq:
   - pregunta: "¿El diagnóstico me compromete a algo?"
     respuesta: "No. Es una conversación para entender tu operación. Al final recibes opciones y decides."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Gerente revisando papeles en su escritorio"
+fuentes:
+  - titulo: "AutoNation y el ataque informático a CDK Global"
+    fuente: "SecurityWeek"
+    url: "https://www.securityweek.com/autonation-says-cdk-global-ransomware-attack-impacted-earnings/"
 ---
 
 Automatizar una concesionaria no tiene precio de lista. Cambia según cuántas marcas y sucursales tienes, cuántos canales de leads hay que juntar, si tus sistemas se pueden conectar, qué procesos incluyes y cuánto acompañamiento quieres. Aquí van las preguntas que mueven el presupuesto, para que llegues al diagnóstico con las respuestas.
@@ -89,8 +95,14 @@ Antes de ver presupuestos, haz esta cuenta con tus números del último mes:
 3. Qué porcentaje de esas podría haber cerrado con un buen seguimiento.
 4. El margen promedio que te deja un auto.
 
-El resultado es lo que se te va cada mes solo por falta de seguimiento. La [calculadora para concesionarias](/calculadoras/leads-sin-seguimiento-concesionaria) lo hace con tus números.
+El resultado es lo que se te va cada mes solo por falta de seguimiento.
 
 ## Cómo armamos la propuesta
 
-Después del diagnóstico recibes tres opciones: la completa, la que te recomendamos para empezar y la que entra en tu presupuesto, cada una con lo que incluye, lo que no y en cuánto tiempo podrías recuperarla. Contrato, factura y pagos por hitos. Si quieres el detalle de una pieza, lee [cuánto cuesta un chatbot para concesionaria](/blog/cuanto-cuesta-chatbot-concesionaria) o [cuánto cuesta un CRM para concesionaria](/blog/cuanto-cuesta-crm-concesionaria).
+Recibes una propuesta con el alcance detallado y un solo precio fijo. El sistema queda en tu nube y el código es tuyo al pago total. Contrato, factura y pagos por hitos. Si quieres el detalle de una pieza, lee [cuánto cuesta un chatbot para concesionaria](/blog/cuanto-cuesta-chatbot-concesionaria) o [cuánto cuesta un CRM para concesionaria](/blog/cuanto-cuesta-crm-concesionaria).
+
+## El costo de depender de uno solo
+
+AutoNation informó que el ataque a su proveedor CDK Global, en 2024, le costaría [alrededor de 1.50 dólares por acción](https://www.securityweek.com/autonation-says-cdk-global-ransomware-attack-impacted-earnings/). Es una cadena enorme, pero la pregunta sirve para cualquier presupuesto: ¿cuánto te cuesta un día sin sistema? En una concesionaria mediana, compara propuestas también por eso. Un código que es tuyo, con respaldo y datos exportables, vale más que una licencia barata sin salida.
+
+Praxia construye este proceso para [concesionarias](/industrias/concesionarias/): revisa el servicio de [sistema integral a medida](/servicios/sistema-integral-medida/).

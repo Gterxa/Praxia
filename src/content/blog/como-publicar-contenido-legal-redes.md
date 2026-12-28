@@ -11,6 +11,7 @@ tldr:
   - "La explicación es general: cómo funciona algo, nunca qué hacer en un caso concreto."
   - "El abogado corrige un borrador en minutos en vez de escribir desde cero."
   - "Las reglas de publicidad de tu colegio de abogados deciden qué se puede publicar."
+  - "En un estudio mediano, un sistema ordena temas, borradores y revisión para publicar sin quitar horas facturables."
 conversacion:
   negocio: "Estudio Díaz Inquilinos y Propietarios"
   mensajes:
@@ -39,12 +40,17 @@ faq:
   - pregunta: "¿Tengo que salir en video?"
     respuesta: "No para empezar. Publicaciones de texto bien escritas funcionan. Si algún abogado se anima a grabar, se suma después."
 fecha: 2026-11-10
-portadaAlt: "Abogado revisando en el celular un borrador de publicación sobre contratos de alquiler"
+actualizado: 2026-12-28
+portadaAlt: "Abogado con un libro frente a su biblioteca"
+fuentes:
+  - titulo: "Contenido generado con IA en la Búsqueda"
+    fuente: "Google"
+    url: "https://developers.google.com/search/blog/2023/02/google-search-and-ai-content"
 ---
 
 ## Un tema, de punta a punta
 
-Para ver cómo funciona, sigamos el tema del ejemplo desde el principio.
+Para ver cómo funciona, sigamos un mismo tema desde el principio.
 
 **Lunes.** La atención por WhatsApp del estudio registró las consultas de la semana anterior. Nueve personas preguntaron, con distintas palabras, lo mismo: si el propietario puede quedarse con la garantía al terminar el alquiler.
 
@@ -83,7 +89,7 @@ Cada estudio tiene su propia lista, y se renueva sola con cada semana de consult
 
 No mires solo los «me gusta». Mira si llegan consultas que mencionan una publicación («vi lo de la garantía»), y si esas personas llegan mejor informadas a la primera reunión. Si la atención por WhatsApp pregunta cómo llegó cada persona, en pocos meses sabrás qué temas traen clientes.
 
-El proceso completo está en [contenido y reseñas para tu estudio](/soluciones/abogados/contenido). Y para que la presencia sea completa, lee [cómo conseguir reseñas para tu estudio](/blog/como-conseguir-resenas-estudio-abogados).
+Y para que la presencia sea completa, lee [cómo conseguir reseñas para tu estudio](/blog/como-conseguir-resenas-estudio-abogados).
 
 ## Lo que conviene evitar en las publicaciones
 
@@ -100,3 +106,13 @@ Una buena publicación trae mensajes. Si la atención por WhatsApp ya está func
 ## Formatos que un abogado puede sostener
 
 Un carrusel de cinco láminas con una pregunta y su respuesta, una foto del abogado con dos líneas de texto, un video corto respondiendo una duda frente a la cámara del celular. Cualquiera de los tres funciona si el contenido es claro. Elige el que tu equipo pueda repetir cada semana sin esfuerzo: la constancia vale más que la producción.
+
+## Un calendario para varias áreas y varios socios
+
+Con seis áreas de práctica, cada una quiere su espacio y ninguna tiene tiempo. Ayuda partir de una pregunta: qué materia quiere hacer crecer el estudio este semestre. Desde ahí se reparten los temas, cada uno con un abogado que revisa y un plazo para hacerlo. Un registro de lo publicado, con fecha y norma citada, permite actualizar o retirar una pieza cuando la ley cambia.
+
+## Lo que Google dice del contenido con IA
+
+Google explica que no castiga un texto por haber sido hecho con IA, sino que [premia el contenido original y útil, y sanciona el que solo busca posiciones](https://developers.google.com/search/blog/2023/02/google-search-and-ai-content). Para un estudio mediano, la conclusión es práctica: el sistema puede proponer temas y borradores, pero el abogado pone la experiencia y firma. Un error legal publicado en redes tiene más costo que una semana sin publicar.
+
+Mira qué construimos para [estudios de abogados](/industrias/legal/) y cómo funciona nuestro servicio de [ventas y marketing con IA](/servicios/ventas-marketing/).

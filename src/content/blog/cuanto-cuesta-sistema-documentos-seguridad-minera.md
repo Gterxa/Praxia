@@ -5,12 +5,13 @@ tipo: "cuanto-cuesta"
 titulo: "¿Cuánto cuesta un sistema de documentos de seguridad minera? Lo que mueve el precio"
 seoTitulo: "Cuánto cuesta un sistema de documentos de seguridad minera"
 seoDescripcion: "De qué depende el costo de ordenar la documentación de seguridad de tu contratista minera: personal, requisitos por mina, formatos de campo y carga inicial."
-respuesta: "El costo de un sistema de documentos de seguridad para contratista minero depende sobre todo de cuánto personal tienes, de cuántas minas con requisitos distintos atiendes, de cuántos formatos de campo hay que llevar al celular y del estado en que están hoy tus documentos. Se cotiza sobre tu caso, con tres alcances posibles."
+respuesta: "El costo de un sistema de documentos de seguridad para contratista minero depende sobre todo de cuánto personal tienes, de cuántas minas con requisitos distintos atiendes, de cuántos formatos de campo hay que llevar al celular y del estado en que están hoy tus documentos. Se cotiza sobre tu caso, con precio fijo según el alcance."
 tldr:
   - "Tu lista de personal y de requisitos por mina es lo que más define el trabajo."
   - "La carga inicial pesa mucho: no es lo mismo partir de un Excel ordenado que de carpetas físicas."
   - "Llevar ATS, IPERC y permisos al celular es un alcance aparte del control de vencimientos."
   - "El retorno se mide en trabajadores que no se quedan abajo y en observaciones de auditoría evitadas."
+  - "El precio cambia según cuántas unidades, trabajadores y mineras tenga que manejar el sistema."
 conversacion:
   negocio: "Andamios y Estructuras Huancayo"
   mensajes:
@@ -34,7 +35,12 @@ faq:
   - pregunta: "¿Puedo empezar solo con los vencimientos?"
     respuesta: "Sí. Es la opción más común para empezar: control de vencimientos con alertas, y después se suman los formatos de campo."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Pilas de documentos y carpetas en una oficina"
+fuentes:
+  - titulo: "Las Bambas digitaliza su sistema de seguridad y homologa a sus contratistas"
+    fuente: "Energiminas"
+    url: "https://energiminas.com/2023/02/24/las-bambas-culminara-digitalizacion-de-su-sistema-de-seguridad-y-salud-ocupacional-en-2024"
 ---
 
 ## Por qué no hay precio de lista
@@ -63,18 +69,22 @@ Para saber si la inversión tiene sentido, mira tres cosas de los últimos meses
 
 Con esos datos, en el diagnóstico estimamos el retorno de cada opción. Si no los tienes medidos, lo estimamos contigo en la conversación.
 
-## Las tres opciones
+## Tres tamaños de proyecto
 
-Toda cotización de Praxia trae tres alcances:
+Cada propuesta de Praxia tiene un precio fijo según el alcance, por escrito y con lo que incluye y lo que no. El código y los datos son tuyos al pago total.
 
-- **El completo:** legajos, vencimientos, formatos de campo, expedientes y reportes para auditoría.
-- **El que de verdad te recomendamos:** lo que más te protege hoy, según lo que encontremos en el diagnóstico.
-- **El que entra en tu presupuesto:** normalmente, el control de vencimientos con alertas, para empezar.
+- **Alcance completo:** legajos, vencimientos, formatos de campo, expedientes y reportes para auditoría.
+- **Alcance intermedio:** lo que más te protege hoy, según lo que encontremos en el diagnóstico.
+- **Alcance inicial:** normalmente, el control de vencimientos con alertas, para empezar.
 
-Cada opción va con su plazo, lo que incluye y lo que no, por escrito. Y después de entregar, seguimos contigo: cuando una mina cambia un requisito, se ajusta.
+Cada propuesta va con su plazo, lo que incluye y lo que no, por escrito. Durante los primeros 30 días en operación corregimos sin cobro adicional lo que no funcione como se entregó, y lo nuevo se cotiza aparte.
 
 ## Antes de pedir la cotización
 
 Ten a la mano la lista de requisitos de cada mina, la cantidad de personal y una muestra de cómo tienes hoy los documentos. Con eso el diagnóstico es más corto.
 
-Si todavía estás evaluando, lee [cómo elegir un sistema de documentación de seguridad](/blog/sistema-documentacion-seguridad-contratista-minero) o la comparación entre [contratar un asistente o automatizar los documentos](/comparativas/asistente-administrativo-vs-automatizar-documentos-mineros).
+## Cómo lo encaró Las Bambas
+
+Las Bambas planteó la digitalización de su sistema de seguridad [en cuatro fases, con la meta de terminar en 2024 y una plataforma al alcance de todos los usuarios](https://energiminas.com/2023/02/24/las-bambas-culminara-digitalizacion-de-su-sistema-de-seguridad-y-salud-ocupacional-en-2024). Hasta una operación de ese tamaño lo dividió. Una contratista mediana puede hacer lo mismo a su escala: primero legajos y vencimientos, después ATS e IPERC de campo y al final auditorías. Así la inversión se entiende por etapas dentro de un solo alcance.
+
+Para seguir, lee [cómo elegir un sistema de documentación de seguridad](/blog/sistema-documentacion-seguridad-contratista-minero). Mira qué construimos para [contratistas mineras](/industrias/mineria/) y cómo funciona nuestro servicio de [automatización del trabajo administrativo](/servicios/automatizacion-back-office/).

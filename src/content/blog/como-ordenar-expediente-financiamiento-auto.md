@@ -11,6 +11,7 @@ tldr:
   - "Dependiente, independiente y empresa tienen listas distintas: pedir la equivocada confunde al cliente."
   - "Revisar el expediente antes de enviarlo evita la mayoría de rebotes."
   - "El comprador que sabe en qué va su crédito llama menos y confía más."
+  - "Con varios bancos y muchos expedientes, el sistema muestra qué documento falta y en qué paso está cada crédito."
 conversacion:
   negocio: "Concesionaria Río Grande"
   mensajes:
@@ -39,7 +40,12 @@ faq:
   - pregunta: "¿Qué hago si la financiera rechaza el crédito?"
     respuesta: "Avisar al cliente con tacto y rapidez, y ofrecer alternativas: otra financiera, más inicial, otro modelo. El vendedor lleva esa conversación."
 fecha: 2026-11-10
-portadaAlt: "Asesor de financiamiento revisando un expediente de crédito vehicular en su escritorio"
+actualizado: 2026-12-28
+portadaAlt: "Cliente y asesora leyendo un documento en una concesionaria"
+fuentes:
+  - titulo: "Acción contra Passport Automotive Group por cargos indebidos"
+    fuente: "Comisión Federal de Comercio de EE. UU."
+    url: "https://www.ftc.gov/news-events/news/press-releases/2022/10/federal-trade-commission-takes-action-against-passport-automotive-group-illegally-charging-junk-fees"
 ---
 
 El expediente de financiamiento de un auto se ordena con una lista por tipo de cliente, pedidos claros al comprador, una revisión antes de enviarlo a la financiera y avisos en cada paso. El expediente incompleto vuelve rebotado, y cada rebote es un día más con el cliente esperando su auto.
@@ -65,7 +71,7 @@ La lista exacta la definen tus bancos y financieras. Lo importante es tenerla es
 
 El cliente independiente no tiene boletas de pago. Pedírselas lo confunde y le hace perder tiempo. Identificar el tipo de cliente al inicio permite mandarle su lista exacta, con una explicación corta de qué es cada documento y dónde conseguirlo.
 
-En el ejemplo de esta página, el cliente independiente recibe su lista y, como un documento lo tiene su contador, se le ofrece que el contador lo mande directo. Detalles así ahorran días.
+Por ejemplo, un cliente independiente recibe su lista y, como un documento lo tiene su contador, se le ofrece que el contador lo mande directo. Detalles así ahorran días.
 
 ## Paso 3: revisar antes de enviar
 
@@ -91,4 +97,14 @@ Esta revisión de cinco minutos evita la mayoría de rebotes.
 
 ## Lo que se automatiza
 
-La lista correcta según el tipo de cliente, los pedidos, los recordatorios de lo que falta, la revisión básica de cada archivo, la carpeta por venta y los avisos al comprador. La evaluación del crédito, la negociación con la financiera y la llamada en caso de rechazo siguen siendo de tu equipo. Detalle en [documentos para concesionarias](/soluciones/concesionarias/documentos), y para el día de la entrega, el [checklist de entrega de auto nuevo](/blog/checklist-entrega-auto-nuevo).
+La lista correcta según el tipo de cliente, los pedidos, los recordatorios de lo que falta, la revisión básica de cada archivo, la carpeta por venta y los avisos al comprador. La evaluación del crédito, la negociación con la financiera y la llamada en caso de rechazo siguen siendo de tu equipo.
+
+## Seguir muchos créditos con varios bancos
+
+Un grupo que vende a crédito trabaja con varias financieras, cada una con sus requisitos y tiempos. Registrar cada expediente con su banco, fecha de envío, observaciones y respuesta permite saber cuál aprueba más rápido cada perfil. Administración ve los desembolsos pendientes y ventas sabe qué entregas puede comprometer. Los documentos financieros del cliente deben quedar a la vista solo de quienes tramitan su crédito.
+
+## El crédito también se fiscaliza
+
+En Washington, Passport Automotive Group aceptó pagar más de 3.3 millones de dólares por cargos indebidos. La demanda decía además que [cobraba más intereses a clientes negros y latinos](https://www.ftc.gov/news-events/news/press-releases/2022/10/federal-trade-commission-takes-action-against-passport-automotive-group-illegally-charging-junk-fees). Un expediente ordenado protege a los dos lados. En una concesionaria mediana, el sistema debe guardar qué tasa se ofreció, con qué documentos y quién la aprobó, para que el crédito avance rápido y se pueda explicar después.
+
+Sigue con el [checklist de entrega de auto nuevo](/blog/checklist-entrega-auto-nuevo). Mira qué construimos para [concesionarias](/industrias/concesionarias/) y cómo funciona nuestro servicio de [automatización del trabajo administrativo](/servicios/automatizacion-back-office/).

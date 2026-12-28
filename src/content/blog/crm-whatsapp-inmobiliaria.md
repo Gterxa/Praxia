@@ -11,7 +11,7 @@ tldr:
   - "Conectado a WhatsApp, cada conversación queda registrada sin que nadie copie nada."
   - "Lo que importa no es la cantidad de funciones, sino que cada interesado tenga un próximo paso visible."
   - "Las conversaciones pasan a ser de la inmobiliaria, no del celular de cada asesor."
-  - "Puedes empezar con algo simple y crecer: no hace falta el sistema más grande del mercado."
+  - "En una inmobiliaria mediana, el CRM debe ser el sistema donde trabajan todos, con WhatsApp adentro."
 conversacion:
   negocio: "Bosque Claro Propiedades"
   mensajes:
@@ -40,7 +40,12 @@ faq:
   - pregunta: "¿Cuánto tarda mi equipo en acostumbrarse?"
     respuesta: "Si el CRM se llena solo desde WhatsApp, el cambio para el asesor es mínimo: sigue conversando como siempre. Lo nuevo es revisar su lista de pendientes cada mañana."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Ejecutivo trabajando en su laptop junto a la ventana"
+fuentes:
+  - titulo: "QuintoAndar: coordinar con propietarios por WhatsApp"
+    fuente: "WhatsApp Business"
+    url: "https://whatsappbusiness.com/es-la/resources/success-stories/quintoandar/"
 ---
 
 Un CRM con WhatsApp para inmobiliaria vale la pena cuando registra solo cada conversación, le pone a cada interesado un próximo paso y le dice al asesor a quién escribir hoy. Si depende de que el asesor copie los chats a mano, no va a funcionar.
@@ -79,7 +84,7 @@ Este es el punto que más separa un CRM útil de una agenda de contactos. Cada i
 
 ### Avisar cuando alguien vuelve
 
-Cuando un interesado que llevaba semanas en silencio responde, el asesor tiene que enterarse en el momento, con el historial a la vista. Es justo lo que pasa en el ejemplo de esta página: la clienta vuelve un año después y se le atiende como si fuera ayer.
+Cuando un interesado que llevaba semanas en silencio responde, el asesor tiene que enterarse en el momento, con el historial a la vista. Por ejemplo, una clienta vuelve un año después y se le atiende como si fuera ayer.
 
 ### Mostrar el embudo al gerente
 
@@ -89,7 +94,7 @@ Cuántos leads entraron, cuántos tuvieron respuesta, cuántos visitaron, cuánt
 
 Un CRM conectado a WhatsApp ordena la información. Si además tiene una IA que contesta la primera consulta y hace el seguimiento de rutina, el asesor se libera de la parte repetitiva. La IA responde «¿sigue disponible?» a las once de la noche, pregunta lo que busca el interesado, lo registra y agenda la visita. El asesor entra cuando hay que mostrar, negociar o cerrar.
 
-Esa combinación es lo que armamos en Praxia para inmobiliarias: la [atención de leads](/soluciones/inmobiliarias/atencion) y el [seguimiento de compradores](/soluciones/inmobiliarias/seguimiento) trabajando sobre el registro de tu inmobiliaria.
+Esa combinación es lo que armamos en Praxia para inmobiliarias: la atención de leads y el seguimiento de compradores trabajando sobre el registro de tu inmobiliaria.
 
 ## Cómo saber si te conviene ahora
 
@@ -103,4 +108,8 @@ Te conviene si se cumplen al menos dos de estas:
 
 Si manejas pocas propiedades y contestas todo tú en minutos, todavía no lo necesitas. Primero conviene crecer la cartera.
 
-Si quieres comparar con lo que tienes hoy, lee [CRM inmobiliario vs Excel](/comparativas/crm-inmobiliario-vs-excel), y para entender de qué depende la inversión, revisa [cuánto cuesta un CRM inmobiliario](/blog/cuanto-cuesta-crm-inmobiliario).
+## El canal que la gente ya usa
+
+QuintoAndar tenía su propia app y aun así sumó WhatsApp, porque era ahí donde los propietarios contestaban. Reportó [el doble de interacciones y sus analistas podían seguir la conversación en el mismo hilo](https://whatsappbusiness.com/es-la/resources/success-stories/quintoandar/). Ese es el criterio para tu CRM. En una inmobiliaria mediana, el asesor debe escribir desde el sistema como si fuera su WhatsApp, y la empresa debe conservar la historia aunque el asesor se vaya.
+
+Para seguir, lee [cuánto cuesta un CRM inmobiliario](/blog/cuanto-cuesta-crm-inmobiliario). El alcance de este trabajo está en la página para [inmobiliarias](/industrias/inmobiliarias/) y en la de [recepcionistas con IA](/servicios/recepcionistas-ia/).

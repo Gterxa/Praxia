@@ -11,6 +11,7 @@ tldr:
   - "Primero hay que juntar la base: Excel, portales, celulares de asesores, formularios."
   - "El mensaje de reactivación es corto, nombra lo que buscaba y pregunta si sigue buscando."
   - "Se reactiva por tandas, empezando por los más recientes y los que estaban más cerca de comprar."
+  - "Una inmobiliaria mediana tiene miles de contactos; el sistema elige a quién escribir y respeta sus permisos."
 conversacion:
   negocio: "Atrio Inmobiliaria"
   mensajes:
@@ -39,7 +40,12 @@ faq:
   - pregunta: "¿Hay que tener cuidado con WhatsApp al mandar muchos mensajes?"
     respuesta: "Sí. WhatsApp para empresas exige plantillas aprobadas para escribir primero a quien no te escribió recientemente, y limita los envíos masivos. Por eso se hace con la herramienta correcta y por tandas."
 fecha: 2026-11-10
-portadaAlt: "Pantalla con una lista de contactos antiguos de una inmobiliaria siendo ordenada por zona"
+actualizado: 2026-12-28
+portadaAlt: "Vista aérea de un barrio residencial"
+fuentes:
+  - titulo: "Sanción a dos universidades por mensajes publicitarios sin consentimiento"
+    fuente: "Ministerio de Justicia y Derechos Humanos del Perú"
+    url: "https://www.gob.pe/institucion/minjus/noticias/1239735-minjusdh-sanciona-a-dos-universidades-por-emplear-datos-personales-para-fines-publicitarios-sin-consentimiento"
 ---
 
 Reactivar leads antiguos es juntar la base dispersa, limpiarla, ordenarla por lo que buscaba cada uno y mandarle un mensaje corto que pregunte si sigue buscando con una oferta concreta. Los que responden van al asesor; el resto queda en un seguimiento espaciado.
@@ -83,7 +89,7 @@ Un buen mensaje de reactivación es corto y tiene tres partes:
 2. **Pregunta si sigue buscando.** Una pregunta fácil de responder.
 3. **Deja una salida.** Si ya encontró o no le interesa, que pueda decirlo.
 
-En el ejemplo de esta página, la interesada ya había alquilado, pero ahora quiere comprar. Sin el mensaje, esa operación se iba a otra inmobiliaria.
+Por ejemplo, una interesada ya había alquilado, pero ahora quiere comprar. Sin el mensaje, esa operación se iba a otra inmobiliaria.
 
 ## Paso 5: qué hacer con las respuestas
 
@@ -94,4 +100,14 @@ En el ejemplo de esta página, la interesada ya había alquilado, pero ahora qui
 
 ## Cómo se automatiza
 
-La automatización junta y limpia la base, manda los mensajes por tandas con las plantillas aprobadas, conversa con quienes responden para actualizar su búsqueda y pasa al asesor solo a los que tienen interés real. Mira cómo se arma en [seguimiento para inmobiliarias](/soluciones/inmobiliarias/seguimiento), y el paso a paso del seguimiento normal en [cómo hacer seguimiento a compradores](/blog/como-hacer-seguimiento-compradores-inmuebles).
+La automatización junta y limpia la base, manda los mensajes por tandas con las plantillas aprobadas, conversa con quienes responden para actualizar su búsqueda y pasa al asesor solo a los que tienen interés real.
+
+## La base es de la empresa, no de cada proyecto
+
+Una inmobiliaria con historia tiene interesados repartidos entre proyectos ya vendidos. Quien no alcanzó un departamento hace dos años puede encajar en el lanzamiento de este trimestre. Para aprovecharlo hace falta una base única, sin duplicados, con lo que buscaba cada persona y su autorización de contacto. Antes de un lanzamiento, la gerencia ya puede estimar cuántos interesados conocidos coinciden con la zona y el presupuesto.
+
+## Primero el permiso, después el mensaje
+
+La PUCP y la Universidad ESAN fueron sancionadas en 2025 por [mandar publicidad a personas que no habían dado su consentimiento](https://www.gob.pe/institucion/minjus/noticias/1239735-minjusdh-sanciona-a-dos-universidades-por-emplear-datos-personales-para-fines-publicitarios-sin-consentimiento). Tu base de leads antiguos puede tener el mismo problema. Antes de reactivar, una inmobiliaria mediana necesita un sistema que muestre de dónde vino cada contacto, qué aceptó y si pidió no recibir más. Con esa lista limpia, el mensaje llega a quien sí quiere conversar.
+
+Sigue con [cómo hacer seguimiento a compradores](/blog/como-hacer-seguimiento-compradores-inmuebles). Praxia construye este proceso para [inmobiliarias](/industrias/inmobiliarias/): revisa el servicio de [CRM a medida](/servicios/crm-medida/).

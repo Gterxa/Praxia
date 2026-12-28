@@ -10,7 +10,8 @@ tldr:
   - "Una política que la clienta descubre al momento de cobrarle siempre termina en discusión."
   - "Tiene que caber en dos o tres líneas: plazo, consecuencia y excepciones."
   - "Se dice al reservar y se recuerda al confirmar, en un tono amable."
-  - "Aplicarla a unas sí y a otras no le quita autoridad; aplicarla igual a todas la vuelve normal."
+  - "Aplicarla a unas sí y a otras no, le quita autoridad; aplicarla igual a todas la vuelve normal."
+  - "Con varias sedes, un sistema aplica la misma política a todas y evita que recepción la negocie."
 conversacion:
   negocio: "Aguamarina Day Spa"
   mensajes:
@@ -36,7 +37,12 @@ faq:
   - pregunta: "¿Y las emergencias?"
     respuesta: "Conviene que la política diga que las emergencias se evalúan caso a caso. Lo importante es que no se vuelva la regla."
 fecha: 2026-11-10
-portadaAlt: "Piedras calientes y una vela encendida sobre una camilla de spa"
+actualizado: 2026-12-28
+portadaAlt: "Bandeja con velas, aceites y hierbas de spa"
+fuentes:
+  - titulo: "Acuerdo de 2,500 millones de dólares con Amazon por suscripciones"
+    fuente: "Comisión Federal de Comercio de EE. UU."
+    url: "https://www.ftc.gov/news-events/news/press-releases/2025/09/ftc-secures-historic-25-billion-settlement-against-amazon"
 ---
 
 Una política de cancelación funciona en un spa cuando la clienta la conoce desde que reserva, la entiende en dos líneas y ve que se aplica igual a todas. Si la descubre cuando se le cobra, siempre hay discusión. Si se aplica a algunas sí y a otras no, pierde fuerza. Bien comunicada, la política no espanta: la mayoría de clientas la encuentra razonable.
@@ -63,7 +69,7 @@ Evita la letra chica, los porcentajes confusos y las cláusulas que nadie entien
 
 **Al confirmar.** El día anterior, junto a la pregunta de confirmación, se recuerda que es el momento de mover la cita si hace falta.
 
-**Si preguntan.** Como en el ejemplo de esta página, cuando la clienta pregunta qué pasa si avisa el mismo día, la respuesta es clara y explica el porqué.
+**Si preguntan.** Por ejemplo, cuando la clienta pregunta qué pasa si avisa el mismo día, la respuesta es clara y explica el porqué.
 
 ## Adelanto o penalidad
 
@@ -92,4 +98,14 @@ El tono hace la diferencia. «Si no avisas a tiempo, se cobrará la mitad de la 
 
 ## Antes de endurecer la política
 
-Si tienes muchas inasistencias, la tentación es endurecer la política. Antes, revisa si la confirmación del día anterior permite mover la cita con un mensaje. Muchas clientas no cancelan con tiempo porque avisar es incómodo. Lee [cómo reducir las inasistencias en tu spa](/blog/reducir-inasistencias-spa), y para el proceso completo, [agenda, confirmaciones y lista de espera para spas](/soluciones/wellness/citas).
+Si tienes muchas inasistencias, la tentación es endurecer la política. Antes, revisa si la confirmación del día anterior permite mover la cita con un mensaje. Muchas clientas no cancelan con tiempo porque avisar es incómodo.
+
+## La misma regla en todos los locales
+
+Las clientas que visitan dos sedes notan de inmediato si una cobra la cancelación y la otra la perdona. La política debe ser una para toda la empresa, con las excepciones definidas y un cargo autorizado para aprobarlas. Registrar cada excepción con su motivo permite revisar si se concentran en un local o en una clienta. Así la conversación con cada administradora se basa en casos reales.
+
+## Una regla clara evita un reclamo largo
+
+A Amazon la acusaron en Estados Unidos de [inscribir gente sin un consentimiento claro y de complicar la cancelación](https://www.ftc.gov/news-events/news/press-releases/2025/09/ftc-secures-historic-25-billion-settlement-against-amazon). El problema no era tener reglas, sino esconderlas. A un spa le sirve la misma lección. En una empresa mediana, el sistema muestra la política antes de cobrar el adelanto, guarda que la clienta la aceptó y aplica la misma regla en todas las sedes, sin que recepción tenga que negociar cada caso.
+
+Para seguir, lee [cómo reducir las inasistencias en tu spa](/blog/reducir-inasistencias-spa). Praxia construye este proceso para [centros de bienestar con varias sedes](/industrias/wellness/): revisa el servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

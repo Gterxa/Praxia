@@ -11,6 +11,7 @@ tldr:
   - "WhatsApp funciona mejor que el correo porque el cliente puede responder y recibir una respuesta en el momento."
   - "Un mensaje por carrito, personal y con permiso. Más que eso molesta y puede bloquear tu número."
   - "El descuento automático enseña a abandonar el carrito para esperar la rebaja; úsalo con cuidado."
+  - "Con miles de visitas, el sistema escribe una sola vez, con permiso y con el producto correcto."
 conversacion:
   negocio: "Pampa Gourmet"
   mensajes:
@@ -39,7 +40,15 @@ faq:
   - pregunta: "¿Cómo sé cuánto recupero?"
     respuesta: "Se marca cada compra hecha después del mensaje. En tu reporte ves cuántos carritos se escribieron, cuántos respondieron y cuántos compraron."
 fecha: 2026-11-10
-portadaAlt: "Caja de quesos y vino con tarjeta escrita a mano junto a un celular con un mensaje de carrito"
+actualizado: 2026-12-28
+portadaAlt: "Tabla de quesos con dos copas y una botella de vino"
+fuentes:
+  - titulo: "Estadísticas de abandono de carritos"
+    fuente: "Baymard Institute"
+    url: "https://baymard.com/lists/cart-abandonment-rate"
+  - titulo: "Larroudé: de línea de ayuda a canal de venta"
+    fuente: "WhatsApp Business"
+    url: "https://whatsappbusiness.com/es-la/resources/success-stories/larroude/"
 ---
 
 Recuperar un carrito abandonado por WhatsApp funciona cuando el mensaje hace lo que haría un buen vendedor: se acerca al cliente que dudó, le recuerda lo que eligió y le pregunta qué le faltaba. La venta se cierra cuando alguien responde esa duda en el momento. Si el mensaje es un recordatorio frío con un botón de «comprar ahora», el resultado se parece al del correo que nadie abre.
@@ -59,8 +68,6 @@ De estas cinco, al menos tres se resuelven con una conversación. Ninguna se res
 ## WhatsApp contra el correo de siempre
 
 El correo de carrito abandonado es útil, pero tiene un límite: es de una sola vía. El cliente lo lee, si lo lee, y para preguntar algo tiene que buscar otro canal. En WhatsApp el mensaje abre una conversación, y el cliente que tenía una duda la escribe ahí mismo. Por eso el mensaje de WhatsApp no debería ser un aviso, debería ser una pregunta.
-
-Si quieres ver las dos opciones lado a lado, lo comparamos en detalle en [WhatsApp o correo para carritos abandonados](/comparativas/whatsapp-vs-correo-carritos-abandonados).
 
 ## Cómo se escribe un buen mensaje
 
@@ -85,7 +92,7 @@ Para escribirle a un cliente por WhatsApp tiene que haberte dado su número y ha
 
 ## Qué pasa cuando el cliente responde
 
-Aquí está la diferencia entre un mensaje automático y un seguimiento que recupera ventas. Cuando el cliente responde «¿llega refrigerado?» o «¿tienen en otro color?», alguien tiene que contestar en el momento. Si la respuesta tarda horas, el efecto se pierde. Por eso el seguimiento de carritos funciona mejor conectado a la [atención automática de preventa](/soluciones/ecommerce/atencion): el cliente pregunta y recibe la respuesta con los datos de tu tienda, y si la duda es compleja, pasa a tu equipo con el contexto.
+Aquí está la diferencia entre un mensaje automático y un seguimiento que recupera ventas. Cuando el cliente responde «¿llega refrigerado?» o «¿tienen en otro color?», alguien tiene que contestar en el momento. Si la respuesta tarda horas, el efecto se pierde. Por eso el seguimiento de carritos funciona mejor conectado a la atención automática de preventa: el cliente pregunta y recibe la respuesta con los datos de tu tienda, y si la duda es compleja, pasa a tu equipo con el contexto.
 
 ## Cómo medir si vale la pena
 
@@ -95,4 +102,14 @@ Tres números bastan para saber si el seguimiento funciona:
 2. Cuántos clientes respondieron.
 3. Cuántos compraron después del mensaje.
 
-Si responden pocos, revisa el texto y el momento. Si responden muchos pero compran pocos, revisa qué preguntan: a veces la respuesta revela un problema de la tienda, como un envío caro o una talla que nunca hay. Para entender todo el proceso de seguimiento en una tienda online, mira [carritos, recompra y avisos de reposición](/soluciones/ecommerce/seguimiento).
+Si responden pocos, revisa el texto y el momento. Si responden muchos pero compran pocos, revisa qué preguntan: a veces la respuesta revela un problema de la tienda, como un envío caro o una talla que nunca hay.
+
+## Lo que el carrito le dice al resto de la empresa
+
+Con miles de carritos al mes, el patrón vale más que cada recuperación. Si el abandono sube al mostrar el envío a provincia, logística tiene un tema por negociar. Si se concentra en un medio de pago, finanzas debe hablar con la pasarela. Es útil revisar juntos ese resumen una vez al mes y tratar el mensaje de recuperación como lo que es, una ayuda mientras se corrige la causa.
+
+## Un promedio que ayuda a no exagerar
+
+Si en promedio [siete de cada diez carritos se abandonan](https://baymard.com/lists/cart-abandonment-rate), recuperar todos no es una meta. Larroudé incluyó esos mensajes dentro de un canal que [ya conversaba con sus clientas](https://whatsappbusiness.com/es-la/resources/success-stories/larroude/), y no como un aviso suelto. En una tienda mediana, el sistema escribe una vez, con el producto y la duda más probable, y se detiene si la persona ya compró, ya contestó o pidió no recibir más.
+
+Lo construimos a medida para [marcas que venden en línea](/industrias/ecommerce/), dentro de nuestro servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

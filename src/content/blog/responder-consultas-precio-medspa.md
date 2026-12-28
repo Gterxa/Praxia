@@ -11,6 +11,7 @@ tldr:
   - "Si el tratamiento tiene un valor fijo, darlo con lo que incluye genera confianza."
   - "Si depende de la evaluación, se explica de qué depende y se ofrece la evaluación."
   - "La respuesta siempre cierra con un horario concreto, no con «cualquier duda me escribes»."
+  - "Con varias personas respondiendo, el sistema mantiene un solo precio y una sola explicación."
 conversacion:
   negocio: "Esmeralda Medical Spa"
   mensajes:
@@ -42,7 +43,12 @@ faq:
   - pregunta: "¿La IA puede decidir el precio de un tratamiento?"
     respuesta: "No. Responde con los valores o las reglas que tú definas. El valor de un tratamiento que depende de la evaluación lo da la profesional."
 fecha: 2026-11-10
-portadaAlt: "Consultorio de medicina estética con sillón blanco y luz suave"
+actualizado: 2026-12-28
+portadaAlt: "Consultorio de estética con sillón y equipos"
+fuentes:
+  - titulo: "Multa a una clínica por publicidad engañosa en Facebook"
+    fuente: "Diario Oficial El Peruano"
+    url: "https://elperuano.pe/noticia/290266-publicidad-en-facebook-tambien-fiscaliza-indecopi-revisa-tu-contenido"
 ---
 
 Responder «¿cuánto cuesta?» en un medspa sin espantar a la paciente es un equilibrio: ni esquivar la pregunta ni lanzar un número sin contexto. Lo que mejor funciona es dar el valor cuando el tratamiento lo tiene fijo, explicar de qué depende cuando varía según la evaluación, y cerrar siempre con un siguiente paso concreto, como un horario para evaluarse.
@@ -65,7 +71,7 @@ Si un tratamiento cuesta lo mismo para todas, decirlo genera confianza. Lo ideal
 
 ## Cuando depende de la evaluación
 
-Muchos tratamientos de medspa varían según la paciente: cuánto producto se necesita, cuántas sesiones, qué zona. En ese caso, la respuesta explica de qué depende el valor y ofrece la evaluación como el camino para saberlo. Como en el ejemplo de esta página: la paciente pregunta por relleno de labios, se le explica que la doctora define la cantidad al verla y se le ofrece un horario de evaluación.
+Muchos tratamientos de medspa varían según la paciente: cuánto producto se necesita, cuántas sesiones, qué zona. En ese caso, la respuesta explica de qué depende el valor y ofrece la evaluación como el camino para saberlo. Por ejemplo: una paciente pregunta por relleno de labios, se le explica que la doctora define la cantidad al verla y se le ofrece un horario de evaluación.
 
 Si tu medspa tiene un rango orientativo que quieras compartir, se puede incluir con la aclaración de que el valor final lo da la profesional. Esa decisión es tuya, no del asistente.
 
@@ -93,4 +99,14 @@ A veces la misma persona pregunta el precio varias veces a lo largo de meses. No
 
 Cuenta durante unas semanas cuántas consultas de precio llegan, cuántas responden después de tu primera respuesta y cuántas terminan en evaluación o tratamiento. Si muchas desaparecen después del primer mensaje, revisa el tono y el cierre.
 
-Para el proceso completo de atención, mira [consultas de spa respondidas a cualquier hora](/soluciones/wellness/atencion). Si además atiendes pacientes en inglés, lee [cómo atender en inglés y español en un medspa](/blog/atender-clientas-ingles-espanol-medspa).
+Si además atiendes pacientes en inglés, lee [cómo atender en inglés y español en un medspa](/blog/atender-clientas-ingles-espanol-medspa).
+
+## El mismo precio en todos los canales y sedes
+
+En una cadena, la paciente pregunta por Instagram, llama a un local y revisa la web. Si encuentra tres valores, duda de todos. Las tarifas deberían vivir en un solo lugar, con las diferencias por sede explicadas y la fecha de vigencia de cada promoción. Medir cuántas consultas de precio terminan en evaluación, por local y por tratamiento, muestra dónde la respuesta funciona y dónde hay que ajustarla.
+
+## Prometer de más también tiene precio
+
+La clínica de Arequipa que Indecopi multó con 11.15 UIT había publicado [información que no pudo respaldar durante el procedimiento](https://elperuano.pe/noticia/290266-publicidad-en-facebook-tambien-fiscaliza-indecopi-revisa-tu-contenido). Por chat pasa lo mismo cuando alguien ofrece un resultado para cerrar la cita. En un medspa mediano, el sistema debe responder con rango, qué incluye y quién evalúa, usando textos aprobados. Así todas las sedes dicen lo mismo y ninguna promesa sale del celular de una persona.
+
+El alcance de este trabajo está en la página para [centros de bienestar con varias sedes](/industrias/wellness/) y en la de [recepcionistas con IA](/servicios/recepcionistas-ia/).

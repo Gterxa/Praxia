@@ -11,6 +11,7 @@ tldr:
   - "El correo del portal no se revisa a las 10 de la noche; WhatsApp sí se lee."
   - "El primer mensaje tiene que nombrar la propiedad, dar un dato útil y proponer algo concreto."
   - "La automatización toma el lead del portal, escribe por WhatsApp y registra todo sin que el asesor intervenga."
+  - "Con varios portales a la vez, el sistema junta los leads, responde y evita que dos asesores llamen al mismo."
 conversacion:
   negocio: "Puerta Norte Inmuebles"
   mensajes:
@@ -42,7 +43,12 @@ faq:
   - pregunta: "¿Cómo sé qué portal me trae mejores leads?"
     respuesta: "Cuando cada lead se registra con su fuente, el reporte te muestra cuántos de cada portal llegan a visita y a cierre, no solo cuántos entran."
 fecha: 2026-11-10
-portadaAlt: "Pantalla de un portal inmobiliario en una laptop junto a un celular recibiendo un mensaje de WhatsApp"
+actualizado: 2026-12-28
+portadaAlt: "Laptop, celular y libreta sobre un escritorio"
+fuentes:
+  - titulo: "Lomas de Angelópolis: respuesta inmediata a interesados"
+    fuente: "WhatsApp Business"
+    url: "https://whatsappbusiness.com/es-la/resources/success-stories/lomas-de-angelopolis/"
 ---
 
 La forma de ganarle a la competencia con los leads de portales inmobiliarios es sacarlos del portal apenas llegan y escribirle al interesado por WhatsApp en minutos, nombrando la propiedad y proponiendo una visita. No requiere cambiar de portal: requiere que nadie tenga que estar mirando el correo para que pase.
@@ -86,4 +92,14 @@ Cada país tiene sus portales fuertes, y muchas inmobiliarias publican en dos o 
 - **Mantener publicadas propiedades vendidas.** Generan consultas que terminan en «ya no está» y frustran al interesado.
 - **No preguntar nada.** Si solo mandas fotos, no sabes si el interesado va en serio ni qué otra propiedad ofrecerle.
 
-Si quieres ver cuántas comisiones se te van hoy por responder tarde, usa la [calculadora de leads perdidos para inmobiliarias](/calculadoras/leads-perdidos-inmobiliaria). Y para el paso siguiente, revisa cómo [agendar visitas de inmuebles por WhatsApp](/blog/agendar-visitas-inmuebles-whatsapp).
+Y para el paso siguiente, revisa cómo [agendar visitas de inmuebles por WhatsApp](/blog/agendar-visitas-inmuebles-whatsapp).
+
+## Qué portal funciona para cada proyecto
+
+Una empresa con varios proyectos paga varios portales y suele renovarlos por costumbre. Si cada lead conserva su origen hasta la firma, la gerencia compara cuántas separaciones salieron de cada portal por proyecto y cuánto se invirtió en cada una. Es común descubrir que un portal trae volumen y otro trae compradores. Con esa evidencia, marketing negocia la siguiente renovación y mueve el presupuesto con criterio.
+
+## Mensajes sin leer por estar vendiendo
+
+El director de Lomas de Angelópolis explicó que sus agentes [estaban en citas o firmando contratos mientras los interesados perdían el interés](https://whatsappbusiness.com/es-la/resources/success-stories/lomas-de-angelopolis/). Nadie estaba descuidando su trabajo. Con los portales es igual: el mismo interesado escribió a tres inmobiliarias. En una empresa mediana, el sistema debe leer cada portal, contestar con datos del inmueble correcto y repartir el lead sin esperar a que alguien se libere.
+
+Mira qué construimos para [inmobiliarias](/industrias/inmobiliarias/) y cómo funciona nuestro servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

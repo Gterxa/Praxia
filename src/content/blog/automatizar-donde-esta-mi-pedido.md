@@ -11,6 +11,7 @@ tldr:
   - "La respuesta sale del courier en ese momento, no de lo que alguien anotó ayer."
   - "Los atrasos se avisan antes de que el cliente pregunte, y eso baja los reclamos."
   - "Los casos raros (dirección errada, paquete perdido) pasan a tu equipo con el pedido ya identificado."
+  - "Con cientos de envíos por semana, el sistema informa el estado sin que nadie lo busque."
 conversacion:
   negocio: "Tierra Alta Café de Origen"
   mensajes:
@@ -42,7 +43,12 @@ faq:
   - pregunta: "¿El cliente puede cambiar la dirección por WhatsApp?"
     respuesta: "Puede pedirlo, y la solicitud llega a tu equipo con el pedido identificado. Si el paquete aún no salió, se cambia; si ya salió, se coordina con el courier."
 fecha: 2026-11-10
-portadaAlt: "Bolsas de café de especialidad listas para despacho con etiquetas de envío"
+actualizado: 2026-12-28
+portadaAlt: "Entrega de un paquete en la puerta de una casa"
+fuentes:
+  - titulo: "TXC: atención al cliente automática en una marca de moda"
+    fuente: "WhatsApp Business"
+    url: "https://whatsappbusiness.com/es-la/resources/success-stories/txc/"
 ---
 
 Para dejar de contestar a mano «¿dónde está mi pedido?», tu WhatsApp tiene que poder leer el estado real del envío en tu tienda y en tu courier, identificar al cliente por su número de orden, correo o teléfono, y responderle en segundos. Cuando el envío va bien, nadie de tu equipo se entera. Cuando algo falla, tu equipo recibe el caso ya armado.
@@ -96,4 +102,12 @@ Si vendes a otros países, el seguimiento tiene un tramo más delicado: el paque
 
 Cuando el seguimiento se contesta solo, la persona que pasaba la mañana copiando códigos puede dedicarse a los envíos con problemas, que son los que de verdad generan malas reseñas. Y como el cliente sabe en todo momento dónde está su pedido, baja la ansiedad que termina en reclamos públicos.
 
-Esto es una parte de la [atención automática para tiendas online](/soluciones/ecommerce/atencion). Si tus consultas de postventa son sobre todo cambios y devoluciones, sigue con [cambios, devoluciones y garantías sin Excel](/soluciones/ecommerce/documentos).
+## El estado real depende de varios sistemas
+
+En una marca con volumen, el pedido pasa por la tienda, el almacén, uno o varios couriers y, a veces, una transportadora local. Cada uno tiene su propio estado. El cliente necesita uno solo, traducido a palabras simples. Con esa unión, operaciones detecta además pedidos detenidos sin que nadie pregunte y puede comparar a los couriers por zona: tiempo de entrega, devoluciones y paquetes perdidos.
+
+## De 35 minutos a 3
+
+Ese fue el cambio que midió TXC en [las consultas sobre el estado de un pedido](https://whatsappbusiness.com/es-la/resources/success-stories/txc/) cuando un asistente empezó a leer la información real. El tiempo no bajó por escribir más rápido, sino porque nadie tuvo que buscar. En una tienda mediana, el sistema debe unir tienda, almacén y courier. Si el estado se actualiza a mano una vez al día, el cliente recibirá al instante un dato de ayer.
+
+Lo construimos a medida para [marcas que venden en línea](/industrias/ecommerce/), dentro de nuestro servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

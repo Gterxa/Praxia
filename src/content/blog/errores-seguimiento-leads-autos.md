@@ -11,6 +11,7 @@ tldr:
   - "El mensaje «¿y, qué decidió?» no ayuda al cliente a decidir."
   - "Los clientes que parecen fríos a veces solo esperan algo concreto: el crédito, una unidad, la tasación."
   - "Sin registrar el motivo de pérdida, la concesionaria repite los mismos errores."
+  - "En una concesionaria mediana, el sistema muestra qué leads quedaron sin segunda respuesta y de quién eran."
 conversacion:
   negocio: "Concesionaria Pampa Motors"
   mensajes:
@@ -36,7 +37,12 @@ faq:
   - pregunta: "¿Qué motivos de pérdida conviene registrar?"
     respuesta: "Precio, crédito no aprobado, parte de pago, compró otra marca, compró en otra concesionaria, postergó la compra y sin respuesta. Con eso alcanza para ver patrones."
 fecha: 2026-11-10
-portadaAlt: "Padre revisando el espacio del asiento trasero de un sedán con dos sillas infantiles en el salón"
+actualizado: 2026-12-28
+portadaAlt: "Asientos traseros de un auto"
+fuentes:
+  - titulo: "Informe Legal Trends: 500 estudios puestos a prueba"
+    fuente: "Clio"
+    url: "https://www.clio.com/about/press/clio-latest-legal-trends-report/"
 ---
 
 Los errores de seguimiento que más ventas le regalan a la competencia son dejar de escribir muy pronto, escribir sin nada nuevo, seguir solo a los calientes, no saber qué frenó a cada uno, depender de la memoria y no registrar por qué se perdió la venta. Los seis tienen corrección concreta.
@@ -51,7 +57,7 @@ El vendedor manda la cotización, escribe al día siguiente, no hay respuesta, y
 
 «Hola, ¿qué decidió?» o «¿Sigue interesado?» no le dan al cliente ninguna razón para responder. Lo obligan a tomar una decisión que todavía no tomó.
 
-**Corrección:** cada mensaje trae algo: una respuesta a su duda, una unidad que llegó, la tasación de su auto, una prueba de manejo libre. En el ejemplo de esta página, el mensaje resuelve la duda exacta del cliente (las sillas de sus hijos) y convierte a un indeciso en una cita.
+**Corrección:** cada mensaje trae algo: una respuesta a su duda, una unidad que llegó, la tasación de su auto, una prueba de manejo libre. El mensaje resuelve la duda exacta del cliente (las sillas de sus hijos) y convierte a un indeciso en una cita.
 
 ## 3. Seguir solo a los «calientes»
 
@@ -88,4 +94,12 @@ Si las ventas perdidas no tienen motivo, la concesionaria no aprende. ¿Fue el p
 | Memoria del vendedor | Fecha de próximo contacto y lista diaria |
 | Sin motivo de pérdida | Lista corta de motivos al cerrar |
 
-Para medir cuánto se pierde hoy, usa la [calculadora de leads sin seguimiento](/calculadoras/leads-sin-seguimiento-concesionaria). El servicio que corrige estos errores está en [seguimiento para concesionarias](/soluciones/concesionarias/seguimiento).
+## 7. Que cada sede haga el seguimiento a su manera
+
+Un cliente puede consultar en dos locales del mismo grupo y recibir cinco llamadas, o ninguna porque cada uno supuso que era del otro. Hace falta una sola ficha, una regla de asignación y un plazo para reasignar si no hay contacto. Con el mismo registro en todas las sedes, la gerencia compara cuántos seguimientos necesita una venta y qué equipo abandona antes de tiempo.
+
+## Pocos responden, aunque todos quieran vender
+
+Clio se hizo pasar por cliente ante 500 estudios de abogados en Estados Unidos y [solo el 33 % contestó el correo, menos que el 40 % de 2019](https://www.clio.com/about/press/clio-latest-legal-trends-report/). Es otro rubro, pero muestra algo que se repite: creemos que respondemos más de lo que respondemos. Una concesionaria mediana puede comprobarlo en su propio sistema, midiendo cuántos leads quedaron sin segunda respuesta esta semana y de qué vendedor eran.
+
+Praxia construye este proceso para [concesionarias](/industrias/concesionarias/): revisa el servicio de [CRM a medida](/servicios/crm-medida/).

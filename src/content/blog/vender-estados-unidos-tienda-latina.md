@@ -11,6 +11,7 @@ tldr:
   - "La diferencia horaria hace que muchas consultas lleguen cuando tu equipo ya terminó el día."
   - "Muchos clientes mezclan español e inglés; la respuesta tiene que seguirles el idioma."
   - "Envíos y devoluciones internacionales necesitan reglas claras antes de vender, no después."
+  - "Una tienda mediana que exporta necesita un sistema con precios, impuestos y políticas en los dos idiomas."
 conversacion:
   negocio: "Telar Andino Home"
   mensajes:
@@ -39,7 +40,15 @@ faq:
   - pregunta: "¿Qué pasa con las devoluciones desde Estados Unidos?"
     respuesta: "Conviene definir antes si hay devolución física, cambio o crédito en tienda, y quién paga el envío de vuelta. Sin eso, cada caso se negocia y se vuelve caro."
 fecha: 2026-11-10
-portadaAlt: "Cojín de alpaca tejido sobre un sofá junto a una caja de envío internacional"
+actualizado: 2026-12-28
+portadaAlt: "Hombre y mujer andinos con tejidos de colores"
+fuentes:
+  - titulo: "Acuerdo de 2,500 millones de dólares con Amazon por suscripciones"
+    fuente: "Comisión Federal de Comercio de EE. UU."
+    url: "https://www.ftc.gov/news-events/news/press-releases/2025/09/ftc-secures-historic-25-billion-settlement-against-amazon"
+  - titulo: "Regla final contra las reseñas falsas"
+    fuente: "Comisión Federal de Comercio de EE. UU."
+    url: "https://www.ftc.gov/news-events/news/press-releases/2024/08/federal-trade-commission-announces-final-rule-banning-fake-reviews-testimonials"
 ---
 
 Atender a clientes en Estados Unidos desde una tienda en Lima, Bogotá o Ciudad de México funciona cuando la tienda se comporta como si estuviera allá: responde en el horario del cliente, en su idioma, con plazos y costos de envío claros y una política de cambios pensada para la distancia. Lo que más se pierde no es el envío: es la consulta que llega cuando tu equipo ya se fue.
@@ -94,4 +103,14 @@ El calendario comercial de Estados Unidos no es el mismo que el de tu país. Tha
 
 ## Por dónde empezar
 
-Si ya vendes algo a Estados Unidos, revisa tus conversaciones de las últimas semanas con clientes de allá: a qué hora llegaron, en qué idioma y qué preguntaron. Esa lista te dice qué automatizar primero. Para ver cómo se resuelve la atención de preventa, mira [atención de preventa para tiendas online](/soluciones/ecommerce/atencion).
+Si ya vendes algo a Estados Unidos, revisa tus conversaciones de las últimas semanas con clientes de allá: a qué hora llegaron, en qué idioma y qué preguntaron. Esa lista te dice qué automatizar primero.
+
+## Operar el nuevo mercado como parte de la empresa
+
+Cuando las ventas afuera crecen, aparecen preguntas para varias áreas: qué stock se reserva para ese mercado, desde qué almacén sale, cómo se registran los impuestos y quién atiende las devoluciones. Vale la pena separar sus cifras desde el primer día para saber si deja margen después de envíos y aranceles. Los temas tributarios y aduaneros cambian con frecuencia, así que confírmalos con un especialista antes de fijar precios.
+
+## Reglas que no perdonan el tamaño
+
+Vender en Estados Unidos te pone bajo su autoridad de comercio. En 2025 [acordó con Amazon un pago de 2,500 millones de dólares](https://www.ftc.gov/news-events/news/press-releases/2025/09/ftc-secures-historic-25-billion-settlement-against-amazon) por suscripciones difíciles de cancelar, y en 2024 [prohibió las reseñas falsas](https://www.ftc.gov/news-events/news/press-releases/2024/08/federal-trade-commission-announces-final-rule-banning-fake-reviews-testimonials). Tu tienda mediana no es Amazon, pero el cliente espera la misma claridad. El sistema debe mostrar en inglés y español el precio total, los impuestos, la entrega y cómo se cancela.
+
+Lo construimos a medida para [marcas que venden en línea](/industrias/ecommerce/), dentro de nuestro servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

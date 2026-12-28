@@ -11,6 +11,7 @@ tldr:
   - "El asistente responde lo operativo; la asesora entra cuando la conversación se vuelve una venta."
   - "El tono se diseña antes que las respuestas: cómo saluda tu marca, cómo trata, qué palabras nunca usa."
   - "Las respuestas a historias y comentarios también cuentan: muchas ventas de lujo empiezan con un «¿precio?» debajo de un post."
+  - "En una marca mediana, el sistema responde lo básico por Instagram y entrega la conversación con contexto."
 conversacion:
   negocio: "Maison Lirio Alta Joyería"
   mensajes:
@@ -42,7 +43,15 @@ faq:
   - pregunta: "¿Puede tratar de usted?"
     respuesta: "Sí. El trato, el saludo y la firma se definen contigo. Muchas marcas de lujo prefieren el usted y así queda configurado."
 fecha: 2026-11-10
-portadaAlt: "Aretes de perla sobre un estuche de terciopelo con un celular mostrando mensajes de Instagram"
+actualizado: 2026-12-28
+portadaAlt: "Mujer con aretes y collar de perlas"
+fuentes:
+  - titulo: "El asistente de IA de Klarna en su primer mes"
+    fuente: "Klarna"
+    url: "https://www.klarna.com/international/press/klarna-ai-assistant-handles-two-thirds-of-customer-service-chats-in-its-first-month/"
+  - titulo: "El CEO de Klarna, sobre los límites de atender solo con IA"
+    fuente: "CNBC"
+    url: "https://www.cnbc.com/2025/05/14/klarna-ceo-says-ai-helped-company-shrink-workforce-by-40percent.html"
 ---
 
 Para una tienda de lujo, automatizar Instagram no es poner un bot que conteste «¡Hola! Elige una opción». Es tener a alguien en la puerta de la boutique a las 10 de la noche, que conoce cada pieza, habla como tu marca y sabe cuándo llamar a la asesora. Si la respuesta suena a call center, es peor que no responder.
@@ -98,4 +107,14 @@ Con esas cuatro respuestas sabes si el asistente suma o resta. Si la última no 
 
 El asistente necesita conocer el catálogo con sus detalles (materiales, quilates, medidas, cuidados), tus reglas de envío y cambios, y quién de tu equipo recibe cada tipo de conversación. La primera versión se prueba con conversaciones reales de tu cuenta, y la asesora que más conoce a tus clientas es quien da el visto bueno.
 
-Si tu marca también vende en tienda o por cita, sigue con [citas de showroom y videollamada](/soluciones/ecommerce/citas). Y si te preocupa el trato, lee los [errores más comunes de una tienda de lujo en WhatsApp](/blog/errores-tienda-lujo-whatsapp).
+Y si te preocupa el trato, lee los [errores más comunes de una tienda de lujo en WhatsApp](/blog/errores-tienda-lujo-whatsapp).
+
+## Conectar la conversación con el stock de cada boutique
+
+En una marca con varias tiendas, la pregunta «¿lo tienen?» lleva otra escondida: dónde. El asistente debería ver el stock por boutique y en línea, y ofrecer una reserva en la más cercana. La asesora de ese local recibe la conversación con la pieza y la talla. La gerencia ve cuántas ventas de tienda empezaron en Instagram, un dato que normalmente se pierde entre dos equipos.
+
+## Lo que Klarna corrigió a tiempo
+
+La empresa sueca anunció que su asistente resolvía [en menos de 2 minutos lo que antes tomaba 11](https://www.klarna.com/international/press/klarna-ai-assistant-handles-two-thirds-of-customer-service-chats-in-its-first-month/), y luego volvió a contratar personas porque [la experiencia se había resentido](https://www.cnbc.com/2025/05/14/klarna-ceo-says-ai-helped-company-shrink-workforce-by-40percent.html). En una tienda de lujo, esa pérdida se nota antes. En una operación mediana, el sistema puede contestar disponibilidad, medidas y envíos por Instagram, y ceder la conversación cuando alguien busca consejo para un regalo.
+
+Para verlo conectado con las demás áreas, revisa lo que construimos para [marcas que venden en línea](/industrias/ecommerce/) y el servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

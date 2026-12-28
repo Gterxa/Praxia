@@ -11,6 +11,7 @@ tldr:
   - "IPERC, PETS, ATS y PETAR son documentos distintos con funciones distintas: no se reemplazan entre sí."
   - "Los exámenes médicos ocupacionales y las capacitaciones son parte de lo que se audita."
   - "El texto oficial y sus modificaciones están en El Peruano: esta guía no lo reemplaza."
+  - "Una contratista mediana cumple mejor con un sistema que convierte cada exigencia en una tarea con responsable y fecha."
 conversacion:
   negocio: "Servicios Eléctricos Mantaro"
   mensajes:
@@ -34,7 +35,15 @@ faq:
   - pregunta: "¿Aplica a contratistas fuera de Perú?"
     respuesta: "No, es la norma peruana. En Chile rige el Reglamento de Seguridad Minera y cada país tiene la suya; los documentos se parecen, pero sus nombres y exigencias cambian."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Pila de diarios impresos"
+fuentes:
+  - titulo: "Resolución 010-2024-SUNAFIL/TFL-Primera Sala"
+    fuente: "Tribunal de Fiscalización Laboral, vía LP Derecho"
+    url: "https://img.lpderecho.pe/wp-content/uploads/2024/02/Resolucion-010-2024-Sunafil-TFL-Primera-Sala-LPDerecho.pdf"
+  - titulo: "Reglamento de Seguridad y Salud Ocupacional en Minería, D. S. 024-2016-EM"
+    fuente: "Diario Oficial El Peruano"
+    url: "https://busquedas.elperuano.pe/dispositivo/NL/1409579-1"
 ---
 
 ## Qué es y por qué te importa como contratista
@@ -87,4 +96,8 @@ La norma ha tenido modificaciones desde 2016, como el DS 023-2017-EM y el DS 034
 
 La norma dice qué documentos hacen falta; no dice que tengan que ser en papel ni que alguien los persiga a mano. Lo que automatizamos es el orden: que cada formato se llene completo en campo, que llegue a quien lo firma, que quede archivado y que los vencimientos avisen con tiempo. El criterio de seguridad sigue siendo de tu equipo.
 
-Revisa [documentación de seguridad para contratistas mineros](/soluciones/mineria/documentos) o la [guía para contratistas en Chile](/blog/guia-contratistas-mineros-chile-papeles).
+## Cuando la norma llega a una resolución
+
+El reglamento no se queda en el papel. En la Resolución 010-2024, el Tribunal de Fiscalización Laboral [confirmó las infracciones por falta de capacitación específica y por la matriz de peligros y riesgos](https://img.lpderecho.pe/wp-content/uploads/2024/02/Resolucion-010-2024-Sunafil-TFL-Primera-Sala-LPDerecho.pdf) después de un accidente mortal. Para una contratista mediana, cumplir es poder mostrar en minutos quién fue capacitado, en qué tarea y con qué IPERC. Un sistema lo permite; tres archivadores en tres unidades, no.
+
+Sigue con la [guía para contratistas en Chile](/blog/guia-contratistas-mineros-chile-papeles). Lo construimos a medida para [contratistas mineras](/industrias/mineria/), dentro de nuestro servicio de [automatización del trabajo administrativo](/servicios/automatizacion-back-office/).

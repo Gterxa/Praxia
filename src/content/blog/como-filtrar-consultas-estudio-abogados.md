@@ -11,6 +11,7 @@ tldr:
   - "La pregunta por plazos es la que detecta urgencias que no se pueden dejar para el lunes."
   - "A quien no es del estudio se le responde con una orientación útil, no con un silencio."
   - "El filtro no decide si el caso es bueno: eso lo decide el abogado en la consulta."
+  - "Con muchas consultas al día, el sistema filtra por materia, urgencia y conflicto de interés."
 conversacion:
   negocio: "Estudio Aguilar Consumo y Seguros"
   mensajes:
@@ -39,7 +40,12 @@ faq:
   - pregunta: "¿Qué pasa con consultas que mezclan varias materias?"
     respuesta: "Se agendan con el abogado de la materia principal, que después decide si involucra a otro colega."
 fecha: 2026-11-10
-portadaAlt: "Abogada revisando en la laptop una lista de consultas nuevas clasificadas por materia y ciudad"
+actualizado: 2026-12-28
+portadaAlt: "Abogada trabajando en su oficina con plantas y estantes"
+fuentes:
+  - titulo: "Kavak: calificar compradores desde el primer mensaje"
+    fuente: "WhatsApp Business"
+    url: "https://whatsappbusiness.com/es-la/resources/success-stories/kavak/"
 ---
 
 ## Por qué filtrar
@@ -62,7 +68,7 @@ No todas hacen falta siempre. Si la primera respuesta ya deja claro que es una m
 
 ## La pregunta que más importa: los plazos
 
-En derecho, muchas cosas tienen plazos. Una carta de rechazo, una notificación, una orden de pago, un despido. Si el cliente escribe un viernes y el plazo vence el martes, esperar al lunes puede costarle el caso. Por eso el filtro pregunta por notificaciones y fechas, y cuando detecta un plazo cercano, agenda pronto o avisa al abogado de inmediato. Como en el ejemplo, el mensaje lo dice sin alarmar: «hay plazos para reclamar, conviene revisarlo pronto».
+En derecho, muchas cosas tienen plazos. Una carta de rechazo, una notificación, una orden de pago, un despido. Si el cliente escribe un viernes y el plazo vence el martes, esperar al lunes puede costarle el caso. Por eso el filtro pregunta por notificaciones y fechas, y cuando detecta un plazo cercano, agenda pronto o avisa al abogado de inmediato. El mensaje lo dice sin alarmar: «hay plazos para reclamar, conviene revisarlo pronto».
 
 ## Cómo responder a quien no es del estudio
 
@@ -86,7 +92,7 @@ El filtro decide si la consulta es del estudio y con quién va. No decide si el 
 - Define qué cuenta como urgencia y a quién se avisa.
 - Escribe la respuesta para quien no es del estudio.
 
-Todo eso se lleva a la atención automática que describimos en [cada consulta llega al abogado que corresponde](/soluciones/abogados/atencion). Si quieres ver los errores más comunes, lee [errores de un chatbot en un estudio de abogados](/blog/errores-chatbot-estudio-abogados).
+Si quieres ver los errores más comunes, lee [errores de un chatbot en un estudio de abogados](/blog/errores-chatbot-estudio-abogados).
 
 ## Lo que aprendes del filtro
 
@@ -99,3 +105,13 @@ Un estudio armó un formulario con quince preguntas obligatorias antes de poder 
 ## Ajustar el filtro con el tiempo
 
 Las primeras semanas, revisa qué consultas se derivaron a otra materia por error y qué preguntas confunden a los clientes. Pequeños cambios de palabras suelen mejorar mucho la clasificación.
+
+## El filtro de conflicto de interés
+
+En una firma con muchos clientes, falta una sexta pregunta: contra quién es el caso. Con el nombre de la contraparte, el estudio busca en su base de clientes y expedientes antes de que alguien escuche los detalles. La búsqueda puede ser automática, pero la decisión le corresponde a un socio. Guardar el resultado de cada revisión sirve además como respaldo si más adelante surge un cuestionamiento.
+
+## Filtrar no es ignorar
+
+Kavak, que vende autos usados, dejó que un asistente conversara primero y logró que [uno de cada tres interesados llegara calificado a su equipo](https://whatsappbusiness.com/es-la/resources/success-stories/kavak/). Los demás también recibieron respuesta. Un estudio mediano necesita lo mismo: el sistema pregunta materia, urgencia y contraparte, detecta un posible conflicto de interés y, si el caso no es para ustedes, lo dice con respeto en lugar de dejar el mensaje en visto.
+
+Para verlo conectado con las demás áreas, revisa lo que construimos para [estudios de abogados](/industrias/legal/) y el servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

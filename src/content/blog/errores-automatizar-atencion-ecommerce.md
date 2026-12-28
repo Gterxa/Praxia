@@ -11,6 +11,7 @@ tldr:
   - "Un stock o un plazo de envío viejo en una respuesta es peor que no responder."
   - "Siempre tiene que haber una forma clara de llegar a una persona."
   - "Lo que se mide es ventas y clientes atendidos, no mensajes enviados."
+  - "Una tienda mediana falla cuando el asistente contesta sin leer el sistema de pedidos ni la política vigente."
 conversacion:
   negocio: "Olivo Kitchen Store"
   mensajes:
@@ -39,7 +40,12 @@ faq:
   - pregunta: "¿Qué hago si ya cometí varios de estos errores?"
     respuesta: "Se corrigen. Lo más urgente es conectar los datos reales y abrir la salida a una persona; el tono se ajusta después."
 fecha: 2026-11-10
-portadaAlt: "Sartén de hierro sobre una mesa de cocina junto a una caja abierta de envío"
+actualizado: 2026-12-28
+portadaAlt: "Sartén de hierro con un huevo"
+fuentes:
+  - titulo: "Air Canada debe pagar a un cliente al que su chatbot informó mal"
+    fuente: "The Guardian"
+    url: "https://www.theguardian.com/world/2024/feb/16/air-canada-chatbot-lawsuit"
 ---
 
 La atención automática de una tienda online falla casi siempre por las mismas razones, y ninguna tiene que ver con la tecnología en sí: datos que no se actualizan, cero salida a una persona, un tono de call center, reclamos atendidos con textos automáticos, lanzarla sin probar, no revisarla después y medir lo que no importa. Estos son los siete errores y cómo evitarlos.
@@ -64,7 +70,7 @@ Hay clientes que necesitan hablar con alguien: un reclamo, un pedido especial, u
 
 ## 4. Atender reclamos con textos automáticos
 
-En el ejemplo de esta página, una clienta molesta recibe una disculpa, se le piden solo los datos indispensables y su caso pasa como prioritario a una persona. Lo contrario, responder un reclamo con un texto genérico de «revisa nuestra política de cambios», convierte una molestia en una mala reseña.
+Lo correcto: una clienta molesta recibe una disculpa, se le piden solo los datos indispensables y su caso pasa como prioritario a una persona. Lo contrario, responder un reclamo con un texto genérico de «revisa nuestra política de cambios», convierte una molestia en una mala reseña.
 
 **Cómo evitarlo:** detectar el tono del mensaje y derivar los reclamos de inmediato.
 
@@ -103,3 +109,13 @@ Muchas tiendas quieren encender en el mismo mes la preventa, el seguimiento de p
 | Métricas vacías | Decisiones a ciegas | Medir ventas y tiempos |
 
 Si estás empezando, lee [automatización de WhatsApp para tiendas online](/blog/automatizacion-whatsapp-tienda-online) y el [checklist antes de automatizar tu tienda](/blog/checklist-antes-automatizar-tienda-online).
+
+## 8. Dejar afuera a almacén y despacho
+
+La atención puede responder en segundos y aun así fallar, si el pedido sigue detenido y nadie en almacén lo sabe. En una marca con varias áreas, cada incidencia debería abrir una tarea en el equipo que puede resolverla y volver con una respuesta. Revisen juntos, una vez por semana, los motivos de contacto más frecuentes. Buena parte se elimina corrigiendo la operación y no respondiendo mejor.
+
+## El chatbot que inventó una política
+
+Air Canada perdió un caso porque su asistente [prometió un reembolso que la empresa no ofrecía](https://www.theguardian.com/world/2024/feb/16/air-canada-chatbot-lawsuit). Es el riesgo de poner a responder a una IA sin conectarla a las reglas reales. En una tienda mediana, el sistema debe leer la política vigente de cambios y envíos, y reconocer cuándo no sabe. Un «te paso con una persona» a tiempo sale mucho más barato que una promesa que después hay que cumplir.
+
+Praxia construye este proceso para [marcas que venden en línea](/industrias/ecommerce/): revisa el servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

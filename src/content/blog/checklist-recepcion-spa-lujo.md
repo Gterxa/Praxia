@@ -11,6 +11,7 @@ tldr:
   - "Antes de abrir, se revisa la agenda del día con preferencias y ocasiones especiales."
   - "La clienta llega con todo resuelto: ficha, pago y preferencias."
   - "Lo rutinario del chat no debería competir con la clienta que está en el mostrador."
+  - "Con varios turnos de recepción, un sistema mantiene el mismo nivel de atención sin depender de la memoria."
 conversacion:
   negocio: "Ónix Thermal Spa"
   mensajes:
@@ -39,7 +40,12 @@ faq:
   - pregunta: "¿Qué hago con las ocasiones especiales?"
     respuesta: "Anotarlas al reservar, asignarles un responsable y revisarlas en el resumen del día para que nada falte."
 fecha: 2026-11-10
-portadaAlt: "Mostrador de recepción de un spa termal con flores frescas y una agenda abierta"
+actualizado: 2026-12-28
+portadaAlt: "Mostrador de recepción con arreglos de flores"
+fuentes:
+  - titulo: "VIO Med Spa: mensajes automáticos en 28 locales"
+    fuente: "Zenoti"
+    url: "https://www.zenoti.com/resources/vio-med-spa"
 ---
 
 La recepción de un spa de lujo es el primer y el último momento de la experiencia, y se prepara con el mismo cuidado que la cabina. Este checklist ordena lo que conviene revisar antes de abrir, al recibir a cada clienta, durante su visita y al despedirla, más lo que debería resolverse solo por WhatsApp para que la recepción no tenga que dividirse entre el celular y la persona que tiene enfrente.
@@ -53,7 +59,7 @@ La recepción de un spa de lujo es el primer y el último momento de la experien
 - [ ] **Detalles preparados:** flores, té especial, nota escrita, lo que se haya prometido.
 - [ ] **Terapeutas confirmadas** y cualquier cambio avisado a la clienta afectada.
 
-En el ejemplo de esta página, la recepción recibe ese resumen en su celular antes de abrir y detecta a tiempo una ficha pendiente y un detalle para un aniversario.
+La recepción recibe ese resumen en su celular antes de abrir y detecta a tiempo una ficha pendiente y un detalle para un aniversario.
 
 ## Al recibir
 
@@ -117,3 +123,13 @@ La clienta que viene por primera vez merece un cuidado extra en la recepción: u
 Si la recepción se reparte en turnos, el resumen del día y la historia de cada clienta son lo que asegura que la de la tarde sepa lo mismo que la de la mañana. Sin eso, la experiencia depende de quién atiende.
 
 Para ver qué suele fallar, lee [errores en la recepción de un spa de lujo](/blog/errores-recepcion-spa-lujo), y para el resto del recorrido de la clienta, la [guía de experiencia de cliente por WhatsApp](/blog/experiencia-cliente-spa-lujo-whatsapp).
+
+## Un estándar para todas las recepciones
+
+En una cadena, la experiencia depende de quién esté en el mostrador. Escribir el estándar ayuda, y verlo cumplido requiere datos: citas confirmadas antes de abrir, fichas completas, minutos de espera y clientas que salen con su próxima reserva. Comparar esos cuatro números entre sedes muestra qué local puede enseñar a los demás. La coordinadora conversa con hechos y no con impresiones de una visita.
+
+## Lo que recepción no debería tener que recordar
+
+En VIO Med Spa, el equipo [liberó más de 45 horas al mes](https://www.zenoti.com/resources/vio-med-spa) cuando los mensajes de cada visita dejaron de hacerse a mano, según publicó su proveedor. Esas horas valen más en el mostrador que en el teléfono. En un spa de lujo mediano, el sistema debe mostrar al llegar la clienta su preferencia de presión, su alergia y su última visita, y dejar que recepción se concentre en recibirla.
+
+El alcance de este trabajo está en la página para [centros de bienestar con varias sedes](/industrias/wellness/) y en la de [recepcionistas con IA](/servicios/recepcionistas-ia/).

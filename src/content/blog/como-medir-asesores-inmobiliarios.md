@@ -11,6 +11,7 @@ tldr:
   - "Cuatro indicadores bastan: tiempo de respuesta, lead a visita, visita a separación y separación a cierre."
   - "Siempre en relación a los leads que recibió cada uno, por fuente y por zona."
   - "Los datos tienen que salir del trabajo diario, no de lo que cada asesor reporta."
+  - "En un equipo de varios asesores, un sistema mide etapas y no solo cierres, con las mismas reglas para todos."
 conversacion:
   negocio: "Praxia para Inmobiliaria Faro"
   mensajes:
@@ -39,7 +40,12 @@ faq:
   - pregunta: "¿De dónde salen los datos?"
     respuesta: "De las conversaciones, la agenda de visitas y el registro de operaciones. Si esos procesos están automatizados, los datos se generan solos."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Dos ejecutivos conversan frente a una pizarra"
+fuentes:
+  - titulo: "QuintoAndar: coordinar con propietarios por WhatsApp"
+    fuente: "WhatsApp Business"
+    url: "https://whatsappbusiness.com/es-la/resources/success-stories/quintoandar/"
 ---
 
 Medir a tus asesores inmobiliarios con justicia es mirar su embudo completo con los leads que recibió cada uno: tiempo de respuesta, cuántos leads pasan a visita, cuántas visitas avanzan y cuántas cierran. Si solo cuentas cierres, premias al que recibió mejores leads, no al que trabaja mejor.
@@ -59,7 +65,7 @@ Además, el cierre llega al final de un proceso largo. Cuando ves que un asesor 
 | Visita a separación o segunda visita | Cuántas visitas avanzan | Falta de seguimiento después de la visita o propiedades mal elegidas |
 | Separación a cierre | Cuántas reservas se concretan | Problemas con documentos, crédito o negociación |
 
-Con estos cuatro, sabes en qué etapa está el problema de cada asesor. En el ejemplo de esta página, Pedro no tiene un problema de atención: tiene un problema de seguimiento después de la visita. La conversación con él cambia completamente.
+Con estos cuatro, sabes en qué etapa está el problema de cada asesor. Un asesor puede responder bien y perder ventas después de la visita: su problema es de seguimiento, no de atención. La conversación con él cambia completamente.
 
 ## Compara con lo que recibió cada uno
 
@@ -75,7 +81,7 @@ Si un asesor convierte por debajo del resto con leads de la misma fuente y zona,
 
 El error más común es pedirle a cada asesor que llene una planilla con sus números. Cada uno cuenta distinto, algunos se olvidan y otros la llenan el viernes de memoria. Los datos confiables salen del trabajo diario: cada lead registrado al entrar, cada respuesta con su hora, cada visita en la agenda, cada separación en el sistema.
 
-Si la [atención de leads](/soluciones/inmobiliarias/atencion) y la [agenda de visitas](/soluciones/inmobiliarias/citas) están automatizadas, estos datos ya existen. El [reporte para inmobiliarias](/soluciones/inmobiliarias/reportes) los junta y te los manda cada semana.
+Si la atención de leads y la agenda de visitas están automatizadas, estos datos ya existen. El reporte para inmobiliarias los junta y te los manda cada semana.
 
 ## Cómo usar los números con tu equipo
 
@@ -85,3 +91,9 @@ Si la [atención de leads](/soluciones/inmobiliarias/atencion) y la [agenda de v
 4. **Reparto con datos.** Si un asesor convierte muy bien un tipo de lead, que reciba más de ese tipo.
 
 El objetivo no es vigilar: es que cada asesor sepa en qué mejorar y que los leads lleguen a quien mejor los trabaja. Para el formato del reporte, revisa la [guía del reporte semanal](/blog/guia-reporte-semanal-inmobiliaria).
+
+## Qué midió QuintoAndar
+
+Antes de cambiar su forma de contactar propietarios, QuintoAndar ya sabía [cuántos estaban activos en la etapa y cuántos respondían: 22 % y 30 %](https://whatsappbusiness.com/es-la/resources/success-stories/quintoandar/). Con esos números pudo probar algo nuevo y compararlo. Una inmobiliaria mediana puede evaluar igual a sus asesores: respuesta, visitas, ofertas y cierres por etapa. Si el sistema registra cada paso, la conversación deja de ser sobre quién tuvo suerte con un cliente.
+
+Para verlo conectado con las demás áreas, revisa lo que construimos para [inmobiliarias](/industrias/inmobiliarias/) y el servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

@@ -11,6 +11,7 @@ tldr:
   - "Cada especialidad y cada sede suma reglas, horarios y respuestas que hay que armar y probar."
   - "WhatsApp cobra aparte ciertos mensajes según la tarifa oficial de Meta; conviene saberlo desde el inicio."
   - "El número que importa no es el precio: es cuánto tardas en recuperarlo con citas que hoy se pierden."
+  - "En una clínica mediana, el precio lo define la conexión con el sistema de citas y el control de los textos."
 conversacion:
   negocio: "Clínica Materno Infantil Nido"
   mensajes:
@@ -40,9 +41,20 @@ faq:
   - pregunta: "¿Por qué no me dan un precio en la web?"
     respuesta: "Porque una clínica con una sede y dos especialidades no necesita lo mismo que una con cinco sedes y veinte especialistas. Un precio publicado sería caro para una y corto para la otra."
   - pregunta: "¿Puedo empezar con algo más chico?"
-    respuesta: "Sí. En el diagnóstico te damos tres caminos: el completo, el que de verdad te recomendamos y el que entra en tu presupuesto. Muchas clínicas empiezan solo con la atención de noche y fin de semana."
+    respuesta: "Sí. Recibes una propuesta con el alcance detallado y un solo precio fijo. El sistema queda en tu nube y el código es tuyo al pago total. Muchas clínicas empiezan solo con la atención de noche y fin de semana."
 fecha: 2026-11-10
-portadaAlt: "Directora de una clínica materno infantil revisando una propuesta en la laptop junto a su celular"
+actualizado: 2026-12-28
+portadaAlt: "Especialista haciendo una ecografía"
+fuentes:
+  - titulo: "Retiran un chatbot de salud que dio consejos dañinos"
+    fuente: "NPR"
+    url: "https://www.npr.org/sections/health-shots/2023/06/08/1181131532/eating-disorder-helpline-chatbot-disabled"
+  - titulo: "Contacto por WhatsApp con IA e inasistencias en un hospital de Valparaíso"
+    fuente: "Universidad de Valparaíso"
+    url: "https://congresospye.uv.cl/files/e-poster/dia1/CIAE_402/1584.pdf"
+  - titulo: "Precios de la Plataforma de WhatsApp Business"
+    fuente: "Meta"
+    url: "https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing"
 ---
 
 ## La respuesta corta
@@ -72,7 +84,7 @@ La pregunta útil no es «¿cuánto cuesta?» sino «¿en cuánto tiempo lo recu
 2. Cuántos de esos eran pacientes que querían una cita.
 3. Lo que deja una cita en promedio.
 
-Si una parte de esos pacientes reserva en otra clínica porque nadie les contestó, ahí tienes la plata que hoy se va. Con la [calculadora de inasistencias](/calculadoras/perdida-inasistencias-clinica) puedes estimar la otra fuga grande, la de las citas que no llegan. En el diagnóstico hacemos esa cuenta con tus datos reales y la ponemos al lado del precio de cada opción.
+Si una parte de esos pacientes reserva en otra clínica porque nadie les contestó, ahí tienes la plata que hoy se va. En el diagnóstico hacemos esa cuenta con tus datos reales y la ponemos al lado del precio de cada opción.
 
 ## Qué debería traer una buena propuesta
 
@@ -85,12 +97,22 @@ Si una parte de esos pacientes reserva en otra clínica porque nadie les contest
 
 Si una propuesta no trae alguna de estas cosas, pregunta antes de firmar. Lo que no está escrito suele terminar costando más.
 
-## Por qué damos tres opciones
+## Cómo se presenta la inversión
 
-En Praxia cada diagnóstico termina con tres caminos: el sistema completo, el que de verdad te recomendamos para tu clínica y el que entra en tu presupuesto hoy. Cada uno con lo que incluye, lo que no y en cuánto tiempo lo recuperas. Así decides tú, con números, y no te quedas con la sensación de que te vendieron más de lo que necesitabas. Y lo que se entrega queda funcionando, con alguien que te lo explica sin jerga y sigue ahí después de la entrega.
+Recibes una propuesta con el alcance detallado y un solo precio fijo. El sistema queda en tu nube y el código es tuyo al pago total. Así decides tú, con números, y no te quedas con la sensación de que te vendieron más de lo que necesitabas. Si algo no funciona como se entregó, lo corregimos en los primeros 30 días; los cambios de alcance se cotizan aparte.
 
-Para ver qué contesta un buen chatbot de clínica, lee [chatbot de WhatsApp para tu clínica](/blog/chatbot-whatsapp-clinica-privada). Si te preocupa el trato a los pacientes, la [comparativa entre chatbot y recepcionista](/comparativas/chatbot-vs-recepcionista-clinica) muestra qué hace mejor cada uno.
+Para ver qué contesta un buen chatbot de clínica, lee [chatbot de WhatsApp para tu clínica](/blog/chatbot-whatsapp-clinica-privada).
 
 ## Señales de una propuesta que va a salir cara después
 
 Algunas propuestas parecen convenientes al inicio y se encarecen en el camino. Desconfía cuando no dicen cuántas especialidades incluyen, cuando cada cambio de horario se cobra como un proyecto nuevo, cuando el costo de WhatsApp aparece recién en la primera factura o cuando nadie puede explicarte en palabras simples qué pasa si el chatbot no sabe una respuesta. Una buena propuesta responde todo eso antes de que preguntes.
+
+## El chatbot dentro de un sistema mayor
+
+Para una clínica con varias áreas, la inversión en un chatbot aislado tiene un límite: contesta, pero no sabe si el resultado está listo ni si el seguro autorizó. Lo que cambia la experiencia es conectarlo con admisión, agenda, laboratorio y caja. Pide que la propuesta separe la conversación de las conexiones y que muestre un plan por etapas, para que lo construido primero sirva también después.
+
+## Por qué dos chatbots no valen lo mismo
+
+El de NEDA daba respuestas sobre salud y [terminó fuera de servicio en 2023](https://www.npr.org/sections/health-shots/2023/06/08/1181131532/eating-disorder-helpline-chatbot-disabled). El del hospital de Valparaíso se concentró en confirmar citas y [acompañó una baja de inasistencias](https://congresospye.uv.cl/files/e-poster/dia1/CIAE_402/1584.pdf). La diferencia está en el alcance. En una clínica mediana, la inversión depende de cuántas agendas conecta el sistema, qué tan controlados están sus textos y cómo deriva a una persona, además de los mensajes que cobra Meta.
+
+Lo construimos a medida para [clínicas privadas](/industrias/clinicas/), dentro de nuestro servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

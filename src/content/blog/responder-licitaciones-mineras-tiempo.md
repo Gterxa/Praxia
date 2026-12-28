@@ -11,6 +11,7 @@ tldr:
   - "Las consultas a las bases se hacen temprano; después ya no hay respuesta útil."
   - "Experiencia, personal clave y plan de seguridad se repiten en cada propuesta: tenlos listos."
   - "Un responsable con un calendario hacia atrás evita la noche anterior a la entrega."
+  - "Una contratista mediana gana tiempo con un sistema que guarda precios, equipos y documentos listos para la próxima licitación."
 conversacion:
   negocio: "Ingeniería de Relaves Condorcanqui"
   mensajes:
@@ -34,7 +35,12 @@ faq:
   - pregunta: "¿Qué pasa si me equivoco en un documento de la propuesta?"
     respuesta: "Depende de las reglas de cada proceso. Algunos permiten subsanar y otros descalifican. Por eso conviene una revisión final con la lista de las bases en mano."
 fecha: 2026-11-10
-portadaAlt: "Equipo de una contratista reunido alrededor de una mesa con bases de licitación impresas, laptops y un cronograma en la pizarra"
+actualizado: 2026-12-28
+portadaAlt: "Equipo trabajando con documentos y laptops en una mesa"
+fuentes:
+  - titulo: "Machado Meyer: revisión de documentos con IA"
+    fuente: "Harvey"
+    url: "https://www.harvey.ai/customers/machado-meyer"
 ---
 
 ## Por qué se presenta tarde o incompleto
@@ -84,4 +90,12 @@ Antes de presentar, alguien que no armó la propuesta la revisa con la lista de 
 
 El registro de fechas al recibir las bases, los recordatorios a cada responsable, la búsqueda de documentos en tu biblioteca y un primer borrador de la propuesta técnica con tus propuestas anteriores. La estrategia, el precio y la revisión final siguen siendo de tu equipo.
 
-Revisa el proceso completo en [licitaciones y homologaciones para contratistas mineros](/soluciones/mineria/seguimiento).
+## Usar lo que ya sabe la empresa para cotizar mejor
+
+La mejor base para una propuesta es el gasto real de contratos parecidos: rendimiento por guardia, consumo de combustible, horas de parada y rotación de personal. En muchas contratistas ese dato existe, pero está en la cabeza de cada residente. Si operaciones lo registra durante el contrato, el área de propuestas calcula con números propios y la gerencia sabe hasta dónde puede bajar sin comprometer el margen.
+
+## Cómo armó propuestas un estudio con mucho volumen
+
+El ejemplo viene de otro rubro. Machado Meyer, un estudio brasileño, usó IA para [ordenar los documentos de 30 procesos en paralelo y estimar la carga de trabajo antes de cotizar](https://www.harvey.ai/customers/machado-meyer). Una licitación minera pide lo mismo: leer bases largas, separar requisitos y calcular con datos. Una contratista mediana puede hacerlo si su sistema guarda precios, rendimientos, equipos y documentos de propuestas anteriores listos para reutilizar.
+
+Para verlo conectado con las demás áreas, revisa lo que construimos para [contratistas mineras](/industrias/mineria/) y el servicio de [CRM a medida](/servicios/crm-medida/).

@@ -10,6 +10,7 @@ tldr:
   - "Lo clínico siempre lo responde una profesional; el sistema solo ordena y avisa."
   - "Los datos de salud se guardan con acceso restringido y permiso de la paciente."
   - "Nada de promesas de resultados, ni en el chat ni en redes."
+  - "En un medspa mediano, el sistema debe reconocer cuándo una respuesta le toca a un profesional de salud."
 conversacion:
   negocio: "Ópalo Estética Médica"
   mensajes:
@@ -38,14 +39,19 @@ faq:
   - pregunta: "¿Quién debe aprobar la automatización antes de encenderla?"
     respuesta: "La profesional responsable del centro, además de la dirección. Ella define las reglas clínicas que el sistema tiene que respetar."
 fecha: 2026-11-10
-portadaAlt: "Consultorio de medicina estética con una profesional revisando una ficha en la pantalla"
+actualizado: 2026-12-28
+portadaAlt: "Especialista aplicando un tratamiento facial"
+fuentes:
+  - titulo: "Alerta por toxina botulínica falsificada o mal manipulada"
+    fuente: "CDC de EE. UU."
+    url: "https://www.cdc.gov/han/2024/han00507.html"
 ---
 
 Automatizar un medspa tiene un nivel más de cuidado que automatizar un spa de día o una tienda. Los errores no solo cuestan clientas: pueden poner en riesgo a una paciente o al centro. Los más graves son dejar que el sistema responda lo clínico, guardar datos de salud sin cuidado, prometer resultados, agendar sin reglas, mandar información sensible a la persona equivocada y encender todo sin la revisión de la profesional.
 
 ## 1. Responder preguntas clínicas
 
-Una paciente pregunta si puede hacerse un tratamiento estando embarazada, tomando un medicamento o con una condición de piel. Si el sistema responde con un texto general, puede dar una respuesta equivocada para esa persona. En el ejemplo de esta página, la consulta pasa de inmediato a la doctora, que decide.
+Una paciente pregunta si puede hacerse un tratamiento estando embarazada, tomando un medicamento o con una condición de piel. Si el sistema responde con un texto general, puede dar una respuesta equivocada para esa persona. La consulta pasa de inmediato a la doctora, que decide.
 
 **Mejor:** el sistema responde lo informativo y pasa a la profesional todo lo que toca la salud de la paciente, con prioridad.
 
@@ -105,4 +111,12 @@ Si ya automatizaste algo y reconoces alguno de estos errores, el orden de correc
 | Sin revisión profesional | Supuestos clínicos | Aprobación de la profesional |
 | Sin plan de urgencias | Reacciones atendidas tarde | Aviso inmediato |
 
-Para el detalle de documentos y datos, mira [fichas y consentimientos digitales para medspas](/soluciones/wellness/documentos), y para la agenda con reglas, [agenda automática para un medspa](/blog/agenda-automatica-medspa).
+## 9. Que cada sede configure sus propias reglas
+
+Si un local permite una sesión cada tres semanas y otro cada cuatro, la paciente recibe indicaciones que se contradicen. Las reglas clínicas deben definirse una vez, por la dirección médica, y aplicarse en todas las sedes. Lo que sí puede variar es el horario, el equipo disponible y la dirección. Ayuda que cada cambio quede registrado con fecha y responsable, para saber qué regla estaba vigente en cada cita.
+
+## El error más caro es clínico
+
+Los CDC contaron que, de 22 personas afectadas por toxina botulínica falsificada o mal manipulada, [11 terminaron hospitalizadas](https://www.cdc.gov/han/2024/han00507.html). Los síntomas aparecieron después de la aplicación. Por eso un medspa mediano no puede dejar que un mensaje automático conteste sobre visión borrosa o debilidad. El sistema debe reconocer señales de alarma, avisar al profesional de turno y no intentar resolverlo solo.
+
+Sigue con [agenda automática para un medspa](/blog/agenda-automatica-medspa). Para verlo conectado con las demás áreas, revisa lo que construimos para [centros de bienestar con varias sedes](/industrias/wellness/) y el servicio de [automatización del trabajo administrativo](/servicios/automatizacion-back-office/).

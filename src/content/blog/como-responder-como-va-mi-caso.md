@@ -11,6 +11,7 @@ tldr:
   - "Cada etapa tiene un texto aprobado por el abogado, en lenguaje que el cliente entiende."
   - "El cliente recibe un aviso cuando hay un cambio, y un mensaje periódico cuando no hay novedades."
   - "Si pregunta qué significa una resolución o qué hacer, la pregunta pasa al abogado."
+  - "Con cientos de clientes preguntando, el sistema informa etapa y próxima fecha con textos aprobados."
 conversacion:
   negocio: "Estudio Ponce Laboral"
   mensajes:
@@ -39,7 +40,12 @@ faq:
   - pregunta: "¿Cada cuánto se manda el mensaje sin novedades?"
     respuesta: "Lo define el estudio según el tipo de proceso. En procesos largos, un mensaje periódico evita que el cliente sienta que lo olvidaron."
 fecha: 2026-11-10
-portadaAlt: "Cliente de un estudio laboral leyendo en su celular un mensaje con el estado de su proceso"
+actualizado: 2026-12-28
+portadaAlt: "Hombre leyendo un mensaje en su celular"
+fuentes:
+  - titulo: "TXC: atención al cliente automática en una marca de moda"
+    fuente: "WhatsApp Business"
+    url: "https://whatsappbusiness.com/es-la/resources/success-stories/txc/"
 ---
 
 ## La pregunta que más horas le cuesta a un estudio
@@ -69,7 +75,7 @@ Cuando el abogado revisa un expediente y algo cambió, actualiza la etapa en el 
 
 ## Paso 3: responde la pregunta al momento
 
-Cuando el cliente pregunta por WhatsApp, recibe el texto de la etapa actual, como en el ejemplo. Si pregunta algo más («¿es normal que demore?», «¿qué significa esto?»), la pregunta pasa al abogado con el mensaje completo. El cliente no se queda sin respuesta y el abogado solo interviene cuando hace falta.
+Cuando el cliente pregunta por WhatsApp, recibe el texto de la etapa actual. Si pregunta algo más («¿es normal que demore?», «¿qué significa esto?»), la pregunta pasa al abogado con el mensaje completo. El cliente no se queda sin respuesta y el abogado solo interviene cuando hace falta.
 
 ## Paso 4: avisa aunque no pase nada
 
@@ -84,7 +90,7 @@ En procesos que pasan meses sin movimiento, un mensaje periódico que diga «tu 
 
 ## Lo que cambia
 
-Las llamadas de «¿cómo va mi caso?» bajan, los abogados dejan de interrumpir su trabajo para responder lo mismo, y los clientes se sienten mejor atendidos que antes. El proceso completo está en [consultas que se convierten y clientes bien informados](/soluciones/abogados/seguimiento), y la parte de confidencialidad en [cómo cuidar la confidencialidad de tus clientes con IA](/blog/como-cuidar-confidencialidad-clientes-ia).
+Las llamadas de «¿cómo va mi caso?» bajan, los abogados dejan de interrumpir su trabajo para responder lo mismo, y los clientes se sienten mejor atendidos que antes.
 
 ## Cuando el cliente es una empresa
 
@@ -93,3 +99,13 @@ Las empresas con varios casos en el estudio no preguntan «cómo va mi caso»: p
 ## Lo que no conviene automatizar en los avisos
 
 Las malas noticias. Si el juzgado falló en contra, si se perdió una instancia o si el caso tomó un giro difícil, el cliente tiene que enterarse por su abogado, en una conversación. El aviso automático, en esos casos, solo debe decir que hay una novedad y que el abogado lo llamará.
+
+## El cliente con muchos casos a la vez
+
+Una empresa con treinta procesos no quiere treinta mensajes. Necesita un cuadro con cada expediente, su etapa, el último movimiento, el próximo hito y el riesgo que estima su abogado. Si el estudio registra las etapas de la misma forma en todas las áreas, ese cuadro se genera solo y el socio lo revisa antes de enviarlo. Los montos y las estrategias se comparten únicamente por el canal acordado.
+
+## Lo que logró una tienda con su propia pregunta repetida
+
+TXC, una marca de moda, recibía todo el día la misma consulta: dónde está mi pedido. Al conectar un asistente a sus datos, dijo que [la respuesta pasó de 35 minutos a 3](https://whatsappbusiness.com/es-la/resources/success-stories/txc/). «¿Cómo va mi caso?» es la versión legal. En un estudio mediano, el sistema puede informar etapa, última actuación y próxima fecha, con textos que el abogado ya aprobó, y guardar para él las preguntas de fondo.
+
+Sigue con [cómo cuidar la confidencialidad de tus clientes con IA](/blog/como-cuidar-confidencialidad-clientes-ia). Para verlo conectado con las demás áreas, revisa lo que construimos para [estudios de abogados](/industrias/legal/) y el servicio de [CRM a medida](/servicios/crm-medida/).

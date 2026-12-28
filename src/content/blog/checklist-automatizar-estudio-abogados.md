@@ -11,6 +11,7 @@ tldr:
   - "La asistente conoce el día a día: por dónde llegan las consultas y qué se repite."
   - "Cada abogado define lo de su materia: horarios, preguntas de filtro y papeles."
   - "Sin un responsable con nombre dentro del estudio, el proyecto se diluye en semanas."
+  - "Un estudio mediano elige un proceso, un responsable y un sistema de prueba antes de extenderlo a todas las áreas."
 conversacion:
   negocio: "Estudio Villanueva Asociados"
   mensajes:
@@ -39,7 +40,12 @@ faq:
   - pregunta: "¿Hace falta tener todo esto antes del diagnóstico?"
     respuesta: "No. El diagnóstico sirve para completarlo juntos. Pero cada punto que traigas resuelto acorta el proyecto."
 fecha: 2026-11-10
-portadaAlt: "Reunión corta de un estudio de abogados con socios, asistente y abogados alrededor de una mesa"
+actualizado: 2026-12-28
+portadaAlt: "Equipo de abogados reunido alrededor de una mesa"
+fuentes:
+  - titulo: "Santamarina + Steta: seis meses de evaluación antes de adoptar IA"
+    fuente: "Harvey"
+    url: "https://www.harvey.ai/customers/santamarina-steta"
 ---
 
 ## Por qué una lista por rol
@@ -73,7 +79,7 @@ En un estudio, la información para automatizar está repartida. Los socios sabe
 | Papeles a pedir | Partida de defunción, partidas de nacimiento, títulos de propiedad |
 | Qué pasa siempre a ella | Conflictos entre herederos, plazos que vencen |
 
-Como en el ejemplo, una buena pregunta de filtro (¿hay testamento?) y un detalle práctico (videollamada para varios hermanos) hacen que la primera consulta empiece bien.
+Una buena pregunta de filtro (¿hay testamento?) y un detalle práctico (videollamada para varios hermanos) hacen que la primera consulta empiece bien.
 
 ## Lo que hay que tener a mano
 
@@ -90,7 +96,7 @@ Como en el ejemplo, una buena pregunta de filtro (¿hay testamento?) y un detall
 
 ## Cómo usar esta lista
 
-Reparte cada bloque a quien corresponde y junten las respuestas en una sola reunión. Lo que falte se completa en el diagnóstico de Praxia, donde además medimos cuánto le cuesta hoy al estudio cada fuga y elegimos el primer paso. Si dudas por dónde empezar, lee [qué automatizar primero en tu estudio](/blog/que-automatizar-primero-estudio-abogados); el detalle de la agenda está en [consultas legales agendadas y con los papeles subidos](/soluciones/abogados/citas).
+Reparte cada bloque a quien corresponde y junten las respuestas en una sola reunión. Lo que falte se completa en el diagnóstico de Praxia, donde además medimos cuánto le cuesta hoy al estudio cada fuga y elegimos el primer paso.
 
 ## Lo que suele faltar
 
@@ -99,3 +105,13 @@ En la práctica, los estudios llegan al diagnóstico con la mayoría de estas re
 ## Cuánto tiempo toma completar la lista
 
 Con todos en la misma sala, una reunión de una hora suele cubrir la mayor parte. Lo que quede pendiente (calendarios, plantillas, accesos) se completa en la semana siguiente mientras se arma el resto.
+
+## Lo que aporta administración
+
+En un estudio mediano, administración define más de lo que parece: cómo se numeran los expedientes, qué modalidades de honorarios existen, qué datos exige la facturación y quién puede ver los montos de cada cliente. Si se incorpora al final, los casos quedan ordenados y la cobranza sigue aparte. Es útil que revise la lista junto con los socios y valide que cada encargo nuevo nazca con sus condiciones económicas.
+
+## Seis meses de prueba antes de decidir
+
+Santamarina + Steta no compró a la primera. [Evaluó varias plataformas durante seis meses con sus tres grupos de práctica y recién después la extendió a la firma](https://www.harvey.ai/customers/santamarina-steta). Un estudio mediano no necesita tanto tiempo, pero sí el método: elegir un tipo de documento, probar con dos abogados, medir y corregir. El sistema que pasa esa prueba se queda; el que solo se vio bien en la demostración, no.
+
+Te puede servir [qué automatizar primero en tu estudio](/blog/que-automatizar-primero-estudio-abogados). Para verlo conectado con las demás áreas, revisa lo que construimos para [estudios de abogados](/industrias/legal/) y el servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

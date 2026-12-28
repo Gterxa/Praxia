@@ -11,6 +11,7 @@ tldr:
   - "La señal temprana es la asistencia: semanas sin reservar dicen más que cualquier encuesta."
   - "Recordar los beneficios sin usar es útil para el miembro, no solo para el centro."
   - "Preguntar por qué se va, con interés real, recupera a algunos y enseña mucho de los demás."
+  - "En un centro mediano, el sistema detecta la caída de asistencia semanas antes de la baja."
 conversacion:
   negocio: "Raíz Viva Wellness Club"
   mensajes:
@@ -39,7 +40,12 @@ faq:
   - pregunta: "¿Puedo hacer esto sin un sistema?"
     respuesta: "Con pocos miembros, sí, revisando la asistencia a mano. Con muchos, nadie alcanza a mirarla cada semana, y ahí conviene automatizarlo."
 fecha: 2026-11-10
-portadaAlt: "Sala de yoga al amanecer con mats enrollados y luz entrando por ventanales"
+actualizado: 2026-12-28
+portadaAlt: "Clase de estiramiento en un estudio"
+fuentes:
+  - titulo: "Pagar por no ir al gimnasio"
+    fuente: "American Economic Review"
+    url: "https://www.aeaweb.org/articles?id=10.1257/aer.96.3.694"
 ---
 
 Retener a los miembros de un centro de bienestar empieza mucho antes de la renovación. La mayoría de bajas se deciden en silencio, cuando el miembro deja de venir durante semanas y nadie lo nota. Por eso lo más efectivo es detectar esa ausencia a tiempo, escribirle con algo útil (los beneficios que no está usando, un horario que le sirva) y escuchar por qué se aleja.
@@ -67,7 +73,7 @@ Un buen mensaje de retención no vende nada. Pregunta, recuerda y ofrece algo co
 3. **Ofrece algo concreto:** un horario, una clase nueva, una terapeuta.
 4. **Deja la puerta abierta:** si responde con un problema, pasa a una persona.
 
-En el ejemplo de esta página, el miembro no se iba por el centro: se iba por un horario. Una clase temprana lo resolvió. Sin el mensaje, el centro nunca se habría enterado.
+Por ejemplo, un miembro no se iba por el centro: se iba por un horario. Una clase temprana lo resolvió. Sin el mensaje, el centro nunca se habría enterado.
 
 ## Renovación sin sorpresas
 
@@ -93,4 +99,14 @@ Una regla de pausa escrita (por viaje, lesión, embarazo o temporada de mucho tr
 
 Se automatiza la vigilancia: revisar cada semana la asistencia de todos los miembros, detectar a quien se aleja, preparar el mensaje con sus datos y avisar de la renovación. No se automatiza la conversación difícil: cuando un miembro está molesto o tiene un problema personal, la conversación la sigue una persona del equipo.
 
-Para ver el proceso completo, mira [paquetes, membresías y clientas que vuelven](/soluciones/wellness/seguimiento). Y si estás evaluando el costo de automatizarlo, lee [cuánto cuesta automatizar las membresías de un centro wellness](/blog/cuanto-cuesta-automatizar-membresias-wellness).
+Y si estás evaluando el costo de automatizarlo, lee [cuánto cuesta automatizar las membresías de un centro wellness](/blog/cuanto-cuesta-automatizar-membresias-wellness).
+
+## La señal que se pierde entre sedes
+
+Un miembro que deja un local puede estar usando otro, o puede estar por cancelar. Solo se distingue si la asistencia de todas las sedes está junta. En una empresa con miles de miembros conviene repartir la acción: el sistema detecta la baja de asistencia, el equipo de la sede habitual escribe y la gerencia mira cuántos regresaron. Así se sabe qué mensaje y qué local retienen mejor.
+
+## La baja empieza semanas antes
+
+El estudio sobre gimnasios encontró que los socios con mensualidad [pagaban bastante más por visita de lo que habrían gastado con un pase](https://www.aeaweb.org/articles?id=10.1257/aer.96.3.694). Tarde o temprano hacen la cuenta. Un centro mediano puede adelantarse si su sistema detecta la caída de asistencia y propone algo útil: otra hora, otra clase, una pausa. Retener así se sostiene mejor que esconder el botón de cancelar.
+
+El alcance de este trabajo está en la página para [centros de bienestar con varias sedes](/industrias/wellness/) y en la de [CRM a medida](/servicios/crm-medida/).

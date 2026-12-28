@@ -11,6 +11,7 @@ tldr:
   - "Cinco datos bastan: propósito, plazo, forma de pago, zonas y quién decide."
   - "Las preguntas van dentro de la conversación, después de dar un dato útil, nunca como formulario."
   - "El lead que no está listo hoy no se pierde: pasa a seguimiento con lo que busca anotado."
+  - "En una inmobiliaria mediana, el sistema hace las mismas preguntas a todos y asigna según proyecto y capacidad."
 conversacion:
   negocio: "Aldea Real Inmobiliaria"
   mensajes:
@@ -42,7 +43,12 @@ faq:
   - pregunta: "¿Cuántas preguntas se pueden hacer antes de que el interesado se aburra?"
     respuesta: "Dos o tres en la primera conversación, intercaladas con respuestas. El resto se completa en la visita o en el seguimiento."
 fecha: 2026-11-10
-portadaAlt: "Asesora inmobiliaria tomando notas en una libreta mientras conversa por teléfono con un interesado"
+actualizado: 2026-12-28
+portadaAlt: "Mujer hablando por teléfono mientras toma notas"
+fuentes:
+  - titulo: "Lomas de Angelópolis: respuesta inmediata a interesados"
+    fuente: "WhatsApp Business"
+    url: "https://whatsappbusiness.com/es-la/resources/success-stories/lomas-de-angelopolis/"
 ---
 
 Calificar un lead inmobiliario es saber, antes de la visita, para qué busca la propiedad, en qué plazo, cómo piensa pagar, qué zonas acepta y quién decide. Con esas cinco respuestas tu asesor sabe a quién atender primero y a quién dejar en seguimiento.
@@ -91,6 +97,16 @@ Un mensaje con cuatro preguntas recibe una respuesta a medias. Una pregunta por 
 
 La IA responde la consulta con los datos de la propiedad, hace las preguntas de calificación dentro de la conversación y registra las respuestas. Según las reglas que tú defines, agenda la visita, pasa el lead a un asesor o lo deja en seguimiento. Tu asesor recibe un resumen corto: qué busca, para cuándo, cómo paga y qué zonas acepta.
 
-En el ejemplo de esta página, la IA descubre algo que vale más que la casa con piscina: la familia necesita vender su departamento. Eso es una segunda operación para la inmobiliaria, y el asesor lo sabe antes de llamar.
+Por ejemplo, la IA descubre algo que vale más que la casa con piscina: la familia necesita vender su departamento. Eso es una segunda operación para la inmobiliaria, y el asesor lo sabe antes de llamar.
 
-Para ver cómo se arma la atención completa, revisa [atención de leads para inmobiliarias](/soluciones/inmobiliarias/atencion). Y si tus asesores pierden tiempo con visitas que no llegan, lee [cómo reducir visitas canceladas](/blog/como-reducir-visitas-canceladas-inmobiliaria).
+Y si tus asesores pierden tiempo con visitas que no llegan, lee [cómo reducir visitas canceladas](/blog/como-reducir-visitas-canceladas-inmobiliaria).
+
+## La calificación como lenguaje común entre marketing y ventas
+
+Marketing dice que trajo quinientos leads y ventas dice que eran malos. La discusión se acaba cuando ambos acuerdan qué es un lead calificado y lo registran igual. Con varios proyectos, eso permite saber qué campaña trae compradores con capacidad de pago para cada uno y mover el presupuesto. También sirve para derivar: quien no califica para un proyecto puede encajar en otro de la misma empresa.
+
+## Trece vendedores y demasiados mensajes
+
+Lomas de Angelópolis tenía demanda, pero sus asesores no llegaban a todos. Puso un asistente que informa precios, responde dudas y [junta los datos clave antes de programar la cita](https://whatsappbusiness.com/es-la/resources/success-stories/lomas-de-angelopolis/). Calificar es eso: preguntar antes de gastar una tarde. En una inmobiliaria mediana, el sistema debe registrar presupuesto, plazo, zona y forma de pago, y enviar cada interesado al asesor que conoce ese proyecto.
+
+Lo construimos a medida para [inmobiliarias](/industrias/inmobiliarias/), dentro de nuestro servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

@@ -10,6 +10,7 @@ tldr:
   - "Ese miedo se desarma con papeles: alcance, contrato, factura y soporte por escrito."
   - "Los datos de tus clientes y tus conversaciones tienen que ser tuyos, siempre."
   - "Pide ver el sistema funcionando con tus propiedades antes de que hable con un cliente."
+  - "Para una empresa con varias áreas, el contrato debe aclarar de quién es el sistema, el código y los datos."
 conversacion:
   negocio: "Monte Azul Realty"
   mensajes:
@@ -38,7 +39,12 @@ faq:
   - pregunta: "¿Qué pasa si la IA le responde mal a un cliente?"
     respuesta: "Pregunta al proveedor cómo se revisan las conversaciones las primeras semanas, quién corrige y en cuánto tiempo. Eso tiene que estar en el acuerdo de soporte."
 fecha: 2026-11-10
-portadaAlt: "Dueño de inmobiliaria revisando un contrato de servicios con un bolígrafo en la mano"
+actualizado: 2026-12-28
+portadaAlt: "Hombre de negocios firmando un documento en su escritorio"
+fuentes:
+  - titulo: "Cómo fracasó el despliegue del ERP del Ayuntamiento de Birmingham"
+    fuente: "CIO"
+    url: "https://www.cio.com/article/3831240/como-el-despliegue-del-erp-del-ayuntamiento-de-birmingham-se-convirtio-en-un-fracaso-de-48-millones-de-dolares.html"
 ---
 
 Antes de contratar automatización para tu inmobiliaria, pide por escrito qué incluye, de quién son los datos, qué responde la IA y qué deriva, qué soporte tienes después y qué pasa si cambias de proveedor. Si un proveedor no responde esto con claridad, ya tienes tu respuesta.
@@ -92,8 +98,18 @@ Ese miedo es razonable. Este checklist sirve para desarmarlo con hechos antes de
 
 ## Cómo trabajamos esto en Praxia
 
-Trabajamos con la formalidad de una consultora: contrato, alcance, factura y documentos revisados con abogado. Te presentamos tres opciones (la completa, la que de verdad te recomendamos y la que entra en tu presupuesto), lo dejamos funcionando y seguimos contigo. Te explicamos todo con palabras de tu negocio, hasta con audios si hace falta.
+Trabajamos con la formalidad de una consultora: contrato, alcance, factura y documentos revisados con abogado. Cada propuesta de Praxia tiene un precio fijo según el alcance, por escrito y con lo que incluye y lo que no. El código y los datos son tuyos al pago total. Durante los primeros 30 días en operación corregimos sin cobro adicional lo que no funcione como se entregó, y lo nuevo se cotiza aparte. Te explicamos todo con palabras de tu negocio, hasta con audios si hace falta.
 
-El ejemplo de esta página muestra algo que también conviene probar antes de contratar: si tu inmobiliaria atiende a latinos en Estados Unidos, la IA tiene que manejar el cambio de idioma con naturalidad, como hace el cliente.
+Hay algo más que conviene probar antes de contratar: si tu inmobiliaria atiende a latinos en Estados Unidos, la IA tiene que manejar el cambio de idioma con naturalidad, como hace el cliente.
 
 Antes de este checklist, revisa si tu operación está lista con el [checklist para automatizar una inmobiliaria](/blog/checklist-automatizar-inmobiliaria). Y para entender de qué depende la inversión, lee [cuánto cuesta automatizar una inmobiliaria](/blog/cuanto-cuesta-automatizar-inmobiliaria).
+
+## Si la van a usar ventas, legal y finanzas
+
+Agrega estos puntos a la propuesta: qué ve y qué puede cambiar cada área, quién aprueba un descuento o una devolución, cómo se registra cada cambio de precio y qué pasa con tu sistema contable. Pide una prueba con una operación real de principio a fin, desde el lead hasta el cobro de una cuota. Ahí se nota si la herramienta fue pensada para una empresa o para un asesor.
+
+## Lo que pasa sin alguien que cuestione al proveedor
+
+La auditoría del sistema que falló en Birmingham dice que el ayuntamiento [no tenía experiencia interna para evaluar y cuestionar a quienes lo implementaban](https://www.cio.com/article/3831240/como-el-despliegue-del-erp-del-ayuntamiento-de-birmingham-se-convirtio-en-un-fracaso-de-48-millones-de-dolares.html). Una inmobiliaria mediana tampoco suele tenerla, y no hace falta contratarla: basta con exigir que todo se explique sin jerga, que el alcance esté escrito, que el código y los datos queden a tu nombre, y que haya una prueba con tu equipo antes de pagar el total.
+
+Para verlo conectado con las demás áreas, revisa lo que construimos para [inmobiliarias](/industrias/inmobiliarias/) y el servicio de [sistema integral a medida](/servicios/sistema-integral-medida/).

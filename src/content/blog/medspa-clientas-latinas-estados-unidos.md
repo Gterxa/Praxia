@@ -10,6 +10,7 @@ tldr:
   - "WhatsApp es un canal natural para buena parte de la comunidad latina, junto con el teléfono."
   - "La confianza se construye explicando, no vendiendo: cada tratamiento con calma y sin promesas."
   - "Una clienta latina satisfecha suele recomendar a su familia y amigas."
+  - "Un medspa con varias sedes necesita un sistema que atienda en español con información médica aprobada."
 conversacion:
   negocio: "Luz de Luna Medspa"
   mensajes:
@@ -41,7 +42,12 @@ faq:
   - pregunta: "¿Hay temas culturales que considerar?"
     respuesta: "La confianza y el trato cercano pesan mucho. Explicar con calma, dar tiempo para preguntar y no presionar suele funcionar mejor que la venta directa."
 fecha: 2026-11-10
-portadaAlt: "Sala de espera de un medspa con revistas en español e inglés y plantas tropicales"
+actualizado: 2026-12-28
+portadaAlt: "Mujer con bata y toalla durante su rutina de cuidado"
+fuentes:
+  - titulo: "Alerta por toxina botulínica falsificada o mal manipulada"
+    fuente: "CDC de EE. UU."
+    url: "https://www.cdc.gov/han/2024/han00507.html"
 ---
 
 Un medspa en Estados Unidos con clientas latinas tiene una oportunidad grande y una responsabilidad clara: que cada clienta se sienta entendida en su idioma, en su horario y en su forma de decidir. Eso significa responder en español cuando lo prefiere, tener los documentos clínicos revisados en los dos idiomas, atender por WhatsApp además del teléfono, explicar cada tratamiento con calma y cuidar la recomendación boca a boca, que en la comunidad latina mueve mucho.
@@ -79,7 +85,7 @@ En medicina estética, la clienta latina que llega por primera vez suele tener m
 
 ## La recomendación
 
-En el ejemplo de esta página, la clienta llega porque su prima le recomendó el medspa. En la comunidad latina, esa recomendación pesa mucho. Conviene preguntar a cada clienta nueva cómo llegó, agradecer a quien la recomendó y cuidar especialmente a las clientas que más recomiendan. Si tienes un programa de referidos, que respete las reglas de publicidad en salud de tu estado.
+Por ejemplo, una clienta llega porque su prima le recomendó el medspa. En la comunidad latina, esa recomendación pesa mucho. Conviene preguntar a cada clienta nueva cómo llegó, agradecer a quien la recomendó y cuidar especialmente a las clientas que más recomiendan. Si tienes un programa de referidos, que respete las reglas de publicidad en salud de tu estado.
 
 ## Horarios y fechas
 
@@ -95,4 +101,14 @@ Las clientas latinas, como cualquier paciente, confían sus datos de salud al me
 
 ## Por dónde empezar
 
-Revisa tus conversaciones del último mes: cuántas fueron en español, cuántas mezclaron idiomas y a qué hora llegaron. Después, lista tus documentos clínicos y verifica cuáles existen en español. Con eso sabes qué falta. Para el proceso de atención, mira [consultas de spa respondidas a cualquier hora](/soluciones/wellness/atencion), y para la agenda, [agenda automática para un medspa](/blog/agenda-automatica-medspa).
+Revisa tus conversaciones del último mes: cuántas fueron en español, cuántas mezclaron idiomas y a qué hora llegaron. Después, lista tus documentos clínicos y verifica cuáles existen en español. Con eso sabes qué falta.
+
+## Para una empresa con locales en varias ciudades
+
+La comunidad latina de Miami, Houston o Nueva York no habla igual ni busca lo mismo. Es útil mantener una base común aprobada y permitir ajustes por local en tono, horarios y fechas. Las reglas sobre quién puede realizar cada tratamiento y cómo se anuncia cambian según el estado, así que la dirección médica y legal deben validar los textos de cada uno antes de publicarlos.
+
+## Qué busca saber una clienta informada
+
+La alerta de los CDC de 2024 describió casos en 11 estados, varios vinculados a [aplicaciones hechas por personas sin licencia o fuera de un entorno de salud](https://www.cdc.gov/han/2024/han00507.html). Una clienta latina que ya escuchó de eso quiere saber quién aplica, con qué producto y qué pasa si algo sale mal. Un medspa mediano responde mejor con un sistema que tenga esa información en español, revisada por su director médico.
+
+Te puede servir [agenda automática para un medspa](/blog/agenda-automatica-medspa). Mira qué construimos para [centros de bienestar con varias sedes](/industrias/wellness/) y cómo funciona nuestro servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

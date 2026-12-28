@@ -11,6 +11,7 @@ tldr:
   - "Los campos obligatorios vacíos y las firmas faltantes son las observaciones más comunes."
   - "Archivar el mismo día por fecha, frente y tarea hace que cualquier documento aparezca en minutos."
   - "El formato en el celular puede impedir enviar el documento si falta un campo obligatorio."
+  - "Con varias cuadrillas, el sistema pide el ATS y el IPERC completos antes de empezar y los archiva por frente."
 conversacion:
   negocio: "Sostenimiento y Shotcrete Pasco"
   mensajes:
@@ -34,7 +35,15 @@ faq:
   - pregunta: "¿Quién revisa la calidad del análisis?"
     respuesta: "Tu supervisor de seguridad. El sistema verifica que el documento esté completo, no que el análisis de riesgos sea correcto."
 fecha: 2026-11-10
-portadaAlt: "Cuadrilla de mineros con lámparas en una labor subterránea firmando un formato en una tablet que sostiene el supervisor"
+actualizado: 2026-12-28
+portadaAlt: "Túnel de una mina subterránea"
+fuentes:
+  - titulo: "Resolución 010-2024-SUNAFIL/TFL-Primera Sala"
+    fuente: "Tribunal de Fiscalización Laboral, vía LP Derecho"
+    url: "https://img.lpderecho.pe/wp-content/uploads/2024/02/Resolucion-010-2024-Sunafil-TFL-Primera-Sala-LPDerecho.pdf"
+  - titulo: "Reglamento de Seguridad y Salud Ocupacional en Minería, D. S. 024-2016-EM"
+    fuente: "Diario Oficial El Peruano"
+    url: "https://busquedas.elperuano.pe/dispositivo/NL/1409579-1"
 ---
 
 ## El problema: documentos que existen pero no sirven
@@ -78,4 +87,12 @@ El formato es el mismo de tu mina, pero en el celular: los participantes firman 
 
 Para tu supervisor de seguridad, el cambio es que deja de perseguir papeles y puede dedicar su tiempo a revisar lo importante.
 
-Revisa también [cómo reducir las observaciones en auditorías](/blog/reducir-observaciones-auditoria-contratista-minero) y el proceso en [documentación de seguridad para contratistas mineros](/soluciones/mineria/documentos).
+## Lo que la gerencia de seguridad ve al juntar los formatos
+
+Un ATS bien llenado protege a la cuadrilla de hoy. Mil ATS ordenados muestran qué peligros se repiten, qué controles se copian sin pensar y qué tareas se hacen con más frecuencia de la prevista. Con esa información se actualiza el IPERC de línea base y se dirige la capacitación. El análisis en campo sigue siendo del equipo que hace el trabajo y de su supervisor.
+
+## Dos papeles que decidieron un caso
+
+En un accidente mortal revisado por el Tribunal de Fiscalización Laboral, lo que quedó confirmado fue [la falta de capacitación específica y la falla en la matriz de identificación de peligros](https://img.lpderecho.pe/wp-content/uploads/2024/02/Resolucion-010-2024-Sunafil-TFL-Primera-Sala-LPDerecho.pdf). Son justo los documentos que en campo se llenan apurados. En una contratista mediana con varios frentes, un sistema que pide el ATS y el IPERC completos antes de iniciar, con foto y firma, deja la prueba hecha en el momento y no el día de la inspección.
+
+Para seguir, lee [cómo reducir las observaciones en auditorías](/blog/reducir-observaciones-auditoria-contratista-minero). Praxia construye este proceso para [contratistas mineras](/industrias/mineria/): revisa el servicio de [automatización del trabajo administrativo](/servicios/automatizacion-back-office/).

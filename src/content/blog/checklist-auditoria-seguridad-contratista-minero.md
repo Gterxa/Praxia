@@ -11,6 +11,7 @@ tldr:
   - "Revisa por muestra: elige trabajadores, días y frentes al azar, como lo haría un auditor."
   - "Mide también cuánto tardas en encontrar cada documento."
   - "Lo que encuentres se convierte en un plan con responsable y fecha."
+  - "Si trabajas en varias unidades mineras, un sistema único de documentos evita que cada una pase la auditoría a su manera."
 conversacion:
   negocio: "Servicios de Bombeo Cajamarca"
   mensajes:
@@ -34,7 +35,15 @@ faq:
   - pregunta: "¿Dónde consigo la lista que usa la mina?"
     respuesta: "Pídela al área de seguridad o de contratos de la mina. Muchas la comparten; si no, usa las observaciones de auditorías anteriores como base."
 fecha: 2026-11-10
-portadaAlt: "Jefa de seguridad de una contratista revisando legajos de personal con una lista de verificación en una oficina de campamento"
+actualizado: 2026-12-28
+portadaAlt: "Inspectora con casco blanco y un portapapeles"
+fuentes:
+  - titulo: "Resolución 010-2024-SUNAFIL/TFL-Primera Sala"
+    fuente: "Tribunal de Fiscalización Laboral, vía LP Derecho"
+    url: "https://img.lpderecho.pe/wp-content/uploads/2024/02/Resolucion-010-2024-Sunafil-TFL-Primera-Sala-LPDerecho.pdf"
+  - titulo: "Reglamento de Seguridad y Salud Ocupacional en Minería, D. S. 024-2016-EM"
+    fuente: "Diario Oficial El Peruano"
+    url: "https://busquedas.elperuano.pe/dispositivo/NL/1409579-1"
 ---
 
 ## Cómo usar este checklist
@@ -93,4 +102,12 @@ En Perú, el [DS 024-2016-EM](https://busquedas.elperuano.pe/dispositivo/NL/1409
 
 Si juntar la muestra toma días porque los documentos están repartidos, el problema es de orden, no de cumplimiento. Con todo archivado por trabajador, fecha y frente, la auditoría interna se arma en minutos y el tiempo se usa en revisar, no en buscar.
 
-Lee [cómo reducir las observaciones de auditoría](/blog/reducir-observaciones-auditoria-contratista-minero) o revisa [documentación de seguridad para contratistas mineros](/soluciones/mineria/documentos).
+## Auditar varias unidades con la misma vara
+
+Si trabajas en más de una mina, usa la misma muestra y la misma escala en todas, aunque cada titular pida formatos propios. Así puedes comparar. Una observación que aparece en tres unidades es una falla de la empresa y se corrige una vez, desde la oficina. Una que aparece en una sola es un tema de esa operación. Registrar ambas en el mismo lugar evita levantar dos veces lo mismo.
+
+## Un expediente real donde faltó el papel
+
+En la Resolución 010-2024, el Tribunal de Fiscalización Laboral confirmó dos infracciones muy graves tras un accidente mortal. Uno de los motivos fue que [la empresa no presentó ningún documento que probara la capacitación específica en la tarea que hacía el trabajador](https://img.lpderecho.pe/wp-content/uploads/2024/02/Resolucion-010-2024-Sunafil-TFL-Primera-Sala-LPDerecho.pdf). Una contratista mediana con varias unidades no puede depender de que alguien recuerde en qué file quedó esa constancia. Un sistema de documentos la ubica por trabajador, tarea y fecha antes de que la pida la mina.
+
+Sigue con [cómo reducir las observaciones de auditoría](/blog/reducir-observaciones-auditoria-contratista-minero). Para verlo conectado con las demás áreas, revisa lo que construimos para [contratistas mineras](/industrias/mineria/) y el servicio de [automatización del trabajo administrativo](/servicios/automatizacion-back-office/).

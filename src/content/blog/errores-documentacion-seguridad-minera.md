@@ -11,6 +11,7 @@ tldr:
   - "Aceptar un ATS sin firmas «para no perder tiempo» es un riesgo y una observación segura."
   - "Cuando la mina actualiza un formato, el viejo deja de servir aunque esté bien llenado."
   - "Si el control vive en la cabeza de una persona, desaparece con ella."
+  - "Con personal en varias unidades, un sistema de documentos avisa antes de que el error deje a alguien abajo."
 conversacion:
   negocio: "Izaje y Maniobras Cerro de Pasco"
   mensajes:
@@ -34,7 +35,12 @@ faq:
   - pregunta: "¿Cuánto tiempo hay que guardar los documentos?"
     respuesta: "Lo define la norma de tu país y lo que pida la mina en tu contrato. Pregúntalo a tu área legal o de seguridad y aplícalo a todo el archivo."
 fecha: 2026-11-10
-portadaAlt: "Bandeja de documentos en una caseta de mina con formatos de permisos de trabajo de distintas versiones mezclados"
+actualizado: 2026-12-28
+portadaAlt: "Archivadores llenos de papeles"
+fuentes:
+  - titulo: "Resolución 010-2024-SUNAFIL/TFL-Primera Sala"
+    fuente: "Tribunal de Fiscalización Laboral, vía LP Derecho"
+    url: "https://img.lpderecho.pe/wp-content/uploads/2024/02/Resolucion-010-2024-Sunafil-TFL-Primera-Sala-LPDerecho.pdf"
 ---
 
 ## El papel también es seguridad
@@ -83,4 +89,12 @@ Recursos Humanos tiene el examen médico, seguridad tiene las capacitaciones, lo
 | Capacitaciones | Registro de asistencia en el momento, con foto |
 | Legajo partido | Un solo legajo por trabajador con todo |
 
-Revisa [cómo elegir un sistema de documentación de seguridad](/blog/sistema-documentacion-seguridad-contratista-minero) o el proceso completo en [documentación de seguridad para contratistas mineros](/soluciones/mineria/documentos).
+## El error de fondo: cada unidad guarda a su manera
+
+En una empresa con varios contratos, cada supervisor hereda una forma de archivar. Cuando cambia el supervisor, el archivo se pierde aunque los papeles existan. Se corrige definiendo una estructura única por trabajador, equipo y unidad, con las mismas reglas de nombre y vigencia. Así el gerente de seguridad revisa cualquier operación desde la oficina y una auditoría se prepara sin viajar a buscar carpetas.
+
+## El error que quedó escrito en una resolución
+
+Tras un accidente mortal, una empresa alegó que sí capacitaba a su gente. El Tribunal de Fiscalización Laboral respondió que [los documentos presentados no acreditaban la capacitación específica en el manejo de la bomba con la que trabajaba la persona](https://img.lpderecho.pe/wp-content/uploads/2024/02/Resolucion-010-2024-Sunafil-TFL-Primera-Sala-LPDerecho.pdf). Tener cursos generales no alcanzó. En una contratista mediana, el sistema debe amarrar cada puesto con las capacitaciones que exige y mostrar quién no las tiene antes de que suba.
+
+Sigue con [cómo elegir un sistema de documentación de seguridad](/blog/sistema-documentacion-seguridad-contratista-minero). Para verlo conectado con las demás áreas, revisa lo que construimos para [contratistas mineras](/industrias/mineria/) y el servicio de [automatización del trabajo administrativo](/servicios/automatizacion-back-office/).

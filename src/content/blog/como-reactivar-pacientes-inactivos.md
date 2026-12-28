@@ -11,6 +11,7 @@ tldr:
   - "El mensaje nombra al profesional y al motivo concreto, no es una promoción genérica."
   - "Se escribe por tandas pequeñas, para que recepción pueda atender a los que responden."
   - "Quien pide que no le escriban sale de la lista en ese momento y no vuelve a recibir nada."
+  - "Una clínica mediana tiene miles de pacientes sin volver; el sistema distingue controles pendientes de publicidad."
 conversacion:
   negocio: "Centro Oftalmológico Claridad"
   mensajes:
@@ -39,14 +40,22 @@ faq:
   - pregunta: "¿Qué hago con quien responde que se cambió de clínica?"
     respuesta: "Se le agradece, se le saca de la lista y se anota el motivo si lo dice. Esos motivos, juntos, te dicen mucho sobre qué mejorar."
 fecha: 2026-11-10
-portadaAlt: "Paciente mayor leyendo en su celular un mensaje de su centro oftalmológico"
+actualizado: 2026-12-28
+portadaAlt: "Oftalmóloga examinando la vista de un paciente"
+fuentes:
+  - titulo: "OdontoPrev: volver a contactar pacientes por WhatsApp"
+    fuente: "WhatsApp Business"
+    url: "https://whatsappbusiness.com/es-la/resources/success-stories/odontoprev/"
+  - titulo: "Sanción a dos universidades por mensajes publicitarios sin consentimiento"
+    fuente: "Ministerio de Justicia y Derechos Humanos del Perú"
+    url: "https://www.gob.pe/institucion/minjus/noticias/1239735-minjusdh-sanciona-a-dos-universidades-por-emplear-datos-personales-para-fines-publicitarios-sin-consentimiento"
 ---
 
 ## Tu base de pacientes ya vale plata
 
 Una clínica con algunos años tiene miles de fichas de pacientes que vinieron alguna vez. Una parte tenía que volver: un control anual, un tratamiento que quedó a medias, una revisión después de una cirugía. Nadie les escribió y no volvieron. No se fueron por mala atención; simplemente la vida siguió.
 
-Antes de gastar en publicidad para conseguir pacientes nuevos, conviene mirar esa base. Reactivar a alguien que ya te conoce cuesta mucho menos que convencer a un desconocido.
+Antes de gastar en publicidad para conseguir pacientes nuevos, conviene mirar esa base. A quien ya te conoce no hay que explicarle quién eres.
 
 ## Paso 1: ordena a los inactivos por motivo
 
@@ -87,7 +96,7 @@ Si muchos dicen que se cambiaron de clínica por los horarios, ahí tienes una d
 
 ## Para que no vuelva a pasar
 
-La reactivación es una limpieza que se hace una vez. Lo que evita tener que repetirla es registrar en cada consulta cuándo debe volver el paciente y que el aviso salga solo cuando toca. Ese proceso está descrito en [seguimiento de pacientes para clínicas](/soluciones/clinicas/seguimiento).
+La reactivación es una limpieza que se hace una vez. Lo que evita tener que repetirla es registrar en cada consulta cuándo debe volver el paciente y que el aviso salga solo cuando toca.
 
 ## Un ejemplo de tandas
 
@@ -99,3 +108,13 @@ Supón que tu clínica encuentra trescientos pacientes con un control vencido en
 - No escribir en horarios de noche o en fines de semana para algo que no es urgente.
 - No mencionar diagnósticos ni detalles médicos en el texto.
 - No insistir con quien no respondió dos veces.
+
+## Un paciente puede ser inactivo en un área y activo en otra
+
+Quien no vuelve a dermatología quizá viene cada mes a fisioterapia. Escribirle «hace tiempo que no te vemos» delata que las áreas no conversan. En una clínica con varias especialidades, la lista debería salir de un registro único del paciente. También conviene revisar antes la capacidad de la agenda: reactivar a doscientas personas para un especialista sin cupos hasta el próximo mes empeora la relación.
+
+## Llamar menos y encontrar más
+
+OdontoPrev descubrió que muchas llamadas a pacientes sin actividad [quedaban perdidas o se cortaban](https://whatsappbusiness.com/es-la/resources/success-stories/odontoprev/), y por eso cambió de canal. Antes de copiarlo, una clínica mediana debe revisar permisos: dos universidades peruanas fueron multadas por [escribir a personas que no lo habían autorizado](https://www.gob.pe/institucion/minjus/noticias/1239735-minjusdh-sanciona-a-dos-universidades-por-emplear-datos-personales-para-fines-publicitarios-sin-consentimiento). El sistema separa a quien tiene un control pendiente de quien solo recibiría publicidad, porque no son el mismo mensaje.
+
+El alcance de este trabajo está en la página para [clínicas privadas](/industrias/clinicas/) y en la de [CRM a medida](/servicios/crm-medida/).

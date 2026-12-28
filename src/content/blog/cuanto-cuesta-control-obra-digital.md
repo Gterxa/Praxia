@@ -5,12 +5,13 @@ tipo: "cuanto-cuesta"
 titulo: "¿Cuánto cuesta llevar el control de obra en digital? Lo que cambia el número"
 seoTitulo: "Cuánto cuesta el control de obra digital: de qué depende"
 seoDescripcion: "Qué define la inversión en un control de obra digital para tu constructora: obras, residentes, partidas, cronograma, fotos y conexión con valorizaciones."
-respuesta: "Lo que cuesta pasar el control de obra a digital depende de cuántas obras y residentes tienes, del nivel de detalle que quieres (avance por partida, materiales, personal, equipos), de si se compara con el cronograma, de si alimenta las valorizaciones y de si tus residentes reportan por formulario o por audio. Se cotiza sobre tu operación, en tres opciones."
+respuesta: "Lo que cuesta pasar el control de obra a digital depende de cuántas obras y residentes tienes, del nivel de detalle que quieres (avance por partida, materiales, personal, equipos), de si se compara con el cronograma, de si alimenta las valorizaciones y de si tus residentes reportan por formulario o por audio. Se cotiza sobre tu operación, con precio fijo según el alcance."
 tldr:
   - "Un parte diario simple es un alcance; uno que compara con el cronograma y alimenta valorizaciones es otro."
   - "Más obras y residentes implica más configuración y más acompañamiento al inicio."
   - "Entender audios y fotos de guías suma trabajo, pero es lo que hace que los residentes lo usen."
   - "El retorno se ve en adicionales y paralizaciones que sí puedes sustentar."
+  - "El valor del sistema crece con el número de obras, porque permite compararlas con la misma medida."
 conversacion:
   negocio: "Arquitectura y Construcción Valle Sagrado"
   mensajes:
@@ -34,7 +35,12 @@ faq:
   - pregunta: "¿Las fotos ocupan mucho espacio?"
     respuesta: "Se guardan en tu nube, ordenadas por obra y fecha. El espacio necesario depende de cuántas fotos tomen; lo estimamos contigo."
 fecha: 2026-11-10
-portadaAlt: "Mesa de caseta de obra con un cuaderno de partes en papel al lado de un celular con un formulario digital abierto"
+actualizado: 2026-12-28
+portadaAlt: "Dos ingenieros con casco y un portapapeles en la obra"
+fuentes:
+  - titulo: "Construction Disconnected: en qué se va el tiempo en obra"
+    fuente: "Autodesk y FMI"
+    url: "https://www.autodesk.com/blogs/construction/construction-disconnected-fmi-report/"
 ---
 
 ## Por qué no hay un número fijo
@@ -66,16 +72,26 @@ El control de obra digital se paga sobre todo en tres lugares:
 2. **Valorizaciones más rápidas.** Menos días entre el corte y la factura.
 3. **Tiempo del dueño.** Enterarte de lo que pasa en todas tus obras sin llamar a cada residente.
 
-En el diagnóstico estimamos ese retorno con tus números para cada una de las tres opciones.
+En el diagnóstico estimamos ese retorno con tus números.
 
-## Las tres opciones
+## Tres tamaños de proyecto
 
-- **El completo:** parte diario detallado, cronograma, valorizaciones, informe al cliente y resumen diario.
-- **El que de verdad te recomendamos:** parte diario con resumen diario y comparación contra el cronograma, que es lo que más rinde en la mayoría de casos.
-- **El que entra en tu presupuesto:** parte diario con fotos en una obra, para empezar.
+- **Alcance completo:** parte diario detallado, cronograma, valorizaciones, informe al cliente y resumen diario.
+- **Alcance intermedio:** parte diario con resumen diario y comparación contra el cronograma, que es lo que más rinde en la mayoría de casos.
+- **Alcance inicial:** parte diario con fotos en una obra, para empezar.
 
-Todo por escrito, con lo que incluye y lo que no. Y seguimos contigo cuando abres una obra nueva.
+Todo por escrito, con lo que incluye y lo que no. Si algo no funciona como se entregó, lo corregimos en los primeros 30 días; los cambios de alcance se cotizan aparte.
 
 ## Para cotizar rápido
 
-Manda tu formato de parte diario actual, la lista de obras activas y, si lo tienes, el cronograma de una de ellas. Antes de eso, puedes leer [qué necesita de verdad un software de parte diario](/blog/software-parte-diario-obra) o la comparación entre [Excel y software de control de obra](/comparativas/excel-vs-software-control-obra).
+Manda tu formato de parte diario actual, la lista de obras activas y, si lo tienes, el cronograma de una de ellas.
+
+## La diferencia entre digitalizar el parte y conectar la empresa
+
+Un parte digital resuelve el registro. Conectar presupuesto, compras, almacén, tareo y valorizaciones es un proyecto distinto, con más áreas involucradas y más decisiones que tomar. Para una constructora mediana suele convenir diseñar el conjunto desde el inicio y construirlo por etapas, empezando por la obra y dejando lista la conexión con contabilidad. Al comparar propuestas, revisa cuál de los dos alcances te están cotizando.
+
+## Con qué comparar la inversión
+
+El dato de FMI y Autodesk ayuda a poner una base: [35 % del tiempo del personal se va en actividades no productivas](https://www.autodesk.com/blogs/construction/construction-disconnected-fmi-report/). Es un promedio de Estados Unidos y tu obra puede ser distinta, así que conviene medirlo. Anota una semana de llamadas, búsquedas y retrabajos en tu constructora mediana. Si el sistema de control ahorra una parte de eso, ya sabes contra qué cifra comparar la propuesta.
+
+Para seguir, lee [qué necesita de verdad un software de parte diario](/blog/software-parte-diario-obra). Praxia construye este proceso para [constructoras](/industrias/constructoras/): revisa el servicio de [integración de sistemas](/servicios/integracion-sistemas/).

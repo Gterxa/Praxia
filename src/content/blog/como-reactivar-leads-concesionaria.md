@@ -11,6 +11,7 @@ tldr:
   - "El motivo por el que no compró define cuándo y cómo escribirle."
   - "La reactivación necesita una ocasión real; un «¿sigues interesado?» solo no basta."
   - "Se hace por tandas que el equipo pueda atender."
+  - "Una concesionaria mediana tiene miles de leads antiguos; un sistema elige a quién vale la pena escribir."
 conversacion:
   negocio: "Autos Cumbre Real"
   mensajes:
@@ -39,7 +40,12 @@ faq:
   - pregunta: "¿Hay límites de WhatsApp para estos envíos?"
     respuesta: "Sí. Para escribir primero a quien no te escribió recientemente se usan plantillas aprobadas y hay límites de envío. Por eso se hace con la herramienta correcta y por tandas."
 fecha: 2026-11-10
-portadaAlt: "Vendedor revisando una lista de cotizaciones antiguas en la pantalla de su escritorio en la concesionaria"
+actualizado: 2026-12-28
+portadaAlt: "Asesora mostrando información a un cliente en la concesionaria"
+fuentes:
+  - titulo: "Kavak: calificar compradores desde el primer mensaje"
+    fuente: "WhatsApp Business"
+    url: "https://whatsappbusiness.com/es-la/resources/success-stories/kavak/"
 ---
 
 Reactivar leads fríos de una concesionaria es volver a escribir a quienes cotizaron y no compraron, con una ocasión real y un mensaje que nombre lo que querían. El que no compró hace meses muchas veces no perdió el interés: cambió su situación.
@@ -48,7 +54,7 @@ Reactivar leads fríos de una concesionaria es volver a escribir a quienes cotiz
 
 Cada mes, una concesionaria entrega decenas o cientos de cotizaciones que no cierran. El vendedor hace uno o dos seguimientos y, si no hay respuesta, pasa a los leads nuevos. Esas cotizaciones quedan en el CRM, en hojas de cálculo o en el WhatsApp del vendedor, y nadie vuelve a mirarlas.
 
-Pero cada una es un comprador que ya conoce tu concesionaria, ya vio el auto y ya te dio sus datos. Volver a contactarlo cuesta mucho menos que conseguir un lead nuevo.
+Pero cada una es un comprador que ya conoce tu concesionaria, ya vio el auto y ya te dio sus datos. Volver a contactarlo no exige pagar otro anuncio.
 
 ## Paso 1: ordenar por motivo de pérdida
 
@@ -66,7 +72,7 @@ Si el motivo no está registrado, ese es el primer aprendizaje: a partir de ahor
 ## Paso 2: el mensaje
 
 - **Recuerda qué cotizó y cuándo.** Que sepa que alguien se acuerda de su caso.
-- **Nombra lo que lo frenó.** En el ejemplo de esta página, el crédito.
+- **Nombra lo que lo frenó.** Por ejemplo, el crédito.
 - **Trae la novedad.** Condiciones nuevas, la unidad que buscaba, el modelo nuevo.
 - **Propone un paso concreto.** Una simulación, una prueba de manejo, una tasación.
 
@@ -85,4 +91,12 @@ Se empieza por las cotizaciones más recientes y por los motivos con mejor ocasi
 
 La automatización junta las cotizaciones viejas, las ordena por modelo y motivo, prepara los mensajes con plantillas aprobadas, los manda por tandas y conversa con los que responden para actualizar su situación. El vendedor recibe solo a los interesados, con el resumen de lo que cotizaron y lo que cambió.
 
-Mira el servicio en [seguimiento para concesionarias](/soluciones/concesionarias/seguimiento), y para no volver a acumular cotizaciones frías, lee [seguimiento de leads de concesionaria](/blog/seguimiento-leads-concesionaria).
+## El taller también tiene leads de venta
+
+En un grupo con ventas y taller, la lista de posibles compradores está en dos lugares. Un auto con cinco años, muchos kilómetros y reparaciones cada vez más caras pertenece a alguien que puede estar pensando en cambiarlo. Cruzar el historial de taller con las cotizaciones antiguas da una lista mejor que cualquiera de las dos por separado. Quien autorizó el contacto recibe un mensaje sobre su propio auto.
+
+## Volver a escribir, con un ejemplo de Kavak
+
+Kavak combinó anuncios que abren un chat con mensajes a visitantes anteriores. Según la empresa, captar interesados con esos anuncios fue [ocho veces más eficiente que solo enviar mensajes de marketing](https://whatsappbusiness.com/es-la/resources/success-stories/kavak/). La lección para un grupo mediano es no disparar un mensaje masivo a toda la base. El sistema debe elegir a quién escribir: quien cotizó ese modelo, quien esperaba un bono o quien dejó una tasación a medias.
+
+Para seguir, lee [seguimiento de leads de concesionaria](/blog/seguimiento-leads-concesionaria). Mira qué construimos para [concesionarias](/industrias/concesionarias/) y cómo funciona nuestro servicio de [CRM a medida](/servicios/crm-medida/).

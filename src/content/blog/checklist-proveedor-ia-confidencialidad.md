@@ -11,6 +11,7 @@ tldr:
   - "Pregunta si el proveedor atiende a estudios que litigan contra tus clientes y cómo separa la información."
   - "El contrato tiene que decir qué pasa con cada documento el día que termines la relación."
   - "Durante el servicio, el estudio debe poder ver quién abrió qué y retirar accesos en el día."
+  - "En un estudio mediano, el sistema debe limitar quién ve cada expediente y dejar registro de cada acceso."
 conversacion:
   negocio: "Estudio Cárdenas Propiedad Intelectual"
   mensajes:
@@ -34,12 +35,17 @@ faq:
     respuesta: "Entonces no recibe información de clientes. Un proveedor que trabaja con estudios entiende el pedido y suele traer su propio modelo de acuerdo."
   - pregunta: "¿Importa en qué país están los servidores?"
     respuesta: "Puede importar, por las reglas de tu país sobre envío de datos personales al extranjero. Pide la información por escrito y que la revise quien vea protección de datos en tu estudio."
-  - pregunta: "¿Qué le digo a un cliente que pregunta, como en el ejemplo?"
+  - pregunta: "¿Qué le digo a un cliente que pregunta?"
     respuesta: "La verdad, corta: quién ve su información, dónde queda y que existe un contrato con el proveedor. Tu aviso de privacidad debería contar lo mismo."
   - pregunta: "¿Praxia tiene sellos o certificaciones de seguridad?"
     respuesta: "No los tenemos y no los anunciamos. Lo que ofrecemos está en el contrato: qué datos usamos, para qué, quién accede y qué pasa al terminar."
 fecha: 2026-11-10
-portadaAlt: "Abogado de propiedad intelectual revisando un contrato con un proveedor de tecnología"
+actualizado: 2026-12-28
+portadaAlt: "Apretón de manos sobre un contrato"
+fuentes:
+  - titulo: "Barros & Errázuriz: IA con reglas de confidencialidad"
+    fuente: "Harvey"
+    url: "https://www.harvey.ai/customers/barros-errazuriz"
 ---
 
 ## Por qué una lista distinta para un estudio
@@ -92,7 +98,7 @@ Un proveedor de tecnología puede trabajar con varios estudios, incluso con uno 
 
 ## Cómo respondemos en Praxia
 
-En Praxia la demo se hace con datos inventados, la propuesta lista qué información toca cada tarea y el acuerdo de reserva y tratamiento de datos se firma antes del primer acceso, revisado por un abogado. Cada estudio tiene su información separada. No anunciamos sellos que no tenemos. Si quieres ver cómo se aplica al trato diario con clientes, lee [cómo cuidar el secreto profesional al usar IA](/blog/como-cuidar-confidencialidad-clientes-ia) y [consultas que se convierten y clientes bien informados](/soluciones/abogados/seguimiento).
+En Praxia la demo se hace con datos inventados, la propuesta lista qué información toca cada tarea y el acuerdo de reserva y tratamiento de datos se firma antes del primer acceso, revisado por un abogado. Cada estudio tiene su información separada. No anunciamos sellos que no tenemos.
 
 ## Una prueba simple
 
@@ -101,3 +107,13 @@ Al final de la reunión con cualquier proveedor, pídele que te explique en dos 
 ## Si tu estudio ya usa herramientas sin acuerdo
 
 Muchos estudios usan desde hace años servicios de correo, almacenamiento o mensajería sin haber revisado qué dicen sus condiciones sobre la información de clientes. Esta lista sirve también para ellos. No hace falta cambiar todo de golpe: conviene revisar primero dónde está la información más sensible y empezar por ahí. El orden importa más que la velocidad.
+
+## Las barreras internas también se preguntan
+
+En una firma con varias áreas puede haber encargos que otros abogados del mismo estudio no deben ver. Pregunta si el sistema permite cerrar un expediente a un grupo, si las búsquedas y los resúmenes respetan ese cierre y si queda registro de cada acceso. Una herramienta que lee todo el archivo para responder mejor puede revelar, sin querer, la existencia de un caso reservado.
+
+## Qué exigió un estudio chileno
+
+Barros & Errázuriz descartó herramientas genéricas porque [no cumplían sus requisitos de confidencialidad, auditoría y precisión legal](https://www.harvey.ai/customers/barros-errazuriz). Es una buena lista de partida. Un estudio mediano puede pedir lo mismo por escrito: dónde se guardan los documentos, quién puede verlos, si se usan para entrenar modelos y cómo se borran. Si el proveedor del sistema no puede contestar en una página, la respuesta ya la tienes.
+
+Para seguir, lee [cómo cuidar el secreto profesional al usar IA](/blog/como-cuidar-confidencialidad-clientes-ia). Praxia construye este proceso para [estudios de abogados](/industrias/legal/): revisa el servicio de [CRM a medida](/servicios/crm-medida/).

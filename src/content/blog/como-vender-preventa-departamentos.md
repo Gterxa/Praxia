@@ -11,6 +11,7 @@ tldr:
   - "El ciclo es largo y el interesado de hoy puede comprar dentro de varios meses."
   - "Cada interesado tiene su unidad preferida: avisarle cuando cambia algo de esa unidad es el mejor seguimiento."
   - "Los cambios de etapa del proyecto son el momento natural para volver a escribir."
+  - "En una empresa con obra, ventas y cobranza, el sistema le muestra al comprador el avance y sus pagos."
 conversacion:
   negocio: "Residencial Nido Verde"
   mensajes:
@@ -42,7 +43,12 @@ faq:
   - pregunta: "¿Qué pasa con los interesados que ya separaron?"
     respuesta: "Pasan a otro flujo: documentos, cuotas de inicial, avances de obra y preparación de la entrega. Ya no reciben mensajes de venta."
 fecha: 2026-11-10
-portadaAlt: "Sala de ventas de un proyecto inmobiliario con maqueta de la torre y una pareja conversando con un asesor"
+actualizado: 2026-12-28
+portadaAlt: "Maqueta de un conjunto de edificios"
+fuentes:
+  - titulo: "Sanción a una inmobiliaria por un departamento en preventa no entregado"
+    fuente: "Gestión"
+    url: "https://gestion.pe/peru/indecopi-sanciona-a-inmobiliaria-por-no-entregar-departamento-adquirido-en-preventa-noticia/"
 ---
 
 Vender en preventa es mantener vivo el contacto con cada interesado durante meses con información que solo tiene el proyecto: avances de obra, cambios de etapa, unidades que se liberan. El que recibe esa información a tiempo vuelve a la sala de ventas; el que no, termina comprando en el proyecto de al lado.
@@ -70,7 +76,7 @@ Cada mensaje tiene una razón concreta. Eso es lo que separa el seguimiento úti
 
 La clave del seguimiento en preventa es saber qué le interesó a cada persona: tipo de departamento, piso, vista, orientación. Con ese dato, cuando se libera una unidad parecida o quedan pocas de su tipo, el mensaje es relevante para él y no para toda la base.
 
-En el ejemplo de esta página, la interesada recibe el avance de obra junto con la disponibilidad del tipo de unidad que le gustó. Esa combinación es la que la hace volver.
+Por ejemplo, una interesada recibe el avance de obra junto con la disponibilidad del tipo de unidad que le gustó. Esa combinación es la que la hace volver.
 
 ## Lo que no conviene hacer en preventa
 
@@ -85,4 +91,14 @@ El comprador que separó necesita otro tipo de seguimiento: documentos, cuotas d
 
 ## Cómo se automatiza
 
-El seguimiento automatizado registra la unidad que le interesó a cada persona, programa los mensajes según los hitos del proyecto y avisa al asesor de la sala de ventas cuando alguien responde con interés real. Mira cómo funciona en [seguimiento para inmobiliarias](/soluciones/inmobiliarias/seguimiento).
+El seguimiento automatizado registra la unidad que le interesó a cada persona, programa los mensajes según los hitos del proyecto y avisa al asesor de la sala de ventas cuando alguien responde con interés real.
+
+## Preventa y obra tienen que contar lo mismo
+
+Durante meses, ventas promete lo que obra está construyendo. Si cambia un acabado o se mueve la fecha de entrega, la información debe llegar a ventas antes que al comprador por otro lado. Es útil que el avance y los cambios aprobados se publiquen desde el equipo de proyecto y que cada comprador reciba lo que afecta a su unidad. Legal valida cualquier mensaje sobre plazos o modificaciones.
+
+## La preventa se vende con pruebas
+
+En 2025, una inmobiliaria fue multada con 6.18 UIT porque [cobró S/ 40,000 por un departamento en preventa y no ejecutó el proyecto](https://gestion.pe/peru/indecopi-sanciona-a-inmobiliaria-por-no-entregar-departamento-adquirido-en-preventa-noticia/). Casos así explican por qué el comprador duda durante meses. Una inmobiliaria mediana que sí construye puede marcar la diferencia: un sistema que envíe avance de obra, hitos y pagos a cada comprador, de forma periódica, sin que tenga que pedirlo.
+
+Para verlo conectado con las demás áreas, revisa lo que construimos para [inmobiliarias](/industrias/inmobiliarias/) y el servicio de [CRM a medida](/servicios/crm-medida/).

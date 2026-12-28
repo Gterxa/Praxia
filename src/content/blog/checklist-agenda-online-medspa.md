@@ -11,6 +11,7 @@ tldr:
   - "Las reglas las define la profesional responsable, no el proveedor ni la recepción."
   - "Fichas, consentimientos e indicaciones se disparan solos según el tratamiento reservado."
   - "Se prueba con casos reales antes de que reserve la primera paciente."
+  - "En un medspa mediano, abre la agenda cuando el sistema ya conozca duraciones, equipos y descansos de cada sede."
 conversacion:
   negocio: "Clínica Serena Dermoestética"
   mensajes:
@@ -33,13 +34,18 @@ faq:
   - pregunta: "¿Puedo abrir la agenda online solo para algunos tratamientos?"
     respuesta: "Sí, y es una buena forma de empezar: los tratamientos simples abiertos, y los que requieren evaluación, solo por conversación."
   - pregunta: "¿Qué pasa si una paciente intenta reservar antes del intervalo?"
-    respuesta: "La agenda no le ofrece fechas antes del plazo y le explica por qué, como en el ejemplo. Si insiste, pasa a la profesional."
+    respuesta: "La agenda no le ofrece fechas antes del plazo y le explica por qué. Si insiste, pasa a la profesional."
   - pregunta: "¿Quién revisa las reglas clínicas?"
     respuesta: "La profesional responsable del centro. Ninguna regla clínica debería cargarse sin su aprobación."
   - pregunta: "¿Cada cuánto se revisan las reglas?"
     respuesta: "Cuando cambia un protocolo, entra un tratamiento nuevo o se suma una profesional."
 fecha: 2026-11-10
-portadaAlt: "Tablet con la agenda de un medspa sobre un escritorio blanco junto a un estetoscopio"
+actualizado: 2026-12-28
+portadaAlt: "Dermatóloga mostrando una tablet a su paciente"
+fuentes:
+  - titulo: "VIO Med Spa: mensajes automáticos en 28 locales"
+    fuente: "Zenoti"
+    url: "https://www.zenoti.com/resources/vio-med-spa"
 ---
 
 Abrir la agenda online de un medspa sin revisar sus reglas es invitar a reservas que después hay que mover: tratamientos sin evaluación previa, sesiones antes de tiempo, profesionales que no corresponden. Este checklist ordena lo que hay que tener listo antes de que reserve la primera paciente, en siete bloques.
@@ -64,7 +70,7 @@ Abrir la agenda online de un medspa sin revisar sus reglas es invitar a reservas
 - [ ] **Condiciones que obligan a consultar antes**, como embarazo o ciertos medicamentos.
 - [ ] **Aprobación de la profesional responsable** sobre todas estas reglas.
 
-En el ejemplo de esta página, la agenda no ofrece una segunda sesión de láser antes del intervalo indicado y explica por qué. Esa regla la definió la especialista, no el sistema.
+Por ejemplo, la agenda no ofrece una segunda sesión de láser antes del intervalo indicado y explica por qué. Esa regla la definió la especialista, no el sistema.
 
 ## Bloque 4: documentos
 
@@ -132,3 +138,13 @@ Muchas pacientes, sobre todo las nuevas, van a seguir escribiendo por WhatsApp a
 Las primeras semanas, revisa cada reserva hecha online y busca errores: tratamientos mal elegidos, preguntas que las pacientes hicieron antes de reservar, citas que hubo que mover. Cada error es una regla que ajustar.
 
 Para ver la agenda en acción, lee [agenda automática para un medspa](/blog/agenda-automatica-medspa), y si estás evaluando el costo, [de qué depende el costo de una agenda online para medspa](/blog/cuanto-cuesta-agenda-online-medspa).
+
+## Bloque 8: si la cadena tiene varias sedes
+
+Suma estos puntos: qué tratamientos ofrece cada local, si las profesionales rotan y en qué días, si los equipos se trasladan, si un paquete comprado en una sede se usa en otra y cómo se reparte ese ingreso. Este último suele olvidarse y genera discusiones entre administradoras. Define también quién puede cambiar una regla clínica: debería ser la dirección médica, para todos los locales a la vez.
+
+## El problema que VIO encontró con sus mensajes
+
+Antes de cambiar de plataforma, el equipo de VIO Med Spa [no podía ver todos los mensajes enviados y discutía con clientas que decían no haber recibido el aviso](https://www.zenoti.com/resources/vio-med-spa). Agrega ese punto a tu lista. En un medspa mediano, el sistema de agenda debe mostrar qué recordatorio salió, cuándo se entregó y qué respondió la clienta, para que recepción no dependa de la palabra de nadie.
+
+Mira qué construimos para [centros de bienestar con varias sedes](/industrias/wellness/) y cómo funciona nuestro servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

@@ -10,6 +10,7 @@ tldr:
   - "Pide ver el sistema respondiendo con tu propio inventario antes de comprometer el proyecto."
   - "Las campañas cambian cada mes: el soporte posterior no es opcional en la práctica."
   - "Formalidad: contrato, factura, pagos por hitos y datos a tu nombre."
+  - "Para un grupo de varias sedes, el contrato debe dejar claro de quién es el sistema, el código y los datos."
 conversacion:
   negocio: "Hispano Motors Dealer"
   mensajes:
@@ -38,7 +39,12 @@ faq:
   - pregunta: "¿Qué pasa con los datos si me voy?"
     respuesta: "Tienen que poder exportarse y ser tuyos por contrato. También las cuentas de WhatsApp para empresas y de las herramientas deben estar a nombre de tu concesionaria."
 fecha: 2026-11-10
-portadaAlt: "Dueño de concesionaria firmando un contrato de servicios en su oficina con vista al salón"
+actualizado: 2026-12-28
+portadaAlt: "Clienta y vendedor revisando un contrato junto a un auto"
+fuentes:
+  - titulo: "AutoNation y el ataque informático a CDK Global"
+    fuente: "SecurityWeek"
+    url: "https://www.securityweek.com/autonation-says-cdk-global-ransomware-attack-impacted-earnings/"
 ---
 
 Antes de firmar con un proveedor de automatización, pide por escrito que se conecta a tu inventario y canales, que respeta tu marca, que separa ventas y taller, que los datos son tuyos, qué soporte tienes y cómo sales si quieres irte. Si algo de esto queda en promesas verbales, no está.
@@ -69,7 +75,7 @@ Muchos proveedores de chatbots y automatización trabajan igual para cualquier n
 
 ## Idiomas y mercados
 
-- [ ] Si atiendes a latinos en Estados Unidos, maneja español, inglés y la mezcla de los dos con naturalidad, como en el ejemplo de esta página.
+- [ ] Si atiendes a latinos en Estados Unidos, maneja español, inglés y la mezcla de los dos con naturalidad.
 
 ## Datos
 
@@ -94,6 +100,16 @@ Muchos proveedores de chatbots y automatización trabajan igual para cualquier n
 
 ## Cómo trabajamos en Praxia
 
-Te presentamos tres opciones (la completa, la que recomendamos y la que entra en tu presupuesto), con contrato, factura y documentos revisados con abogado. Lo dejamos funcionando, seguimos contigo y te explicamos todo las veces que haga falta, hasta con audios.
+Recibes una propuesta con el alcance detallado y un solo precio fijo. El sistema queda en tu nube y el código es tuyo al pago total. Durante los primeros 30 días en operación corregimos sin cobro adicional lo que no funcione como se entregó, y lo nuevo se cotiza aparte.
 
 Antes de este checklist, revisa si tu operación está lista con el [checklist para automatizar una concesionaria](/blog/checklist-automatizar-concesionaria). Para entender qué mueve el presupuesto, lee [cuánto cuesta automatizar una concesionaria](/blog/cuanto-cuesta-automatizar-concesionaria).
+
+## Si el grupo tiene varias sedes o razones sociales
+
+Pide que la propuesta responda cinco preguntas más: si factura desde cada empresa por separado, si consolida los reportes, si transfiere stock entre sedes con su guía, si los permisos se manejan por sede y por cargo, y cómo se conecta con el sistema que ya usas. Pide verlo funcionando con dos empresas a la vez, porque muchas herramientas se diseñaron para un solo local.
+
+## Lo que conviene preguntar después de CDK
+
+Cuando CDK Global cayó en 2024, miles de concesionarias descubrieron que dependían de un solo proveedor para casi todo. AutoNation incluso [pagó una compensación garantizada a sus vendedores a comisión mientras duró el problema](https://www.securityweek.com/autonation-says-cdk-global-ransomware-attack-impacted-earnings/). Antes de firmar, una concesionaria mediana debería tener por escrito de quién es el código, dónde viven los datos, cómo se respaldan y en cuánto tiempo se recupera el sistema.
+
+Praxia construye este proceso para [concesionarias](/industrias/concesionarias/): revisa el servicio de [sistema integral a medida](/servicios/sistema-integral-medida/).

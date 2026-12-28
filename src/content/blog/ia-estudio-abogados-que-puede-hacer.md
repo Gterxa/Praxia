@@ -11,6 +11,7 @@ tldr:
   - "Escribe textos convincentes, y por eso mismo no debe opinar sobre un caso."
   - "No reemplaza abogados: les devuelve las horas que hoy se van en tareas repetidas."
   - "Funciona bien cuando sigue reglas que el estudio definió y deriva lo que no sabe."
+  - "En un estudio con varias áreas, la IA rinde dentro de un sistema con permisos y revisión, no suelta."
 conversacion:
   negocio: "Estudio Fuentes Comercial"
   mensajes:
@@ -35,18 +36,26 @@ faq:
   - pregunta: "¿Puede buscar jurisprudencia?"
     respuesta: "Hay herramientas para eso, pero no es lo que hacemos en Praxia. Nosotros trabajamos la operación del estudio: consultas, agenda, documentos repetitivos, seguimiento y reportes."
   - pregunta: "¿Qué hago cuando un cliente llega con la respuesta de un chat de IA?"
-    respuesta: "Lo mismo que en el ejemplo: se revisa con el documento en la mano. Es una buena oportunidad para mostrar lo que aporta el criterio de un abogado."
+    respuesta: "Lo mismo: se revisa con el documento en la mano. Es una buena oportunidad para mostrar lo que aporta el criterio de un abogado."
   - pregunta: "¿Es riesgoso usar IA con información de clientes?"
     respuesta: "Depende de qué información pase, por qué herramienta y bajo qué acuerdo. Con lo mínimo por tarea, accesos por persona y todo firmado, el riesgo se controla."
 fecha: 2026-11-10
-portadaAlt: "Abogado comercial revisando un contrato impreso mientras una laptop muestra la agenda del día"
+actualizado: 2026-12-28
+portadaAlt: "Estatua dorada de la justicia"
+fuentes:
+  - titulo: "Allen & Overy usa IA para borradores de contratos"
+    fuente: "Fortune"
+    url: "https://fortune.com/2023/02/15/a-i-chatbot-law-firm-contracts-allen-and-overy/"
+  - titulo: "Cuatrecasas y la IA generativa en el estudio"
+    fuente: "Cuatrecasas"
+    url: "https://www.cuatrecasas.com/en/latam/art/cuatrecasas-enters-strategic-alliance-with-harvey-to-implement-generative-ai-in-firm"
 ---
 
 ## Seis ideas comunes, contrastadas
 
 ### «La IA va a responder las consultas legales de mis clientes»
 
-No debería. La IA puede escribir un párrafo con tono jurídico que suena impecable y está equivocado. Como en el ejemplo, cada vez más clientes llegan con la respuesta de un chat que les dijo que su contrato es nulo. Lo que la IA del estudio hace bien es lo contrario: reconocer que es una pregunta para el abogado y agendar la revisión con el contrato a la vista.
+No debería. La IA puede escribir un párrafo con tono jurídico que suena impecable y está equivocado. Cada vez más clientes llegan con la respuesta de un chat que les dijo que su contrato es nulo. Lo que la IA del estudio hace bien es lo contrario: reconocer que es una pregunta para el abogado y agendar la revisión con el contrato a la vista.
 
 ### «Automatizar es solo para estudios grandes»
 
@@ -81,7 +90,7 @@ Al revés: cada texto que la automatización usa lo aprobó el estudio, y lo que
 
 ## Una regla para decidir
 
-Si la tarea necesita criterio jurídico, es del abogado. Si es algo que el estudio repite igual todas las semanas con información que ya tiene, probablemente se puede automatizar. Para empezar por la atención de consultas, lee [cada consulta llega al abogado que corresponde](/soluciones/abogados/atencion); para la parte de confidencialidad, [cómo cuidar el secreto profesional al usar IA](/blog/como-cuidar-confidencialidad-clientes-ia).
+Si la tarea necesita criterio jurídico, es del abogado. Si es algo que el estudio repite igual todas las semanas con información que ya tiene, probablemente se puede automatizar.
 
 ## El rol del abogado no cambia, cambia su día
 
@@ -94,3 +103,13 @@ Si un cliente pregunta si el estudio usa inteligencia artificial, la respuesta p
 ## Por dónde empezar a probar
 
 Si nunca usaste automatización en el estudio, empieza por algo que no toque el fondo de los casos: responder horarios y agendar primeras consultas. Es el lugar con menos riesgo y donde el cambio se nota primero, y te deja ver cómo trabaja tu equipo con la herramienta antes de sumar procesos más sensibles.
+
+## Lo que la IA puede leer cuando el archivo está ordenado
+
+Una firma con años de trabajo tiene miles de contratos y escritos propios. Con el archivo organizado por cliente, materia y estado, la IA puede encontrar un precedente interno, comparar un contrato con el modelo del estudio o señalar qué cláusula se apartó. Todo depende de respetar los permisos de cada expediente. El resultado es un punto de partida que un abogado verifica contra el documento original.
+
+## La regla de una firma global
+
+Cuando Allen & Overy empezó a usar IA para borradores de contratos, la condición fue que [los abogados revisaran todo lo que producía](https://fortune.com/2023/02/15/a-i-chatbot-law-firm-contracts-allen-and-overy/). Cuatrecasas dijo algo parecido: su asistente [mejora el trabajo de los abogados, no los reemplaza](https://www.cuatrecasas.com/en/latam/art/cuatrecasas-enters-strategic-alliance-with-harvey-to-implement-generative-ai-in-firm). En un estudio mediano la frontera es la misma. El sistema busca, resume, compara y redacta un primer borrador. El consejo, la estrategia y la firma son del abogado.
+
+Lee también [cómo cuidar el secreto profesional al usar IA](/blog/como-cuidar-confidencialidad-clientes-ia). El alcance de este trabajo está en la página para [estudios de abogados](/industrias/legal/) y en la de [recepcionistas con IA](/servicios/recepcionistas-ia/).

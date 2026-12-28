@@ -11,6 +11,7 @@ tldr:
   - "El calendario sale de lo que vendes: lanzamientos, temporadas y productos con stock."
   - "Los textos y las respuestas a comentarios repetidos se preparan solos; tú apruebas."
   - "Las preguntas del chat son la mejor fuente de ideas de contenido."
+  - "Una tienda mediana publica con constancia si un sistema propone y una persona de la marca aprueba."
 conversacion:
   negocio: "Vereda Café & Tostaduría"
   mensajes:
@@ -39,7 +40,12 @@ faq:
   - pregunta: "¿Y si después quiero contratar a alguien?"
     respuesta: "Esa persona encuentra el calendario, la guía de marca y el historial armados, y empieza desde ahí."
 fecha: 2026-11-10
-portadaAlt: "Bolsas de café tostado junto a una prensa francesa y un celular con publicaciones programadas"
+actualizado: 2026-12-28
+portadaAlt: "Prensa francesa, café en grano y molinillo"
+fuentes:
+  - titulo: "Contenido generado con IA en la Búsqueda"
+    fuente: "Google"
+    url: "https://developers.google.com/search/blog/2023/02/google-search-and-ai-content"
 ---
 
 Publicar contenido de tu tienda sin community manager es posible si separas lo que es criterio de lo que es trabajo repetitivo. El criterio (qué se publica, qué foto va, qué tono usar ante un comentario delicado) sigue siendo tuyo. El trabajo repetitivo (armar el calendario, redactar textos, responder las preguntas de siempre en comentarios) se prepara solo y tú lo apruebas en un rato a la semana.
@@ -76,7 +82,7 @@ Antes de que se redacte un solo texto, conviene escribir una página con cómo h
 
 ## El rato semanal
 
-El flujo funciona si reservas un momento fijo a la semana para revisar: elegir fotos, aprobar textos y mirar las ideas nuevas. En el ejemplo de esta página, el dueño cambia una foto, aprueba tres publicaciones y recibe una idea para la siguiente semana, todo en unos minutos desde el celular. Sin ese rato, el calendario se queda en propuestas.
+El flujo funciona si reservas un momento fijo a la semana para revisar: elegir fotos, aprobar textos y mirar las ideas nuevas. Por ejemplo, un dueño cambia una foto, aprueba tres publicaciones y recibe una idea para la siguiente semana, todo en unos minutos desde el celular. Sin ese rato, el calendario se queda en propuestas.
 
 ## Comentarios: responder a tiempo
 
@@ -98,4 +104,14 @@ Una de las fuentes de contenido más efectivas para una tienda son las fotos que
 
 ## Para seguir
 
-La pieza de contenido que más ventas mueve no está en redes: es la ficha de producto. Lee [cómo escribir descripciones de producto con IA](/blog/descripciones-producto-ia-tienda). Para el proceso completo, mira [fichas de producto, posts y comentarios al día](/soluciones/ecommerce/contenido).
+La pieza de contenido que más ventas mueve no está en redes: es la ficha de producto. Lee [cómo escribir descripciones de producto con IA](/blog/descripciones-producto-ia-tienda).
+
+## El calendario conectado con inventario y compras
+
+En una marca con cientos de productos, el error frecuente es promocionar lo que está por agotarse. Si el calendario ve el stock y las llegadas programadas, propone lo que sí conviene mover y retira a tiempo una pieza agotada. Compras avisa los lanzamientos, producto valida los datos y marketing aprueba el tono. Medir ventas por publicación ayuda a decidir qué categoría merece la siguiente sesión de fotos.
+
+## Útil antes que abundante
+
+La guía de Google sobre contenido con IA advierte que [usar automatización para manipular posiciones va contra sus políticas](https://developers.google.com/search/blog/2023/02/google-search-and-ai-content), y que lo útil y original sí se premia. Para redes vale el mismo criterio. En una tienda mediana, el sistema puede tomar productos nuevos, preguntas reales de clientes y fotos del almacén, y proponer la semana de publicaciones. Alguien de la marca elige, corrige y aprueba.
+
+Mira qué construimos para [marcas que venden en línea](/industrias/ecommerce/) y cómo funciona nuestro servicio de [ventas y marketing con IA](/servicios/ventas-marketing/).

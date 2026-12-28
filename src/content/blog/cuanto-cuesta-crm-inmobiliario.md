@@ -11,6 +11,7 @@ tldr:
   - "Pagar por usuario hace que el costo crezca con tu equipo, incluyendo a los asesores que casi no lo usan."
   - "Sin conexión con WhatsApp, tus asesores tienen que cargar todo a mano y dejan de hacerlo."
   - "Cuenta también las horas de tu equipo: un CRM que nadie actualiza tiene costo y cero beneficio."
+  - "Para una inmobiliaria mediana, compara el costo por asesor a tres años con un sistema hecho a su medida."
 conversacion:
   negocio: "Sendero Propiedades"
   mensajes:
@@ -39,7 +40,12 @@ faq:
   - pregunta: "¿Qué pasa con mis datos si cambio de CRM?"
     respuesta: "Antes de elegir, pregunta si puedes exportar contactos, propiedades e historial. Si la automatización la armamos nosotros, dejamos por escrito que los datos son tuyos."
 fecha: 2026-11-10
-portadaAlt: "Pantalla de un CRM con fichas de interesados y propiedades sobre el escritorio de una inmobiliaria"
+actualizado: 2026-12-28
+portadaAlt: "Asesora mostrando una laptop a una pareja"
+fuentes:
+  - titulo: "Lidl abandona un proyecto SAP de 500 millones de euros"
+    fuente: "Computer Weekly"
+    url: "https://www.computerweekly.com/news/252446965/Lidl-dumps-500m-SAP-project"
 ---
 
 Un CRM inmobiliario cuesta la licencia más tres cosas que casi nunca aparecen en la cotización: cargar y ordenar tus datos, conectarlo con WhatsApp y tus portales, y lograr que tu equipo lo use todos los días. Esas tres deciden si el CRM sirve o termina abandonado.
@@ -81,8 +87,16 @@ Un CRM cambia la forma de trabajar. Hay que definir quién atiende cada lead, c�
 
 Muchas inmobiliarias no necesitan el CRM más completo del mercado para empezar. Necesitan que cada conversación de WhatsApp quede registrada, que cada interesado tenga un próximo paso y que el gerente vea el embudo. Eso se puede armar con un registro simple conectado a WhatsApp y una IA que hace el seguimiento de rutina, y pasar a un CRM más grande cuando el volumen lo pida.
 
-En la [comparativa CRM inmobiliario vs Excel](/comparativas/crm-inmobiliario-vs-excel) explicamos cuándo conviene cada uno, y en [CRM con WhatsApp para inmobiliaria](/blog/crm-whatsapp-inmobiliaria) qué debe hacer para que tus asesores lo usen.
-
 ## Cómo lo vemos en el diagnóstico
 
-Revisamos cuántos asesores tienes, cuántos leads recibes y dónde están tus datos. Te decimos si te conviene un CRM, cuál tipo, o si basta con un registro conectado a WhatsApp por ahora. Te presentamos tres opciones por escrito, con lo que incluye cada una, y tú decides.
+Revisamos cuántos asesores tienes, cuántos leads recibes y dónde están tus datos. Te decimos si te conviene un CRM, cuál tipo, o si basta con un registro conectado a WhatsApp por ahora. Cada propuesta de Praxia tiene un precio fijo según el alcance, por escrito y con lo que incluye y lo que no. El código y los datos son tuyos al pago total.
+
+## Lo que un CRM suele dejar afuera en una inmobiliaria con proyectos
+
+La mayoría de CRM llega hasta la venta. Después vienen separación, contrato, cronograma de cuotas, cobranza, entrega y postventa, que quedan en hojas de cálculo. Al comparar, dibuja el recorrido completo de una unidad y marca qué tramo cubre cada opción. Suma también el trabajo de pasar datos entre sistemas. A veces conviene un sistema a tu medida que una esos tramos y conserve lo que ya funciona.
+
+## La adaptación puede costar más que el programa
+
+Lidl gastó cerca de 500 millones de euros en un sistema que [reemplazaba a uno propio y lo dejó tres años después de estrenarlo](https://www.computerweekly.com/news/252446965/Lidl-dumps-500m-SAP-project). La cifra es de otra liga, pero el origen es común: el programa no trabajaba como la empresa. Una inmobiliaria mediana debería poner en la misma tabla licencias por asesor, adaptación, migración y soporte a tres años, y compararlas con un sistema hecho para su forma de vender.
+
+Lee también [CRM con WhatsApp para inmobiliaria](/blog/crm-whatsapp-inmobiliaria). Mira qué construimos para [inmobiliarias](/industrias/inmobiliarias/) y cómo funciona nuestro servicio de [CRM a medida](/servicios/crm-medida/).

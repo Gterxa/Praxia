@@ -11,6 +11,7 @@ tldr:
   - "Si la tasación toma días, el cliente se enfría o la pide en otra concesionaria."
   - "Con datos y fotos por WhatsApp, el tasador puede dar una estimación antes de la visita."
   - "La estimación nunca es firme: se confirma con el auto delante."
+  - "En un grupo mediano, el sistema guarda todas las tasaciones para que el criterio no cambie entre sedes."
 conversacion:
   negocio: "Concesionaria Altiplano"
   mensajes:
@@ -39,7 +40,12 @@ faq:
   - pregunta: "¿Qué pasa si el cliente no está de acuerdo con la tasación final?"
     respuesta: "Se le explica qué encontró el tasador que no se veía en las fotos. Si sigue sin acuerdo, puede comprar sin parte de pago o vender su auto por otro lado."
 fecha: 2026-11-10
-portadaAlt: "Tasador revisando el tablero de un sedán usado con una tablet en la mano"
+actualizado: 2026-12-28
+portadaAlt: "Técnico con una tablet de diagnóstico dentro de un auto"
+fuentes:
+  - titulo: "Zillow cierra su negocio de compra de casas"
+    fuente: "Zillow Group, ante la SEC"
+    url: "https://www.sec.gov/Archives/edgar/data/1617640/000161764021000085/q32021991.htm"
 ---
 
 Recibir el auto en parte de pago por WhatsApp funciona si pides los datos y una serie fija de fotos, y el tasador da una estimación antes de la visita. La tasación final se confirma con el auto delante, pero el cliente llega con una idea de cuánto le alcanza y la negociación avanza ese mismo día.
@@ -71,7 +77,7 @@ Para muchos compradores, la pregunta «¿cuánto me dan por mi auto?» decide si
 | Tablero encendido | Kilometraje real y testigos de falla |
 | Llantas | Desgaste |
 
-Pedir siempre la misma serie permite que el tasador compare autos y que el cliente sepa exactamente qué mandar. En el ejemplo de esta página, la lista va en el primer mensaje y el cliente la manda completa en diez minutos.
+Pedir siempre la misma serie permite que el tasador compare autos y que el cliente sepa exactamente qué mandar. La lista va en el primer mensaje y el cliente la manda completa en diez minutos.
 
 ## Qué responde el tasador
 
@@ -92,4 +98,12 @@ Agendar la prueba de manejo y la revisión del usado juntas ahorra una visita al
 
 La IA detecta en la conversación que el cliente deja un auto en parte de pago, pide los datos y las fotos en orden, revisa que las fotos se vean bien y se lo pasa al tasador con todo ordenado. Cuando el tasador responde, el mensaje llega al cliente y al vendedor. La estimación y la tasación final siguen siendo del tasador.
 
-Para el resto de la atención, revisa [atención para concesionarias](/soluciones/concesionarias/atencion), y si el comprador además financia, sigue con [cómo ordenar el expediente de financiamiento](/blog/como-ordenar-expediente-financiamiento-auto).
+## Tasar con el historial de todo el grupo
+
+El tasador decide mejor si ve a qué precio compró el grupo autos parecidos, cuánto gastó en prepararlos y en cuántos días los vendió. Si además el vehículo pasó por tu propio taller, su historial de mantenimiento ya está en casa. Registrar cada tasación, aceptada o no, muestra cuántas ventas de nuevos se cayeron por la oferta del usado y si el criterio cambia demasiado entre sedes.
+
+## Cuando el precio lo pone solo la máquina
+
+Zillow compraba casas con estimaciones de precio y cerró ese negocio en 2021 tras [rebajar unos 304 millones de dólares el valor de su inventario por haber comprado caro](https://www.sec.gov/Archives/edgar/data/1617640/000161764021000085/q32021991.htm). Un auto usado no es una casa, pero el riesgo es parecido. En una concesionaria mediana, el sistema debe ordenar datos, fotos y tasaciones anteriores; el tasador pone el precio final con el auto delante.
+
+Te puede servir [cómo ordenar el expediente de financiamiento](/blog/como-ordenar-expediente-financiamiento-auto). Lo construimos a medida para [concesionarias](/industrias/concesionarias/), dentro de nuestro servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

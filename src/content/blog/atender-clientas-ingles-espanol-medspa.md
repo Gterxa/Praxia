@@ -11,6 +11,7 @@ tldr:
   - "En un medspa, el idioma no es solo trato: es que la paciente entienda lo que firma y cómo cuidarse."
   - "Fichas, consentimientos e indicaciones tienen que existir revisados en los dos idiomas."
   - "Tu equipo puede trabajar en su idioma; los resúmenes llegan traducidos."
+  - "En un medspa con varias sedes, el sistema usa los mismos textos aprobados en los dos idiomas."
 conversacion:
   negocio: "Bella Vista Medspa"
   mensajes:
@@ -42,14 +43,19 @@ faq:
   - pregunta: "¿Las indicaciones médicas se traducen automáticamente?"
     respuesta: "No conviene. Las indicaciones y cuidados se escriben y revisan en cada idioma con tu profesional, y se envían según el idioma de la paciente."
 fecha: 2026-11-10
-portadaAlt: "Recepción de un medspa moderno con señalética en inglés y español"
+actualizado: 2026-12-28
+portadaAlt: "Recepcionista atendiendo a un cliente en el mostrador de una clínica estética"
+fuentes:
+  - titulo: "Alerta por toxina botulínica falsificada o mal manipulada"
+    fuente: "CDC de EE. UU."
+    url: "https://www.cdc.gov/han/2024/han00507.html"
 ---
 
 Atender en inglés y español en un medspa va más allá del trato: es que cada paciente entienda lo que se le explica, lo que firma y cómo cuidarse después. Funciona cuando la atención responde en el idioma en que escribe la paciente, envía fichas, consentimientos e indicaciones revisados en ese idioma, y pasa lo clínico a la profesional con un resumen en el idioma del equipo.
 
 ## Quién escribe en dos idiomas
 
-En ciudades de Estados Unidos con mucha población latina, como Miami, Houston, Los Ángeles o Nueva York, un medspa recibe pacientes que prefieren el español, otras que prefieren el inglés y muchas que pasan de uno a otro en la misma frase. Algunas escriben en inglés por costumbre y, cuando el tema se pone delicado, piden la información en español, como en el ejemplo de esta página.
+En ciudades de Estados Unidos con mucha población latina, como Miami, Houston, Los Ángeles o Nueva York, un medspa recibe pacientes que prefieren el español, otras que prefieren el inglés y muchas que pasan de uno a otro en la misma frase. Algunas escriben en inglés por costumbre y, cuando el tema se pone delicado, piden la información en español.
 
 Esa preferencia no es un detalle. En temas de salud, la paciente necesita entender bien, y muchas lo hacen mejor en su idioma materno.
 
@@ -94,4 +100,14 @@ Cuando una paciente nueva escribe por primera vez, la respuesta en su idioma le 
 
 ## Cómo empezar
 
-Revisa tus conversaciones recientes: cuántas pacientes escriben en cada idioma y cuántas mezclan. Después lista tus documentos clínicos y verifica cuáles existen en los dos idiomas. Lo que falte es el primer trabajo, con tu profesional y tu asesor. Para el contexto de las pacientes latinas en Estados Unidos, lee [medspas con clientas latinas en Estados Unidos](/blog/medspa-clientas-latinas-estados-unidos), y para el proceso de atención, [consultas de spa respondidas a cualquier hora](/soluciones/wellness/atencion).
+Revisa tus conversaciones recientes: cuántas pacientes escriben en cada idioma y cuántas mezclan. Después lista tus documentos clínicos y verifica cuáles existen en los dos idiomas. Lo que falte es el primer trabajo, con tu profesional y tu asesor.
+
+## Con varios locales y equipos distintos
+
+En una cadena, un local puede tener recepción bilingüe y otro no. Una atención central resuelve la reserva y las indicaciones en los dos idiomas, y anota la preferencia en la ficha para que cualquier sede la vea. Los consentimientos en ambos idiomas deben ser versiones aprobadas por la dirección médica y legal, iguales en todos los locales. Con el registro por idioma se decide dónde sumar una profesional bilingüe.
+
+## El idioma también es una prueba de confianza
+
+En abril de 2024, los CDC reportaron [22 personas con efectos adversos en 11 estados por toxina botulínica falsificada o mal manipulada](https://www.cdc.gov/han/2024/han00507.html). Con noticias así, la clienta pregunta más antes de reservar, y necesita entender la respuesta. Un medspa mediano con varias sedes gana cuando su sistema guarda el idioma preferido y usa textos aprobados por el equipo clínico en inglés y español, sin traducciones improvisadas.
+
+Te puede servir [medspas con clientas latinas en Estados Unidos](/blog/medspa-clientas-latinas-estados-unidos). Lo construimos a medida para [centros de bienestar con varias sedes](/industrias/wellness/), dentro de nuestro servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

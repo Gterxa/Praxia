@@ -11,6 +11,7 @@ tldr:
   - "Los plazos de las próximas semanas son el mejor indicador de presión inmediata."
   - "Las consultas nuevas asignadas muestran quién está recibiendo la entrada del estudio."
   - "El resumen semanal permite repartir antes de que alguien se queme o se pase un plazo."
+  - "En un estudio mediano, el sistema mide plazos, audiencias y horas, y permite repartir mejor entre áreas."
 conversacion:
   negocio: "Estudio Campos & Ríos"
   mensajes:
@@ -36,7 +37,12 @@ faq:
   - pregunta: "¿Quién ve el resumen?"
     respuesta: "Los socios ven el consolidado; cada abogado ve lo suyo. Se define en el diagnóstico."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Sala de reuniones con una mesa larga de madera"
+fuentes:
+  - titulo: "Machado Meyer: revisión de documentos con IA"
+    fuente: "Harvey"
+    url: "https://www.harvey.ai/customers/machado-meyer"
 ---
 
 ## Por qué la carga importa
@@ -58,7 +64,7 @@ Un abogado con muchos casos en espera de sentencia puede tener menos trabajo rea
 
 ## Cómo se usa el resumen
 
-Como en el ejemplo, el socio mira el resumen del lunes y toma una decisión en un minuto: las consultas laborales nuevas de esta semana van a la abogada que tiene espacio. Sin reuniones largas ni hojas de cálculo. La automatización ejecuta el cambio en la agenda y avisa a los involucrados.
+El socio mira el resumen del lunes y toma una decisión en un minuto: las consultas laborales nuevas de esta semana van a la abogada que tiene espacio. Sin reuniones largas ni hojas de cálculo. La automatización ejecuta el cambio en la agenda y avisa a los involucrados.
 
 Otras decisiones típicas:
 
@@ -78,7 +84,7 @@ Si alguno no existe hoy, es el primer paso. Muchos estudios descubren que unific
 
 ## El resumen como conversación, no como control
 
-El riesgo de medir la carga es que se use para presionar. En la práctica, cuando se usa para repartir mejor, los abogados lo agradecen: el que está saturado siente que alguien lo ve, y el que tiene espacio recibe trabajo antes de que el estudio contrate a alguien más. El resumen es parte de [consultas, casos y plazos de la semana en un mensaje](/soluciones/abogados/reportes), y un ejemplo completo está en [el reporte semanal para socios](/blog/reporte-semanal-socios-estudio).
+El riesgo de medir la carga es que se use para presionar. En la práctica, cuando se usa para repartir mejor, los abogados lo agradecen: el que está saturado siente que alguien lo ve, y el que tiene espacio recibe trabajo antes de que el estudio contrate a alguien más.
 
 ## Señales de alerta
 
@@ -95,3 +101,9 @@ Hay carga que no se ve en ningún registro: un cliente difícil que llama todos 
 ## Cada cuánto conviene mirarlo
 
 Semanal para repartir trabajo, mensual para ver tendencias. Si un abogado lleva tres meses seguidos por encima del resto, ya no es una semana difícil: es una señal de que su área necesita apoyo o de que el estudio le asigna más de lo que le corresponde.
+
+## Saber cuánto pesa cada asunto
+
+Antes de cotizar un proyecto con 30 procedimientos a la vez, Machado Meyer hizo que la IA [comparara su complejidad y la carga de trabajo esperada](https://www.harvey.ai/customers/machado-meyer). No contó expedientes: midió esfuerzo. En un estudio mediano, dos abogados con veinte casos pueden tener semanas muy distintas. Un sistema que registre plazos, audiencias y horas por asunto permite repartir antes de que alguien se queme o de que se venza algo.
+
+Lee también [el reporte semanal para socios](/blog/reporte-semanal-socios-estudio). Lo construimos a medida para [estudios de abogados](/industrias/legal/), dentro de nuestro servicio de [integración de sistemas](/servicios/integracion-sistemas/).

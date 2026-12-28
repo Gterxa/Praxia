@@ -11,6 +11,7 @@ tldr:
   - "Casi todo lo que se pregunta se puede anticipar y responder con datos de la tienda."
   - "El stock tiene que leerse en vivo: vender algo agotado en Black Friday es una devolución asegurada."
   - "Los reclamos y los pedidos grandes se separan del resto desde el primer mensaje."
+  - "Con miles de pedidos en pocos días, el sistema contesta lo repetido y deja al equipo los casos difíciles."
 conversacion:
   negocio: "Pixel Gadgets"
   mensajes:
@@ -39,7 +40,12 @@ faq:
   - pregunta: "¿Qué pasa con las preguntas después de la campaña?"
     respuesta: "Llegan las de seguimiento de pedidos. Prepara esas respuestas también, porque la ola de «¿dónde está mi pedido?» viene justo después."
 fecha: 2026-11-10
-portadaAlt: "Cajas apiladas en un almacén pequeño de tienda online durante una noche de ventas"
+actualizado: 2026-12-28
+portadaAlt: "Trabajador de almacén con cajas de cartón apiladas detrás"
+fuentes:
+  - titulo: "Agro Amazônia: soporte técnico las 24 horas"
+    fuente: "WhatsApp Business"
+    url: "https://whatsappbusiness.com/es-la/resources/success-stories/agro-amazonia/"
 ---
 
 Atender una fecha fuerte como el Black Friday, el Cyber o el Día de la Madre sin que el chat colapse depende de lo que hagas antes, no durante. Si las preguntas más comunes ya tienen respuesta conectada a tu stock y tus envíos, y tu equipo sabe qué casos le tocan, la avalancha de mensajes se convierte en ventas en vez de en una bandeja que nadie alcanza a leer.
@@ -91,3 +97,13 @@ Cada campaña deja información que vale para la siguiente: qué preguntas apare
 Vender algo que ya no hay. En una campaña, el stock cambia minuto a minuto, y si la atención responde con una lista de la mañana, se van a vender productos agotados. Eso significa cancelar pedidos, devolver dinero y explicar a clientes molestos en plena temporada. La atención tiene que leer el stock en vivo, siempre.
 
 Para una lista completa de lo que hay que revisar antes de la fecha, usa el [checklist de temporada alta para tiendas online](/blog/checklist-temporada-alta-tienda-online). Y si la ola de consultas de pedidos te preocupa, lee [cómo automatizar el «¿dónde está mi pedido?»](/blog/automatizar-donde-esta-mi-pedido).
+
+## La campaña se gana entre almacén, courier y atención
+
+Una marca que despacha miles de pedidos necesita que esas tres áreas miren el mismo tablero: pedidos pagados, preparados, entregados al courier y con incidencia. Si almacén se atrasa, atención avisa antes de recibir el reclamo y marketing baja la promesa de entrega en la web. Acuerden con anticipación quién puede tomar esa decisión un sábado por la noche, porque las aprobaciones lentas empeoran el atraso.
+
+## Más conversaciones con el mismo equipo
+
+Agro Amazônia, que vende insumos agrícolas en Brasil, dijo que sus conversaciones semanales [crecieron 242 % sin contratar más personal](https://whatsappbusiness.com/es-la/resources/success-stories/agro-amazonia/) al sumar un asistente. No era Black Friday, pero el reto es el mismo: absorber el pico. En una tienda mediana, el sistema debe estar conectado a pedidos, stock y envíos semanas antes, y tener claro cuándo pasa a una persona. Estrenarlo la noche del jueves es buscar problemas.
+
+Para verlo conectado con las demás áreas, revisa lo que construimos para [marcas que venden en línea](/industrias/ecommerce/) y el servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

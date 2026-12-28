@@ -10,6 +10,7 @@ tldr:
   - "Lo que más mueve el precio es la cantidad de procesos y de conexiones con otros sistemas."
   - "Tener los datos de tus propiedades ordenados baja el trabajo inicial."
   - "La pregunta útil no es cuánto cuesta, sino cuánto te cuesta no hacerlo y en cuánto tiempo lo recuperas."
+  - "La inversión depende de cuántos proyectos, áreas y portales tiene que conectar el sistema."
 conversacion:
   negocio: "Terraza Urbana Inmobiliaria"
   mensajes:
@@ -30,7 +31,7 @@ conversacion:
       hora: "20:10"
 faq:
   - pregunta: "¿Por qué no publican precios en la web?"
-    respuesta: "Porque dos inmobiliarias que piden «lo mismo» pueden necesitar trabajos muy distintos. Preferimos darte un número que corresponda a tu operación, en un diagnóstico, con tres opciones para elegir."
+    respuesta: "Porque dos inmobiliarias que piden «lo mismo» pueden necesitar trabajos muy distintos. Preferimos darte un número que corresponda a tu operación, en un diagnóstico, con precio fijo según el alcance."
   - pregunta: "¿Hay un pago mensual además del proyecto?"
     respuesta: "Depende de lo que se arme. Algunas herramientas que se usan (como WhatsApp para empresas o el almacenamiento) tienen su propio costo de uso, y el acompañamiento después de la entrega es opcional. Todo se detalla por escrito antes de empezar."
   - pregunta: "¿Puedo empezar con algo pequeño y crecer después?"
@@ -38,7 +39,12 @@ faq:
   - pregunta: "¿El diagnóstico tiene costo?"
     respuesta: "El diagnóstico inicial es una conversación para entender tu operación y ver si tiene sentido trabajar juntos. Al final recibes las opciones y decides sin compromiso."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Departamento moderno vacío con cocina abierta"
+fuentes:
+  - titulo: "Lomas de Angelópolis: respuesta inmediata a interesados"
+    fuente: "WhatsApp Business"
+    url: "https://whatsappbusiness.com/es-la/resources/success-stories/lomas-de-angelopolis/"
 ---
 
 El costo de automatizar una inmobiliaria no tiene un número fijo: depende de cuántos procesos automatizas, cuántos canales conectas, dónde están tus datos, cuántos asesores lo usan y cuánto acompañamiento quieres después. Aquí te explicamos cómo pesa cada uno, para que llegues al diagnóstico sabiendo qué preguntar.
@@ -87,10 +93,16 @@ Antes de comparar presupuestos, conviene saber cuánto pierdes hoy. Una forma si
 3. Piensa cuántos de esos podrían haber terminado en una operación.
 4. Multiplica por tu comisión promedio.
 
-Ese número, mes a mes, es lo que la automatización tiene que recuperar. Si quieres hacerlo con tus números, usa la [calculadora de leads perdidos](/calculadoras/leads-perdidos-inmobiliaria).
+Ese número, mes a mes, es lo que la automatización tiene que recuperar.
 
 ## Cómo trabajamos el presupuesto
 
-En el diagnóstico revisamos tu operación y te presentamos tres opciones: el sistema completo, lo que de verdad te recomendamos para empezar y lo que entra en tu presupuesto. Cada una con lo que incluye y en cuánto tiempo podrías recuperar la inversión. Tú eliges.
+Cada propuesta de Praxia tiene un precio fijo según el alcance, por escrito y con lo que incluye y lo que no. El código y los datos son tuyos al pago total.
 
 Si quieres entender el costo de una pieza específica, lee [cuánto cuesta un chatbot para inmobiliaria](/blog/cuanto-cuesta-chatbot-inmobiliaria) o [cuánto cuesta un CRM inmobiliario](/blog/cuanto-cuesta-crm-inmobiliario).
+
+## Con qué resultado comparar
+
+Lomas de Angelópolis reportó un ahorro de [10 a 12 horas semanales para su equipo de 13 vendedores](https://whatsappbusiness.com/es-la/resources/success-stories/lomas-de-angelopolis/), además de más citas. Sirve como referencia, no como garantía. En una inmobiliaria mediana, calcula tus propias horas: responder portales, coordinar visitas, perseguir documentos. Con ese número puedes discutir la inversión en un sistema sabiendo qué parte recupera cada módulo.
+
+El alcance de este trabajo está en la página para [inmobiliarias](/industrias/inmobiliarias/) y en la de [sistema integral a medida](/servicios/sistema-integral-medida/).

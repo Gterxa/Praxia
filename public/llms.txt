@@ -72,10 +72,15 @@
 ## Insights y recursos
 
 - [Insights](https://www.trypraxia.tech/blog/): Artículos de Praxia para dueños y gerentes: cómo ordenar ventas, atención, documentos y reportes con software e IA, rubro por rubro.
-- [Soluciones por rubro](https://www.trypraxia.tech/soluciones): qué construir en ecommerce, wellness, inmobiliarias, concesionarias, clínicas privadas, estudios de abogados, constructoras y minería.
-- [Comparativas](https://www.trypraxia.tech/comparativas): opciones frente a frente, explicadas sin jerga.
-- [Calculadoras](https://www.trypraxia.tech/calculadoras): cuánto le cuesta a una empresa hacerlo a mano, con sus propios números.
-- [Ciudades](https://www.trypraxia.tech/ciudades): dónde atiende Praxia.
+- [Insights de concesionarias](https://www.trypraxia.tech/blog/tema/concesionarias/): guías sobre leads, pruebas de manejo, cotizaciones, taller y seminuevos.
+- [Insights de clínicas](https://www.trypraxia.tech/blog/tema/clinicas/): guías sobre agenda, recordatorios, seguimiento de pacientes y reportes.
+- [Insights de constructoras](https://www.trypraxia.tech/blog/tema/constructoras/): guías sobre parte diario, valorizaciones, subcontratistas y avance de obra.
+- [Insights de inmobiliarias](https://www.trypraxia.tech/blog/tema/inmobiliarias/): guías sobre leads, visitas, documentos de compraventa y postventa.
+- [Insights de minería](https://www.trypraxia.tech/blog/tema/mineria/): guías sobre valorizaciones, habilitación de personal, seguridad y reportes de turno.
+- [Insights de estudios de abogados](https://www.trypraxia.tech/blog/tema/legal/): guías sobre consultas, plazos, documentos y confidencialidad.
+- [Insights de spas, medspas y centros de bienestar](https://www.trypraxia.tech/blog/tema/wellness/): guías sobre agenda, fichas, membresías y atención por WhatsApp.
+- [Insights de tiendas en línea](https://www.trypraxia.tech/blog/tema/ecommerce/): guías sobre atención, carritos, devoluciones, stock y reportes de ventas.
+- [Ciudades](https://www.trypraxia.tech/ciudades/): dónde atiende Praxia.
 
 ## English version
 

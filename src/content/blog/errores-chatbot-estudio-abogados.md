@@ -11,6 +11,7 @@ tldr:
   - "Pedir el relato completo por chat expone información confidencial que solo debía conversarse con el abogado."
   - "Una consulta con plazo corriendo que espera al lunes puede costarle el caso al cliente."
   - "El cliente siempre tiene que poder hablar con una persona del estudio."
+  - "En un estudio con varias áreas, el chatbot necesita un sistema con límites claros y paso a un abogado."
 conversacion:
   negocio: "Estudio Navarro Civil"
   mensajes:
@@ -39,12 +40,17 @@ faq:
   - pregunta: "¿Quién revisa las conversaciones?"
     respuesta: "Una persona del estudio, con frecuencia al inicio y después periódicamente, para detectar respuestas que haya que ajustar."
 fecha: 2026-11-10
-portadaAlt: "Clienta preocupada leyendo una carta notarial con el celular en la mano"
+actualizado: 2026-12-28
+portadaAlt: "Mujer leyendo una carta en su casa"
+fuentes:
+  - titulo: "Air Canada debe pagar a un cliente al que su chatbot informó mal"
+    fuente: "The Guardian"
+    url: "https://www.theguardian.com/world/2024/feb/16/air-canada-chatbot-lawsuit"
 ---
 
 ## Error 1: dar orientación legal
 
-Es el error más grave y el más tentador, porque los clientes lo piden todo el tiempo: «¿tengo que pagar?», «¿me pueden despedir?», «¿esto se gana?». Un chatbot que responde esas preguntas, aunque sea «en general», está haciendo trabajo de abogado. Si se equivoca, el cliente toma una mala decisión y el estudio queda expuesto. Como en el ejemplo, la respuesta correcta es redirigir: lo revisa un abogado, y mientras tanto, se pregunta lo útil (¿hay plazo?).
+Es el error más grave y el más tentador, porque los clientes lo piden todo el tiempo: «¿tengo que pagar?», «¿me pueden despedir?», «¿esto se gana?». Un chatbot que responde esas preguntas, aunque sea «en general», está haciendo trabajo de abogado. Si se equivoca, el cliente toma una mala decisión y el estudio queda expuesto. La respuesta correcta es redirigir: lo revisa un abogado, y mientras tanto, se pregunta lo útil (¿hay plazo?).
 
 ## Error 2: pedir el relato completo por chat
 
@@ -79,7 +85,7 @@ Un chatbot que se enciende sin que los abogados lo hayan puesto a prueba con pre
 
 ## Cómo evitarlos
 
-Todo esto se previene en el diseño: reglas claras de qué responde y qué no, preguntas de filtro mínimas, detección de urgencias, derivación a una persona y pruebas antes de encender. Así lo armamos en [cada consulta llega al abogado que corresponde](/soluciones/abogados/atencion). Para ver cómo se filtran consultas sin estos errores, lee [cómo filtrar las consultas que llegan al estudio](/blog/como-filtrar-consultas-estudio-abogados).
+Todo esto se previene en el diseño: reglas claras de qué responde y qué no, preguntas de filtro mínimas, detección de urgencias, derivación a una persona y pruebas antes de encender. Para ver cómo se filtran consultas sin estos errores, lee [cómo filtrar las consultas que llegan al estudio](/blog/como-filtrar-consultas-estudio-abogados).
 
 ## Lo que hace un buen chatbot de estudio
 
@@ -92,3 +98,13 @@ Un chatbot que usa frases como «en virtud de lo expuesto» o «procederemos a e
 ## Cómo revisar si tu chatbot comete estos errores
 
 Toma veinte conversaciones de la última semana y busca tres cosas: respuestas que suenen a opinión sobre el caso, mensajes largos de clientes contando detalles que nadie pidió y consultas urgentes que esperaron. Cada hallazgo es un ajuste concreto para esa misma semana.
+
+## Error 9: no revisar conflictos antes de escuchar
+
+En una firma con muchos clientes, el chatbot puede recibir datos sensibles de alguien cuya contraparte ya es cliente del estudio. Por eso debería pedir primero los nombres de las partes y dejar los hechos para después de la revisión. También conviene un aviso claro de que escribir por ese canal no crea todavía una relación profesional, con un texto que aprueben los socios.
+
+## Cuando el chatbot habla por la empresa
+
+El tribunal que revisó el caso de Air Canada fue claro: [la compañía responde por toda la información de su web, también la que da un chatbot](https://www.theguardian.com/world/2024/feb/16/air-canada-chatbot-lawsuit). Un estudio debería leer eso dos veces. En una firma mediana, el sistema no debe decir si un caso se gana, cuánto se cobrará de indemnización ni qué plazo queda. Debe recoger los hechos, avisar que no es asesoría y pasar la conversación a un abogado.
+
+El alcance de este trabajo está en la página para [estudios de abogados](/industrias/legal/) y en la de [recepcionistas con IA](/servicios/recepcionistas-ia/).

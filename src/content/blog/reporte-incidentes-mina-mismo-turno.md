@@ -11,6 +11,7 @@ tldr:
   - "El primer reporte debe ser corto: qué, dónde, cuándo, quiénes y fotos."
   - "El aviso llega de inmediato a quienes tienen que saberlo, sin depender de una llamada."
   - "La investigación formal parte de ese primer registro ordenado."
+  - "Con varias unidades, un sistema de incidentes avisa a seguridad al momento y muestra qué se repite."
 conversacion:
   negocio: "Transporte de Concentrado Ilo"
   mensajes:
@@ -34,7 +35,15 @@ faq:
   - pregunta: "¿Sirve para incidentes sin lesiones?"
     respuesta: "Sí, y es donde más valor tiene: registrar los incidentes menores permite ver patrones antes de que pase algo grave."
 fecha: 2026-11-10
-portadaAlt: "Camioneta de mina detenida en una rampa con conos de seguridad alrededor y un supervisor tomando fotos"
+actualizado: 2026-12-28
+portadaAlt: "Camión y conos de seguridad en una vía"
+fuentes:
+  - titulo: "Compendio ilustrativo de accidentes mortales en mediana y gran minería, 2024"
+    fuente: "Osinergmin"
+    url: "https://buenaventura.com/wp-content/uploads/2025/07/Osinergmin-DRC-MI-compendio-accidentes-2024.pdf"
+  - titulo: "Reglamento de Seguridad y Salud Ocupacional en Minería, D. S. 024-2016-EM"
+    fuente: "Diario Oficial El Peruano"
+    url: "https://busquedas.elperuano.pe/dispositivo/NL/1409579-1"
 ---
 
 ## Por qué el reporte llega tarde o incompleto
@@ -77,4 +86,14 @@ El roce con un muro, la caída de una herramienta, el casi accidente. Esos regis
 
 Un formato corto en el celular, que funciona sin señal y envía el aviso a las personas correctas apenas se conecta. Un registro ordenado de todos los incidentes por lugar, tipo y fecha. Y un resumen mensual para tu comité de seguridad con lo que más se repite.
 
-El criterio, la investigación y las medidas correctivas son de tu equipo de seguridad. Revisa el proceso completo en [reportes para contratistas mineros](/soluciones/mineria/reportes).
+El criterio, la investigación y las medidas correctivas son de tu equipo de seguridad.
+
+## Del reporte al cambio en las demás unidades
+
+Un incidente en una mina debería enseñarle algo a todas. Para eso el reporte necesita terminar en acciones con responsable y fecha, y la oficina central debe poder avisar a las otras operaciones que usan el mismo equipo o hacen la misma tarea. Mantenimiento, recursos humanos y operaciones ven solo lo que les corresponde. La investigación y sus conclusiones siguen a cargo del área de seguridad.
+
+## Por qué importa contar también lo pequeño
+
+Osinergmin registró en 2024 [14 accidentes mortales con 15 víctimas en la mediana y gran minería](https://buenaventura.com/wp-content/uploads/2025/07/Osinergmin-DRC-MI-compendio-accidentes-2024.pdf), y publica cómo ocurrió cada uno para que otros aprendan. Dentro de una contratista mediana la idea es la misma, pero antes del daño: si el casi accidente se reporta en el turno, con foto y ubicación, el sistema puede avisar a seguridad y mostrar qué se repite en cada unidad.
+
+Para verlo conectado con las demás áreas, revisa lo que construimos para [contratistas mineras](/industrias/mineria/) y el servicio de [integración de sistemas](/servicios/integracion-sistemas/).

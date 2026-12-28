@@ -10,6 +10,7 @@ tldr:
   - "Las marcas tienen reglas sobre precios, campañas y comunicación que hay que respetar."
   - "Ventas y taller son conversaciones distintas y necesitan flujos distintos."
   - "Sin soporte después de la entrega, las campañas y modelos nuevos dejan la IA desactualizada en semanas."
+  - "Un grupo mediano falla cuando cada sede usa el sistema a su manera y nadie es responsable de él."
 conversacion:
   negocio: "Concesionaria Llanos del Sur"
   mensajes:
@@ -38,7 +39,12 @@ faq:
   - pregunta: "¿Cuánto tiempo de mi equipo requiere?"
     respuesta: "Al inicio, algunas horas para explicar cómo trabajan y revisar pruebas. Después, lo necesario para mantener inventario y campañas al día."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Un grupo de colegas revisa juntos una laptop"
+fuentes:
+  - titulo: "El ERP de Birmingham y sus sobrecostos, según los auditores"
+    fuente: "Computer Weekly"
+    url: "https://www.computerweekly.com/news/366619557/Auditor-2026-till-Birmingham-recovers-from-botched-Oracle-project"
 ---
 
 Los errores que más arruinan la automatización de una concesionaria son el inventario desactualizado, ignorar las reglas de la marca, dejar fuera a los vendedores, mezclar ventas y taller, no poner límites a la IA y quedarse sin soporte. Ninguno es técnico: todos son de cómo se arma el proyecto.
@@ -53,7 +59,7 @@ La IA responde con tu inventario. Si un auto se vendió y sigue en la lista, la 
 
 Las concesionarias oficiales trabajan con reglas de la marca: cómo se comunican precios y campañas, qué se puede prometer sobre garantía, a veces qué herramientas usar. Una IA que responde sin conocer esas reglas puede decir algo que la marca no permite.
 
-**Mejor:** revisar las reglas de comunicación al inicio y armar las respuestas con ellas. En el ejemplo de esta página, la IA responde exactamente a qué versiones aplica la campaña según lo publicado y deriva al asesor lo que está fuera.
+**Mejor:** revisar las reglas de comunicación al inicio y armar las respuestas con ellas. Por ejemplo, la IA responde exactamente a qué versiones aplica la campaña según lo publicado y deriva al asesor lo que está fuera.
 
 ## 3. Dejar fuera a los vendedores y asesores de servicio
 
@@ -77,7 +83,7 @@ Descuentos, bonos, tasas, aprobación de crédito, valor de tasación. Son temas
 
 Las campañas cambian cada mes, llegan modelos nuevos, cambian las condiciones de financiamiento. Si nadie actualiza la IA, en pocas semanas está respondiendo con información vieja.
 
-**Mejor:** dejar por escrito quién actualiza qué, con qué frecuencia y cómo se piden cambios. En Praxia lo dejamos funcionando, seguimos contigo y explicamos a tu equipo cómo hacer los cambios simples sin depender de nosotros.
+**Mejor:** dejar por escrito quién actualiza qué, con qué frecuencia y cómo se piden cambios. Durante los primeros 30 días en operación corregimos sin cobro adicional lo que no funcione como se entregó, y lo nuevo se cotiza aparte.
 
 ## Resumen
 
@@ -91,3 +97,9 @@ Las campañas cambian cada mes, llegan modelos nuevos, cambian las condiciones d
 | Sin soporte | Plan de actualización por escrito |
 
 Antes de elegir proveedor, revisa el [checklist para contratar automatización en una concesionaria](/blog/checklist-contratar-automatizacion-concesionaria).
+
+## El error de escala: Birmingham
+
+El Ayuntamiento de Birmingham reemplazó su sistema de gestión y terminó con [un sobrecosto de al menos 90 millones de libras](https://www.computerweekly.com/news/366619557/Auditor-2026-till-Birmingham-recovers-from-botched-Oracle-project). Sus auditores señalaron que faltó preparación y alguien interno capaz de cuestionar al proveedor. En una concesionaria mediana pasa a menor escala: se compra, se instala y el salón sigue en su cuaderno. El sistema necesita un dueño en tu empresa y vendedores que lo hayan probado antes.
+
+El alcance de este trabajo está en la página para [concesionarias](/industrias/concesionarias/) y en la de [sistema integral a medida](/servicios/sistema-integral-medida/).

@@ -11,6 +11,7 @@ tldr:
   - "Todo adicional va con su presupuesto y su efecto en el plazo antes de ejecutarse."
   - "La aprobación escrita, aunque sea un «aprobado» por WhatsApp, es lo que te permite cobrar."
   - "En la valorización, los adicionales van en su propia línea con su aprobación adjunta."
+  - "Con muchos cambios en paralelo, el sistema exige costo, plazo y aprobación antes de que la cuadrilla avance."
 conversacion:
   negocio: "Construcciones Ugarte & Asociados"
   mensajes:
@@ -34,7 +35,12 @@ faq:
   - pregunta: "¿Y los deductivos?"
     respuesta: "Se gestionan igual: registro, presupuesto, aprobación y una línea aparte en la valorización."
 fecha: 2026-11-10
-portadaAlt: "Baño en obra gris con tuberías expuestas y un plano con anotaciones a mano pegado en la pared"
+actualizado: 2026-12-28
+portadaAlt: "Baño en remodelación con mayólica nueva"
+fuentes:
+  - titulo: "Completing Crossrail, resumen del informe"
+    fuente: "National Audit Office del Reino Unido"
+    url: "https://www.nao.org.uk/wp-content/uploads/2019/05/Completing-Crossrail-Summary.pdf"
 ---
 
 ## El adicional de palabra
@@ -75,4 +81,12 @@ Si llevas cuaderno de obra, el pedido y su aprobación se anotan ahí también. 
 
 El registro del pedido cuando el cliente lo hace por WhatsApp, la confirmación escrita al cliente, el aviso al residente para preparar el presupuesto, el recordatorio de la fecha de aprobación y el archivo de la aprobación en la carpeta de la obra. Cuando llega la valorización, el adicional aprobado ya está listo para incluirse.
 
-Revisa [documentos de obra ordenados](/soluciones/constructoras/documentos).
+## El adicional visto por la gerencia
+
+Con varias obras en paralelo, la pregunta es cuánta plata hay en adicionales todavía sin aprobar. Un registro único la responde por obra, por cliente y por antigüedad. También permite poner una regla: a partir de cierto monto, la partida no se ejecuta sin aprobación escrita. Compras y almacén ven esa condición, de modo que el material del adicional no sale con cargo al contrato original.
+
+## Lo que enseña un aumento de 2,500 millones
+
+El costo de los contratos principales de Crossrail creció [2,500 millones de libras entre 2013 y 2018](https://www.nao.org.uk/wp-content/uploads/2019/05/Completing-Crossrail-Summary.pdf), empujado por cambios de diseño y de alcance. Ninguna constructora mediana mueve esas cifras, pero sí conoce el mecanismo: un cambio pequeño que nadie valoriza hoy y se discute al final. Un sistema que pida costo, plazo y aprobación antes de ejecutar convierte cada adicional en un acuerdo y no en un reclamo.
+
+Praxia construye este proceso para [constructoras](/industrias/constructoras/): revisa el servicio de [automatización del trabajo administrativo](/servicios/automatizacion-back-office/).

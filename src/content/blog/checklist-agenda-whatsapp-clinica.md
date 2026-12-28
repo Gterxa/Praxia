@@ -11,6 +11,7 @@ tldr:
   - "La disponibilidad que ve el paciente tiene que ser la real, leída de tu agenda en el momento."
   - "Algunas citas conviene que pasen siempre por recepción: procedimientos, primeras consultas de alta complejidad."
   - "Las reglas de cancelación se dicen al reservar, no cuando el paciente ya faltó."
+  - "En una clínica mediana, el sistema debe conocer las reglas de cada especialidad antes de abrir la agenda."
 conversacion:
   negocio: "Clínica de Nutrición y Metabolismo Equilibrio"
   mensajes:
@@ -42,7 +43,12 @@ faq:
   - pregunta: "¿Y si el especialista cambia su horario a último momento?"
     respuesta: "Se actualiza en la agenda y, si hay pacientes afectados, reciben un mensaje con opciones para reprogramar."
 fecha: 2026-11-10
-portadaAlt: "Nutricionista en su consultorio con una balanza de composición corporal y la agenda abierta en la computadora"
+actualizado: 2026-12-28
+portadaAlt: "Nutricionista tomando notas con frutas sobre la mesa"
+fuentes:
+  - titulo: "Departamento de Salud de Maceió: citas por WhatsApp"
+    fuente: "WhatsApp Business"
+    url: "https://whatsappbusiness.com/es-la/resources/success-stories/municipal-health-department-maceio/"
 ---
 
 ## Antes de abrir la reserva por WhatsApp
@@ -103,7 +109,7 @@ Dejar que los pacientes reserven solos por WhatsApp es de las automatizaciones q
 
 ## Lo que viene después
 
-Con esta lista resuelta, la reserva por WhatsApp funciona desde el primer día y recepción deja de cuadrar horarios por teléfono. El siguiente paso natural son los recordatorios con respuesta y la lista de espera, que están en [agenda y recordatorios para tu clínica](/soluciones/clinicas/citas). Si tu clínica tiene muchos especialistas, lee también [cómo ordenar la agenda de varios especialistas](/blog/clinica-varios-especialistas-agenda).
+Con esta lista resuelta, la reserva por WhatsApp funciona desde el primer día y recepción deja de cuadrar horarios por teléfono. Si tu clínica tiene muchos especialistas, lee también [cómo ordenar la agenda de varios especialistas](/blog/clinica-varios-especialistas-agenda).
 
 ## Un detalle que suele olvidarse
 
@@ -112,3 +118,13 @@ Los pacientes no siempre saben qué tipo de cita necesitan. Escriben «quiero ve
 ## Después de encender
 
 Las primeras dos semanas, revisa a diario las reservas hechas por WhatsApp: que estén en el tipo de cita correcto, en la sede correcta y con el especialista correcto. Cualquier error que aparezca ahí se corrige en las reglas, y desde la tercera semana la revisión puede ser semanal.
+
+## Si la agenda es de varias sedes
+
+Agrega tres puntos a la lista: que cada especialista tenga una sola agenda aunque atienda en dos locales, que los consultorios y equipos también se reserven, y que caja sepa qué citas requieren pago o autorización previa del seguro. Una cita bien agendada que llega sin autorización termina en una discusión en el mostrador. Por eso convenios debe participar en la definición de los tipos de cita.
+
+## Cómo se ve a gran escala
+
+El departamento de salud de Maceió, en Brasil, reportó [150,000 confirmaciones de citas por WhatsApp y miles de citas recuperadas](https://whatsappbusiness.com/es-la/resources/success-stories/municipal-health-department-maceio/). Recuperar es la palabra clave: el cupo que alguien suelta vuelve a ofrecerse. Revisa en tu lista que el sistema de tu clínica mediana haga ese recorrido completo, desde el aviso hasta la reasignación, y que respete las reglas de cada especialidad.
+
+Mira qué construimos para [clínicas privadas](/industrias/clinicas/) y cómo funciona nuestro servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

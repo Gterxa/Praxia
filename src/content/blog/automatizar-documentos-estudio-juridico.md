@@ -11,6 +11,7 @@ tldr:
   - "El cliente entrega sus datos una vez, guiado paso a paso, y aparecen idénticos en cada cláusula."
   - "El borrador nunca sale del estudio sin la revisión y la firma de un abogado."
   - "El paso más valioso suele ser ordenar las plantillas, algo que el estudio necesitaba de todos modos."
+  - "En un estudio mediano, el sistema llena documentos con datos del caso y deja la revisión al abogado."
 conversacion:
   negocio: "Estudio Mendoza Corporativo"
   mensajes:
@@ -39,7 +40,12 @@ faq:
   - pregunta: "¿Dónde quedan los documentos?"
     respuesta: "En la carpeta del cliente dentro del sistema o la nube que tu estudio ya usa. Lo definimos por escrito en el diagnóstico."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Manos firmando un documento sobre un escritorio"
+fuentes:
+  - titulo: "Santamarina + Steta: seis meses de evaluación antes de adoptar IA"
+    fuente: "Harvey"
+    url: "https://www.harvey.ai/customers/santamarina-steta"
 ---
 
 ## El trabajo que nadie quiere hacer y todos hacen
@@ -60,7 +66,7 @@ En casi todos los estudios hay una carpeta llamada «modelos» con decenas de do
 ## Cómo funciona, paso a paso
 
 1. **El pedido entra.** El cliente pide un documento o el abogado lo solicita en el sistema del estudio.
-2. **Se piden los datos.** El cliente recibe por WhatsApp o en un formulario la lista exacta de datos y documentos, como en el ejemplo del poder.
+2. **Se piden los datos.** El cliente recibe por WhatsApp o en un formulario la lista exacta de datos y documentos.
 3. **Se verifican.** Si falta algo o una foto no se lee, se pide de nuevo.
 4. **Se arma el borrador.** Con la plantilla correcta y los datos en cada lugar donde corresponden.
 5. **Revisa el abogado.** Corrige, ajusta lo que el caso necesite y aprueba.
@@ -81,7 +87,7 @@ Antes de automatizar, hay que elegir la versión vigente de cada documento. Lo h
 - Clientes que reciben su documento antes.
 - Un registro de qué documentos se hicieron, para quién y cuándo.
 
-El proceso completo está en [documentos legales desde tu plantilla, revisados por un abogado](/soluciones/abogados/documentos). Si quieres saber de qué depende la inversión, lee [cuánto cuesta automatizar documentos legales](/blog/cuanto-cuesta-automatizar-documentos-legales).
+Si quieres saber de qué depende la inversión, lee [cuánto cuesta automatizar documentos legales](/blog/cuanto-cuesta-automatizar-documentos-legales).
 
 ## La confidencialidad de los documentos
 
@@ -96,3 +102,9 @@ Lo que antes era una semana de transcripción para la asistente se convierte en 
 ## Un detalle de formato
 
 Los borradores salen con el formato del estudio: encabezado, numeración, tipografía y pie. Si un notario o una entidad pide un formato específico, se arma una plantilla para ese destino.
+
+## Cómo lo midió un estudio mexicano
+
+Santamarina + Steta, en México, reportó que con IA [redujo entre 30 % y 40 % el tiempo de la primera revisión en expedientes de litigio complejos](https://www.harvey.ai/customers/santamarina-steta). Lo publica el proveedor de la herramienta. Es una firma grande; un estudio mediano puede empezar antes y por algo más simple, sus contratos repetidos. Un sistema toma los datos del cliente una vez, llena la plantilla aprobada y deja la revisión legal donde siempre estuvo, en el abogado.
+
+Mira qué construimos para [estudios de abogados](/industrias/legal/) y cómo funciona nuestro servicio de [automatización del trabajo administrativo](/servicios/automatizacion-back-office/).

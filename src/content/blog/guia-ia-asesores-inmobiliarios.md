@@ -10,6 +10,7 @@ tldr:
   - "La IA contesta, califica, agenda y recuerda; el asesor recibe al interesado ya ordenado."
   - "Lo que define una venta inmobiliaria (confianza, negociación, criterio) sigue siendo humano."
   - "El asesor que adopta la IA atiende más interesados con la misma energía."
+  - "En un equipo de varios asesores, la IA rinde si el sistema le da inventario, historial y reglas claras."
 conversacion:
   negocio: "Praxia para Inmobiliaria Horizonte"
   mensajes:
@@ -38,7 +39,12 @@ faq:
   - pregunta: "¿El asesor puede apagar la IA en una conversación?"
     respuesta: "Sí. Cuando el asesor toma una conversación, la IA deja de responder en ella hasta que él la devuelva."
 fecha: 2026-11-10
-portadaAlt: "Asesora inmobiliaria revisando en su celular el resumen de su día antes de salir a una visita"
+actualizado: 2026-12-28
+portadaAlt: "Asesora inmobiliaria hablando por teléfono en una propiedad"
+fuentes:
+  - titulo: "Lomas de Angelópolis: respuesta inmediata a interesados"
+    fuente: "WhatsApp Business"
+    url: "https://whatsappbusiness.com/es-la/resources/success-stories/lomas-de-angelopolis/"
 ---
 
 La IA le quita al asesor inmobiliario lo repetitivo (contestar lo mismo, coordinar horarios, recordar a quién escribir, armar fichas) y le deja lo que vende: mostrar, leer al cliente, negociar y acompañar la firma. El resultado es más tiempo para visitas y cierres.
@@ -74,7 +80,7 @@ Estas son las tareas que hacen que un comprador confíe en una inmobiliaria y la
 
 ## Cómo cambia el día
 
-El ejemplo de esta página muestra el cambio. La asesora empieza el día con un resumen: sus tres visitas, con lo esencial de cada interesado, y los cuatro que respondieron anoche con interés. Antes de su visita de la tarde, sabe qué le frenó a la clienta en el local anterior y por qué este le puede servir. Llega preparada.
+ La asesora empieza el día con un resumen: sus tres visitas, con lo esencial de cada interesado, y los cuatro que respondieron anoche con interés. Antes de su visita de la tarde, sabe qué le frenó a la clienta en el local anterior y por qué este le puede servir. Llega preparada.
 
 No tuvo que contestar los mensajes de la noche, coordinar los horarios ni recordar el detalle de cada caso. Esa energía va a las visitas.
 
@@ -85,4 +91,14 @@ No tuvo que contestar los mensajes de la noche, coordinar los horarios ni record
 3. **Define juntos lo que la IA deriva** a ellos.
 4. **Revisa las primeras semanas** con cada uno: qué funcionó y qué hay que ajustar.
 
-Para ver cómo encaja en la inmobiliaria completa, lee [automatizar una inmobiliaria con IA](/blog/automatizar-inmobiliaria-ia). Si te preocupa que el cliente sienta la diferencia, la [comparativa entre asistente con IA y recepcionista](/comparativas/asistente-ia-vs-recepcionista-inmobiliaria) muestra cuándo conviene cada uno.
+Para ver cómo encaja en la inmobiliaria completa, lee [automatizar una inmobiliaria con IA](/blog/automatizar-inmobiliaria-ia).
+
+## Lo que cambia para el jefe de ventas
+
+Con un equipo grande, la jefatura gasta buena parte de la semana preguntando en qué va cada cliente. Si las conversaciones, visitas y propuestas quedan registradas, puede dedicar ese tiempo a acompañar las negociaciones difíciles. Es útil acordar antes con el equipo qué se mide y para qué. Un registro que se percibe como vigilancia se llena mal; uno que ahorra trabajo se usa.
+
+## Qué hizo la IA y qué hizo el asesor
+
+En Lomas de Angelópolis, la IA saludaba, informaba precios de lotes y pedía datos; [los asesores se quedaron con las citas y los cierres](https://whatsappbusiness.com/es-la/resources/success-stories/lomas-de-angelopolis/). Esa división funciona porque cada parte hace lo que mejor sabe. En una inmobiliaria mediana, el sistema puede además resumir la conversación y sugerir inmuebles parecidos. Negociar, acompañar una visita y leer la duda de una familia sigue siendo trabajo del asesor.
+
+El alcance de este trabajo está en la página para [inmobiliarias](/industrias/inmobiliarias/) y en la de [sistema integral a medida](/servicios/sistema-integral-medida/).

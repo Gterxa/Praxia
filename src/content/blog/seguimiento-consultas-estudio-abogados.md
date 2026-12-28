@@ -11,6 +11,7 @@ tldr:
   - "El mensaje va a los pocos días, nombra el asunto en términos generales y ofrece resolver dudas con el abogado."
   - "Dos mensajes como máximo; después, la consulta se cierra con su motivo registrado."
   - "Con el tiempo, el registro de motivos muestra qué frena a tus clientes potenciales."
+  - "En un estudio mediano, el sistema recuerda cada propuesta sin respuesta y deja el tono al abogado."
 conversacion:
   negocio: "Estudio Castañeda Familia y Sucesiones"
   mensajes:
@@ -39,7 +40,12 @@ faq:
   - pregunta: "¿Se puede negociar honorarios por este medio?"
     respuesta: "La automatización no negocia ni menciona montos. Si el cliente pregunta por pagos, la conversación pasa al abogado o a quien maneje los honorarios."
 fecha: 2026-11-10
-portadaAlt: "Abogada de familia respondiendo desde su escritorio un mensaje de una persona que consultó la semana anterior"
+actualizado: 2026-12-28
+portadaAlt: "Abogada hablando por teléfono en su oficina"
+fuentes:
+  - titulo: "Informe Legal Trends: 500 estudios puestos a prueba"
+    fuente: "Clio"
+    url: "https://www.clio.com/about/press/clio-latest-legal-trends-report/"
 ---
 
 ## La consulta que se pierde sin hacer ruido
@@ -60,7 +66,7 @@ Para el estudio, esa consulta simplemente desapareció. Nadie sabe por qué.
 
 ## Cómo se escribe el mensaje
 
-El mensaje que funciona se parece al del ejemplo: nombra al estudio, al abogado y el asunto en términos generales («la sucesión de tu padre»), y pregunta por la duda, no por la decisión. «¿Te quedó alguna duda sobre la propuesta?» abre una conversación. «¿Cuándo empezamos?» la cierra.
+El mensaje que funciona es concreto: nombra al estudio, al abogado y el asunto en términos generales («la sucesión de tu padre»), y pregunta por la duda, no por la decisión. «¿Te quedó alguna duda sobre la propuesta?» abre una conversación. «¿Cuándo empezamos?» la cierra.
 
 También importa lo que no dice: nada de detalles del caso, nada de montos, nada de urgencia artificial. Un estudio que presiona pierde la confianza que necesita para que lo contraten.
 
@@ -72,7 +78,7 @@ Cada respuesta queda registrada: quién contrató, quién no y por qué. Despué
 
 El seguimiento deja de depender de que el abogado se acuerde, en medio de audiencias y escritos, de escribirle a quien vino la semana pasada. Sale solo, en el momento correcto, y el abogado solo interviene cuando hay una duda que resolver. Las consultas que estaban por enfriarse reciben atención a tiempo, y las que no van a avanzar se cierran con claridad.
 
-Este seguimiento es parte del proceso de [consultas que se convierten y clientes bien informados](/soluciones/abogados/seguimiento). Para el detalle de cómo se escribe el mensaje según el tipo de consulta, lee [cómo convertir consultas en clientes](/blog/como-convertir-consultas-clientes-estudio).
+Para el detalle de cómo se escribe el mensaje según el tipo de consulta, lee [cómo convertir consultas en clientes](/blog/como-convertir-consultas-clientes-estudio).
 
 ## Qué necesita el estudio para empezar
 
@@ -92,3 +98,13 @@ Cuando alguien responde al seguimiento, suele traer una de pocas dudas. «Lo est
 ## Cuánto tiempo mantener abierta una consulta
 
 Si no hubo respuesta después del segundo mensaje, la consulta se cierra en el registro con ese motivo. Si la persona vuelve a escribir meses después, se retoma con todo el historial a la vista.
+
+## Quién hace el seguimiento cuando hay varios equipos
+
+En una firma mediana, la consulta la atiende un asociado, la propuesta la firma un socio y el seguimiento queda sin dueño. Definirlo por escrito resuelve más que cualquier herramienta: quién escribe, a los cuántos días y cuándo se cierra. Si el motivo de la negativa fue el precio en un área y la demora en otra, los socios tienen dos problemas distintos y dos responsables distintos.
+
+## Una segunda conversación que casi nadie tiene
+
+De los estudios que respondieron a Clio, [ocho de cada diez lo hicieron en menos de ocho horas, pero pocos dijeron qué venía después](https://www.clio.com/about/press/clio-latest-legal-trends-report/). Contestar rápido no alcanza si la conversación muere ahí. En un estudio mediano, el sistema puede recordar al abogado que a los tres días nadie retomó la propuesta y sugerir un mensaje con la duda concreta del cliente. El tono lo pone la persona.
+
+Para verlo conectado con las demás áreas, revisa lo que construimos para [estudios de abogados](/industrias/legal/) y el servicio de [CRM a medida](/servicios/crm-medida/).

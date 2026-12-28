@@ -11,6 +11,7 @@ tldr:
   - "Arriba van tres números y lo que cambió; el detalle, debajo."
   - "Cada dato tiene que salir de un registro, no de la memoria de alguien."
   - "La alerta de la semana es lo más valioso del reporte."
+  - "Con varios proyectos, el sistema arma el reporte semanal con la misma definición de lead, visita y separación."
 conversacion:
   negocio: "Praxia para Inmobiliaria Cordial"
   mensajes:
@@ -39,7 +40,12 @@ faq:
   - pregunta: "¿Se puede armar con Excel?"
     respuesta: "Se puede, pero alguien tiene que llenarlo cada semana, y ahí es donde falla. Si los datos se generan solos desde los procesos, el reporte también se arma solo."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Ejecutivo sonriente hablando por teléfono en su escritorio"
+fuentes:
+  - titulo: "Cómo una hoja de cálculo dejó fuera 15,841 resultados en Inglaterra"
+    fuente: "The Guardian"
+    url: "https://www.theguardian.com/politics/2020/oct/05/how-excel-may-have-caused-loss-of-16000-covid-tests-in-england"
 ---
 
 El reporte semanal de una inmobiliaria tiene que caber en la pantalla de un celular: tres números, lo que cambió, una alerta y el detalle a un toque. Si para leerlo hay que abrir un archivo de diez pestañas, nadie lo lee.
@@ -62,7 +68,7 @@ Leads, visitas realizadas y separaciones (o cierres) de la semana, con la difere
 
 ### Después: la alerta
 
-Una sola cosa que se salió de lo normal y por qué. En el ejemplo de esta página, la alerta descubre un patrón (las visitas a propiedades habitadas se caen más) que no se veía mirando solo totales. Esa alerta vale más que todos los números juntos.
+Una sola cosa que se salió de lo normal y por qué. Por ejemplo, la alerta descubre un patrón (las visitas a propiedades habitadas se caen más) que no se veía mirando solo totales. Esa alerta vale más que todos los números juntos.
 
 ### Debajo: el detalle
 
@@ -87,8 +93,8 @@ Si alguno de estos registros no existe, ese es el primer trabajo. Pedirle a cada
 
 ## Cómo hacer que llegue solo
 
-1. Los leads entran a un solo lugar con su fuente, desde la [atención automatizada](/soluciones/inmobiliarias/atencion).
-2. Las visitas se registran en la [agenda de visitas](/soluciones/inmobiliarias/citas).
+1. Los leads entran a un solo lugar con su fuente, desde la atención automatizada.
+2. Las visitas se registran en la agenda de visitas.
 3. Las separaciones y cierres se marcan en el registro de operaciones.
 4. Cada lunes temprano, un proceso junta todo, calcula las variaciones, busca la alerta y te lo manda por WhatsApp o correo.
 
@@ -99,4 +105,8 @@ Si alguno de estos registros no existe, ese es el primer trabajo. Pedirle a cada
 - **Sin alerta.** Un reporte que solo informa no ayuda a decidir.
 - **Datos manuales.** Si depende de que alguien lo llene, un día no se llena.
 
-Para usar estos números con tu equipo, lee [cómo medir a tus asesores inmobiliarios](/blog/como-medir-asesores-inmobiliarios), y para el servicio completo, [reportes para inmobiliarias](/soluciones/inmobiliarias/reportes).
+## El reporte que se completó mal sin que nadie lo viera
+
+Las autoridades inglesas perdieron [15,841 registros por un límite de su hoja de cálculo](https://www.theguardian.com/politics/2020/oct/05/how-excel-may-have-caused-loss-of-16000-covid-tests-in-england) y el reporte siguió saliendo como si nada. En una inmobiliaria mediana, el archivo del viernes junta leads de portales, visitas y separaciones que cada asesor llena a su manera. Un sistema que toma esos datos de la operación evita el vacío silencioso y te deja leer tendencias en lugar de corregir celdas.
+
+Sigue con [cómo medir a tus asesores inmobiliarios](/blog/como-medir-asesores-inmobiliarios). Praxia construye este proceso para [inmobiliarias](/industrias/inmobiliarias/): revisa el servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

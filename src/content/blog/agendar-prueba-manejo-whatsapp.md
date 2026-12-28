@@ -11,6 +11,7 @@ tldr:
   - "No basta con el horario del vendedor: la unidad de prueba también tiene que estar libre."
   - "Pedir la licencia al agendar ahorra tiempo en el salón."
   - "La confirmación del día anterior evita pruebas a las que nadie llega."
+  - "Con varias sedes, el sistema separa el auto, la hora y el vendedor para que la prueba de manejo no se cruce."
 conversacion:
   negocio: "Pacífico Autos Premium"
   mensajes:
@@ -42,7 +43,12 @@ faq:
   - pregunta: "¿Y si el cliente quiere probar dos modelos?"
     respuesta: "Se agendan las dos unidades en horarios seguidos, para que compare en la misma visita."
 fecha: 2026-11-10
-portadaAlt: "Cliente al volante de una SUV eléctrica durante una prueba de manejo con el vendedor de copiloto"
+actualizado: 2026-12-28
+portadaAlt: "Vendedor y clienta dentro de un auto híbrido durante una prueba"
+fuentes:
+  - titulo: "Kavak: calificar compradores desde el primer mensaje"
+    fuente: "WhatsApp Business"
+    url: "https://whatsappbusiness.com/es-la/resources/success-stories/kavak/"
 ---
 
 Agendar una prueba de manejo por WhatsApp funciona cuando el comprador elige un horario libre en el mismo chat, manda su licencia, y la concesionaria reserva la unidad de prueba para esa hora. El vendedor llega con el resumen del comprador y la prueba se confirma el día anterior.
@@ -75,7 +81,7 @@ Muchas concesionarias tienen una sola unidad de prueba por modelo. Si dos vended
 
 ## Preparar la prueba según el comprador
 
-Una prueba de manejo genérica (vuelta a la manzana y regreso) vende menos que una pensada para el comprador. Si el resumen dice que el cliente maneja mucho en carretera, conviene una ruta con un tramo rápido. Si compara con otra marca, el vendedor sabe qué diferencias mostrar. Si es un eléctrico, como en el ejemplo, el comprador suele tener dudas de autonomía y carga que conviene resolver manejando.
+Una prueba de manejo genérica (vuelta a la manzana y regreso) vende menos que una pensada para el comprador. Si el resumen dice que el cliente maneja mucho en carretera, conviene una ruta con un tramo rápido. Si compara con otra marca, el vendedor sabe qué diferencias mostrar. Si es un eléctrico el comprador suele tener dudas de autonomía y carga que conviene resolver manejando.
 
 ## Pruebas a domicilio
 
@@ -88,4 +94,14 @@ Algunas concesionarias llevan el auto a la casa u oficina del comprador. Funcion
 - Ventas que tuvieron prueba de manejo.
 - Tiempo entre la primera consulta y la prueba.
 
-Esos datos van al [reporte diario de la concesionaria](/soluciones/concesionarias/reportes). Para el servicio completo de agenda, revisa [citas para concesionarias](/soluciones/concesionarias/citas), y si muchas pruebas no se concretan, lee [cómo reducir las pruebas de manejo a las que nadie llega](/blog/como-reducir-no-shows-prueba-manejo).
+Esos datos van al reporte diario de la concesionaria.
+
+## Autos de prueba compartidos entre sedes
+
+Un grupo con varios locales rara vez tiene todos los modelos de demostración en cada uno. La agenda debe saber dónde está cada unidad, cuándo se traslada y si tiene seguro y placa vigentes. El vendedor ofrece un horario que se puede cumplir. Con el registro, la gerencia ve qué modelos se prueban y no se venden, y cuáles se piden y nunca están disponibles.
+
+## De la conversación a la visita, con un caso
+
+Kavak, la plataforma de autos usados, reportó que en un mes [uno de cada tres compradores que escribieron desde un anuncio terminó calificado y derivado a ventas](https://whatsappbusiness.com/es-la/resources/success-stories/kavak/). La prueba de manejo es el paso que sigue. En una concesionaria mediana, el sistema tiene que hacer las dos cosas: identificar quién está listo para manejar el auto y separar la unidad, la hora y el vendedor en la sede correcta.
+
+Te puede servir [cómo reducir las pruebas de manejo a las que nadie llega](/blog/como-reducir-no-shows-prueba-manejo). Praxia construye este proceso para [concesionarias](/industrias/concesionarias/): revisa el servicio de [integración de sistemas](/servicios/integracion-sistemas/).

@@ -11,6 +11,7 @@ tldr:
   - "Si el resultado requiere una consulta para explicarlo, el aviso ofrece los horarios directamente."
   - "Las preguntas sobre el contenido del resultado nunca las responde la automatización."
   - "Se acaban las llamadas de «¿ya está mi resultado?», que en un laboratorio son decenas por día."
+  - "En una clínica con varias áreas, el sistema avisa cuando laboratorio o imágenes terminan, sin que recepción pregunte."
 conversacion:
   negocio: "Laboratorio Clínico Biovida"
   mensajes:
@@ -39,7 +40,12 @@ faq:
   - pregunta: "¿Se puede avisar también al médico que pidió el examen?"
     respuesta: "Sí, si tu clínica lo hace hoy por otro medio, el aviso puede llegarle también para que lo tenga presente."
 fecha: 2026-11-10
-portadaAlt: "Paciente revisando en su laptop el portal de resultados de un laboratorio clínico"
+actualizado: 2026-12-28
+portadaAlt: "Tubos de muestras de sangre sobre una mesa de laboratorio"
+fuentes:
+  - titulo: "Mensajes automáticos después del alta hospitalaria"
+    fuente: "JAMA Network Open"
+    url: "https://doi.org/10.1001/jamanetworkopen.2022.38293"
 ---
 
 ## La pregunta más repetida de un laboratorio
@@ -76,7 +82,7 @@ Es inevitable: apenas el paciente ve el aviso, o apenas abre el resultado, pregu
 
 ## Lo que gana tu clínica
 
-Menos llamadas a recepción, pacientes que recogen sus resultados antes y más consultas de seguimiento, porque el aviso ofrece la cita en el momento en que el paciente más la necesita. Todo eso sin que un resultado viaje por un chat. Es parte de los [documentos de la clínica](/soluciones/clinicas/documentos), junto con las [indicaciones antes de un procedimiento](/blog/como-preparar-pacientes-antes-procedimiento).
+Menos llamadas a recepción, pacientes que recogen sus resultados antes y más consultas de seguimiento, porque el aviso ofrece la cita en el momento en que el paciente más la necesita. Todo eso sin que un resultado viaje por un chat.
 
 ## Un detalle que importa
 
@@ -85,3 +91,13 @@ Revisa que el número de teléfono registrado sea el del paciente o el que él a
 ## Cuando el resultado tarda más de lo esperado
 
 Si un examen se demora más de lo habitual (porque se envió a un laboratorio externo o necesita una segunda lectura), un mensaje que avise la nueva fecha evita llamadas y ansiedad. El paciente no necesita saber por qué se demora: necesita saber cuándo estará y que nadie se olvidó de su examen.
+
+## El aviso depende de que laboratorio y admisión compartan el estado
+
+En una clínica con laboratorio, imágenes y varias sedes, el resultado pasa por toma de muestra, proceso, validación y entrega. El aviso debe salir solo cuando el profesional validó, y admisión debería ver en qué paso está cada orden para contestar sin llamar al laboratorio. La gerencia puede medir cuántos días toma cada tipo de examen por sede y encontrar dónde se acumula la demora.
+
+## Avisar, y recibir la respuesta
+
+En Pensilvania, un programa de mensajes automáticos para 1,885 pacientes dados de alta [pasaba al personal del consultorio cualquier necesidad que apareciera en la respuesta](https://doi.org/10.1001/jamanetworkopen.2022.38293). Ese detalle vale para los resultados: el aviso no termina cuando sale. En una clínica mediana, el sistema informa que el resultado está listo sin escribir el contenido en el mensaje, confirma que el paciente lo abrió y alerta si nadie lo recogió.
+
+Para seguir, lee las [indicaciones antes de un procedimiento](/blog/como-preparar-pacientes-antes-procedimiento). Mira qué construimos para [clínicas privadas](/industrias/clinicas/) y cómo funciona nuestro servicio de [automatización del trabajo administrativo](/servicios/automatizacion-back-office/).

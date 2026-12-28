@@ -11,6 +11,7 @@ tldr:
   - "El asistente responde con datos del tareo, el calendario de pagos y la programación de rotaciones."
   - "Cada trabajador ve solo su información, identificado por su número registrado."
   - "Reclamos, accidentes y temas personales pasan siempre a una persona."
+  - "Para cientos de trabajadores en varias unidades, el asistente funciona si está conectado al sistema de turnos, almacén y planilla."
 conversacion:
   negocio: "Servicios de Alimentación Cumbre Alta"
   mensajes:
@@ -34,7 +35,12 @@ faq:
   - pregunta: "¿Puede recibir reportes de condiciones inseguras?"
     respuesta: "Sí, como canal adicional: registra el reporte con foto y ubicación y lo pasa de inmediato a tu área de seguridad. No reemplaza tus canales formales de reporte."
 fecha: 2026-11-10
-portadaAlt: "Trabajadora de servicios en campamento minero con uniforme y casco mirando su celular en un pasillo de módulos"
+actualizado: 2026-12-28
+portadaAlt: "Trabajador con casco y chaleco mirando su celular en la obra"
+fuentes:
+  - titulo: "Asistente virtual con IA en Antamina (AVA), trabajo técnico TT-338"
+    fuente: "PERUMIN 37"
+    url: "https://perumin.com/perumin37/public/uploads/shares/programas-doc/foro-tis/salas/Mineria_4.0/TT-338%20Miner%C3%ADa%204.0.pdf"
 ---
 
 ## Las preguntas que nadie tiene tiempo de contestar
@@ -72,4 +78,14 @@ Te conviene si tienes personal rotando en más de un contrato, si tu supervisor 
 
 Si tienes un equipo chico que ves todos los días, probablemente no lo necesitas todavía.
 
-Lee el detalle en [atención al personal para contratistas mineros](/soluciones/mineria/atencion). Si quieres saber qué influye en la inversión, revisa [de qué depende el costo de un asistente de WhatsApp](/blog/cuanto-cuesta-asistente-whatsapp-contratista-minero).
+Si quieres saber qué influye en la inversión, revisa [de qué depende el costo de un asistente de WhatsApp](/blog/cuanto-cuesta-asistente-whatsapp-contratista-minero).
+
+## De dónde sale cada respuesta cuando hay varias áreas detrás
+
+La fecha de pago la tiene planilla, el vuelo o bus lo tiene logística, la rotación la tiene operaciones y el examen médico lo tiene salud ocupacional. El asistente solo sirve si consulta esas cuatro fuentes y cada área mantiene la suya al día. También deja ver qué se pregunta más: si cien personas consultan por el mismo descuento, el problema está en la boleta.
+
+## El caso más cercano: AVA, el asistente de Antamina
+
+Antamina documentó en PERUMIN 37 su asistente por WhatsApp para personal de operación. Según ese trabajo, [AVA ahorró más de 830 horas de trabajo en su primer año y el 70 % de las consultas fue sobre stock y estado de pedidos](https://perumin.com/perumin37/public/uploads/shares/programas-doc/foro-tis/salas/Mineria_4.0/TT-338%20Miner%C3%ADa%204.0.pdf). Una contratista mediana no necesita esa escala, pero la lección aplica igual: el asistente sirve porque está conectado al sistema de la empresa. En tu caso serían turnos, exámenes médicos, EPP y boletas, con un responsable por cada tema.
+
+Para verlo conectado con las demás áreas, revisa lo que construimos para [contratistas mineras](/industrias/mineria/) y el servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

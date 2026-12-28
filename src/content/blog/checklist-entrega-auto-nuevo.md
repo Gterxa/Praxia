@@ -11,6 +11,7 @@ tldr:
   - "Los documentos y el pago se confirman antes, no el mismo día."
   - "Explicar el auto (conectar el celular, asistencias, mantenimientos) evita llamadas y frustración."
   - "El mensaje de los días siguientes y el recordatorio del primer servicio empiezan la postventa."
+  - "Con decenas de entregas al mes, un sistema sigue placa, documentos y accesorios hasta el día acordado."
 conversacion:
   negocio: "Concesionaria Altos de la Bahía"
   mensajes:
@@ -39,7 +40,12 @@ faq:
   - pregunta: "¿Qué se le manda al cliente después?"
     respuesta: "Un mensaje a los pocos días preguntando cómo le va, y el recordatorio del primer servicio en su momento. Si tuvo alguna duda, se resuelve rápido."
 fecha: 2026-11-10
-portadaAlt: "Pareja recibiendo las llaves de una SUV nueva en el área de entregas de una concesionaria"
+actualizado: 2026-12-28
+portadaAlt: "Pareja con las llaves de su auto nuevo en la concesionaria"
+fuentes:
+  - titulo: "Multa a Derco Perú por avisar tarde una falla"
+    fuente: "Perú Retail"
+    url: "https://www.peru-retail.com/derco-peru-recibe-fuerte-multa-por-no-alertar-a-tiempo-fallas-en-mas-de-700-vehiculos/"
 ---
 
 La entrega de un auto nuevo tiene tres momentos: antes, durante y después. Antes se confirma todo (documentos, pago, auto, cliente avisado). Durante se recorre el auto y se explica sin apuro. Después se escribe a los pocos días y se recuerda el primer servicio. Es el día que el cliente más recuerda de toda la compra.
@@ -69,7 +75,7 @@ La entrega de un auto nuevo tiene tres momentos: antes, durante y después. Ante
 - [ ] Sabe cuánto dura la entrega.
 - [ ] Invitado a traer a quien también manejará el auto.
 
-En el ejemplo de esta página, el mensaje previo resuelve las dudas de la clienta (qué traer, cuánto dura, si están las placas) antes del día. Así la entrega se dedica al auto.
+El mensaje previo resuelve las dudas de la clienta (qué traer, cuánto dura, si están las placas) antes del día. Así la entrega se dedica al auto.
 
 ## Durante la entrega
 
@@ -94,4 +100,14 @@ En el ejemplo de esta página, el mensaje previo resuelve las dudas de la client
 
 ## Lo que se automatiza
 
-Los avisos previos, los recordatorios de qué traer, el registro de la entrega, el mensaje de los días siguientes y el recordatorio del primer servicio. La revisión del auto, la explicación y la entrega misma son del vendedor. Detalle en [documentos para concesionarias](/soluciones/concesionarias/documentos), y si el crédito aún no está listo, lee [cómo ordenar el expediente de financiamiento](/blog/como-ordenar-expediente-financiamiento-auto).
+Los avisos previos, los recordatorios de qué traer, el registro de la entrega, el mensaje de los días siguientes y el recordatorio del primer servicio. La revisión del auto, la explicación y la entrega misma son del vendedor.
+
+## La entrega coordina a cinco áreas
+
+Para que el auto salga el día prometido, administración confirma el pago, trámites la placa, almacén los accesorios, taller la inspección y ventas la cita. Con decenas de entregas al mes, un tablero por unidad muestra qué falta y en manos de quién. El gerente ve las entregas de la semana en riesgo mientras todavía hay tiempo de resolverlas, y el cliente recibe una fecha que se cumple.
+
+## La entrega no termina cuando sale el auto
+
+En 2025, Indecopi multó a Derco Perú por avisar tarde una falla de dirección en 748 vehículos: [demoró 56 días calendario en advertir a los usuarios, cuando el plazo era de 5](https://www.peru-retail.com/derco-peru-recibe-fuerte-multa-por-no-alertar-a-tiempo-fallas-en-mas-de-700-vehiculos/). Para avisar rápido hay que saber quién tiene cada auto y cómo ubicarlo. En una concesionaria mediana, el sistema de entrega debe dejar confirmados el número de chasis, el teléfono y el permiso para escribirle al cliente.
+
+Lee también [cómo ordenar el expediente de financiamiento](/blog/como-ordenar-expediente-financiamiento-auto). Mira qué construimos para [concesionarias](/industrias/concesionarias/) y cómo funciona nuestro servicio de [automatización del trabajo administrativo](/servicios/automatizacion-back-office/).

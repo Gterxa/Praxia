@@ -11,6 +11,7 @@ tldr:
   - "Lo que más sube el trabajo es que lea tu inventario actualizado y agende en la agenda real de tus asesores."
   - "El volumen de conversaciones influye en el costo de uso mensual de las herramientas."
   - "Compara cotizaciones por lo que hace el chatbot, no por el nombre que le ponen."
+  - "En una empresa con varios proyectos, el precio lo define la conexión del chatbot con el sistema de inventario."
 conversacion:
   negocio: "Domus Andina Propiedades"
   mensajes:
@@ -39,7 +40,15 @@ faq:
   - pregunta: "¿Se puede probar antes de pagar todo?"
     respuesta: "El proyecto se arma por etapas y ves pruebas con conversaciones reales antes de encenderlo. Los hitos de pago se acuerdan por escrito al inicio."
 fecha: 2026-11-10
-portadaAlt: "Celular con un chat de inmobiliaria abierto junto a fotos impresas de terrenos y casas de campo"
+actualizado: 2026-12-28
+portadaAlt: "Casa de campo rodeada de terreno"
+fuentes:
+  - titulo: "Air Canada debe pagar a un cliente al que su chatbot informó mal"
+    fuente: "The Guardian"
+    url: "https://www.theguardian.com/world/2024/feb/16/air-canada-chatbot-lawsuit"
+  - titulo: "Precios de la Plataforma de WhatsApp Business"
+    fuente: "Meta"
+    url: "https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing"
 ---
 
 Un chatbot para inmobiliaria cuesta según cuatro cosas: si es de botones o conversa con IA, de dónde lee tus propiedades, si agenda y registra o solo responde, y cuántas conversaciones atiende. Dos cotizaciones por «un chatbot» pueden ser trabajos que no se parecen en nada.
@@ -60,8 +69,6 @@ El primero se arma en poco tiempo y hace poco. El segundo requiere más trabajo 
 | Respuestas fijas, iguales para todos | Respuestas con los datos de la propiedad consultada |
 | No entiende preguntas fuera del menú | Entiende preguntas libres y pide lo que falta |
 | Menos trabajo de armado | Más trabajo de armado y pruebas |
-
-En la [comparativa entre asistente con IA y recepcionista](/comparativas/asistente-ia-vs-recepcionista-inmobiliaria) vemos cuándo conviene cada camino.
 
 ### De dónde lee tus propiedades
 
@@ -95,6 +102,16 @@ Si una cotización no responde estas preguntas, pídelas por escrito antes de de
 
 ## Cómo lo trabajamos en Praxia
 
-En el diagnóstico revisamos cuántos leads recibes, por dónde llegan y dónde están tus propiedades. Te presentamos tres opciones: la completa, la que de verdad te recomendamos y la que entra en tu presupuesto, cada una con lo que hace y lo que no. Todo por escrito y con un plan de qué pasa después de la entrega.
+En el diagnóstico revisamos cuántos leads recibes, por dónde llegan y dónde están tus propiedades. Recibes una propuesta con el alcance detallado y un solo precio fijo. El sistema queda en tu nube y el código es tuyo al pago total. Todo por escrito y con un plan de qué pasa después de la entrega.
 
 Si estás evaluando todo el paquete, lee también [cuánto cuesta automatizar una inmobiliaria](/blog/cuanto-cuesta-automatizar-inmobiliaria).
+
+## Una quinta variable: cuántas áreas y proyectos toca
+
+Un chatbot para un proyecto lee una lista de unidades. Uno para una empresa con varios proyectos necesita precios por etapa, reglas de reparto por sala de ventas y conexión con el estado real de cada unidad. Ese último punto define su utilidad, porque ofrecer un departamento ya separado crea un problema con el cliente. Pide que esas conexiones aparezcan como partidas claras en la propuesta.
+
+## El precio de una respuesta equivocada
+
+En 2024, un tribunal canadiense obligó a Air Canada a compensar a un pasajero porque [su chatbot le dio una condición de reembolso que no existía](https://www.theguardian.com/world/2024/feb/16/air-canada-chatbot-lawsuit). La empresa respondía por lo que decía su web. En una inmobiliaria mediana, un chatbot barato que inventa precios o plazos sale caro. La inversión en el sistema debe incluir conexión al inventario, límites de lo que puede decir y pruebas, además de [los mensajes de WhatsApp](https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing).
+
+Lo construimos a medida para [inmobiliarias](/industrias/inmobiliarias/), dentro de nuestro servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

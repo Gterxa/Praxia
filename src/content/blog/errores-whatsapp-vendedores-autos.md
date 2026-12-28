@@ -11,6 +11,7 @@ tldr:
   - "La presión con «solo por hoy» genera desconfianza en una compra grande."
   - "Negociar por chat antes de la visita baja el precio sin acercar la venta."
   - "El número personal del vendedor mezcla horarios y deja la cartera fuera de la concesionaria."
+  - "Con muchos vendedores, las conversaciones deben vivir en el sistema de la empresa y no en cada celular."
 conversacion:
   negocio: "Mundo Auto Concesionaria"
   mensajes:
@@ -39,7 +40,12 @@ faq:
   - pregunta: "¿Cómo evito que los vendedores usen su número personal?"
     respuesta: "Dándoles un canal de la concesionaria que les traiga leads ordenados y les facilite el trabajo. Cuando el canal les sirve, lo usan."
 fecha: 2026-11-10
-portadaAlt: "Pantalla de celular con la vista de una cámara de retroceso en el tablero de un auto"
+actualizado: 2026-12-28
+portadaAlt: "Pantalla en el tablero de un auto"
+fuentes:
+  - titulo: "Sanción a dos universidades por mensajes publicitarios sin consentimiento"
+    fuente: "Ministerio de Justicia y Derechos Humanos del Perú"
+    url: "https://www.gob.pe/institucion/minjus/noticias/1239735-minjusdh-sanciona-a-dos-universidades-por-emplear-datos-personales-para-fines-publicitarios-sin-consentimiento"
 ---
 
 Los errores de WhatsApp que más espantan compradores de autos son los audios largos, el catálogo completo, la presión falsa, el descuento por chat, los mensajes a deshoras desde el número personal y el silencio ante preguntas difíciles. Cada uno se corrige con una regla simple.
@@ -48,7 +54,7 @@ Los errores de WhatsApp que más espantan compradores de autos son los audios la
 
 El comprador pregunta si el auto tiene cámara de retroceso y recibe un audio largo. No siempre puede escucharlo, y si lo escucha, no puede buscar el dato después. Muchos compradores dejan el audio sin abrir y escriben a otra concesionaria.
 
-**Mejor:** responder la pregunta con texto corto, como en el ejemplo de esta página, y ofrecer un video o un audio si el cliente quiere más.
+**Mejor:** responder la pregunta con texto corto, y ofrecer un video o un audio si el cliente quiere más.
 
 ## 2. Mandar el catálogo completo
 
@@ -91,4 +97,12 @@ El vendedor atiende desde su celular, a cualquier hora, y a veces escribe de noc
 | Número personal | Número de la concesionaria y horarios definidos |
 | Silencio | Responder lo que se sabe y cuándo llega el resto |
 
-Para el canal completo, lee la [guía de WhatsApp Business para concesionarias](/blog/guia-whatsapp-business-concesionarias), y para la atención automatizada, [atención para concesionarias](/soluciones/concesionarias/atencion).
+## 7. Promesas que las otras áreas no conocen
+
+Un vendedor ofrece por chat láminas de regalo, entrega el viernes y un mantenimiento gratis. Almacén, trámites y taller se enteran cuando el cliente reclama. En una empresa con varias áreas, lo ofrecido debe quedar en la venta, con aprobación si tiene un gasto asociado, y llegar a quien lo cumple. El cliente recibe lo que le prometieron y la gerencia sabe cuánto se regala al mes.
+
+## Escribir sin permiso también es un error
+
+En 2025, la autoridad peruana de datos personales multó a dos universidades, por más de S/ 161,000 en total, por [enviar publicidad sin consentimiento y no atender los pedidos de baja](https://www.gob.pe/institucion/minjus/noticias/1239735-minjusdh-sanciona-a-dos-universidades-por-emplear-datos-personales-para-fines-publicitarios-sin-consentimiento). Un vendedor que usa su propio celular para mandar ofertas pone a la empresa en ese mismo lugar. En una concesionaria mediana, el sistema guarda quién aceptó recibir mensajes y quién pidió que no.
+
+Para seguir, lee la [guía de WhatsApp Business para concesionarias](/blog/guia-whatsapp-business-concesionarias). Praxia construye este proceso para [concesionarias](/industrias/concesionarias/): revisa el servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

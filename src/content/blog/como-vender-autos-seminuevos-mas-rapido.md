@@ -11,6 +11,7 @@ tldr:
   - "Publicar el mismo día que el auto está listo es la mejora más simple."
   - "El comprador de usados compra confianza: historial, mantenimientos, revisión."
   - "Si un auto no recibe consultas en sus primeras semanas, el problema suele ser precio, fotos o descripción."
+  - "Con stock repartido en varias sedes, un sistema muestra en qué paso está detenido cada auto."
 conversacion:
   negocio: "Seminuevos Puerto Real"
   mensajes:
@@ -39,7 +40,12 @@ faq:
   - pregunta: "¿Se puede automatizar la publicación?"
     respuesta: "Sí. Con fotos y datos del tasador, se arma el anuncio de cada canal y se avisa dónde actualizar cuando cambia el precio o se vende."
 fecha: 2026-11-10
-portadaAlt: "Patio de seminuevos de una concesionaria con autos alineados y etiquetas de precio en el parabrisas"
+actualizado: 2026-12-28
+portadaAlt: "Autos estacionados en fila de noche"
+fuentes:
+  - titulo: "CarMax: resúmenes de reseñas con IA"
+    fuente: "Microsoft"
+    url: "https://www.microsoft.com/en/customers/story/1501304071775762777-carmax-retailer-azure-openai-service"
 ---
 
 Un seminuevo se vende más rápido cuando cada etapa tiene plazo: preparación, fotos, publicación el mismo día, respuesta en minutos, revisión de precio si no hay interés y un historial que genere confianza. El tiempo de patio no se pierde en una etapa grande: se acumula en varias pequeñas que nadie mide.
@@ -59,7 +65,7 @@ Medir cuántos días pasa un auto en cada etapa muestra dónde está el cuello d
 
 ## Publicar el mismo día
 
-Es la mejora más simple y la que más se nota. Cuando las fotos y los datos están listos, el anuncio para cada canal sale de una sola carga. Cómo hacerlo está en [contenido para concesionarias](/soluciones/concesionarias/contenido), y qué no puede faltar en cada anuncio, en el [checklist de publicación de auto usado](/blog/checklist-publicacion-auto-usado).
+Es la mejora más simple y la que más se nota. Cuando las fotos y los datos están listos, el anuncio para cada canal sale de una sola carga.
 
 ## Vender confianza
 
@@ -71,7 +77,7 @@ El comprador de un usado tiene una duda de fondo: ¿qué le pasó a este auto? L
 - **Garantía de seminuevos** explicada con claridad, si la ofreces.
 - **Número de dueños** y uso anterior, si se conoce.
 
-En el ejemplo de esta página, el comprador pregunta por choques y recibe una respuesta concreta que menciona un retoque de pintura y la foto donde se ve. Esa respuesta vende más que un «está impecable».
+Por ejemplo, un comprador pregunta por choques y recibe una respuesta concreta que menciona un retoque de pintura y la foto donde se ve. Esa respuesta vende más que un «está impecable».
 
 ## Responder en minutos
 
@@ -86,4 +92,14 @@ Si un auto lleva semanas publicado con pocas consultas, algo no está funcionand
 3. ¿Está publicado en todos los canales?
 4. ¿El precio está alineado con autos parecidos publicados?
 
-Si las cuatro están bien y no hay interés, el ajuste de precio es la respuesta. Lo que se mide en el [reporte de la concesionaria](/soluciones/concesionarias/reportes) ayuda a decidir a tiempo.
+Si las cuatro están bien y no hay interés, el ajuste de precio es la respuesta. Lo que se mide en el reporte de la concesionaria ayuda a decidir a tiempo.
+
+## Controlar los días por etapa en todo el grupo
+
+Conviene medir por separado los días en espera de taller, en preparación, en fotos, publicado y en trámite. En un grupo con varias sedes, el promedio total esconde la etapa atascada. Si los seminuevos esperan dos semanas un elevador porque taller prioriza a los clientes externos, hay una decisión que le toca a la gerencia. Finanzas puede calcular además cuánto capital está detenido en cada etapa.
+
+## Publicar a escala sin perder el control
+
+CarMax maneja más de 45,000 autos disponibles y usó IA para completar en meses un contenido que [a mano le habría tomado cerca de once años](https://www.microsoft.com/en/customers/story/1501304071775762777-carmax-retailer-azure-openai-service). Un grupo mediano tiene decenas o cientos de unidades, no miles, y por eso puede lograrlo antes. El freno suele estar en los traspasos: ingreso, taller, fotos, publicación. Un sistema que muestre en qué paso está cada auto acorta esos días.
+
+Lee también el [checklist de publicación de auto usado](/blog/checklist-publicacion-auto-usado). Mira qué construimos para [concesionarias](/industrias/concesionarias/) y cómo funciona nuestro servicio de [ventas y marketing con IA](/servicios/ventas-marketing/).

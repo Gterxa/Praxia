@@ -11,6 +11,7 @@ tldr:
   - "El aviso tiene que llegar con tiempo suficiente para agendar el examen o renovar la póliza."
   - "Cada aviso va a quien lo resuelve: Recursos Humanos, el supervisor o el propio trabajador."
   - "Una revisión semanal de diez minutos evita la mayoría de sorpresas en el embarque."
+  - "Con cientos de trabajadores, los vencimientos se controlan en un sistema que avisa, no en una hoja que alguien revisa."
 conversacion:
   negocio: "Montajes Industriales Chinchaysuyo"
   mensajes:
@@ -34,7 +35,12 @@ faq:
   - pregunta: "¿Y si el trabajador está en mina cuando vence?"
     respuesta: "Es justamente el caso que hay que evitar. Por eso el cruce se hace contra el turno completo, no solo contra el día de subida."
 fecha: 2026-11-10
-portadaAlt: "Calendario de pared en una oficina de campamento con fechas de rotación marcadas en colores y un casco colgado al lado"
+actualizado: 2026-12-28
+portadaAlt: "Minero con casco trabajando entre rocas"
+fuentes:
+  - titulo: "Inscribir a una empresa como contratista minera especializada"
+    fuente: "Ministerio de Energía y Minas del Perú"
+    url: "https://www.gob.pe/769-inscribir-y-ampliar-a-mi-empresa-como-contratista-minera-especializada"
 ---
 
 ## El error que se repite
@@ -75,4 +81,14 @@ Con veinte trabajadores, este método funciona en Excel. Con cien trabajadores, 
 
 Además, cuando la clínica envía el resultado del examen, el sistema lo guarda en el legajo y actualiza la fecha sola, sin que nadie la copie.
 
-Más detalle en [documentación de seguridad para contratistas mineros](/soluciones/mineria/documentos) y en la programación de [exámenes, inducciones y subidas](/soluciones/mineria/citas). Si te interesa el paso previo, lee [cómo acreditar personal para ingresar a mina](/blog/acreditar-personal-ingreso-mina-rapido).
+Si te interesa el paso previo, lee [cómo acreditar personal para ingresar a mina](/blog/acreditar-personal-ingreso-mina-rapido).
+
+## Cuando son cientos de trabajadores en varias unidades
+
+Con ese volumen, una lista de vencimientos ya no alcanza y hace falta un orden de atención. Primero va quien vence antes de su próxima subida, luego quien vence durante la guardia y al final el resto. Recursos humanos programa los exámenes en los días de descanso, seguridad confirma la vigencia y operaciones arma la rotación solo con personal habilitado. Las tres áreas trabajan sobre la misma fecha.
+
+## Lo que declaras ante el Ministerio de Energía y Minas
+
+Para inscribirse como contratista minera especializada, la empresa presenta una declaración jurada en la que afirma que [contrató el SCTR de salud y pensiones para todos los trabajadores que prestan servicios en la unidad](https://www.gob.pe/769-inscribir-y-ampliar-a-mi-empresa-como-contratista-minera-especializada). Es una promesa que hay que cumplir todos los días, no solo en el trámite. Con cientos de personas que entran y salen, una contratista mediana la sostiene con un sistema que controla vencimientos por persona y bloquea la programación de quien no está cubierto.
+
+Para verlo conectado con las demás áreas, revisa lo que construimos para [contratistas mineras](/industrias/mineria/) y el servicio de [automatización del trabajo administrativo](/servicios/automatizacion-back-office/).
