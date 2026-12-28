@@ -11,7 +11,6 @@ tldr:
   - "El recordatorio tiene que permitir confirmar, mover o cancelar respondiendo el mismo mensaje."
   - "Las primeras consultas y las citas reservadas con mucha anticipación necesitan un aviso más."
   - "Cada cancelación avisada a tiempo es un horario que se puede ofrecer a la lista de espera."
-  - "Para procedimientos largos, un adelanto o una política clara de cancelación cambia el compromiso."
   - "Con cientos de citas por semana, el sistema confirma, reprograma y mide las faltas por especialidad."
 conversacion:
   negocio: "Clínica de Fisioterapia Avanza"

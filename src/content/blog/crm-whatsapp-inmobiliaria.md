@@ -11,7 +11,6 @@ tldr:
   - "Conectado a WhatsApp, cada conversación queda registrada sin que nadie copie nada."
   - "Lo que importa no es la cantidad de funciones, sino que cada interesado tenga un próximo paso visible."
   - "Las conversaciones pasan a ser de la inmobiliaria, no del celular de cada asesor."
-  - "Puedes empezar con algo simple y crecer: no hace falta el sistema más grande del mercado."
   - "En una inmobiliaria mediana, el CRM debe ser el sistema donde trabajan todos, con WhatsApp adentro."
 conversacion:
   negocio: "Bosque Claro Propiedades"
