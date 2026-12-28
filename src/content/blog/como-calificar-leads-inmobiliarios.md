@@ -11,6 +11,7 @@ tldr:
   - "Cinco datos bastan: propósito, plazo, forma de pago, zonas y quién decide."
   - "Las preguntas van dentro de la conversación, después de dar un dato útil, nunca como formulario."
   - "El lead que no está listo hoy no se pierde: pasa a seguimiento con lo que busca anotado."
+  - "En una inmobiliaria mediana, el sistema hace las mismas preguntas a todos y asigna según proyecto y capacidad."
 conversacion:
   negocio: "Aldea Real Inmobiliaria"
   mensajes:
@@ -44,6 +45,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Mujer hablando por teléfono mientras toma notas"
+fuentes:
+  - titulo: "Lomas de Angelópolis: respuesta inmediata a interesados"
+    fuente: "WhatsApp Business"
+    url: "https://whatsappbusiness.com/es-la/resources/success-stories/lomas-de-angelopolis/"
 ---
 
 Calificar un lead inmobiliario es saber, antes de la visita, para qué busca la propiedad, en qué plazo, cómo piensa pagar, qué zonas acepta y quién decide. Con esas cinco respuestas tu asesor sabe a quién atender primero y a quién dejar en seguimiento.
@@ -99,5 +104,9 @@ Y si tus asesores pierden tiempo con visitas que no llegan, lee [cómo reducir v
 ## La calificación como lenguaje común entre marketing y ventas
 
 Marketing dice que trajo quinientos leads y ventas dice que eran malos. La discusión se acaba cuando ambos acuerdan qué es un lead calificado y lo registran igual. Con varios proyectos, eso permite saber qué campaña trae compradores con capacidad de pago para cada uno y mover el presupuesto. También sirve para derivar: quien no califica para un proyecto puede encajar en otro de la misma empresa.
+
+## Trece vendedores y demasiados mensajes
+
+Lomas de Angelópolis tenía demanda, pero sus asesores no llegaban a todos. Puso un asistente que informa precios, responde dudas y [junta los datos clave antes de programar la cita](https://whatsappbusiness.com/es-la/resources/success-stories/lomas-de-angelopolis/). Calificar es eso: preguntar antes de gastar una tarde. En una inmobiliaria mediana, el sistema debe registrar presupuesto, plazo, zona y forma de pago, y enviar cada interesado al asesor que conoce ese proyecto.
 
 Lo construimos a medida para [inmobiliarias](/industrias/inmobiliarias/), dentro de nuestro servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

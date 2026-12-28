@@ -10,6 +10,7 @@ tldr:
   - "Lo que más mueve el precio es la cantidad de procesos y de conexiones con otros sistemas."
   - "Tener los datos de tus propiedades ordenados baja el trabajo inicial."
   - "La pregunta útil no es cuánto cuesta, sino cuánto te cuesta no hacerlo y en cuánto tiempo lo recuperas."
+  - "La inversión depende de cuántos proyectos, áreas y portales tiene que conectar el sistema."
 conversacion:
   negocio: "Terraza Urbana Inmobiliaria"
   mensajes:
@@ -38,7 +39,12 @@ faq:
   - pregunta: "¿El diagnóstico tiene costo?"
     respuesta: "El diagnóstico inicial es una conversación para entender tu operación y ver si tiene sentido trabajar juntos. Al final recibes las opciones y decides sin compromiso."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Departamento moderno vacío con cocina abierta"
+fuentes:
+  - titulo: "Lomas de Angelópolis: respuesta inmediata a interesados"
+    fuente: "WhatsApp Business"
+    url: "https://whatsappbusiness.com/es-la/resources/success-stories/lomas-de-angelopolis/"
 ---
 
 El costo de automatizar una inmobiliaria no tiene un número fijo: depende de cuántos procesos automatizas, cuántos canales conectas, dónde están tus datos, cuántos asesores lo usan y cuánto acompañamiento quieres después. Aquí te explicamos cómo pesa cada uno, para que llegues al diagnóstico sabiendo qué preguntar.
@@ -94,5 +100,9 @@ Ese número, mes a mes, es lo que la automatización tiene que recuperar.
 Cada propuesta de Praxia tiene un precio fijo según el alcance, por escrito y con lo que incluye y lo que no. El código y los datos son tuyos al pago total.
 
 Si quieres entender el costo de una pieza específica, lee [cuánto cuesta un chatbot para inmobiliaria](/blog/cuanto-cuesta-chatbot-inmobiliaria) o [cuánto cuesta un CRM inmobiliario](/blog/cuanto-cuesta-crm-inmobiliario).
+
+## Con qué resultado comparar
+
+Lomas de Angelópolis reportó un ahorro de [10 a 12 horas semanales para su equipo de 13 vendedores](https://whatsappbusiness.com/es-la/resources/success-stories/lomas-de-angelopolis/), además de más citas. Sirve como referencia, no como garantía. En una inmobiliaria mediana, calcula tus propias horas: responder portales, coordinar visitas, perseguir documentos. Con ese número puedes discutir la inversión en un sistema sabiendo qué parte recupera cada módulo.
 
 El alcance de este trabajo está en la página para [inmobiliarias](/industrias/inmobiliarias/) y en la de [sistema integral a medida](/servicios/sistema-integral-medida/).

@@ -11,6 +11,7 @@ tldr:
   - "El mensaje de ausencia avisa, pero no vende: el cliente igual se va a buscar en otro lado."
   - "Turnos nocturnos de personas funcionan, pero cuestan y se queman rápido."
   - "Un asistente conectado a tu tienda responde lo repetido; tu equipo encuentra en la mañana solo lo que importa."
+  - "En una tienda mediana, el sistema responde de noche con stock real y deja un resumen para el equipo."
 conversacion:
   negocio: "Ola Verde Activewear"
   mensajes:
@@ -41,6 +42,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Mujer revisando su celular en la cama de noche"
+fuentes:
+  - titulo: "Lomas de Angelópolis: respuesta inmediata a interesados"
+    fuente: "WhatsApp Business"
+    url: "https://whatsappbusiness.com/es-la/resources/success-stories/lomas-de-angelopolis/"
 ---
 
 Para responder los DMs de Instagram fuera de horario, una tienda online tiene tres caminos: dejar un mensaje de ausencia, poner personas en turnos nocturnos o conectar un asistente que responda con la información de tu catálogo. El primero no vende, el segundo cuesta y desgasta, y el tercero responde lo repetitivo al instante y deja para la mañana solo lo que necesita una persona.
@@ -98,5 +103,9 @@ Si tus clientes también escriben por WhatsApp, lo mismo aplica ahí: lee [autom
 ## Lo que pasa con esos mensajes al abrir
 
 En una marca con varios equipos, el mensaje de la noche puede ser una venta, un reclamo de courier o un pedido de una tienda mayorista. Cada uno va a un área distinta. Conviene que al abrir ya estén clasificados, con el pedido vinculado y un plazo de respuesta. El jefe de atención ve cuántos siguen sin tomar y la gerencia cuánta venta nace fuera del horario de oficina.
+
+## Treinta de cada cien, sin despertar a nadie
+
+En Lomas de Angelópolis, un desarrollo inmobiliario mexicano, un asistente atendió por su cuenta [cerca del 30 % de las conversaciones que llegaban de anuncios, incluso de noche](https://whatsappbusiness.com/es-la/resources/success-stories/lomas-de-angelopolis/). El producto es otro; la hora a la que la gente escribe, la misma. En una tienda mediana, el sistema contesta precio, talla y envío con datos reales, y deja para la mañana lo que necesita una decisión, con el resumen ya escrito.
 
 Mira qué construimos para [marcas que venden en línea](/industrias/ecommerce/) y cómo funciona nuestro servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

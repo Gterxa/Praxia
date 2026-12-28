@@ -11,6 +11,7 @@ tldr:
   - "Cada materia tiene su lista, y el cliente recibe solo la suya."
   - "El recordatorio nombra lo que falta, no repite la lista entera."
   - "Lo que llega se guarda al instante en la carpeta del caso, no en el celular de nadie."
+  - "Con decenas de casos abiertos, el sistema pide, revisa y archiva cada papel en su expediente."
 conversacion:
   negocio: "Estudio Quispe Inmobiliario"
   mensajes:
@@ -41,6 +42,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Personas intercambiando documentos sobre una mesa"
+fuentes:
+  - titulo: "Tiqs: acompañar un trámite de 18 pasos por WhatsApp"
+    fuente: "WhatsApp Business"
+    url: "https://whatsappbusiness.com/es-la/resources/success-stories/tiqs/"
 ---
 
 ## Por qué los casos se frenan por papeles
@@ -100,5 +105,9 @@ En vez de mandar diez documentos de golpe, prueba pedirlos en dos tandas: primer
 ## Clientes empresa: los papeles vienen de varias áreas
 
 Cuando el cliente es una compañía, los documentos los tienen su contador, su gerente de recursos humanos y su área legal. Enviar una sola lista al contacto principal lo convierte en mensajero. Funciona mejor pedir a cada área lo suyo, con el avance visible para el responsable del caso y para el cliente. Y lo que ya entregó en un encargo anterior no se vuelve a pedir si sigue vigente.
+
+## La gente abandona donde nadie la ayuda
+
+Tiqs, en la India, acompañó por WhatsApp un trámite de 18 pasos. Según la empresa, quienes hablaron con su asistente [terminaron 2.3 veces más, y las llamadas para rescatar casos bajaron 80 %](https://whatsappbusiness.com/es-la/resources/success-stories/tiqs/). El cliente de un estudio también se traba: no sabe qué es una copia literal o dónde se pide. En un estudio mediano, el sistema explica cada papel, revisa que se lea y avisa al asistente legal solo cuando falta criterio.
 
 Lo construimos a medida para [estudios de abogados](/industrias/legal/), dentro de nuestro servicio de [automatización del trabajo administrativo](/servicios/automatizacion-back-office/).

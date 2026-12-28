@@ -11,6 +11,7 @@ tldr:
   - "Si el avance se registra cada día, la valorización es una suma y no una reconstrucción."
   - "El sustento (fotos, protocolos, actas) tiene que ir adjunto desde el inicio."
   - "El cobro no termina al enviar: hay que seguir cada valorización hasta el pago."
+  - "En una constructora mediana, el sistema une contrato, partidas, avance y factura para que nadie vuelva a digitar."
 conversacion:
   negocio: "Constructora Ayala Rivas"
   mensajes:
@@ -34,7 +35,12 @@ faq:
   - pregunta: "¿Quién aprueba la valorización antes de enviarla?"
     respuesta: "Siempre tu equipo. El sistema arma el borrador y marca lo que no cuadra; la revisión y la firma son tuyas."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Persona revisando planos sobre una mesa"
+fuentes:
+  - titulo: "Obras paralizadas en el Perú y sus causas"
+    fuente: "La República, con datos de la Contraloría"
+    url: "https://larepublica.pe/economia/2025/09/18/obras-paralizadas-superan-los-s44000-millones-en-el-peru-a-junio-del-2025-hnews-1199736"
 ---
 
 ## Por qué la valorización se atrasa
@@ -73,5 +79,9 @@ Una de las fuentes más comunes de discusión es el adicional que se ejecutó po
 ## Cómo lo trabajamos
 
 Partimos de tu última valorización hecha a mano y de tu formato de parte diario. Armamos el flujo para una obra y, durante un periodo, el sistema prepara su borrador mientras tu equipo trabaja como siempre. Al corte comparamos las dos. Si coinciden, lo extendemos a las demás obras.
+
+## El sustento pesa más que la hoja
+
+La Contraloría encontró que, detrás de las obras paralizadas, los incumplimientos contractuales son [la causa más frecuente, con 25.1 %, y que los expedientes técnicos deficientes suman otro 10.3 %](https://larepublica.pe/economia/2025/09/18/obras-paralizadas-superan-los-s44000-millones-en-el-peru-a-junio-del-2025-hnews-1199736). Una valorización privada se cae por razones parecidas: metrado sin prueba o partida mal definida. El sistema que le sirve a una constructora mediana es el que ata cada metrado a su parte, su foto y su contrato.
 
 Lee también [cómo cobrar las valorizaciones de obra a tiempo](/blog/cobrar-valorizaciones-obra-tiempo). Praxia construye este proceso para [constructoras](/industrias/constructoras/): revisa el servicio de [CRM a medida](/servicios/crm-medida/).

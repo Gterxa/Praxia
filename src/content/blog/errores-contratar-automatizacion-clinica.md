@@ -11,6 +11,7 @@ tldr:
   - "Los datos de pacientes se tratan con un acuerdo firmado antes de empezar, no después."
   - "Lo que pasa después de la entrega importa tanto como la entrega: horarios y médicos cambian todo el tiempo."
   - "Se empieza por la fuga que más plata cuesta, no por la herramienta más llamativa."
+  - "Una clínica mediana debe exigir pruebas con su agenda real y propiedad del sistema y sus datos."
 conversacion:
   negocio: "Policlínico Familiar Nueva Esperanza"
   mensajes:
@@ -41,6 +42,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Dos médicos trabajando juntos en un consultorio"
+fuentes:
+  - titulo: "Cómo fracasó el despliegue del ERP del Ayuntamiento de Birmingham"
+    fuente: "CIO"
+    url: "https://www.cio.com/article/3831240/como-el-despliegue-del-erp-del-ayuntamiento-de-birmingham-se-convirtio-en-un-fracaso-de-48-millones-de-dolares.html"
 ---
 
 ## Error 1: comprar una herramienta en vez de resolver un problema
@@ -84,5 +89,9 @@ Empezamos con un diagnóstico gratis para medir dónde pierde tu clínica. Cada 
 ## Error 8: decidir sin las áreas que lo van a usar
 
 La compra suele resolverse entre gerencia y sistemas. Meses después, laboratorio o convenios explican que su proceso no entra en lo contratado. Una reunión corta con cada jefatura antes de firmar evita ese gasto: qué hacen hoy, qué dato necesitan y qué excepción aparece todas las semanas. Esas excepciones deben figurar en el alcance por escrito, porque son las que deciden si el equipo lo adopta.
+
+## Un proyecto sin quien lo cuestione
+
+El caso de Birmingham dejó una frase incómoda en la auditoría: faltaba [personal con experiencia para evaluar a los proveedores](https://www.cio.com/article/3831240/como-el-despliegue-del-erp-del-ayuntamiento-de-birmingham-se-convirtio-en-un-fracaso-de-48-millones-de-dolares.html). Una clínica mediana tampoco suele tener esa persona, y se defiende con preguntas simples. ¿Con qué datos se prueba? ¿De quién es el código? ¿Qué pasa si nos vamos? Si el proveedor responde sin jerga y lo pone en el contrato, el sistema empieza bien.
 
 Te puede servir la [lista de preguntas sobre datos de salud](/blog/checklist-proveedor-ia-datos-salud). Mira qué construimos para [clínicas privadas](/industrias/clinicas/) y cómo funciona nuestro servicio de [CRM a medida](/servicios/crm-medida/).

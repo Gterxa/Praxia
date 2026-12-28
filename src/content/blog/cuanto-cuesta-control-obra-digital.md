@@ -11,6 +11,7 @@ tldr:
   - "Más obras y residentes implica más configuración y más acompañamiento al inicio."
   - "Entender audios y fotos de guías suma trabajo, pero es lo que hace que los residentes lo usen."
   - "El retorno se ve en adicionales y paralizaciones que sí puedes sustentar."
+  - "El valor del sistema crece con el número de obras, porque permite compararlas con la misma medida."
 conversacion:
   negocio: "Arquitectura y Construcción Valle Sagrado"
   mensajes:
@@ -36,6 +37,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Dos ingenieros con casco y un portapapeles en la obra"
+fuentes:
+  - titulo: "Construction Disconnected: en qué se va el tiempo en obra"
+    fuente: "Autodesk y FMI"
+    url: "https://www.autodesk.com/blogs/construction/construction-disconnected-fmi-report/"
 ---
 
 ## Por qué no hay un número fijo
@@ -84,5 +89,9 @@ Manda tu formato de parte diario actual, la lista de obras activas y, si lo tien
 ## La diferencia entre digitalizar el parte y conectar la empresa
 
 Un parte digital resuelve el registro. Conectar presupuesto, compras, almacén, tareo y valorizaciones es un proyecto distinto, con más áreas involucradas y más decisiones que tomar. Para una constructora mediana suele convenir diseñar el conjunto desde el inicio y construirlo por etapas, empezando por la obra y dejando lista la conexión con contabilidad. Al comparar propuestas, revisa cuál de los dos alcances te están cotizando.
+
+## Con qué comparar la inversión
+
+El dato de FMI y Autodesk ayuda a poner una base: [35 % del tiempo del personal se va en actividades no productivas](https://www.autodesk.com/blogs/construction/construction-disconnected-fmi-report/). Es un promedio de Estados Unidos y tu obra puede ser distinta, así que conviene medirlo. Anota una semana de llamadas, búsquedas y retrabajos en tu constructora mediana. Si el sistema de control ahorra una parte de eso, ya sabes contra qué cifra comparar la propuesta.
 
 Para seguir, lee [qué necesita de verdad un software de parte diario](/blog/software-parte-diario-obra). Praxia construye este proceso para [constructoras](/industrias/constructoras/): revisa el servicio de [integración de sistemas](/servicios/integracion-sistemas/).

@@ -11,6 +11,7 @@ tldr:
   - "La mayoría de atrasos se previenen con un recordatorio a tiempo, no con una llamada tensa después."
   - "El inquilino manda su comprobante por WhatsApp y el pago queda registrado para el propietario."
   - "Los atrasos siguen una escalera de avisos definida por ti; los casos difíciles pasan a una persona."
+  - "Con cientos de contratos, el sistema avisa, registra el pago y separa los casos que necesitan a una persona."
 conversacion:
   negocio: "Administración Portal Sereno"
   mensajes:
@@ -41,6 +42,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Llave puesta en la puerta de un departamento"
+fuentes:
+  - titulo: "QuintoAndar: coordinar con propietarios por WhatsApp"
+    fuente: "WhatsApp Business"
+    url: "https://whatsappbusiness.com/es-la/resources/success-stories/quintoandar/"
 ---
 
 Automatizar la cobranza de alquileres es programar tres cosas: un recordatorio antes del vencimiento, la recepción y registro del comprobante por WhatsApp, y una escalera de avisos si el pago se atrasa. Tu equipo solo entra cuando un atraso pasa el límite que tú definiste.
@@ -90,5 +95,9 @@ Esas decisiones las toma tu equipo, con el historial completo a la vista.
 ## Cuando administras cientos de unidades
 
 Con ese volumen, el reto pasa a ser la conciliación. Cada depósito debe encontrar su contrato, su mes y su propietario, y las diferencias deben quedar a la vista. También conviene conectar la cobranza con los contratos: reajustes, vencimientos y garantías tienen fecha. La gerencia ve la morosidad por edificio y por antigüedad, y finanzas liquida a cada propietario con el detalle de ingresos, reparaciones y comisión.
+
+## Escribir donde la persona sí contesta
+
+En QuintoAndar, la plataforma brasileña de alquileres, [solo el 30 % de los propietarios respondía los avisos de la app; con WhatsApp la respuesta fue 2.6 veces mayor](https://whatsappbusiness.com/es-la/resources/success-stories/quintoandar/). Con los inquilinos pasa lo mismo: el correo de cobranza se pierde. En una inmobiliaria mediana, el sistema puede avisar antes del vencimiento, adjuntar el medio de pago, registrar el abono y pasar a una persona solo los casos con problema.
 
 Lo construimos a medida para [inmobiliarias](/industrias/inmobiliarias/), dentro de nuestro servicio de [automatización del trabajo administrativo](/servicios/automatizacion-back-office/).

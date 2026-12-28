@@ -11,6 +11,7 @@ tldr:
   - "Escribe textos convincentes, y por eso mismo no debe opinar sobre un caso."
   - "No reemplaza abogados: les devuelve las horas que hoy se van en tareas repetidas."
   - "Funciona bien cuando sigue reglas que el estudio definió y deriva lo que no sabe."
+  - "En un estudio con varias áreas, la IA rinde dentro de un sistema con permisos y revisión, no suelta."
 conversacion:
   negocio: "Estudio Fuentes Comercial"
   mensajes:
@@ -41,6 +42,13 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Estatua dorada de la justicia"
+fuentes:
+  - titulo: "Allen & Overy usa IA para borradores de contratos"
+    fuente: "Fortune"
+    url: "https://fortune.com/2023/02/15/a-i-chatbot-law-firm-contracts-allen-and-overy/"
+  - titulo: "Cuatrecasas y la IA generativa en el estudio"
+    fuente: "Cuatrecasas"
+    url: "https://www.cuatrecasas.com/en/latam/art/cuatrecasas-enters-strategic-alliance-with-harvey-to-implement-generative-ai-in-firm"
 ---
 
 ## Seis ideas comunes, contrastadas
@@ -99,5 +107,9 @@ Si nunca usaste automatización en el estudio, empieza por algo que no toque el 
 ## Lo que la IA puede leer cuando el archivo está ordenado
 
 Una firma con años de trabajo tiene miles de contratos y escritos propios. Con el archivo organizado por cliente, materia y estado, la IA puede encontrar un precedente interno, comparar un contrato con el modelo del estudio o señalar qué cláusula se apartó. Todo depende de respetar los permisos de cada expediente. El resultado es un punto de partida que un abogado verifica contra el documento original.
+
+## La regla de una firma global
+
+Cuando Allen & Overy empezó a usar IA para borradores de contratos, la condición fue que [los abogados revisaran todo lo que producía](https://fortune.com/2023/02/15/a-i-chatbot-law-firm-contracts-allen-and-overy/). Cuatrecasas dijo algo parecido: su asistente [mejora el trabajo de los abogados, no los reemplaza](https://www.cuatrecasas.com/en/latam/art/cuatrecasas-enters-strategic-alliance-with-harvey-to-implement-generative-ai-in-firm). En un estudio mediano la frontera es la misma. El sistema busca, resume, compara y redacta un primer borrador. El consejo, la estrategia y la firma son del abogado.
 
 Lee también [cómo cuidar el secreto profesional al usar IA](/blog/como-cuidar-confidencialidad-clientes-ia). El alcance de este trabajo está en la página para [estudios de abogados](/industrias/legal/) y en la de [recepcionistas con IA](/servicios/recepcionistas-ia/).

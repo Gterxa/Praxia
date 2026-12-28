@@ -11,6 +11,7 @@ tldr:
   - "Lo que el cliente sube va a la carpeta de su caso, no al celular de nadie."
   - "Solo abren esa carpeta quienes trabajan el caso, y queda registro de cada apertura."
   - "Al cerrar el caso, el estudio decide qué se conserva y qué se elimina, según sus reglas."
+  - "Un estudio mediano define qué sistema de IA está autorizado antes de que cada abogado elija el suyo."
 conversacion:
   negocio: "Estudio Bustamante Penal"
   mensajes:
@@ -41,6 +42,13 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Abogada trabajando de noche en su oficina"
+fuentes:
+  - titulo: "Barros & Errázuriz: IA con reglas de confidencialidad"
+    fuente: "Harvey"
+    url: "https://www.harvey.ai/customers/barros-errazuriz"
+  - titulo: "Ley 29733, de Protección de Datos Personales"
+    fuente: "Estado peruano"
+    url: "https://www.gob.pe/institucion/congreso-de-la-republica/normas-legales/243470-29733"
 ---
 
 ## Seguir la información, paso a paso
@@ -99,5 +107,9 @@ Cada pocos meses conviene revisar quién tiene acceso a qué, si quedaron usuari
 ## Escribir una política para todo el estudio
 
 En una firma con muchos abogados, el riesgo más común es que cada uno use la herramienta que encontró. Una política de una página resuelve buena parte: qué herramientas están autorizadas, qué información nunca se ingresa, quién aprueba una excepción y qué se informa al cliente. Tiene más efecto si el estudio ofrece una alternativa autorizada, porque prohibir sin dar opciones empuja el uso a escondidas.
+
+## Una adopción pensada desde la reserva
+
+Barros & Errázuriz explicó que solo usaría IA [si podía hacerlo de forma segura y dentro de sus normas de gobierno](https://www.harvey.ai/customers/barros-errazuriz). Por eso avanzó con pilotos, capacitación y reglas. Un estudio mediano debería copiar el orden. Antes de que alguien pegue un expediente en una herramienta gratuita, define qué sistema está autorizado, qué información nunca se sube y quién revisa los accesos. En el Perú, además, rige la [Ley 29733](https://www.gob.pe/institucion/congreso-de-la-republica/normas-legales/243470-29733).
 
 Sigue con la [checklist de confidencialidad](/blog/checklist-proveedor-ia-confidencialidad). Lo construimos a medida para [estudios de abogados](/industrias/legal/), dentro de nuestro servicio de [automatización del trabajo administrativo](/servicios/automatizacion-back-office/).

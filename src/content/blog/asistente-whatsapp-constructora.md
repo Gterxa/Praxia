@@ -11,6 +11,7 @@ tldr:
   - "El asistente pide ubicación, tipo de obra, metraje y planos, y agenda la visita."
   - "Los clientes con obra reciben el estado de su obra sin que nadie tenga que llamar al residente."
   - "No da precios: lleva la conversación a una visita, que es donde se gana la obra."
+  - "En una constructora mediana, el sistema separa clientes nuevos, obras en marcha y proveedores dentro del mismo número."
 conversacion:
   negocio: "Construcciones Palomino & Hijos"
   mensajes:
@@ -39,6 +40,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Cocina en plena remodelación con herramientas en el piso"
+fuentes:
+  - titulo: "Lomas de Angelópolis: respuesta inmediata a interesados"
+    fuente: "WhatsApp Business"
+    url: "https://whatsappbusiness.com/es-la/resources/success-stories/lomas-de-angelopolis/"
 ---
 
 ## Dos tipos de mensajes, un solo celular
@@ -77,5 +82,9 @@ Si recibes pocas consultas y las respondes tú mismo en el día, todavía no es 
 ## Del mensaje al área que resuelve
 
 En una empresa con comercial, obra, postventa y administración, contestar es la mitad del trabajo: el mensaje tiene que llegar a quien resuelve. Un pedido de presupuesto entra como oportunidad con su responsable, un reclamo queda ligado a la obra y a su acta de entrega, y una factura pasa a administración. Así la gerencia puede ver cuántos mensajes siguen abiertos por área y desde cuándo.
+
+## Lo que consiguió un desarrollador mexicano
+
+Lomas de Angelópolis, un desarrollo inmobiliario en México, conectó un asistente a WhatsApp porque sus vendedores estaban en citas y los mensajes quedaban sin respuesta. Según la propia empresa, [ahorra entre 10 y 12 horas semanales a su equipo y tiene seis veces más citas al mes](https://whatsappbusiness.com/es-la/resources/success-stories/lomas-de-angelopolis/). Una constructora mediana atiende además a clientes con obra en marcha, así que su sistema debe distinguir al interesado nuevo del que pregunta por su avance.
 
 Sigue con [cómo responder solicitudes de presupuesto de construcción](/blog/responder-solicitudes-presupuesto-construccion). Lo construimos a medida para [constructoras](/industrias/constructoras/), dentro de nuestro servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

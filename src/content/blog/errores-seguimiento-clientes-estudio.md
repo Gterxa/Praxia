@@ -11,6 +11,7 @@ tldr:
   - "Un mensaje de seguimiento con tono de venta agresiva se siente fuera de lugar en temas legales."
   - "Los detalles del caso no van por mensajes que otras personas pueden ver."
   - "Un cliente que pasa meses sin noticias de su caso siente que lo abandonaron, aunque el estudio esté trabajando."
+  - "Con varios canales y abogados, un sistema con responsable por conversación evita clientes sin respuesta."
 conversacion:
   negocio: "Estudio Torres Previsional"
   mensajes:
@@ -38,6 +39,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Señora leyendo un mensaje en su celular"
+fuentes:
+  - titulo: "Informe Legal Trends: 500 estudios puestos a prueba"
+    fuente: "Clio"
+    url: "https://www.clio.com/about/press/clio-latest-legal-trends-report/"
 ---
 
 ## Error 1: el silencio después de la consulta
@@ -93,5 +98,9 @@ Al final de un mes bien llevado, cada consulta abierta tiene un siguiente paso c
 ## Error 9: que el cliente dependa de un solo abogado
 
 Cuando un asociado deja la firma, se va también la memoria de sus clientes. El estudio descubre después qué había prometido y qué estaba pendiente. Un historial compartido con reuniones, acuerdos y próximos pasos permite que otro abogado continúe sin pedirle al cliente que cuente todo de nuevo. Los socios pueden ver además qué clientes importantes llevan meses sin contacto, aunque no tengan un caso abierto.
+
+## Diez puntos menos en cinco años
+
+Los estudios que Clio puso a prueba respondieron menos en 2024 que en 2019: [de 40 % a 33 % en correos y de 56 % a 40 % en llamadas](https://www.clio.com/about/press/clio-latest-legal-trends-report/). Hay más canales y menos seguimiento. En un estudio mediano, los mensajes caen en el correo de un socio, el WhatsApp de otro y la recepción. Un sistema con una sola bandeja y un responsable por conversación evita que cada uno crea que ya contestó el otro.
 
 Mira qué construimos para [estudios de abogados](/industrias/legal/) y cómo funciona nuestro servicio de [CRM a medida](/servicios/crm-medida/).

@@ -10,6 +10,7 @@ tldr:
   - "Mientras negocia con un cliente, la IA atiende a los que escriben sin hacerlos esperar."
   - "Cada prueba de manejo llega preparada: versión, forma de pago, auto en parte de pago."
   - "Al cierre del día, el vendedor sabe qué quedó pendiente sin revisar cien chats."
+  - "En un grupo mediano, la IA ayuda al vendedor si el sistema le da stock, historial y reglas de precio."
 conversacion:
   negocio: "Praxia para Concesionaria Del Valle"
   mensajes:
@@ -40,6 +41,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Vendedor de autos con un portapapeles en el salón"
+fuentes:
+  - titulo: "CarMax: resúmenes de reseñas con IA"
+    fuente: "Microsoft"
+    url: "https://www.microsoft.com/en/customers/story/1501304071775762777-carmax-retailer-azure-openai-service"
 ---
 
 Con IA, el vendedor de autos deja de partir su sábado entre el salón y el celular. La IA atiende a quien escribe, agenda, junta los datos de la parte de pago y le avisa quién está listo. El vendedor pasa el día donde se cierran las ventas: en la prueba de manejo y en la mesa de negociación.
@@ -89,5 +94,9 @@ Sin IA, el vendedor revisa su celular tratando de recordar a quién quedó en es
 ## Y qué vio el gerente ese día
 
 Mientras el vendedor atendía, la gerencia pudo ver las consultas por sede, las pruebas cumplidas, las tasaciones pendientes y las entregas en riesgo de la semana. Nadie tuvo que preparar un reporte: los datos salieron de las conversaciones y registros del día. En un grupo con varios locales, esa vista común permite mover un auto, un vendedor o una cita antes de que termine el sábado.
+
+## La IA prepara, el vendedor cierra
+
+En CarMax, el equipo editorial [aprobó cerca del 80 % de los textos que escribió la IA](https://www.microsoft.com/en/customers/story/1501304071775762777-carmax-retailer-azure-openai-service); el resto se corrigió. Es una buena medida de lo que se puede esperar. En una concesionaria mediana, la IA puede resumir la conversación, armar la cotización y proponer el siguiente paso. Pero el sistema debe dejar que el vendedor revise antes de enviar, sobre todo si hay precio, tasa o fecha de entrega.
 
 Lee también [automatizar una concesionaria con IA](/blog/automatizar-concesionaria-ia). El alcance de este trabajo está en la página para [concesionarias](/industrias/concesionarias/) y en la de [sistema integral a medida](/servicios/sistema-integral-medida/).

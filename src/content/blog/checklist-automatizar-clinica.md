@@ -11,6 +11,7 @@ tldr:
   - "La automatización responde con la información que tu clínica aprueba: tenerla ordenada acorta todo el proyecto."
   - "Las reglas de derivación (urgencias, temas médicos, quejas) se deciden antes, no sobre la marcha."
   - "Alguien dentro de la clínica tiene que ser dueño del proyecto, aunque sea unas horas por semana."
+  - "Una clínica mediana ordena agendas, textos y responsables por área antes de encender el sistema."
 conversacion:
   negocio: "Clínica Dermatológica Dermis"
   mensajes:
@@ -44,6 +45,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Médico escribiendo en un portapapeles"
+fuentes:
+  - titulo: "Retiran un chatbot de salud que dio consejos dañinos"
+    fuente: "NPR"
+    url: "https://www.npr.org/sections/health-shots/2023/06/08/1181131532/eating-disorder-helpline-chatbot-disabled"
 ---
 
 ## Por qué una lista antes de empezar
@@ -113,5 +118,9 @@ No la llene solo el dueño. La coordinadora de admisión conoce los números de 
 ## 8. Las áreas que participan en la decisión
 
 En una clínica mediana, dirección médica, admisión, caja, laboratorio, farmacia y sistemas ven el mismo paciente desde ángulos distintos. Antes de empezar, cada jefatura debería escribir qué dato le llega tarde y de quién depende. Ese mapa suele mostrar que el problema de una sede nace en un área que nadie había invitado a la reunión. Define también quién aprueba un cambio cuando dos áreas no coinciden.
+
+## Un chatbot de salud que tuvo que apagarse
+
+NEDA, una organización de ayuda en trastornos alimentarios, [suspendió su chatbot en 2023 porque dio recomendaciones que podían hacer daño](https://www.npr.org/sections/health-shots/2023/06/08/1181131532/eating-disorder-helpline-chatbot-disabled). Tenía buena intención y poco control. Antes de encender algo en tu clínica mediana, escribe qué temas están prohibidos, quién aprueba cada texto y cómo se detiene el sistema si algo sale mal. Ese punto va antes que elegir el color del ícono.
 
 El alcance de este trabajo está en la página para [clínicas privadas](/industrias/clinicas/) y en la de [recepcionistas con IA](/servicios/recepcionistas-ia/).

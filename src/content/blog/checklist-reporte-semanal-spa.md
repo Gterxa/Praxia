@@ -11,6 +11,7 @@ tldr:
   - "La ocupación por franja dice más que la ocupación promedio."
   - "Paquetes por vencer y clientas que no volvieron son las listas que más plata recuperan."
   - "Si el reporte no cambia nada en la semana, sobran cifras o falta acción."
+  - "Con varias sedes, el sistema arma el reporte con las mismas cuentas para agenda, caja y productos."
 conversacion:
   negocio: "Coral Spa & Bienestar"
   mensajes:
@@ -41,6 +42,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Libreta, celular y una taza de café sobre la mesa"
+fuentes:
+  - titulo: "Cómo una hoja de cálculo dejó fuera 15,841 resultados en Inglaterra"
+    fuente: "The Guardian"
+    url: "https://www.theguardian.com/politics/2020/oct/05/how-excel-may-have-caused-loss-of-16000-covid-tests-in-england"
 ---
 
 El reporte semanal de un spa sirve si se lee en cinco minutos y termina en decisiones. Tiene que traer la ocupación por franja y terapeuta, las inasistencias, las ventas de servicios y paquetes, los paquetes y membresías por vencer, las clientas nuevas y las que volvieron, y las reseñas de la semana. Este checklist ordena qué incluir y cómo convertirlo en acción.
@@ -132,5 +137,9 @@ Las cifras salen de tu agenda, tu caja, tu registro de paquetes y tus reseñas. 
 ## Comparar sedes sin castigar a la más nueva
 
 Un local recién abierto siempre pierde contra uno con años. Conviene comparar cada sede contra su propio historial y contra locales de edad parecida. Mira juntos ocupación, venta por hora de cabina, consumo de productos y clientas nuevas que regresan. Si una sede vende bien y gasta el doble en insumos, el problema está en cabina. Ese cruce solo aparece cuando agenda, caja y almacén se leen juntos.
+
+## Un reporte puede estar mal y parecer bien
+
+En 2020 se supo que Inglaterra había omitido 15,841 casos de covid porque [una hoja de cálculo se quedó sin filas](https://www.theguardian.com/politics/2020/oct/05/how-excel-may-have-caused-loss-of-16000-covid-tests-in-england). El reporte se veía normal. En un spa mediano con varias sedes, el archivo semanal también puede dejar fuera una caja, una cabina o las ventas de productos. Un sistema que lee la agenda y la caja directamente avisa qué falta, en lugar de mostrar un total incompleto.
 
 Para seguir, lee [cómo medir la ocupación de las cabinas](/blog/medir-ocupacion-cabinas-spa). Mira qué construimos para [centros de bienestar con varias sedes](/industrias/wellness/) y cómo funciona nuestro servicio de [integración de sistemas](/servicios/integracion-sistemas/).

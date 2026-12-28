@@ -11,6 +11,7 @@ tldr:
   - "WhatsApp funciona mejor que el correo porque el cliente puede responder y recibir una respuesta en el momento."
   - "Un mensaje por carrito, personal y con permiso. Más que eso molesta y puede bloquear tu número."
   - "El descuento automático enseña a abandonar el carrito para esperar la rebaja; úsalo con cuidado."
+  - "Con miles de visitas, el sistema escribe una sola vez, con permiso y con el producto correcto."
 conversacion:
   negocio: "Pampa Gourmet"
   mensajes:
@@ -41,6 +42,13 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Tabla de quesos con dos copas y una botella de vino"
+fuentes:
+  - titulo: "Estadísticas de abandono de carritos"
+    fuente: "Baymard Institute"
+    url: "https://baymard.com/lists/cart-abandonment-rate"
+  - titulo: "Larroudé: de línea de ayuda a canal de venta"
+    fuente: "WhatsApp Business"
+    url: "https://whatsappbusiness.com/es-la/resources/success-stories/larroude/"
 ---
 
 Recuperar un carrito abandonado por WhatsApp funciona cuando el mensaje hace lo que haría un buen vendedor: se acerca al cliente que dudó, le recuerda lo que eligió y le pregunta qué le faltaba. La venta se cierra cuando alguien responde esa duda en el momento. Si el mensaje es un recordatorio frío con un botón de «comprar ahora», el resultado se parece al del correo que nadie abre.
@@ -99,5 +107,9 @@ Si responden pocos, revisa el texto y el momento. Si responden muchos pero compr
 ## Lo que el carrito le dice al resto de la empresa
 
 Con miles de carritos al mes, el patrón vale más que cada recuperación. Si el abandono sube al mostrar el envío a provincia, logística tiene un tema por negociar. Si se concentra en un medio de pago, finanzas debe hablar con la pasarela. Es útil revisar juntos ese resumen una vez al mes y tratar el mensaje de recuperación como lo que es, una ayuda mientras se corrige la causa.
+
+## Un promedio que ayuda a no exagerar
+
+Si en promedio [siete de cada diez carritos se abandonan](https://baymard.com/lists/cart-abandonment-rate), recuperar todos no es una meta. Larroudé incluyó esos mensajes dentro de un canal que [ya conversaba con sus clientas](https://whatsappbusiness.com/es-la/resources/success-stories/larroude/), y no como un aviso suelto. En una tienda mediana, el sistema escribe una vez, con el producto y la duda más probable, y se detiene si la persona ya compró, ya contestó o pidió no recibir más.
 
 Lo construimos a medida para [marcas que venden en línea](/industrias/ecommerce/), dentro de nuestro servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

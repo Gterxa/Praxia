@@ -10,6 +10,7 @@ tldr:
   - "Conectar el inventario y el sistema de taller es lo que más trabajo técnico pide."
   - "Cada proceso que se suma (atención, seguimiento, agenda, seminuevos, reporte) tiene su propio armado."
   - "La comparación útil es contra lo que pierdes hoy en leads y cotizaciones sin seguimiento."
+  - "En una concesionaria mediana, la inversión depende de cuántas áreas y sedes conecta el sistema."
 conversacion:
   negocio: "Concesionaria Montecarlo"
   mensajes:
@@ -38,7 +39,12 @@ faq:
   - pregunta: "¿El diagnóstico me compromete a algo?"
     respuesta: "No. Es una conversación para entender tu operación. Al final recibes opciones y decides."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Gerente revisando papeles en su escritorio"
+fuentes:
+  - titulo: "AutoNation y el ataque informático a CDK Global"
+    fuente: "SecurityWeek"
+    url: "https://www.securityweek.com/autonation-says-cdk-global-ransomware-attack-impacted-earnings/"
 ---
 
 Automatizar una concesionaria no tiene precio de lista. Cambia según cuántas marcas y sucursales tienes, cuántos canales de leads hay que juntar, si tus sistemas se pueden conectar, qué procesos incluyes y cuánto acompañamiento quieres. Aquí van las preguntas que mueven el presupuesto, para que llegues al diagnóstico con las respuestas.
@@ -94,5 +100,9 @@ El resultado es lo que se te va cada mes solo por falta de seguimiento.
 ## Cómo armamos la propuesta
 
 Recibes una propuesta con el alcance detallado y un solo precio fijo. El sistema queda en tu nube y el código es tuyo al pago total. Contrato, factura y pagos por hitos. Si quieres el detalle de una pieza, lee [cuánto cuesta un chatbot para concesionaria](/blog/cuanto-cuesta-chatbot-concesionaria) o [cuánto cuesta un CRM para concesionaria](/blog/cuanto-cuesta-crm-concesionaria).
+
+## El costo de depender de uno solo
+
+AutoNation informó que el ataque a su proveedor CDK Global, en 2024, le costaría [alrededor de 1.50 dólares por acción](https://www.securityweek.com/autonation-says-cdk-global-ransomware-attack-impacted-earnings/). Es una cadena enorme, pero la pregunta sirve para cualquier presupuesto: ¿cuánto te cuesta un día sin sistema? En una concesionaria mediana, compara propuestas también por eso. Un código que es tuyo, con respaldo y datos exportables, vale más que una licencia barata sin salida.
 
 Praxia construye este proceso para [concesionarias](/industrias/concesionarias/): revisa el servicio de [sistema integral a medida](/servicios/sistema-integral-medida/).

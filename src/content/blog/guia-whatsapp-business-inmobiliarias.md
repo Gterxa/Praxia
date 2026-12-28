@@ -11,6 +11,7 @@ tldr:
   - "Con varios asesores en un mismo número, la app se queda corta: no hay asignación ni registro ordenado."
   - "La versión para empresas permite bandeja compartida, conexión con otros sistemas y respuestas con IA."
   - "Para escribirle primero a un interesado que no te escribió recientemente, se usan plantillas aprobadas."
+  - "Una inmobiliaria mediana necesita un número conectado a su sistema, con historial y reparto entre asesores."
 conversacion:
   negocio: "Inmobiliaria Puerto Alto"
   mensajes:
@@ -41,6 +42,13 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Fachada de un edificio moderno de departamentos"
+fuentes:
+  - titulo: "QuintoAndar: coordinar con propietarios por WhatsApp"
+    fuente: "WhatsApp Business"
+    url: "https://whatsappbusiness.com/es-la/resources/success-stories/quintoandar/"
+  - titulo: "Política de mensajería de WhatsApp Business"
+    fuente: "WhatsApp"
+    url: "https://whatsappbusiness.com/policy/"
 ---
 
 La app gratuita de WhatsApp Business alcanza mientras tu inmobiliaria atiende desde un celular con una o dos personas. Cuando hay varios asesores, leads de varios portales y necesitas registro y respuesta a toda hora, conviene la versión para empresas, conectada a una bandeja compartida y a tus propiedades.
@@ -104,5 +112,9 @@ Conviene dar el paso cuando se cumplen dos o más de estas:
 ## Cómo organizar los números en una empresa con varios proyectos
 
 Un número por proyecto parece ordenado y complica el seguimiento: quien pregunta por dos proyectos queda en dos lugares. Suele funcionar mejor un número de la empresa con etiquetas por proyecto y reparto automático. Postventa y cobranza pueden tener su propia línea, porque atienden a quien ya compró. Lo importante es que las tres compartan la ficha del cliente y se vea la historia completa.
+
+## De una app a un canal de empresa
+
+QuintoAndar no reemplazó su aplicación: [sumó WhatsApp y la respuesta de los propietarios creció 2.6 veces](https://whatsappbusiness.com/es-la/resources/success-stories/quintoandar/) en dos meses de prueba. Lo pudo hacer porque el canal estaba conectado a su sistema. Es la diferencia entre la app gratuita y la plataforma de empresa. Una inmobiliaria mediana da ese paso cuando varios asesores atienden el mismo número y necesita historial, reparto y [permiso del contacto](https://whatsappbusiness.com/policy/).
 
 Lee también [errores de WhatsApp en inmobiliarias](/blog/errores-whatsapp-inmobiliaria). Praxia construye este proceso para [inmobiliarias](/industrias/inmobiliarias/): revisa el servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

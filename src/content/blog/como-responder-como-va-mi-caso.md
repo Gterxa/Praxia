@@ -11,6 +11,7 @@ tldr:
   - "Cada etapa tiene un texto aprobado por el abogado, en lenguaje que el cliente entiende."
   - "El cliente recibe un aviso cuando hay un cambio, y un mensaje periódico cuando no hay novedades."
   - "Si pregunta qué significa una resolución o qué hacer, la pregunta pasa al abogado."
+  - "Con cientos de clientes preguntando, el sistema informa etapa y próxima fecha con textos aprobados."
 conversacion:
   negocio: "Estudio Ponce Laboral"
   mensajes:
@@ -41,6 +42,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Hombre leyendo un mensaje en su celular"
+fuentes:
+  - titulo: "TXC: atención al cliente automática en una marca de moda"
+    fuente: "WhatsApp Business"
+    url: "https://whatsappbusiness.com/es-la/resources/success-stories/txc/"
 ---
 
 ## La pregunta que más horas le cuesta a un estudio
@@ -98,5 +103,9 @@ Las malas noticias. Si el juzgado falló en contra, si se perdió una instancia 
 ## El cliente con muchos casos a la vez
 
 Una empresa con treinta procesos no quiere treinta mensajes. Necesita un cuadro con cada expediente, su etapa, el último movimiento, el próximo hito y el riesgo que estima su abogado. Si el estudio registra las etapas de la misma forma en todas las áreas, ese cuadro se genera solo y el socio lo revisa antes de enviarlo. Los montos y las estrategias se comparten únicamente por el canal acordado.
+
+## Lo que logró una tienda con su propia pregunta repetida
+
+TXC, una marca de moda, recibía todo el día la misma consulta: dónde está mi pedido. Al conectar un asistente a sus datos, dijo que [la respuesta pasó de 35 minutos a 3](https://whatsappbusiness.com/es-la/resources/success-stories/txc/). «¿Cómo va mi caso?» es la versión legal. En un estudio mediano, el sistema puede informar etapa, última actuación y próxima fecha, con textos que el abogado ya aprobó, y guardar para él las preguntas de fondo.
 
 Sigue con [cómo cuidar la confidencialidad de tus clientes con IA](/blog/como-cuidar-confidencialidad-clientes-ia). Para verlo conectado con las demás áreas, revisa lo que construimos para [estudios de abogados](/industrias/legal/) y el servicio de [CRM a medida](/servicios/crm-medida/).

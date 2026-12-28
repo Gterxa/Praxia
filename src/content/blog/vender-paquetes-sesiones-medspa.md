@@ -11,6 +11,7 @@ tldr:
   - "La explicación correcta es el plan de la profesional, no la oferta."
   - "Lo que más define la renovación es que la paciente termine el paquete."
   - "Cada sesión pendiente es una razón para escribirle, con su fecha y su horario."
+  - "En un medspa mediano, el sistema lleva sesiones, vencimientos y comisiones sin cuadernos por sede."
 conversacion:
   negocio: "Clínica Aura Piel"
   mensajes:
@@ -41,6 +42,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Clienta sonriendo durante un tratamiento facial"
+fuentes:
+  - titulo: "Franklin Health & Fitness: avisos de renovación automáticos"
+    fuente: "Zenoti"
+    url: "https://www.zenoti.com/en-uk/success-stories/franklin-health-and-fitness"
 ---
 
 Los paquetes de sesiones se venden bien en un medspa cuando responden a un plan real de tratamiento y se ofrecen en el momento correcto: después de la evaluación o de la primera sesión, cuando la paciente ya confía en la profesional y vio un primer resultado. Pero vender el paquete es la mitad. La otra mitad, la que define si la paciente vuelve a comprar, es que lo use completo.
@@ -98,5 +103,9 @@ Si además te preocupa el cuidado después de cada sesión, lee [seguimiento pos
 ## Paquetes en una cadena: saldo único
 
 La paciente compra diez sesiones y espera usarlas donde le quede cerca. Cada local debe ver el saldo real, las fechas permitidas entre sesiones y las notas de la profesional anterior. Para la gerencia, las sesiones vendidas y pendientes son una obligación que ocupará cabinas en los próximos meses. Compararlas con la capacidad de cada sede evita vender más de lo que el equipo puede atender bien.
+
+## Avisar antes de que venza ayuda a todos
+
+Franklin Health & Fitness automatizó los avisos de renovación de sus planes, que ahora [salen por texto y correo sin que intervenga el personal](https://www.zenoti.com/en-uk/success-stories/franklin-health-and-fitness), según su proveedor. Con los paquetes de sesiones conviene hacer algo parecido: cuántas quedan, cuándo vencen y qué intervalo toca. En un medspa mediano, el sistema evita la discusión del final, cuando la clienta creía tener una sesión más y nadie encuentra el registro.
 
 Lo construimos a medida para [centros de bienestar con varias sedes](/industrias/wellness/), dentro de nuestro servicio de [CRM a medida](/servicios/crm-medida/).

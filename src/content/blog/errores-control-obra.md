@@ -11,6 +11,7 @@ tldr:
   - "Sin comparar contra el cronograma, los atrasos se descubren cuando ya no se pueden recuperar."
   - "Una paralización sin registro es una ampliación de plazo que no vas a obtener."
   - "Si te enteras de lo que pasa en obra por llamadas, te enteras tarde."
+  - "Con varias obras, el sistema debe cruzar avance, gasto y plazo; una hoja por residente no lo permite."
 conversacion:
   negocio: "Constructora Andrade Paz"
   mensajes:
@@ -34,7 +35,12 @@ faq:
   - pregunta: "¿Cómo convenzo al residente de reportar más?"
     respuesta: "Haciéndolo más fácil (audio, fotos, formulario corto) y mostrándole que su reporte sirve: le ahorra llamadas del dueño y del cliente."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Laptop con un sistema abierto junto a una taza de café"
+fuentes:
+  - titulo: "Crossrail: informe de avance"
+    fuente: "National Audit Office del Reino Unido"
+    url: "https://www.nao.org.uk/press-releases/crossrail-progress-update/"
 ---
 
 ## El margen se va en lo que nadie anotó
@@ -82,5 +88,9 @@ Si tu forma de saber qué pasa es llamar a cada residente, te enteras tarde y so
 | Adicionales de palabra | Trabajo no cobrado | Aprobación escrita |
 | Subcontratistas sin control | Atrasos en cadena | Asistencia y avance registrados |
 | Llamadas | Información tardía | Resumen diario |
+
+## Un control que miraba el plan y no el avance
+
+La auditoría británica reportó que Crossrail [siguió basando sus planes en niveles de productividad optimistas](https://www.nao.org.uk/press-releases/crossrail-progress-update/) aunque los contratistas cumplían tres de cada diez hitos. Es el error de fondo de muchas obras: se actualiza el cronograma y no se cuestiona. En una constructora mediana, un sistema que compare partida por partida lo planificado, lo hecho y lo gastado obliga a tener esa conversación a tiempo.
 
 Praxia construye este proceso para [constructoras](/industrias/constructoras/): revisa el servicio de [integración de sistemas](/servicios/integracion-sistemas/).

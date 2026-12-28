@@ -11,6 +11,7 @@ tldr:
   - "Pide que el alcance diga también lo que la herramienta no hará."
   - "La reserva sobre la información de clientes se firma antes de que alguien la vea."
   - "Pregunta por la persona responsable de tu proyecto, con nombre, no por «el equipo de soporte»."
+  - "Un estudio mediano debe exigir pruebas, capacitación por rol y propiedad del sistema y sus plantillas."
 conversacion:
   negocio: "Estudio Paredes Abogados Corporativos"
   mensajes:
@@ -41,6 +42,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Socios conversando en una sala de reuniones"
+fuentes:
+  - titulo: "Cuatrecasas y la IA generativa en el estudio"
+    fuente: "Cuatrecasas"
+    url: "https://www.cuatrecasas.com/en/latam/art/cuatrecasas-enters-strategic-alliance-with-harvey-to-implement-generative-ai-in-firm"
 ---
 
 ## Seis frases de una reunión de venta
@@ -101,5 +106,9 @@ Pide al proveedor que te muestre cómo respondería tu herramienta a tres consul
 ## Una séptima frase: «cada área lo configura como quiera»
 
 Suena flexible y termina en cinco formas de nombrar un expediente. En un estudio con varias prácticas, pide que el proveedor muestre qué queda igual para todos (clientes, expedientes, plazos, facturación) y qué puede variar por materia. Esa división debería estar en el contrato. Pide además que un socio y un asistente de cada área participen en las pruebas antes de aprobar la entrega.
+
+## Lo que hace distinta a una buena contratación
+
+Cuatrecasas, que tiene oficina en el Perú, anunció su asistente de IA junto con [una etapa de formación y una revisión rigurosa de lo que produce](https://www.cuatrecasas.com/en/latam/art/cuatrecasas-enters-strategic-alliance-with-harvey-to-implement-generative-ai-in-firm). Muchas compras olvidan las dos cosas. En un estudio mediano, pide que el contrato incluya capacitación por rol, pruebas con documentos reales anonimizados y propiedad de tus plantillas. Un sistema que nadie aprendió a usar no falló por la tecnología.
 
 Sigue con la [checklist de confidencialidad](/blog/checklist-proveedor-ia-confidencialidad). Para verlo conectado con las demás áreas, revisa lo que construimos para [estudios de abogados](/industrias/legal/) y el servicio de [CRM a medida](/servicios/crm-medida/).

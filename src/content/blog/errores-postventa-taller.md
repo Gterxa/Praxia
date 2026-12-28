@@ -11,6 +11,7 @@ tldr:
   - "Un trabajo adicional sin aprobación clara es la queja más difícil de reparar."
   - "La cita que se agenda y después se hace esperar dos horas vale menos que no agendar."
   - "Sin recordatorio del siguiente servicio, muchos clientes simplemente no vuelven."
+  - "Con varios talleres, un sistema avisa cambios de hora y repuestos pendientes antes de que el cliente llame."
 conversacion:
   negocio: "Taller Autorizado Monte Claro"
   mensajes:
@@ -41,6 +42,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Mecánico revisando el disco de freno de un auto"
+fuentes:
+  - titulo: "Multa a Derco Perú por avisar tarde una falla"
+    fuente: "Perú Retail"
+    url: "https://www.peru-retail.com/derco-peru-recibe-fuerte-multa-por-no-alertar-a-tiempo-fallas-en-mas-de-700-vehiculos/"
 ---
 
 Los errores de postventa que mandan clientes al mecánico de la esquina son el silencio mientras el auto está en el taller, los trabajos adicionales sin aprobación clara, las citas que no se respetan, el siguiente servicio olvidado, la entrega sin explicación y no preguntar cómo le fue. Casi todos se resuelven avisando a tiempo.
@@ -104,5 +109,9 @@ Todos estos mensajes se automatizan desde la agenda del taller.
 ## 8. No conectar el taller con almacén
 
 Muchos atrasos que el cliente reclama al asesor nacen en un repuesto que nadie pidió. Cuando la orden de trabajo reserva el repuesto y muestra si está en la sede, en otra o por importar, el asesor da una fecha realista desde el inicio. La gerencia ve cuántas órdenes están detenidas por falta de piezas y cuáles se repiten, información que compras necesita para definir el stock mínimo.
+
+## Avisar tarde fue el error
+
+A Derco Perú no la multaron por tener una falla de fábrica, sino por el tiempo que tardó en decirlo: [31 días hábiles para informar a Indecopi, cuando el máximo era 5](https://www.peru-retail.com/derco-peru-recibe-fuerte-multa-por-no-alertar-a-tiempo-fallas-en-mas-de-700-vehiculos/). La multa llegó a 24.7 UIT. En el taller de un grupo mediano, el silencio también es lo que más molesta. Un sistema que avise cambios de hora, repuestos pendientes y campañas de revisión mantiene la confianza.
 
 Lee también [cómo recuperar clientes de taller](/blog/como-recuperar-clientes-taller-postventa). El alcance de este trabajo está en la página para [concesionarias](/industrias/concesionarias/) y en la de [recepcionistas con IA](/servicios/recepcionistas-ia/).

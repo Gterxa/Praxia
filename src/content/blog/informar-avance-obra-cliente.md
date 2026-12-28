@@ -11,6 +11,7 @@ tldr:
   - "Un informe semanal fijo, siempre el mismo día, cambia la relación."
   - "Fotos, tres o cuatro líneas y lo que necesitas que él decida: no más."
   - "El informe sale del parte diario, sin que nadie lo arme a mano."
+  - "Con varios clientes esperando noticias, el sistema prepara el informe y el residente solo lo revisa."
 conversacion:
   negocio: "Constructora Bustamante Ugarte"
   mensajes:
@@ -36,6 +37,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Pareja en el sofá mirando una tablet"
+fuentes:
+  - titulo: "Sanción a dos inmobiliarias por fallas y entrega incumplida"
+    fuente: "Caretas"
+    url: "https://caretas.pe/nacional/indecopi-sanciona-a-dos-inmobiliarias-por-entregar-edificio-con-fallas-y-no-cumplir-con-entrega-de-lote/"
 ---
 
 ## Por qué el cliente llama
@@ -81,5 +86,9 @@ Con el permiso del cliente, esas mismas fotos sirven para tu portafolio. Lo expl
 ## Un informe que sale del mismo dato que ve la gerencia
 
 Cuando el informe al cliente se redacta aparte, tarde o temprano dice algo distinto del reporte interno. En una empresa con varias obras conviene que ambos salgan del mismo registro y cambie solo el nivel de detalle: el cliente ve avance, fotos y próximos pasos; la gerencia ve además gasto y desviaciones. Antes de enviarse, el jefe de proyecto lo aprueba, así nada sale sin revisión.
+
+## Avisar tarde sale caro
+
+En 2025, Indecopi confirmó una sanción a una inmobiliaria de Chiclayo que, además de no entregar un lote a tiempo, [omitió dar información clara y oportuna sobre el estado del proyecto](https://caretas.pe/nacional/indecopi-sanciona-a-dos-inmobiliarias-por-entregar-edificio-con-fallas-y-no-cumplir-con-entrega-de-lote/). La multa fue de unos S/ 64,842. El cliente de una constructora mediana tolera mejor un atraso explicado que un silencio. Un sistema que arme el reporte desde los partes, listo para revisar y enviar cada viernes, mantiene esa conversación viva.
 
 Para verlo conectado con las demás áreas, revisa lo que construimos para [constructoras](/industrias/constructoras/) y el servicio de [ventas y marketing con IA](/servicios/ventas-marketing/).

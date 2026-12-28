@@ -11,6 +11,7 @@ tldr:
   - "Si el resultado requiere una consulta para explicarlo, el aviso ofrece los horarios directamente."
   - "Las preguntas sobre el contenido del resultado nunca las responde la automatización."
   - "Se acaban las llamadas de «¿ya está mi resultado?», que en un laboratorio son decenas por día."
+  - "En una clínica con varias áreas, el sistema avisa cuando laboratorio o imágenes terminan, sin que recepción pregunte."
 conversacion:
   negocio: "Laboratorio Clínico Biovida"
   mensajes:
@@ -41,6 +42,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Tubos de muestras de sangre sobre una mesa de laboratorio"
+fuentes:
+  - titulo: "Mensajes automáticos después del alta hospitalaria"
+    fuente: "JAMA Network Open"
+    url: "https://doi.org/10.1001/jamanetworkopen.2022.38293"
 ---
 
 ## La pregunta más repetida de un laboratorio
@@ -90,5 +95,9 @@ Si un examen se demora más de lo habitual (porque se envió a un laboratorio ex
 ## El aviso depende de que laboratorio y admisión compartan el estado
 
 En una clínica con laboratorio, imágenes y varias sedes, el resultado pasa por toma de muestra, proceso, validación y entrega. El aviso debe salir solo cuando el profesional validó, y admisión debería ver en qué paso está cada orden para contestar sin llamar al laboratorio. La gerencia puede medir cuántos días toma cada tipo de examen por sede y encontrar dónde se acumula la demora.
+
+## Avisar, y recibir la respuesta
+
+En Pensilvania, un programa de mensajes automáticos para 1,885 pacientes dados de alta [pasaba al personal del consultorio cualquier necesidad que apareciera en la respuesta](https://doi.org/10.1001/jamanetworkopen.2022.38293). Ese detalle vale para los resultados: el aviso no termina cuando sale. En una clínica mediana, el sistema informa que el resultado está listo sin escribir el contenido en el mensaje, confirma que el paciente lo abrió y alerta si nadie lo recogió.
 
 Para seguir, lee las [indicaciones antes de un procedimiento](/blog/como-preparar-pacientes-antes-procedimiento). Mira qué construimos para [clínicas privadas](/industrias/clinicas/) y cómo funciona nuestro servicio de [automatización del trabajo administrativo](/servicios/automatizacion-back-office/).

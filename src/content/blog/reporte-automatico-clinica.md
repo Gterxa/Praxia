@@ -11,6 +11,7 @@ tldr:
   - "Los datos salen de tu agenda y, si se conectan, de facturación y del WhatsApp de la clínica."
   - "Cada persona recibe su parte: dirección el consolidado, cada sede lo suyo."
   - "Lo valioso no es el número: es ver a tiempo lo que se repite semana tras semana."
+  - "En una clínica mediana, el sistema arma el reporte desde agenda, caja, seguros y laboratorio."
 conversacion:
   negocio: "Clínica de Especialidades Valle Sur"
   mensajes:
@@ -39,7 +40,12 @@ faq:
   - pregunta: "¿Los datos de pacientes salen en el reporte?"
     respuesta: "El resumen usa cantidades. Las listas con nombres van solo a quien hace ese seguimiento, nunca al grupo general."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Médico revisando su celular"
+fuentes:
+  - titulo: "Cómo una hoja de cálculo dejó fuera 15,841 resultados en Inglaterra"
+    fuente: "The Guardian"
+    url: "https://www.theguardian.com/politics/2020/oct/05/how-excel-may-have-caused-loss-of-16000-covid-tests-in-england"
 ---
 
 ## Por qué casi ninguna clínica mira sus números a tiempo
@@ -96,5 +102,9 @@ No interpreta datos médicos, no evalúa a los profesionales por la cantidad de 
 ## Cuando hay varias sedes
 
 En una clínica con varias sedes, el reporte consolidado puede esconder problemas de una sola. Por eso conviene que cada coordinador reciba su sede con el mismo formato, y que dirección vea el consolidado con una línea por sede. Así se compara de un vistazo: si una sede tiene muchas más faltas que las otras, puede ser un problema de ubicación, de horarios o de cómo se agendan las citas ahí, y se puede investigar sin adivinar.
+
+## Lo que se oculta en un archivo que creció
+
+En la pandemia, Inglaterra usó Excel para juntar resultados de laboratorio y [perdió 15,841 en el camino](https://www.theguardian.com/politics/2020/oct/05/how-excel-may-have-caused-loss-of-16000-covid-tests-in-england). Una clínica mediana junta agenda, caja, seguros y laboratorio con el mismo método, solo que a menor escala. El reporte automático sirve si el sistema lee cada fuente y avisa cuando una no llegó. Un total que no dice qué le falta da una seguridad que no existe.
 
 Praxia construye este proceso para [clínicas privadas](/industrias/clinicas/): revisa el servicio de [integración de sistemas](/servicios/integracion-sistemas/).

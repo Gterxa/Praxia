@@ -11,6 +11,7 @@ tldr:
   - "Pocos campos, bien elegidos: lo que necesitas para valorizar, reclamar e informar."
   - "Las fotos con fecha y hora valen más que cualquier descripción."
   - "Un recordatorio a la hora del cierre y una revisión cada noche sostienen el hábito."
+  - "En una empresa mediana, el parte digital alimenta un sistema que comparten obra, almacén y administración."
 conversacion:
   negocio: "Obras Civiles Pumacahua"
   mensajes:
@@ -36,6 +37,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Ingenieras con casco revisando una pared en obra"
+fuentes:
+  - titulo: "Digitalización de la perforación en Cuajone y Toquepala, trabajo técnico TT-248"
+    fuente: "PERUMIN 37"
+    url: "https://perumin.com/perumin37/public/uploads/shares/programas-doc/foro-tis/totems/Mineria_4.0/TT-248%20Miner%C3%ADa%204.0.pdf"
 ---
 
 ## Por qué el parte en papel no funciona con varias obras
@@ -82,5 +87,9 @@ Recordar el parte, convertir audios en texto, extraer avance y personal, guardar
 ## Un solo parte, cinco áreas que lo usan
 
 En una constructora mediana, el parte alimenta a oficina técnica (avance), planilla (horas), almacén (consumos), equipos (horas máquina) y seguridad (incidentes). Definir juntos los campos evita que cada área pida después su propio formato al residente. Una buena prueba es revisar cada dato y preguntar quién lo usa. Si nadie responde, ese campo sobra y le quita minutos a quien está en obra.
+
+## Lo mismo le pasaba a una mina
+
+Southern Copper partía de [reportes manuales al final de cada turno, sin datos a la vista durante la operación](https://perumin.com/perumin37/public/uploads/shares/programas-doc/foro-tis/totems/Mineria_4.0/TT-248%20Miner%C3%ADa%204.0.pdf), y pasó a capturarlos de forma continua. En obra no hacen falta sensores: basta que el residente dicte o fotografíe. Lo que sí se repite es el principio. En una constructora mediana, el parte debe nacer en el sistema y llegar solo a avance, almacén y planilla.
 
 Sigue con los [errores más comunes en el control de obra](/blog/errores-control-obra). Praxia construye este proceso para [constructoras](/industrias/constructoras/): revisa el servicio de [integración de sistemas](/servicios/integracion-sistemas/).

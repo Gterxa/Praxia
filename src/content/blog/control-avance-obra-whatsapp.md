@@ -11,6 +11,7 @@ tldr:
   - "Un número dedicado convierte fotos y audios en un registro ordenado por obra y partida."
   - "El avance se compara con lo programado y te llega una alerta cuando una partida se atrasa."
   - "Toda la información queda guardada fuera del chat, lista para valorizar o reclamar."
+  - "Con varios residentes, el avance que llega por WhatsApp tiene que terminar en un sistema, no en el chat de cada obra."
 conversacion:
   negocio: "Edificaciones Montenegro"
   mensajes:
@@ -36,6 +37,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Edificio en construcción cubierto de andamios"
+fuentes:
+  - titulo: "Construction Disconnected: en qué se va el tiempo en obra"
+    fuente: "Autodesk y FMI"
+    url: "https://www.autodesk.com/blogs/construction/construction-disconnected-fmi-report/"
 ---
 
 ## Tus residentes ya reportan por WhatsApp
@@ -71,5 +76,9 @@ Para constructoras que llevan varias obras a la vez, con residentes que ya usan 
 ## Lo que cambia cuando el avance se cruza con compras y planilla
 
 El avance por sí solo dice qué se hizo. Cruzado con las compras y las horas del personal dice a qué precio se hizo. En una constructora con varias obras, ese cruce permite notar que una partida va al 60 % de avance y ya consumió el 80 % de su material mientras todavía hay margen para corregir. Para lograrlo, el parte, el almacén y el tareo deben usar la misma partida.
+
+## El tiempo que se pierde buscando el dato
+
+De acuerdo con Autodesk y FMI, más de 14 horas semanales por persona se van en tareas no productivas, [entre ellas buscar información del proyecto](https://www.autodesk.com/blogs/construction/construction-disconnected-fmi-report/). WhatsApp ya tiene esa información, pero enterrada en chats. En una constructora mediana, el paso útil es que el audio o la foto que manda el maestro termine en un sistema, asignado a su partida y comparado con el cronograma.
 
 Lo construimos a medida para [constructoras](/industrias/constructoras/), dentro de nuestro servicio de [integración de sistemas](/servicios/integracion-sistemas/).

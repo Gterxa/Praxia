@@ -11,6 +11,7 @@ tldr:
   - "Pagar por usuario hace que el costo crezca con tu equipo, incluyendo a los asesores que casi no lo usan."
   - "Sin conexión con WhatsApp, tus asesores tienen que cargar todo a mano y dejan de hacerlo."
   - "Cuenta también las horas de tu equipo: un CRM que nadie actualiza tiene costo y cero beneficio."
+  - "Para una inmobiliaria mediana, compara el costo por asesor a tres años con un sistema hecho a su medida."
 conversacion:
   negocio: "Sendero Propiedades"
   mensajes:
@@ -41,6 +42,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Asesora mostrando una laptop a una pareja"
+fuentes:
+  - titulo: "Lidl abandona un proyecto SAP de 500 millones de euros"
+    fuente: "Computer Weekly"
+    url: "https://www.computerweekly.com/news/252446965/Lidl-dumps-500m-SAP-project"
 ---
 
 Un CRM inmobiliario cuesta la licencia más tres cosas que casi nunca aparecen en la cotización: cargar y ordenar tus datos, conectarlo con WhatsApp y tus portales, y lograr que tu equipo lo use todos los días. Esas tres deciden si el CRM sirve o termina abandonado.
@@ -89,5 +94,9 @@ Revisamos cuántos asesores tienes, cuántos leads recibes y dónde están tus d
 ## Lo que un CRM suele dejar afuera en una inmobiliaria con proyectos
 
 La mayoría de CRM llega hasta la venta. Después vienen separación, contrato, cronograma de cuotas, cobranza, entrega y postventa, que quedan en hojas de cálculo. Al comparar, dibuja el recorrido completo de una unidad y marca qué tramo cubre cada opción. Suma también el trabajo de pasar datos entre sistemas. A veces conviene un sistema a tu medida que una esos tramos y conserve lo que ya funciona.
+
+## La adaptación puede costar más que el programa
+
+Lidl gastó cerca de 500 millones de euros en un sistema que [reemplazaba a uno propio y lo dejó tres años después de estrenarlo](https://www.computerweekly.com/news/252446965/Lidl-dumps-500m-SAP-project). La cifra es de otra liga, pero el origen es común: el programa no trabajaba como la empresa. Una inmobiliaria mediana debería poner en la misma tabla licencias por asesor, adaptación, migración y soporte a tres años, y compararlas con un sistema hecho para su forma de vender.
 
 Lee también [CRM con WhatsApp para inmobiliaria](/blog/crm-whatsapp-inmobiliaria). Mira qué construimos para [inmobiliarias](/industrias/inmobiliarias/) y cómo funciona nuestro servicio de [CRM a medida](/servicios/crm-medida/).

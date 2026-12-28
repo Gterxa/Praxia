@@ -11,6 +11,7 @@ tldr:
   - "Traducir palabra por palabra suena raro; hay que escribir las respuestas pensando en cada idioma."
   - "Las políticas de envío y cambios tienen que decir lo mismo en los dos idiomas."
   - "Tu equipo puede trabajar en español aunque el cliente escriba en inglés."
+  - "Una tienda mediana que vende en dos idiomas necesita un sistema con las mismas políticas en ambos."
 conversacion:
   negocio: "Mestiza Studio Joyas"
   mensajes:
@@ -41,6 +42,13 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Persona sosteniendo una caja pequeña de joyería"
+fuentes:
+  - titulo: "El asistente de IA de Klarna en su primer mes"
+    fuente: "Klarna"
+    url: "https://www.klarna.com/international/press/klarna-ai-assistant-handles-two-thirds-of-customer-service-chats-in-its-first-month/"
+  - titulo: "El CEO de Klarna, sobre los límites de atender solo con IA"
+    fuente: "CNBC"
+    url: "https://www.cnbc.com/2025/05/14/klarna-ceo-says-ai-helped-company-shrink-workforce-by-40percent.html"
 ---
 
 Atender en inglés y español en una tienda online sin duplicar el equipo depende de que la atención siga al cliente: responda en el idioma en que escribe, lo acompañe si cambia a mitad de la conversación y mantenga las mismas políticas en los dos idiomas. Tu equipo puede seguir trabajando en español; los casos que necesitan una persona le llegan resumidos en su idioma.
@@ -95,5 +103,9 @@ Revisa tus conversaciones de los últimos meses con clientes de afuera: en qué 
 ## Con equipos en dos países
 
 Cuando una marca opera en Latinoamérica y Estados Unidos, el idioma es la parte visible. Detrás hay dos inventarios, dos couriers, impuestos distintos y políticas de cambio propias. La respuesta correcta depende de qué almacén atiende ese pedido. Es útil que el sistema identifique el mercado del cliente y use sus reglas, y que cada equipo vea el historial aunque la conversación haya empezado en el otro país.
+
+## Treinta y cinco idiomas y una corrección
+
+Klarna contó en 2024 que su asistente atendía [en más de 35 idiomas](https://www.klarna.com/international/press/klarna-ai-assistant-handles-two-thirds-of-customer-service-chats-in-its-first-month/). Al año siguiente su director general reconoció que [la calidad había bajado al depender tanto de la IA](https://www.cnbc.com/2025/05/14/klarna-ceo-says-ai-helped-company-shrink-workforce-by-40percent.html). Traducir era lo fácil. En una tienda mediana que vende en dos idiomas, el sistema debe usar tus políticas en ambos, conservar el tono de la marca y pasar los reclamos a alguien que hable la lengua del cliente.
 
 Lee también [cómo atender a clientes en Estados Unidos desde una tienda latina](/blog/vender-estados-unidos-tienda-latina). El alcance de este trabajo está en la página para [marcas que venden en línea](/industrias/ecommerce/) y en la de [recepcionistas con IA](/servicios/recepcionistas-ia/).

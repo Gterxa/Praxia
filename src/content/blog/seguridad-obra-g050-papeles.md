@@ -11,6 +11,7 @@ tldr:
   - "El plan de seguridad de la obra es la base; lo demás son los registros que demuestran que se cumple."
   - "Un legajo por obra y uno por trabajador hacen que cualquier documento aparezca en minutos."
   - "Los registros en el momento, con foto, valen más que los que se llenan para la inspección."
+  - "Con personal rotando entre obras, el sistema muestra quién tiene la capacitación que exige cada tarea."
 conversacion:
   negocio: "Edificaciones San Borja Constructores"
   mensajes:
@@ -36,6 +37,13 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Trabajadores en una plataforma suspendida en la fachada"
+fuentes:
+  - titulo: "Resolución 010-2024-SUNAFIL/TFL-Primera Sala"
+    fuente: "Tribunal de Fiscalización Laboral, vía LP Derecho"
+    url: "https://img.lpderecho.pe/wp-content/uploads/2024/02/Resolucion-010-2024-Sunafil-TFL-Primera-Sala-LPDerecho.pdf"
+  - titulo: "Reglamento Nacional de Edificaciones"
+    fuente: "Ministerio de Vivienda, Construcción y Saneamiento del Perú"
+    url: "https://www.gob.pe/institucion/vivienda/informes-publicaciones/2309793-reglamento-nacional-de-edificaciones-rne"
 ---
 
 ## Qué es la G.050
@@ -84,5 +92,9 @@ Los formatos de inspección y capacitación en el celular, con foto y firma; el 
 ## El control desde la oficina central
 
 Con varias obras abiertas, el jefe de seguridad de la empresa no puede visitar cada caseta a diario. Lo que sí puede ver es un estado por obra: charlas registradas hoy, permisos de trabajo abiertos, personal con documentos por vencer y observaciones sin levantar. Eso le permite decidir a dónde ir primero. Los registros siguen firmándose en obra y la responsabilidad del plan sigue siendo de sus profesionales.
+
+## La capacitación que no se pudo probar
+
+En la Resolución 010-2024, el Tribunal de Fiscalización Laboral mantuvo la infracción porque [la empresa no acreditó haber capacitado al trabajador en la tarea específica](https://img.lpderecho.pe/wp-content/uploads/2024/02/Resolucion-010-2024-Sunafil-TFL-Primera-Sala-LPDerecho.pdf) en la que ocurrió el accidente. La charla general no bastó. En una constructora mediana con varias obras, un sistema de seguridad debe guardar quién recibió qué capacitación, con firma y fecha, y avisar si alguien fue asignado a una labor sin tenerla.
 
 Para seguir, lee el [checklist de inicio de obra](/blog/checklist-inicio-obra). Para verlo conectado con las demás áreas, revisa lo que construimos para [constructoras](/industrias/constructoras/) y el servicio de [automatización del trabajo administrativo](/servicios/automatizacion-back-office/).

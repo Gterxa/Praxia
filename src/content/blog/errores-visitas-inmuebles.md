@@ -11,6 +11,7 @@ tldr:
   - "Mostrar algo que no calza quema la confianza para la siguiente visita."
   - "La pregunta del final («¿qué te pareció?») vale más que todo el recorrido."
   - "El mensaje de esa misma tarde decide si hay segunda visita."
+  - "Con varios asesores, el sistema evita visitas sin llaves, sin aviso al dueño o con el inmueble ya separado."
 conversacion:
   negocio: "Arce Propiedades"
   mensajes:
@@ -41,6 +42,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Pareja con un bebé conociendo una cocina con el asesor"
+fuentes:
+  - titulo: "QuintoAndar: coordinar con propietarios por WhatsApp"
+    fuente: "WhatsApp Business"
+    url: "https://whatsappbusiness.com/es-la/resources/success-stories/quintoandar/"
 ---
 
 Las visitas a inmuebles se pierden por cinco errores: llegar sin saber qué busca el interesado, mostrar algo que no calza, fallar en la logística, no preguntar al final y no escribir después. La visita se gana antes, durante y después del recorrido.
@@ -108,5 +113,9 @@ Para lo que sigue, revisa [cómo hacer seguimiento a compradores](/blog/como-hac
 ## Convertir lo que se oye en la visita en información
 
 En una empresa con muchos asesores, cada semana se escuchan decenas de objeciones que nadie junta. Si todas anotan el motivo con las mismas categorías (precio, distribución, ruido, estacionamiento, ubicación), la gerencia descubre qué frena a cada proyecto. Esa información le sirve a marketing para el mensaje, a comercial para el precio y al equipo de diseño para el siguiente edificio.
+
+## El propietario también es parte de la visita
+
+El tramo más lento que encontró QuintoAndar no era el inquilino, sino [coordinar con el dueño la inspección del inmueble](https://whatsappbusiness.com/es-la/resources/success-stories/quintoandar/). Avisos sin respuesta terminaban en retrasos y llamadas. Con las visitas pasa igual: llaves que no aparecen, dueño que no sabía. En una inmobiliaria mediana, el sistema debe confirmar con las dos partes y avisar al asesor antes de que cruce la ciudad.
 
 Mira qué construimos para [inmobiliarias](/industrias/inmobiliarias/) y cómo funciona nuestro servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

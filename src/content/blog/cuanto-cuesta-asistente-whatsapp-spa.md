@@ -11,6 +11,7 @@ tldr:
   - "La carta escrita en lenguaje de clienta es la mitad del trabajo, y la más importante."
   - "WhatsApp cobra por conversación según las tarifas que publica Meta; crece con tu volumen."
   - "Sin alguien que lo ajuste cuando cambia tu carta, se desactualiza en semanas."
+  - "En un spa mediano, el precio lo define la conexión con el sistema de agenda, no la cantidad de respuestas."
 conversacion:
   negocio: "Vaho Spa & Sauna"
   mensajes:
@@ -44,6 +45,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Interior de un sauna de madera"
+fuentes:
+  - titulo: "Precios de la Plataforma de WhatsApp Business"
+    fuente: "Meta"
+    url: "https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing"
 ---
 
 Un asistente de WhatsApp para un spa no tiene un precio de lista porque lo que se paga es lo que tiene que saber y hacer. Un asistente que solo responde preguntas sobre tu carta es una cosa; uno que además reserva en tu agenda, atiende en dos idiomas y conoce las preferencias de tus clientas habituales es otra. Entender esas diferencias te permite leer cualquier propuesta y saber qué estás comprando.
@@ -97,5 +102,9 @@ El precio sale del diagnóstico, después de revisar tus conversaciones, tu cart
 ## Si el asistente atiende a varios locales
 
 Cada sede agrega su carta, sus horarios, su equipo y a veces sus precios. El trabajo baja mucho si esa información está en un solo sistema con las diferencias marcadas, y sube si hay que reconstruirla de cinco cartas distintas. Antes de cotizar, pide a cada administradora su lista vigente y compáralas. Es frecuente encontrar el mismo masaje con tres nombres y tres duraciones.
+
+## El costo de los mensajes, según Meta
+
+Una parte del presupuesto no depende de quien te lo construye. Meta explica que [cobra por mensaje entregado, según la categoría y el país, y que no cobra los mensajes que escriben tus clientas](https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing). Un recordatorio y una promoción no valen lo mismo. En un spa mediano, el sistema debe estimar cuántos avisos salen al mes y mostrar ese consumo aparte, para que la inversión no tenga sorpresas.
 
 Mira qué construimos para [centros de bienestar con varias sedes](/industrias/wellness/) y cómo funciona nuestro servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

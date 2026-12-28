@@ -11,6 +11,7 @@ tldr:
   - "La asistente conoce el día a día: por dónde llegan las consultas y qué se repite."
   - "Cada abogado define lo de su materia: horarios, preguntas de filtro y papeles."
   - "Sin un responsable con nombre dentro del estudio, el proyecto se diluye en semanas."
+  - "Un estudio mediano elige un proceso, un responsable y un sistema de prueba antes de extenderlo a todas las áreas."
 conversacion:
   negocio: "Estudio Villanueva Asociados"
   mensajes:
@@ -41,6 +42,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Equipo de abogados reunido alrededor de una mesa"
+fuentes:
+  - titulo: "Santamarina + Steta: seis meses de evaluación antes de adoptar IA"
+    fuente: "Harvey"
+    url: "https://www.harvey.ai/customers/santamarina-steta"
 ---
 
 ## Por qué una lista por rol
@@ -104,5 +109,9 @@ Con todos en la misma sala, una reunión de una hora suele cubrir la mayor parte
 ## Lo que aporta administración
 
 En un estudio mediano, administración define más de lo que parece: cómo se numeran los expedientes, qué modalidades de honorarios existen, qué datos exige la facturación y quién puede ver los montos de cada cliente. Si se incorpora al final, los casos quedan ordenados y la cobranza sigue aparte. Es útil que revise la lista junto con los socios y valide que cada encargo nuevo nazca con sus condiciones económicas.
+
+## Seis meses de prueba antes de decidir
+
+Santamarina + Steta no compró a la primera. [Evaluó varias plataformas durante seis meses con sus tres grupos de práctica y recién después la extendió a la firma](https://www.harvey.ai/customers/santamarina-steta). Un estudio mediano no necesita tanto tiempo, pero sí el método: elegir un tipo de documento, probar con dos abogados, medir y corregir. El sistema que pasa esa prueba se queda; el que solo se vio bien en la demostración, no.
 
 Te puede servir [qué automatizar primero en tu estudio](/blog/que-automatizar-primero-estudio-abogados). Para verlo conectado con las demás áreas, revisa lo que construimos para [estudios de abogados](/industrias/legal/) y el servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

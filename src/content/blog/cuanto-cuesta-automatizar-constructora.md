@@ -11,6 +11,7 @@ tldr:
   - "El número de obras y de residentes influye en el trabajo de puesta en marcha y prueba."
   - "Respetar tus formatos y conectar tu software actual suma trabajo, pero evita que tu equipo cambie de costumbres."
   - "La inversión se compara con lo que hoy pierdes: obras no cerradas, cobros tardíos y horas de residentes."
+  - "En una constructora mediana, el precio lo definen las áreas que conecta el sistema: obra, compras, planilla y cobranza."
 conversacion:
   negocio: "Constructora Inca Garcilaso"
   mensajes:
@@ -34,7 +35,12 @@ faq:
   - pregunta: "¿Cómo sé si la inversión se recupera?"
     respuesta: "En el diagnóstico estimamos el retorno con tus propios números: obras que se perdieron por falta de seguimiento, días de atraso en cobros y horas de tu equipo."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Casco rojo de obra sobre el piso"
+fuentes:
+  - titulo: "Cómo fracasó el despliegue del ERP del Ayuntamiento de Birmingham"
+    fuente: "CIO"
+    url: "https://www.cio.com/article/3831240/como-el-despliegue-del-erp-del-ayuntamiento-de-birmingham-se-convirtio-en-un-fracaso-de-48-millones-de-dolares.html"
 ---
 
 ## No hay un precio por «automatizar la constructora»
@@ -80,5 +86,9 @@ Todo por escrito, con contrato y factura. Te lo explicamos sin jerga a ti y a tu
 ## Para llegar al diagnóstico
 
 Ten a la mano tus formatos actuales, la lista de obras activas y una idea de qué proceso te quita más el sueño. Si todavía estás ordenando ideas, lee [qué automatizar primero en una constructora](/blog/ia-constructoras-automatizar-primero).
+
+## Un presupuesto que se fue de las manos
+
+El proyecto de Birmingham para reemplazar su sistema pasó de unos [38 millones de libras a una estimación de 90 millones, contando lo que costaría rehacerlo](https://www.cio.com/article/3831240/como-el-despliegue-del-erp-del-ayuntamiento-de-birmingham-se-convirtio-en-un-fracaso-de-48-millones-de-dolares.html). La auditoría habló de falta de experiencia propia para cuestionar a los proveedores. Una constructora mediana se protege con lo contrario: alcance escrito, un precio fijo por ese alcance y alguien que explique cada módulo sin jerga.
 
 Praxia construye este proceso para [constructoras](/industrias/constructoras/): revisa el servicio de [CRM a medida](/servicios/crm-medida/).

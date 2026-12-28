@@ -11,6 +11,7 @@ tldr:
   - "Pregunta si el proveedor atiende a estudios que litigan contra tus clientes y cómo separa la información."
   - "El contrato tiene que decir qué pasa con cada documento el día que termines la relación."
   - "Durante el servicio, el estudio debe poder ver quién abrió qué y retirar accesos en el día."
+  - "En un estudio mediano, el sistema debe limitar quién ve cada expediente y dejar registro de cada acceso."
 conversacion:
   negocio: "Estudio Cárdenas Propiedad Intelectual"
   mensajes:
@@ -41,6 +42,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Apretón de manos sobre un contrato"
+fuentes:
+  - titulo: "Barros & Errázuriz: IA con reglas de confidencialidad"
+    fuente: "Harvey"
+    url: "https://www.harvey.ai/customers/barros-errazuriz"
 ---
 
 ## Por qué una lista distinta para un estudio
@@ -106,5 +111,9 @@ Muchos estudios usan desde hace años servicios de correo, almacenamiento o mens
 ## Las barreras internas también se preguntan
 
 En una firma con varias áreas puede haber encargos que otros abogados del mismo estudio no deben ver. Pregunta si el sistema permite cerrar un expediente a un grupo, si las búsquedas y los resúmenes respetan ese cierre y si queda registro de cada acceso. Una herramienta que lee todo el archivo para responder mejor puede revelar, sin querer, la existencia de un caso reservado.
+
+## Qué exigió un estudio chileno
+
+Barros & Errázuriz descartó herramientas genéricas porque [no cumplían sus requisitos de confidencialidad, auditoría y precisión legal](https://www.harvey.ai/customers/barros-errazuriz). Es una buena lista de partida. Un estudio mediano puede pedir lo mismo por escrito: dónde se guardan los documentos, quién puede verlos, si se usan para entrenar modelos y cómo se borran. Si el proveedor del sistema no puede contestar en una página, la respuesta ya la tienes.
 
 Para seguir, lee [cómo cuidar el secreto profesional al usar IA](/blog/como-cuidar-confidencialidad-clientes-ia). Praxia construye este proceso para [estudios de abogados](/industrias/legal/): revisa el servicio de [CRM a medida](/servicios/crm-medida/).

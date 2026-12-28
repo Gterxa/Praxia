@@ -11,6 +11,7 @@ tldr:
   - "La recompra nace de la memoria: qué compró, para quién, en qué fecha, qué le gustó."
   - "El mensaje personal en el momento justo pesa más que diez correos de promoción."
   - "Los clientes más valiosos merecen una persona, no solo un mensaje automático."
+  - "Con ventas, atención y logística separadas, un sistema único permite invitar a volver con un motivo real."
 conversacion:
   negocio: "Atelier Ónix Relojería"
   mensajes:
@@ -41,6 +42,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Reloj de pulsera con correa de cuero negro"
+fuentes:
+  - titulo: "Larroudé: de línea de ayuda a canal de venta"
+    fuente: "WhatsApp Business"
+    url: "https://whatsappbusiness.com/es-la/resources/success-stories/larroude/"
 ---
 
 La recompra en una tienda online de lujo se construye con memoria y trato personal: saber qué compró cada cliente, para quién y en qué fecha, y escribirle solo cuando hay algo que de verdad le importa. Es lo que hace un buen vendedor de boutique, y lo que casi ninguna tienda online hace, porque la información queda dispersa entre pedidos, chats y la cabeza de alguien.
@@ -98,5 +103,9 @@ Así tu equipo no tiene que acordarse de cien fechas, pero cada cliente siente q
 ## Unir lo que se compró en línea y en boutique
 
 Una marca de lujo con tiendas físicas tiene media historia en cada lado. La asesora de boutique recuerda a la clienta, y la tienda en línea la trata como nueva. Con una ficha única, ambas saben qué piezas tiene, qué talla usa y qué servicio pidió. Comercial puede planificar la siguiente colección mirando qué compran juntos los clientes que vuelven, y no solo qué se vendió más.
+
+## De 3.6 % a 10.7 % en unos meses
+
+Esa fue la parte de los ingresos influida por WhatsApp que reportó [Larroudé entre marzo y agosto de 2026](https://whatsappbusiness.com/es-la/resources/success-stories/larroude/), después de unir el canal con su información de clientes. La cifra es suya y no predice la tuya. En una tienda de lujo mediana, el punto de partida es que ventas, atención y logística vean a la misma persona. Con ese sistema, la invitación a volver habla de lo que compró y no de una oferta genérica.
 
 Praxia construye este proceso para [marcas que venden en línea](/industrias/ecommerce/): revisa el servicio de [CRM a medida](/servicios/crm-medida/).

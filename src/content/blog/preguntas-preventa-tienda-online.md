@@ -11,6 +11,7 @@ tldr:
   - "Las respuestas tienen que salir de datos actuales: stock, envíos, políticas."
   - "Una pregunta frecuente sin respuesta en la ficha es una oportunidad de mejorar la ficha."
   - "Lo que no está escrito en ningún lado pasa a una persona, y después se escribe."
+  - "Con cientos de productos, el sistema contesta con la ficha real y deja la asesoría al equipo."
 conversacion:
   negocio: "Lumen Lámparas de Diseño"
   mensajes:
@@ -41,6 +42,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Lámpara colgante de ratán"
+fuentes:
+  - titulo: "Frávega: compras asistidas por WhatsApp"
+    fuente: "WhatsApp Business"
+    url: "https://whatsappbusiness.com/es-la/resources/success-stories/fravega/"
 ---
 
 Las preguntas que los clientes hacen antes de comprar en una tienda online se repiten mucho más de lo que parece, y la mayoría tiene respuesta en los datos que la tienda ya tiene. Esta guía las ordena en dos grupos: las que la atención puede responder sola, leyendo tu catálogo y tus políticas, y las que necesitan una persona. Con esa separación clara, automatizar la preventa deja de ser un salto al vacío.
@@ -104,5 +109,9 @@ Con la lista armada, el siguiente paso es que esas respuestas lleguen en minutos
 ## Quién mantiene cada respuesta
 
 En una marca con varios equipos, la respuesta sobre materiales la conoce producto; la del envío, logística; la de cuotas, finanzas. Asigna a cada tema un responsable y una fecha de revisión. Cuando logística cambia de courier, actualiza un solo lugar y la web, el chat y las tiendas responden lo mismo. La gerencia puede ver qué pregunta creció este mes, muchas veces la primera señal de un problema.
+
+## La pregunta que decide la compra
+
+Frávega, en Argentina, puso asesoría de compra por WhatsApp y reportó [11 veces más ingresos por ese canal y 70 % menos espera que por teléfono](https://whatsappbusiness.com/es-la/resources/success-stories/fravega/). La gente quería resolver una duda antes de pagar un electrodoméstico. En una tienda mediana, el sistema puede contestar medidas, compatibilidad, garantía y envío con la ficha del producto, y dejar para tu equipo las comparaciones que necesitan experiencia.
 
 Para seguir, lee [cómo responder DMs de Instagram fuera de horario](/blog/responder-dms-instagram-fuera-horario). Lo construimos a medida para [marcas que venden en línea](/industrias/ecommerce/), dentro de nuestro servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

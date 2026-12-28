@@ -11,6 +11,7 @@ tldr:
   - "La frecuencia cambia poco el costo; las alertas en tiempo real lo cambian más."
   - "Poder preguntarle al reporte por WhatsApp es una pieza aparte, muy útil para dueños que no abren tableros."
   - "Un reporte que nadie lee es caro a cualquier precio: se diseña desde las decisiones que tomas."
+  - "Con varias fuentes de venta, el valor está en un sistema que las lea todas con la misma regla."
 conversacion:
   negocio: "Norte Sur Sneakers"
   mensajes:
@@ -44,6 +45,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Zapatillas blancas dentro de su caja"
+fuentes:
+  - titulo: "El ERP de Birmingham y sus sobrecostos, según los auditores"
+    fuente: "Computer Weekly"
+    url: "https://www.computerweekly.com/news/366619557/Auditor-2026-till-Birmingham-recovers-from-botched-Oracle-project"
 ---
 
 Un reporte automático de ventas para una tienda online puede ser un correo con tres cifras o un sistema que cruza ventas, pagos, envíos, devoluciones y anuncios y te deja hacerle preguntas por WhatsApp. El costo depende de dónde estés entre esos dos extremos. Para entender una propuesta, mira cuántas fuentes se juntan, si se cruzan entre sí, qué alertas incluye y cómo lo vas a consultar.
@@ -99,5 +104,9 @@ Para ver cómo se arma en la práctica, lee [cómo armar un reporte diario de ve
 ## Un reporte para cada área, con las mismas cifras
 
 En una marca mediana, marketing mira ventas brutas, finanzas ventas cobradas y operaciones pedidos despachados. Las reuniones se van en discutir cuál es la correcta. La parte más valiosa del proyecto es acordar esas definiciones una vez y que todos los reportes salgan de la misma base. Inclúyelo en el alcance como un entregable, porque define la calidad de todo lo que venga después.
+
+## El reporte manual también tiene un precio
+
+Los auditores de Birmingham vieron cómo un cambio de sistema mal llevado [dejó a la ciudad con sobrecostos y años de corrección](https://www.computerweekly.com/news/366619557/Auditor-2026-till-Birmingham-recovers-from-botched-Oracle-project), y buena parte del trabajo volvió a hacerse a mano. Tu caso es más simple. En una tienda mediana, suma las horas de quien arma el reporte y las decisiones que llegaron tarde. Un sistema que lee tienda, pasarela y anuncios vale la pena si reemplaza ese trabajo y no lo duplica.
 
 Para verlo conectado con las demás áreas, revisa lo que construimos para [marcas que venden en línea](/industrias/ecommerce/) y el servicio de [integración de sistemas](/servicios/integracion-sistemas/).

@@ -11,6 +11,7 @@ tldr:
   - "Cada tratamiento tiene su propio tiempo de aviso: no todas las indicaciones van el día anterior."
   - "El mensaje es una lista corta y concreta, no un documento largo."
   - "Las indicaciones las define tu profesional; se automatiza que lleguen a tiempo."
+  - "Con muchos tratamientos distintos, el sistema envía la indicación correcta según servicio, fecha y sede."
 conversacion:
   negocio: "Sol de Seda Estética"
   mensajes:
@@ -41,6 +42,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Paciente con gafas protectoras durante un tratamiento láser"
+fuentes:
+  - titulo: "Tecnología móvil para preparar a pacientes antes de una colonoscopia"
+    fuente: "PLOS ONE"
+    url: "https://doi.org/10.1371/journal.pone.0248679"
 ---
 
 Las indicaciones antes de un tratamiento llegan a tiempo cuando se envían por WhatsApp en el momento que cada tratamiento pide, en un mensaje corto con la lista concreta de lo que la clienta tiene que hacer y no hacer, y con la posibilidad de preguntar. Así la clienta llega preparada, la profesional no tiene que reprogramar y la cabina no queda vacía.
@@ -99,5 +104,9 @@ Para armar este flujo, junta con tu profesional la lista de tratamientos y, para
 ## Las mismas indicaciones en todos los locales
 
 En una cadena, dos profesionales pueden dar recomendaciones distintas para el mismo tratamiento. La dirección médica debería aprobar un texto por tratamiento y revisarlo cada cierto tiempo. Cuando una paciente avisa que no cumplió, la decisión es de la profesional y conviene registrar el motivo. Si ocurre seguido con una indicación, probablemente se explica mal o llega tarde, y se corrige una vez para todas las sedes.
+
+## Hay evidencia de que preparar por mensaje ayuda
+
+Una revisión publicada en PLOS ONE reunió [diez ensayos con 3,383 pacientes que recibieron mensajes o apps antes de una colonoscopia y encontró mejor preparación, aunque con evidencia de baja calidad](https://doi.org/10.1371/journal.pone.0248679). No es un tratamiento estético, pero el problema es el mismo: la persona olvida qué debía evitar. En un medspa mediano, el sistema envía la indicación correcta según el servicio y la fecha, y confirma que la leyó.
 
 Mira qué construimos para [centros de bienestar con varias sedes](/industrias/wellness/) y cómo funciona nuestro servicio de [automatización del trabajo administrativo](/servicios/automatizacion-back-office/).

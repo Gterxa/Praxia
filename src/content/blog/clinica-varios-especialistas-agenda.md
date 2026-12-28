@@ -11,6 +11,7 @@ tldr:
   - "Cada especialista tiene sus reglas: qué atiende, cuánto dura cada cita, en qué sedes y qué días."
   - "Cuando un especialista está lleno, se ofrece otro de la misma especialidad o la lista de espera."
   - "La ocupación pareja entre especialistas es tan importante como la ocupación total."
+  - "Con muchos especialistas, solo un sistema puede cruzar duración, equipo, consultorio y seguro."
 conversacion:
   negocio: "Centro Médico Panorama"
   mensajes:
@@ -42,7 +43,12 @@ faq:
   - pregunta: "¿Se puede limitar qué atiende cada especialista?"
     respuesta: "Sí. Si un dermatólogo no ve pacientes pediátricos o un traumatólogo solo ve columna, se configura para que no se le asignen citas que no atiende."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Pasillo de una clínica con puertas dobles al fondo"
+fuentes:
+  - titulo: "Vitaldent: citas y recordatorios por WhatsApp"
+    fuente: "WhatsApp Business"
+    url: "https://whatsappbusiness.com/es-la/resources/success-stories/vitaldent/"
 ---
 
 ## El problema de las clínicas grandes
@@ -88,5 +94,9 @@ Empieza por una especialidad con varios profesionales y una sola sede. Carga sus
 ## Lo que recepción deja de hacer
 
 Recepción deja de ser un directorio humano. Ya no tiene que recordar quién ve qué ni en qué sede: eso está en las reglas. Puede concentrarse en los pacientes que no saben qué necesitan, en los casos que no encajan en ninguna regla y en la atención presencial, que es donde una persona marca la diferencia.
+
+## 390 clínicas con el mismo canal
+
+Vitaldent coordina citas de 390 clínicas dentales en España y reportó [70 % menos carga operativa que con mensajes de texto](https://whatsappbusiness.com/es-la/resources/success-stories/vitaldent/). Lo publicó junto con Meta. Una clínica mediana tiene menos sedes, pero más variedad: especialidades, equipos, consultorios compartidos. Por eso el sistema debe conocer las reglas de cada agenda. Si trata a neurología como a medicina general, llena el calendario y vacía la sala.
 
 Te puede servir la [checklist de agenda por WhatsApp](/blog/checklist-agenda-whatsapp-clinica). Mira qué construimos para [clínicas privadas](/industrias/clinicas/) y cómo funciona nuestro servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

@@ -11,6 +11,7 @@ tldr:
   - "Fotos con fecha y hora, personal, avance por partida, materiales e incidencias: eso es lo mínimo."
   - "El parte tiene que alimentar la valorización y el informe al cliente sin copiar datos."
   - "Si tienes varias obras, lo que más vale es el resumen diario de todas en un solo lugar."
+  - "Para una empresa con varias obras, el software debe funcionar en el celular del maestro y en la reunión de gerencia."
 conversacion:
   negocio: "Constructora Quiroz Benavente"
   mensajes:
@@ -36,6 +37,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Dos trabajadores con casco conversando en una obra"
+fuentes:
+  - titulo: "Construction Disconnected: en qué se va el tiempo en obra"
+    fuente: "Autodesk y FMI"
+    url: "https://www.autodesk.com/blogs/construction/construction-disconnected-fmi-report/"
 ---
 
 ## Lo que buscas cuando buscas un software de parte diario
@@ -82,5 +87,9 @@ Si llevas una sola obra y estás ahí todos los días, todavía puedes con una l
 ## Preguntas adicionales para una empresa con varias obras
 
 Antes de elegir, confirma cinco cosas: si compara obras entre sí, si respeta tus códigos de partida, si maneja permisos por obra y por cargo, si entrega los datos a tu contabilidad sin volver a digitarlos y si funciona cuando la obra se queda sin señal. Pregunta también de quién es la información el día que dejes de usarlo y en qué formato te la devuelven.
+
+## Con qué criterio elegirlo
+
+Si el personal de obra pasa [más de 14 horas por semana en tareas no productivas](https://www.autodesk.com/blogs/construction/construction-disconnected-fmi-report/), un software que agrega otra pantalla que llenar empeora el problema. Antes de elegir, pide que el maestro registre un día real delante de ti. En una constructora mediana, el buen sistema toma lo que ya se hace, audio, foto o mensaje, y lo convierte en avance, consumo y horas sin volver a digitar.
 
 Te puede servir [de qué depende el costo del control de obra digital](/blog/cuanto-cuesta-control-obra-digital). Para verlo conectado con las demás áreas, revisa lo que construimos para [constructoras](/industrias/constructoras/) y el servicio de [integración de sistemas](/servicios/integracion-sistemas/).

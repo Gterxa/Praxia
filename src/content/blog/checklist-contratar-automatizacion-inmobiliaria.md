@@ -10,6 +10,7 @@ tldr:
   - "Ese miedo se desarma con papeles: alcance, contrato, factura y soporte por escrito."
   - "Los datos de tus clientes y tus conversaciones tienen que ser tuyos, siempre."
   - "Pide ver el sistema funcionando con tus propiedades antes de que hable con un cliente."
+  - "Para una empresa con varias áreas, el contrato debe aclarar de quién es el sistema, el código y los datos."
 conversacion:
   negocio: "Monte Azul Realty"
   mensajes:
@@ -40,6 +41,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Hombre de negocios firmando un documento en su escritorio"
+fuentes:
+  - titulo: "Cómo fracasó el despliegue del ERP del Ayuntamiento de Birmingham"
+    fuente: "CIO"
+    url: "https://www.cio.com/article/3831240/como-el-despliegue-del-erp-del-ayuntamiento-de-birmingham-se-convirtio-en-un-fracaso-de-48-millones-de-dolares.html"
 ---
 
 Antes de contratar automatización para tu inmobiliaria, pide por escrito qué incluye, de quién son los datos, qué responde la IA y qué deriva, qué soporte tienes después y qué pasa si cambias de proveedor. Si un proveedor no responde esto con claridad, ya tienes tu respuesta.
@@ -102,5 +107,9 @@ Antes de este checklist, revisa si tu operación está lista con el [checklist p
 ## Si la van a usar ventas, legal y finanzas
 
 Agrega estos puntos a la propuesta: qué ve y qué puede cambiar cada área, quién aprueba un descuento o una devolución, cómo se registra cada cambio de precio y qué pasa con tu sistema contable. Pide una prueba con una operación real de principio a fin, desde el lead hasta el cobro de una cuota. Ahí se nota si la herramienta fue pensada para una empresa o para un asesor.
+
+## Lo que pasa sin alguien que cuestione al proveedor
+
+La auditoría del sistema que falló en Birmingham dice que el ayuntamiento [no tenía experiencia interna para evaluar y cuestionar a quienes lo implementaban](https://www.cio.com/article/3831240/como-el-despliegue-del-erp-del-ayuntamiento-de-birmingham-se-convirtio-en-un-fracaso-de-48-millones-de-dolares.html). Una inmobiliaria mediana tampoco suele tenerla, y no hace falta contratarla: basta con exigir que todo se explique sin jerga, que el alcance esté escrito, que el código y los datos queden a tu nombre, y que haya una prueba con tu equipo antes de pagar el total.
 
 Para verlo conectado con las demás áreas, revisa lo que construimos para [inmobiliarias](/industrias/inmobiliarias/) y el servicio de [sistema integral a medida](/servicios/sistema-integral-medida/).

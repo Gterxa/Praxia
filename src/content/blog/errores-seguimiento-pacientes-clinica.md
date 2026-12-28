@@ -11,6 +11,7 @@ tldr:
   - "Insistir más de dos veces hace que bloqueen el número de la clínica, y con eso se pierden también los recordatorios."
   - "El diagnóstico no va en el mensaje: el celular del paciente lo pueden ver otras personas."
   - "Si las respuestas no tienen un responsable en la clínica, el seguimiento genera expectativas que nadie cumple."
+  - "En una clínica mediana, el sistema asigna cada respuesta de un paciente a una persona y a un plazo."
 conversacion:
   negocio: "Clínica Urológica Delta"
   mensajes:
@@ -41,6 +42,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Enfermera hablando por teléfono frente a su laptop"
+fuentes:
+  - titulo: "Mensajes automáticos después del alta hospitalaria"
+    fuente: "JAMA Network Open"
+    url: "https://doi.org/10.1001/jamanetworkopen.2022.38293"
 ---
 
 ## Error 1: el mensaje genérico
@@ -92,5 +97,9 @@ En muchas clínicas, todo el seguimiento vive en la cabeza o en la libreta de un
 ## Error 8: tres áreas escribiéndole al mismo paciente
 
 Laboratorio avisa un resultado, la especialidad recuerda un control y marketing manda una campaña, todo el mismo día. Cada mensaje tiene sentido por separado y juntos cansan. En una clínica con varias áreas hace falta una regla común: un historial único de mensajes por paciente, prioridad para lo asistencial y un límite para lo comercial. Con eso el paciente siente que le habla una sola clínica.
+
+## Un seguimiento que sí escuchaba
+
+En el estudio publicado en JAMA Network Open, los pacientes que recibieron mensajes después del alta [tuvieron menos reingresos y visitas a urgencias en 30 días](https://doi.org/10.1001/jamanetworkopen.2022.38293). La clave no era el mensaje, sino que alguien leía la respuesta. En una clínica mediana, el error es mandar y olvidar. El sistema debe asignar cada respuesta que necesita atención a una persona, con un plazo, y marcar las que nadie abrió.
 
 Praxia construye este proceso para [clínicas privadas](/industrias/clinicas/): revisa el servicio de [CRM a medida](/servicios/crm-medida/).

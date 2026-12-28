@@ -11,6 +11,7 @@ tldr:
   - "Valorización y planilla salen de los mismos días trabajados: deben cuadrar entre sí."
   - "Las observaciones abiertas del mes anterior se cierran antes de presentar el nuevo."
   - "El cierre también es el momento de mirar los vencimientos del mes que empieza."
+  - "Una contratista mediana cierra el mes a tiempo cuando el sistema junta tareo, equipos, almacén y combustible."
 conversacion:
   negocio: "Mantenimiento de Fajas Toquepala"
   mensajes:
@@ -36,6 +37,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Persona con calculadora y laptop revisando cuentas"
+fuentes:
+  - titulo: "Cómo una hoja de cálculo dejó fuera 15,841 resultados en Inglaterra"
+    fuente: "The Guardian"
+    url: "https://www.theguardian.com/politics/2020/oct/05/how-excel-may-have-caused-loss-of-16000-covid-tests-in-england"
 ---
 
 ## Cómo usar este checklist
@@ -93,5 +98,9 @@ Revisa también [automatizar las valorizaciones mineras](/blog/automatizar-valor
 ## El cierre de varias unidades a la vez
 
 Con varias operaciones, el cierre de la empresa termina cuando termina la última. Ayuda un calendario único con la fecha interna de cada entregable por unidad y un semáforo que muestre quién va atrasado. Administración no debería descubrir el día 30 que falta el parte de una guardia del día 12. Si cada parte se revisa al día siguiente, el cierre queda en sumar y confirmar.
+
+## Cuando el cierre depende de una hoja de cálculo
+
+En 2020, la autoridad de salud de Inglaterra dejó fuera de su reporte 15,841 casos porque [los archivos de los laboratorios se cargaban en Excel y el formato se quedó sin filas](https://www.theguardian.com/politics/2020/oct/05/how-excel-may-have-caused-loss-of-16000-covid-tests-in-england). Nadie se equivocó al contar: falló la herramienta. Una contratista mediana que cierra el mes juntando hojas de tareo, equipos, almacén y combustible corre un riesgo parecido. Un sistema único avisa cuando falta un parte, en lugar de cerrar con un hueco que nadie vio.
 
 Mira qué construimos para [contratistas mineras](/industrias/mineria/) y cómo funciona nuestro servicio de [integración de sistemas](/servicios/integracion-sistemas/).

@@ -11,6 +11,7 @@ tldr:
   - "Cada lead necesita etapa, responsable y fecha de próximo contacto, visibles para el gerente."
   - "El mensaje correcto depende de la etapa: no se le escribe igual a quien probó el auto que a quien solo preguntó el precio."
   - "La automatización hace los mensajes de rutina y avisa al vendedor cuando hay interés real."
+  - "En una concesionaria mediana, el sistema programa el siguiente contacto y avisa al jefe si nadie lo hizo."
 conversacion:
   negocio: "Concesionaria Valle Sagrado Motors"
   mensajes:
@@ -41,6 +42,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Vendedor entregando las llaves de un auto"
+fuentes:
+  - titulo: "Kavak: calificar compradores desde el primer mensaje"
+    fuente: "WhatsApp Business"
+    url: "https://whatsappbusiness.com/es-la/resources/success-stories/kavak/"
 ---
 
 El seguimiento de leads en una concesionaria funciona cuando cada lead tiene vendedor, etapa y fecha de próximo contacto, y los mensajes de rutina salen solos. El vendedor entra cuando el comprador responde con interés o cuando hay que negociar.
@@ -86,5 +91,9 @@ La automatización registra cada lead con su etapa y su vendedor, programa los m
 ## Una definición común de cada etapa para todas las sedes
 
 Si para un local «cotizado» significa enviar un precio y para otro haber evaluado el crédito, el embudo del grupo no se puede sumar. Conviene escribir qué debe cumplirse para pasar de etapa y aplicarlo igual en todas partes. Con eso, la gerencia proyecta ventas con más criterio, compras decide qué modelos pedir y finanzas anticipa los desembolsos de los bancos.
+
+## Qué hace distinto un seguimiento con sistema
+
+Kavak llegó a [que uno de cada tres compradores que le escribía desde un anuncio pasara calificado a ventas](https://whatsappbusiness.com/es-la/resources/success-stories/kavak/) porque nadie esperaba a que un vendedor se desocupara. El seguimiento funciona igual: depende de que ocurra siempre, no de la buena memoria. En una concesionaria mediana, el sistema programa el siguiente contacto según lo que dijo el cliente y le avisa al jefe de ventas cuando una cotización se queda quieta.
 
 Para seguir, lee [errores en el seguimiento de leads de autos](/blog/errores-seguimiento-leads-autos). El alcance de este trabajo está en la página para [concesionarias](/industrias/concesionarias/) y en la de [CRM a medida](/servicios/crm-medida/).

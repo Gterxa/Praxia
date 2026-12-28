@@ -11,6 +11,7 @@ tldr:
   - "Cada observación de la mina reinicia la espera: el sustento completo es lo que más acelera."
   - "Ten una persona responsable de cada valorización hasta que el dinero llega."
   - "Registra cuánto tarda cada tramo para saber dónde se te va el tiempo."
+  - "Con varias minas como clientes, el sistema muestra qué valorización está observada, aprobada o por facturar."
 conversacion:
   negocio: "Servicios de Voladura Ayacucho"
   mensajes:
@@ -36,6 +37,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Camión minero reflejado en el agua"
+fuentes:
+  - titulo: "Obras paralizadas en el Perú y sus causas"
+    fuente: "La República, con datos de la Contraloría"
+    url: "https://larepublica.pe/economia/2025/09/18/obras-paralizadas-superan-los-s44000-millones-en-el-peru-a-junio-del-2025-hnews-1199736"
 ---
 
 ## Dónde se va el tiempo
@@ -83,5 +88,9 @@ Revisa también los [errores que retrasan las valorizaciones mineras](/blog/erro
 ## Lo que finanzas necesita saber antes del pago
 
 Mientras la valorización está en revisión, la empresa sigue pagando planilla, combustible y repuestos. Por eso finanzas necesita ver, por contrato, cuánto está valorizado, cuánto observado, cuánto facturado y la fecha esperada de cobro. Con esa proyección se decide a tiempo si hace falta financiamiento. Y operaciones entiende por qué un sustento incompleto en una guardia termina afectando la caja de toda la empresa.
+
+## La plata detenida también tiene causas documentadas
+
+Fuera de la minería hay un dato que ayuda a comparar. Entre las obras públicas paralizadas del Perú, la Contraloría identificó como primera causa [los incumplimientos contractuales, con 25.1 %, por delante de la falta de recursos, con 21.3 %](https://larepublica.pe/economia/2025/09/18/obras-paralizadas-superan-los-s44000-millones-en-el-peru-a-junio-del-2025-hnews-1199736). Muchas trabas de cobro también nacen del contrato y del sustento, no de la caja del cliente. Una contratista mediana que registra partes, conformidades y observaciones en un sistema puede mostrar qué está listo y quién tiene pendiente firmar.
 
 Mira qué construimos para [contratistas mineras](/industrias/mineria/) y cómo funciona nuestro servicio de [sistema integral a medida](/servicios/sistema-integral-medida/).

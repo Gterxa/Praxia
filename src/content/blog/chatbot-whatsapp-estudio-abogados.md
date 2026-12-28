@@ -11,6 +11,7 @@ tldr:
   - "Su trabajo es ordenar: qué materia, dónde, qué tan urgente y con quién agendar."
   - "Cualquier pregunta jurídica recibe la misma respuesta: lo evalúa un abogado en la consulta."
   - "El abogado llega a la primera reunión sabiendo de qué se trata y con los papeles a la vista."
+  - "Con varias áreas, el chatbot necesita un sistema que derive bien y avise de una urgencia."
 conversacion:
   negocio: "Estudio Rivas Núñez Abogados"
   mensajes:
@@ -44,6 +45,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Abogado trabajando en su laptop junto a una estatua de la justicia"
+fuentes:
+  - titulo: "Informe Legal Trends: 500 estudios puestos a prueba"
+    fuente: "Clio"
+    url: "https://www.clio.com/about/press/clio-latest-legal-trends-report/"
 ---
 
 ## Cuándo un estudio necesita un chatbot
@@ -108,5 +113,9 @@ Antes de encenderlo, cada abogado le escribe al chatbot como si fuera un cliente
 ## En un estudio con varias áreas de práctica
 
 El mismo mensaje puede interesar a dos áreas: un despido con acuerdo de confidencialidad toca laboral y corporativo. El asistente ordena la consulta, pero la regla de reparto la deciden los socios: quién la recibe, en cuánto tiempo responde y qué pasa si no lo hace. Con ese registro, la firma ve qué áreas reciben más demanda de la que atienden y cuántas consultas se derivan entre equipos.
+
+## Lo que un cliente quiere saber y casi nadie dice
+
+En la prueba de Clio, entre los estudios que sí contestaron el correo, [solo el 18 % explicó los siguientes pasos o el costo](https://www.clio.com/about/press/clio-latest-legal-trends-report/). Eso es justo lo que un chatbot bien hecho puede cubrir sin dar asesoría: cómo es la primera consulta, cuánto dura, qué llevar. En un estudio mediano, el sistema responde esa parte, reconoce una urgencia y le pasa el caso al área que corresponde con los datos ya tomados.
 
 Lo construimos a medida para [estudios de abogados](/industrias/legal/), dentro de nuestro servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

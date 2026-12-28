@@ -11,6 +11,7 @@ tldr:
   - "El chatbot tiene que leer tu inventario, no repetir un texto fijo."
   - "Las tres conversaciones de una concesionaria (nuevos, seminuevos, taller) necesitan caminos distintos."
   - "Precio final, descuentos y crédito pasan siempre al vendedor."
+  - "Un grupo con varias marcas necesita que el chatbot lea su sistema de stock y precios, no un texto fijo."
 conversacion:
   negocio: "Andes Motor Group"
   mensajes:
@@ -44,6 +45,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Sedán negro en el salón de una concesionaria"
+fuentes:
+  - titulo: "Stellantis: calificación de interesados con IA"
+    fuente: "WhatsApp Business"
+    url: "https://whatsappbusiness.com/es-la/resources/success-stories/stellantis/"
 ---
 
 Un chatbot de WhatsApp para concesionaria tiene que conocer tu inventario real, distinguir si el cliente busca nuevo, seminuevo o taller, preguntar forma de pago y parte de pago, y agendar la prueba de manejo. Un menú de botones que no entiende «¿lo tienen en azul?» hace que el comprador escriba a otra tienda.
@@ -99,5 +104,9 @@ El gerente ve cuántas consultas entraron, de qué canal y cuántas terminaron e
 ## En un grupo con varias marcas o empresas
 
 El cliente escribe por un auto y no sabe que la marca pertenece a una razón social y el taller a otra. El asistente debe entenderlo y derivar bien, con el inventario y las políticas de cada empresa. Conviene que el cliente tenga una ficha única en el grupo: quien compró en una marca y hace servicio en otra es el mismo, y tratarlo como desconocido desperdicia una relación.
+
+## De un menú rígido a una conversación útil
+
+Stellantis, fabricante de Jeep, tenía en WhatsApp un menú que mandaba cualquier pregunta técnica a una persona. Al cambiarlo por un asistente con IA, reportó que [los pases a ventas bien calificados subieron de 30 % a 58 %, con menos de 1 % de errores en datos concretos](https://whatsappbusiness.com/es-la/resources/success-stories/stellantis/). En una concesionaria mediana, eso exige que el sistema lea versiones, stock y precios vigentes. Sin esa conexión, el chatbot vuelve a ser un menú.
 
 Te puede servir [cuánto cuesta un chatbot para concesionaria](/blog/cuanto-cuesta-chatbot-concesionaria). Para verlo conectado con las demás áreas, revisa lo que construimos para [concesionarias](/industrias/concesionarias/) y el servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

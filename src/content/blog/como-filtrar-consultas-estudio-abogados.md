@@ -11,6 +11,7 @@ tldr:
   - "La pregunta por plazos es la que detecta urgencias que no se pueden dejar para el lunes."
   - "A quien no es del estudio se le responde con una orientación útil, no con un silencio."
   - "El filtro no decide si el caso es bueno: eso lo decide el abogado en la consulta."
+  - "Con muchas consultas al día, el sistema filtra por materia, urgencia y conflicto de interés."
 conversacion:
   negocio: "Estudio Aguilar Consumo y Seguros"
   mensajes:
@@ -41,6 +42,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Abogada trabajando en su oficina con plantas y estantes"
+fuentes:
+  - titulo: "Kavak: calificar compradores desde el primer mensaje"
+    fuente: "WhatsApp Business"
+    url: "https://whatsappbusiness.com/es-la/resources/success-stories/kavak/"
 ---
 
 ## Por qué filtrar
@@ -104,5 +109,9 @@ Las primeras semanas, revisa qué consultas se derivaron a otra materia por erro
 ## El filtro de conflicto de interés
 
 En una firma con muchos clientes, falta una sexta pregunta: contra quién es el caso. Con el nombre de la contraparte, el estudio busca en su base de clientes y expedientes antes de que alguien escuche los detalles. La búsqueda puede ser automática, pero la decisión le corresponde a un socio. Guardar el resultado de cada revisión sirve además como respaldo si más adelante surge un cuestionamiento.
+
+## Filtrar no es ignorar
+
+Kavak, que vende autos usados, dejó que un asistente conversara primero y logró que [uno de cada tres interesados llegara calificado a su equipo](https://whatsappbusiness.com/es-la/resources/success-stories/kavak/). Los demás también recibieron respuesta. Un estudio mediano necesita lo mismo: el sistema pregunta materia, urgencia y contraparte, detecta un posible conflicto de interés y, si el caso no es para ustedes, lo dice con respeto en lugar de dejar el mensaje en visto.
 
 Para verlo conectado con las demás áreas, revisa lo que construimos para [estudios de abogados](/industrias/legal/) y el servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

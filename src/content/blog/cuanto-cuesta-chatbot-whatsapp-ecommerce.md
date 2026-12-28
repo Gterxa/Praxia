@@ -11,6 +11,7 @@ tldr:
   - "La conexión con tu catálogo y tus pedidos es lo que más trabajo lleva, y también lo que más valor da."
   - "WhatsApp cobra por conversación según sus propias reglas; ese costo crece con tu volumen."
   - "El mantenimiento importa: sin ajustes, un chatbot de tienda se desactualiza con cada temporada."
+  - "En una tienda mediana, pagas sobre todo por conectar el chatbot al sistema de pedidos y stock."
 conversacion:
   negocio: "Nido Kids Ropa Orgánica"
   mensajes:
@@ -41,6 +42,13 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Ropa de bebé doblada en una maleta"
+fuentes:
+  - titulo: "TXC: atención al cliente automática en una marca de moda"
+    fuente: "WhatsApp Business"
+    url: "https://whatsappbusiness.com/es-la/resources/success-stories/txc/"
+  - titulo: "Precios de la Plataforma de WhatsApp Business"
+    fuente: "Meta"
+    url: "https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing"
 ---
 
 Un chatbot de WhatsApp para una tienda online puede ser cosas muy distintas, y por eso su costo varía tanto. Lo que más mueve el precio es si el bot solo muestra menús o entiende lo que el cliente escribe, si lee tu stock y tus pedidos en el momento, cuántas conversaciones maneja al mes y quién lo mantiene al día.
@@ -101,5 +109,9 @@ En Praxia el precio sale del diagnóstico, después de ver tus conversaciones y 
 ## Cuánto depende de tus sistemas y no del chat
 
 Para una marca con volumen, la conversación es la parte pequeña. La inversión está en leer con seguridad la tienda, el almacén, el courier y el sistema de facturación, y en mantener esas conexiones cuando alguno cambia. Haz una lista de tus sistemas, con quién los administra y si permiten conexión. Con ese inventario, las propuestas que recibas serán comparables y tendrán menos sorpresas.
+
+## Qué hay detrás de un buen resultado
+
+TXC atribuye a su asistente [más de 1,400 horas menos de espera para sus clientes](https://whatsappbusiness.com/es-la/resources/success-stories/txc/) durante la prueba. Para lograrlo tuvo que leer pedidos, no solo contestar con frases hechas. Esa conexión explica la mayor parte del precio. En una tienda mediana, pide que la propuesta separe el sistema, la integración con tu tienda y [los mensajes que factura Meta](https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing), para comparar lo mismo con lo mismo.
 
 Mira qué construimos para [marcas que venden en línea](/industrias/ecommerce/) y cómo funciona nuestro servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

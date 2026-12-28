@@ -11,6 +11,7 @@ tldr:
   - "Casi todo lo que piden ya existe en tu empresa; el trabajo está en juntarlo y ordenarlo."
   - "Los documentos vencidos son la causa más común de observaciones."
   - "La renovación debería ser actualizar, no empezar de cero."
+  - "Una contratista mediana responde la homologación con lo que ya está en su sistema, sin pedir papeles área por área."
 conversacion:
   negocio: "Geotecnia y Sondajes del Sur"
   mensajes:
@@ -36,6 +37,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Archivadores ordenados sobre una mesa"
+fuentes:
+  - titulo: "Las Bambas digitaliza su sistema de seguridad y homologa a sus contratistas"
+    fuente: "Energiminas"
+    url: "https://energiminas.com/2023/02/24/las-bambas-culminara-digitalizacion-de-su-sistema-de-seguridad-y-salud-ocupacional-en-2024"
 ---
 
 ## Qué es y por qué te frena
@@ -82,5 +87,9 @@ La carpeta maestra puede mantenerse sola: cuando cierras un contrato, la constan
 ## Un expediente vivo para toda la empresa
 
 Una contratista que atiende a varias mineras pasa por varias homologaciones, muchas con los mismos documentos. Conviene mantener un expediente único con vigencias y un responsable por bloque: legal los poderes, finanzas los estados financieros, seguridad los indicadores y operaciones la experiencia. Cuando llega una invitación, se arma el paquete con lo vigente y se ve al instante qué hay que renovar antes de la fecha límite.
+
+## Los números de una homologación real
+
+Cuando Las Bambas presentó su proceso, [304 contratistas habían sido evaluadas, 43 % seguía en trámite y 6 % tenía la constancia](https://energiminas.com/2023/02/24/las-bambas-culminara-digitalizacion-de-su-sistema-de-seguridad-y-salud-ocupacional-en-2024). Llegar preparado marca la diferencia. Una contratista mediana gana tiempo si responde el cuestionario con información que ya está en su sistema: planilla, SCTR, capacitaciones, equipos y estadísticas de seguridad, en lugar de pedirlas área por área cuando corre el plazo.
 
 Lee también [cómo responder licitaciones mineras a tiempo](/blog/responder-licitaciones-mineras-tiempo). Para verlo conectado con las demás áreas, revisa lo que construimos para [contratistas mineras](/industrias/mineria/) y el servicio de [CRM a medida](/servicios/crm-medida/).

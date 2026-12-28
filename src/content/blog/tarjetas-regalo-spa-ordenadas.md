@@ -11,6 +11,7 @@ tldr:
   - "Un código único por tarjeta, registrado en un solo lugar, evita confusiones y fraudes."
   - "Quien recibe el regalo necesita que le expliquen cómo reservar; si no, la tarjeta queda en un cajón."
   - "El aviso antes de vencer evita reclamos y convierte el regalo en una visita."
+  - "Con varias sedes, la tarjeta de regalo necesita un sistema que muestre saldo y vencimiento en cualquiera de ellas."
 conversacion:
   negocio: "Magnolia Spa Urbano"
   mensajes:
@@ -44,6 +45,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Sobre de papel kraft con ramas de eucalipto"
+fuentes:
+  - titulo: "Multa a una tienda por departamentos por no entregar compras hechas en internet"
+    fuente: "Diario Oficial El Peruano"
+    url: "https://elperuano.pe/noticia/120521-indecopi-sanciona-demoras-en-la-entrega-de-productos-vendidos-por-internet"
 ---
 
 Las tarjetas de regalo de un spa se ordenan con un principio simple: un código único por tarjeta, registrado en un solo lugar, que se consulta al reservar. A partir de ahí, el resto se automatiza: la venta por WhatsApp, el mensaje a quien recibe el regalo explicando cómo reservar, el aviso antes del vencimiento y la validación del código cuando se usa.
@@ -100,5 +105,9 @@ Para que las tarjetas de diciembre no saturen tu agenda de enero, lee [cómo lle
 ## Vendida en una sede, usada en otra
 
 Es lo natural para quien regala y un dolor de cabeza para administración. El código debe validarse en cualquier local y quedar anulado al instante en todos. Finanzas necesita saber cuánto hay vendido y pendiente de uso, porque es servicio que la empresa todavía debe. También conviene acordar a qué sede corresponde el ingreso: a la que vendió, a la que atendió o a una regla de reparto.
+
+## Dinero cobrado que hay que poder rastrear
+
+En 2021, Indecopi multó a una tienda por departamentos que [incumplió la orden de entregar compras ya pagadas y con la fecha vencida](https://elperuano.pe/noticia/120521-indecopi-sanciona-demoras-en-la-entrega-de-productos-vendidos-por-internet). Una tarjeta de regalo es lo mismo, un servicio pagado que alguien reclamará meses después. En un spa mediano, el sistema debe reconocer el código en cualquier sede, mostrar el saldo y el vencimiento, y avisar cuánto queda por atender.
 
 Praxia construye este proceso para [centros de bienestar con varias sedes](/industrias/wellness/): revisa el servicio de [automatización del trabajo administrativo](/servicios/automatizacion-back-office/).

@@ -10,6 +10,7 @@ tldr:
   - "Lo primero son los datos: catálogo, stock y políticas, al día y por escrito."
   - "Tus canales tienen que ser de empresa, no el número personal del dueño."
   - "Define antes qué vas a medir, o no vas a saber si valió la pena."
+  - "Una tienda mediana revisa catálogo, stock y devoluciones antes de conectar cualquier sistema."
 conversacion:
   negocio: "Tinta Fina Papelería de Autor"
   mensajes:
@@ -40,6 +41,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Cuaderno, lápices y clips de colores sobre una mesa"
+fuentes:
+  - titulo: "Lidl abandona un proyecto SAP de 500 millones de euros"
+    fuente: "Computer Weekly"
+    url: "https://www.computerweekly.com/news/252446965/Lidl-dumps-500m-SAP-project"
 ---
 
 Antes de automatizar cualquier parte de tu tienda online, conviene revisar que la base esté ordenada: datos del catálogo, políticas escritas, canales de empresa, una persona que reciba lo que se deriva, tus preguntas más frecuentes y una forma de medir el resultado. Si la base está desordenada, la automatización solo hace que el desorden vaya más rápido. Estos son veinte puntos agrupados en cinco bloques.
@@ -112,5 +117,9 @@ Para conocer los errores que conviene evitar, lee [errores al automatizar la ate
 ## Bloque 6: las áreas detrás de la tienda
 
 Si tu marca ya tiene almacén, finanzas, compras y atención, revisa los puntos donde se pasan el pedido. Quién descuenta el stock y en qué momento. Cómo se entera finanzas de una devolución. Qué hace atención cuando el courier pierde un paquete. Con qué código llama cada área al mismo producto. Un proyecto que empieza con esas respuestas claras avanza mucho más rápido que uno que las descubre después.
+
+## El proyecto de 500 millones que se abandonó
+
+Lidl dejó su nuevo sistema de gestión de mercadería [a los tres años de estrenarlo](https://www.computerweekly.com/news/252446965/Lidl-dumps-500m-SAP-project). Reemplazaba uno propio que ya conocía su forma de trabajar. La lección para una tienda mediana es revisar primero cómo opera hoy: catálogo, stock, devoluciones, caja. Si el sistema nuevo te obliga a cambiar algo que funciona, pide que se adapte él. Esa pregunta va al inicio de la lista.
 
 Para verlo conectado con las demás áreas, revisa lo que construimos para [marcas que venden en línea](/industrias/ecommerce/) y el servicio de [sistema integral a medida](/servicios/sistema-integral-medida/).

@@ -11,6 +11,7 @@ tldr:
   - "El mensaje «¿y, qué decidió?» no ayuda al cliente a decidir."
   - "Los clientes que parecen fríos a veces solo esperan algo concreto: el crédito, una unidad, la tasación."
   - "Sin registrar el motivo de pérdida, la concesionaria repite los mismos errores."
+  - "En una concesionaria mediana, el sistema muestra qué leads quedaron sin segunda respuesta y de quién eran."
 conversacion:
   negocio: "Concesionaria Pampa Motors"
   mensajes:
@@ -38,6 +39,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Asientos traseros de un auto"
+fuentes:
+  - titulo: "Informe Legal Trends: 500 estudios puestos a prueba"
+    fuente: "Clio"
+    url: "https://www.clio.com/about/press/clio-latest-legal-trends-report/"
 ---
 
 Los errores de seguimiento que más ventas le regalan a la competencia son dejar de escribir muy pronto, escribir sin nada nuevo, seguir solo a los calientes, no saber qué frenó a cada uno, depender de la memoria y no registrar por qué se perdió la venta. Los seis tienen corrección concreta.
@@ -92,5 +97,9 @@ Si las ventas perdidas no tienen motivo, la concesionaria no aprende. ¿Fue el p
 ## 7. Que cada sede haga el seguimiento a su manera
 
 Un cliente puede consultar en dos locales del mismo grupo y recibir cinco llamadas, o ninguna porque cada uno supuso que era del otro. Hace falta una sola ficha, una regla de asignación y un plazo para reasignar si no hay contacto. Con el mismo registro en todas las sedes, la gerencia compara cuántos seguimientos necesita una venta y qué equipo abandona antes de tiempo.
+
+## Pocos responden, aunque todos quieran vender
+
+Clio se hizo pasar por cliente ante 500 estudios de abogados en Estados Unidos y [solo el 33 % contestó el correo, menos que el 40 % de 2019](https://www.clio.com/about/press/clio-latest-legal-trends-report/). Es otro rubro, pero muestra algo que se repite: creemos que respondemos más de lo que respondemos. Una concesionaria mediana puede comprobarlo en su propio sistema, midiendo cuántos leads quedaron sin segunda respuesta esta semana y de qué vendedor eran.
 
 Praxia construye este proceso para [concesionarias](/industrias/concesionarias/): revisa el servicio de [CRM a medida](/servicios/crm-medida/).

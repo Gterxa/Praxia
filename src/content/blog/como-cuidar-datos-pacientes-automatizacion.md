@@ -11,6 +11,7 @@ tldr:
   - "Una automatización de agenda o atención no necesita la historia clínica, los diagnósticos ni los resultados."
   - "Cada persona entra con su propio usuario y queda registro de quién vio qué."
   - "Lo que el proveedor puede y no puede hacer con los datos va en un acuerdo firmado antes de empezar."
+  - "En una clínica con varias áreas, la privacidad se diseña en el sistema: quién ve qué y por cuánto tiempo."
 conversacion:
   negocio: "Clínica de Salud Mental Sereno"
   mensajes:
@@ -38,6 +39,13 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Psicóloga tomando notas durante una sesión"
+fuentes:
+  - titulo: "Multas de la autoridad de datos personales en 2023"
+    fuente: "Ministerio de Justicia y Derechos Humanos del Perú"
+    url: "https://www.gob.pe/institucion/minjus/noticias/893316-autoridad-nacional-de-proteccion-de-datos-personales-impuso-multas-por-mas-de-s-7-6-millones-durante-el-2023"
+  - titulo: "Ley 29733, de Protección de Datos Personales"
+    fuente: "Estado peruano"
+    url: "https://www.gob.pe/institucion/congreso-de-la-republica/normas-legales/243470-29733"
 ---
 
 ## Por qué en salud el cuidado es otro
@@ -102,5 +110,9 @@ Muchas clínicas descubren al responderlas que el riesgo más grande no está en
 ## Un inventario de dónde están hoy los datos
 
 En una clínica con varias áreas, los datos de un paciente suelen estar en el sistema de historias, en el laboratorio, en caja, en correos y en celulares del personal. Antes de automatizar, haz ese inventario y decide qué fuente es la oficial para cada dato. Automatizar sobre copias multiplica el problema. Ordenar primero reduce los lugares que hay que proteger y deja claro quién responde por cada uno.
+
+## Lo que la autoridad peruana ya sanciona
+
+Durante 2023, la autoridad de datos personales del Perú [impuso más de S/ 7.6 millones en multas tras fiscalizar a 336 entidades](https://www.gob.pe/institucion/minjus/noticias/893316-autoridad-nacional-de-proteccion-de-datos-personales-impuso-multas-por-mas-de-s-7-6-millones-durante-el-2023). Una clínica trabaja con la información más protegida que existe. En una operación mediana, el sistema debe limitar qué ve cada persona, registrar quién abrió una ficha y dejar los diagnósticos fuera de WhatsApp. Eso se diseña al principio; agregarlo después obliga a rehacer accesos y a dar explicaciones.
 
 Praxia construye este proceso para [clínicas privadas](/industrias/clinicas/): revisa el servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

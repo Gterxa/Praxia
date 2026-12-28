@@ -11,6 +11,7 @@ tldr:
   - "El mensaje nombra el concepto (la cuota de tal etapa) y la fecha, con el tono de servicio del estudio."
   - "Si hay un atraso largo o una dificultad, la conversación pasa a una persona, nunca la lleva la automatización."
   - "Los honorarios por etapas se recuerdan cuando la etapa se cumple, con el aviso de avance del caso."
+  - "Con cientos de asuntos abiertos, el sistema une avance, cuotas y recordatorios para cobrar sin perseguir."
 conversacion:
   negocio: "Estudio Valdivia Asesores"
   mensajes:
@@ -41,6 +42,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Persona con una calculadora revisando facturas"
+fuentes:
+  - titulo: "Machado Meyer: revisión de documentos con IA"
+    fuente: "Harvey"
+    url: "https://www.harvey.ai/customers/machado-meyer"
 ---
 
 ## El problema de cobrar en un estudio
@@ -100,5 +105,9 @@ Con unos meses de recordatorios, el estudio sabe qué clientes pagan a tiempo, c
 ## La cobranza vista por los socios
 
 En un estudio con varias áreas, la deuda se reparte entre socios que prefieren no hablar del tema con su cliente. Un reporte mensual por cliente, área y antigüedad quita lo personal del asunto. También muestra el trabajo hecho y todavía sin facturar, que suele ser mayor que la deuda vencida. Administración envía los recordatorios y el socio interviene solo cuando el cliente pide hablar de condiciones.
+
+## Ordenar antes de cobrar
+
+Machado Meyer usó IA para [mapear 30 procesos simultáneos y estimar la carga de trabajo de cada uno, y así poner precio con más seguridad](https://www.harvey.ai/customers/machado-meyer). Cobrar bien empieza ahí: cuando el cliente entiende qué se hizo. En un estudio mediano, el sistema puede unir horas, avances y cuotas, y enviar el recordatorio junto con lo que ya se avanzó. La conversación cambia cuando el monto viene con su explicación.
 
 El alcance de este trabajo está en la página para [estudios de abogados](/industrias/legal/) y en la de [CRM a medida](/servicios/crm-medida/).

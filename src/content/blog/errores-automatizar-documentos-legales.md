@@ -11,6 +11,7 @@ tldr:
   - "La IA llena datos en plantillas aprobadas; no inventa cláusulas."
   - "Un número de documento mal copiado por el cliente llega al contrato si nadie lo verifica."
   - "Ningún documento sale del estudio sin revisión y firma de un abogado."
+  - "Con muchos abogados usando plantillas, el sistema debe obligar a revisar antes de enviar."
 conversacion:
   negocio: "Estudio Ramos Notarial y Registral"
   mensajes:
@@ -41,6 +42,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Persona comparando documentos en su escritorio"
+fuentes:
+  - titulo: "Multa a abogados por citar casos inventados por ChatGPT"
+    fuente: "Bloomberg Law"
+    url: "https://news.bloomberglaw.com/litigation/chatgpt-phony-legal-filing-case-gets-lawyers-a-5-000-fine"
 ---
 
 ## Error 1: automatizar plantillas viejas
@@ -96,5 +101,9 @@ Además de la revisión del contenido, conviene una verificación final de tres 
 ## Error 9: que cada área automatice por su cuenta
 
 En una firma con varias prácticas, un equipo arma sus contratos con una herramienta, otro con macros y un tercero sigue copiando el último modelo. El estudio pierde el control de versiones justo cuando más documentos produce. Conviene una biblioteca común con dueños por materia y un registro de qué versión se usó en cada documento. Si aparece un error en una cláusula, se sabe a qué clientes avisar.
+
+## Los casos que nunca existieron
+
+En 2023, dos abogados de Nueva York fueron multados con 5,000 dólares por [presentar un escrito con sentencias inventadas por ChatGPT](https://news.bloomberglaw.com/litigation/chatgpt-phony-legal-filing-case-gets-lawyers-a-5-000-fine). Nadie las había comprobado. Es el error que un estudio mediano debe hacer imposible: el sistema puede redactar y ordenar, pero ningún documento sale sin un abogado que abra cada cita. Si el flujo no obliga a esa revisión, la automatización solo acelera el problema.
 
 Para verlo conectado con las demás áreas, revisa lo que construimos para [estudios de abogados](/industrias/legal/) y el servicio de [automatización del trabajo administrativo](/servicios/automatizacion-back-office/).

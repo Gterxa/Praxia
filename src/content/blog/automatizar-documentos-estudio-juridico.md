@@ -11,6 +11,7 @@ tldr:
   - "El cliente entrega sus datos una vez, guiado paso a paso, y aparecen idénticos en cada cláusula."
   - "El borrador nunca sale del estudio sin la revisión y la firma de un abogado."
   - "El paso más valioso suele ser ordenar las plantillas, algo que el estudio necesitaba de todos modos."
+  - "En un estudio mediano, el sistema llena documentos con datos del caso y deja la revisión al abogado."
 conversacion:
   negocio: "Estudio Mendoza Corporativo"
   mensajes:
@@ -39,7 +40,12 @@ faq:
   - pregunta: "¿Dónde quedan los documentos?"
     respuesta: "En la carpeta del cliente dentro del sistema o la nube que tu estudio ya usa. Lo definimos por escrito en el diagnóstico."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Manos firmando un documento sobre un escritorio"
+fuentes:
+  - titulo: "Santamarina + Steta: seis meses de evaluación antes de adoptar IA"
+    fuente: "Harvey"
+    url: "https://www.harvey.ai/customers/santamarina-steta"
 ---
 
 ## El trabajo que nadie quiere hacer y todos hacen
@@ -96,5 +102,9 @@ Lo que antes era una semana de transcripción para la asistente se convierte en 
 ## Un detalle de formato
 
 Los borradores salen con el formato del estudio: encabezado, numeración, tipografía y pie. Si un notario o una entidad pide un formato específico, se arma una plantilla para ese destino.
+
+## Cómo lo midió un estudio mexicano
+
+Santamarina + Steta, en México, reportó que con IA [redujo entre 30 % y 40 % el tiempo de la primera revisión en expedientes de litigio complejos](https://www.harvey.ai/customers/santamarina-steta). Lo publica el proveedor de la herramienta. Es una firma grande; un estudio mediano puede empezar antes y por algo más simple, sus contratos repetidos. Un sistema toma los datos del cliente una vez, llena la plantilla aprobada y deja la revisión legal donde siempre estuvo, en el abogado.
 
 Mira qué construimos para [estudios de abogados](/industrias/legal/) y cómo funciona nuestro servicio de [automatización del trabajo administrativo](/servicios/automatizacion-back-office/).

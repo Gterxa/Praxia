@@ -11,6 +11,7 @@ tldr:
   - "Las capacitaciones dependen del puesto: la lista no es igual para todos."
   - "El EPP entregado y firmado también es parte del ingreso."
   - "La logística confirmada evita la falta en el embarque."
+  - "Un sistema que cruza examen médico, SCTR e inducción permite a una contratista mediana saber quién está apto por unidad."
 conversacion:
   negocio: "Montajes Mecánicos Chumbivilcas"
   mensajes:
@@ -34,7 +35,12 @@ faq:
   - pregunta: "¿Cuándo se revisa?"
     respuesta: "Con tiempo para resolver lo que falte: varios días antes de la subida, no la noche anterior."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Casco de seguridad amarillo sobre una mesa"
+fuentes:
+  - titulo: "Las Bambas digitaliza su sistema de seguridad y homologa a sus contratistas"
+    fuente: "Energiminas"
+    url: "https://energiminas.com/2023/02/24/las-bambas-culminara-digitalizacion-de-su-sistema-de-seguridad-y-salud-ocupacional-en-2024"
 ---
 
 ## Cómo usar este checklist
@@ -92,5 +98,9 @@ portadaAlt: "Casco de seguridad amarillo sobre una mesa"
 ## Cuando la lista se vuelve pesada
 
 Con pocos trabajadores, esta lista se maneja en papel o en Excel. Con muchos trabajadores, varias minas y rotaciones distintas, revisar cada fila a mano antes de cada subida es un trabajo de horas. Un sistema puede hacer el cruce solo y mostrarte únicamente a los que les falta algo, con qué les falta y a quién avisar.
+
+## Así lo mide una mina grande
+
+Las Bambas explicó que su homologación de contratistas [tiene seis etapas en un máximo de 30 días y que 162 de las 304 empresas evaluadas presentaban un riesgo alto](https://energiminas.com/2023/02/24/las-bambas-culminara-digitalizacion-de-su-sistema-de-seguridad-y-salud-ocupacional-en-2024). Con esos filtros, un documento vencido no es un detalle. Para una contratista mediana que mueve cuadrillas entre unidades, la lista tiene que vivir en un sistema que cruce examen médico, SCTR, inducción y permisos, y que avise antes de armar el embarque.
 
 Para seguir, lee [cómo acreditar a tu personal para ingresar a mina](/blog/acreditar-personal-ingreso-mina-rapido). Mira qué construimos para [contratistas mineras](/industrias/mineria/) y cómo funciona nuestro servicio de [automatización del trabajo administrativo](/servicios/automatizacion-back-office/).

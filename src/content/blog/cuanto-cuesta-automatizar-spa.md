@@ -10,6 +10,7 @@ tldr:
   - "Un spa con una sede y una carta corta no se cotiza igual que un medspa con evaluaciones y varias profesionales."
   - "Hay un costo de armado y uno mensual por el uso de WhatsApp, la IA y el soporte."
   - "La referencia útil es lo que hoy pierdes en cabinas vacías y consultas sin responder."
+  - "En un spa con varias áreas, conviene ver el sistema completo: agenda, caja, inventario y comisiones."
 conversacion:
   negocio: "Nube Spa Boutique"
   mensajes:
@@ -41,7 +42,12 @@ faq:
   - pregunta: "¿Cambia el costo si tengo varias sedes?"
     respuesta: "Sí, porque cada sede tiene su agenda, sus profesionales y a veces su propia carta. Pero se arma una vez y se replica."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Clienta en bata tomando un té en un spa"
+fuentes:
+  - titulo: "VIO Med Spa: mensajes automáticos en 28 locales"
+    fuente: "Zenoti"
+    url: "https://www.zenoti.com/resources/vio-med-spa"
 ---
 
 Automatizar un spa no tiene un precio de catálogo porque cada centro es distinto: no se cotiza igual un spa de barrio con una sede que un medspa con evaluaciones, varias profesionales y clientas en dos idiomas. Lo que sí puedes saber antes de pedir una propuesta es qué mueve el costo, para leer cualquier cotización con criterio y compararlas bien.
@@ -102,5 +108,9 @@ Un spa cambia más de lo que parece: nuevos tratamientos, terapeutas que entran 
 En Praxia el precio sale del diagnóstico. Revisamos tu agenda, tus conversaciones de WhatsApp e Instagram, tu carta y tu forma de trabajar, y armamos opciones según lo que quieres resolver primero y lo que puedes invertir hoy. Lo más común en spas es empezar por las citas y confirmaciones, que se notan en la caja de la misma semana, y sumar después el seguimiento de paquetes.
 
 Si quieres profundizar por partes, mira [de qué depende el costo de una agenda online para medspa](/blog/cuanto-cuesta-agenda-online-medspa) y [cuánto cuesta un asistente de WhatsApp para spa](/blog/cuanto-cuesta-asistente-whatsapp-spa).
+
+## Una referencia de tiempo, no de precio
+
+Pocas cadenas publican lo que invirtieron, pero algunas cuentan qué recuperaron. En VIO Med Spa fueron [35 % menos de inasistencias y más de 45 horas al mes](https://www.zenoti.com/resources/vio-med-spa), según su proveedor. Úsalo como lista de preguntas. En un spa mediano, ¿cuántas citas se pierden por semana y cuántas horas se van en el teléfono? Un sistema se justifica con esos dos números tuyos, no con los de otra empresa.
 
 Lo construimos a medida para [centros de bienestar con varias sedes](/industrias/wellness/), dentro de nuestro servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

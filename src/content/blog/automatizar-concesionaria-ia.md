@@ -10,6 +10,7 @@ tldr:
   - "El orden se decide por plata: primero lo que hoy hace perder más autos vendidos."
   - "La IA responde, califica, agenda y hace seguimiento; el vendedor negocia y cierra."
   - "Un proceso a la vez permite medir y que el equipo se adapte."
+  - "En una concesionaria mediana, automatizar es conectar ventas, taller, repuestos y caja en un mismo sistema."
 conversacion:
   negocio: "Grupo Automotriz Sierra"
   mensajes:
@@ -38,7 +39,12 @@ faq:
   - pregunta: "¿Qué pasa con las ventas a empresas?"
     respuesta: "Se detectan desde la primera conversación y pasan a tu área corporativa con lo esencial anotado."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Reunión de trabajo con laptops alrededor de una mesa"
+fuentes:
+  - titulo: "AutoNation y el ataque informático a CDK Global"
+    fuente: "SecurityWeek"
+    url: "https://www.securityweek.com/autonation-says-cdk-global-ransomware-attack-impacted-earnings/"
 ---
 
 Automatizar una concesionaria con IA empieza por donde más ventas se pierden: la respuesta al lead y el seguimiento de cotizaciones. Después siguen las agendas, la publicación de seminuevos y el reporte. Negociar, tasar y entregar siguen siendo de tu equipo.
@@ -87,5 +93,9 @@ Tu orden puede ser otro. Si tu taller es tu mayor fuente de ingresos y el teléf
 La propuesta va por escrito, con alcance cerrado y un precio fijo desglosado. Al pago total eres dueño del código y de los datos, sin cobro por usuario. Todo queda por escrito: alcance, plazos, contrato y factura. Durante los primeros 30 días en operación corregimos sin cobro adicional lo que no funcione como se entregó, y lo nuevo se cotiza aparte. Si tu jefe de ventas o tu asesor de servicio no entiende algo, se lo explicamos sin jerga.
 
 Para entender qué mueve la inversión, lee [cuánto cuesta automatizar una concesionaria](/blog/cuanto-cuesta-automatizar-concesionaria). Y si quieres revisar si estás listo, usa el [checklist para automatizar una concesionaria](/blog/checklist-automatizar-concesionaria).
+
+## El riesgo que nadie pone en la propuesta
+
+En junio de 2024, un ataque informático a CDK Global dejó sin sistema a miles de concesionarias en Estados Unidos. Una de las cadenas afectadas, AutoNation, [calculó un impacto de unos 1.50 dólares por acción](https://www.securityweek.com/autonation-says-cdk-global-ransomware-attack-impacted-earnings/) en sus resultados del trimestre. Para un grupo mediano, automatizar también es decidir de quién dependes. Conviene un sistema con tus datos en tu nube, copias de respaldo y un plan para seguir vendiendo si algo se cae.
 
 Para verlo conectado con las demás áreas, revisa lo que construimos para [concesionarias](/industrias/concesionarias/) y el servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

@@ -11,6 +11,7 @@ tldr:
   - "El primer mensaje tiene que dar un dato que no estaba en el anuncio y hacer una pregunta."
   - "La conversación conviene llevarla al WhatsApp de la concesionaria para registrar y seguir."
   - "Las respuestas al «¿último precio?» se definen antes, no en el momento."
+  - "Con decenas de publicaciones, el sistema responde con el stock real y reparte cada lead a la sede correcta."
 conversacion:
   negocio: "Autoplaza Seminuevos"
   mensajes:
@@ -44,6 +45,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Vista aérea de un patio con autos estacionados"
+fuentes:
+  - titulo: "Kavak: calificar compradores desde el primer mensaje"
+    fuente: "WhatsApp Business"
+    url: "https://whatsappbusiness.com/es-la/resources/success-stories/kavak/"
 ---
 
 Los leads de Marketplace se responden bien con tres cosas: velocidad, un dato concreto que no estaba en el anuncio y una pregunta que obligue a avanzar. Después, la conversación va al WhatsApp de la concesionaria, donde queda registrada y se puede seguir.
@@ -101,5 +106,9 @@ La IA responde cada consulta en minutos con datos del inventario, hace la pregun
 ## Muchos vendedores publicando el mismo inventario
 
 En un grupo, varios vendedores publican el mismo auto con fotos y precios distintos. El comprador lo nota y negocia uno contra otro. Conviene una publicación oficial por unidad, tomada del inventario, y una regla para asignar la consulta. Cuando el auto se vende, el anuncio baja en todos los canales. La gerencia ve cuántas consultas recibe cada unidad y quién las tomó.
+
+## Conversar antes de derivar
+
+En dos semanas de prueba, el asistente de Kavak [gestionó 489 conversaciones de compradores](https://whatsappbusiness.com/es-la/resources/success-stories/kavak/) y pasó a su equipo solo las que tenían intención clara. Marketplace trae el mismo volumen de «¿sigue disponible?». Una concesionaria mediana no necesita más gente leyendo chats, sino un sistema que conteste con el stock real, pregunte lo necesario y entregue al vendedor de la sede correcta.
 
 Sigue con [cómo vender seminuevos más rápido](/blog/como-vender-autos-seminuevos-mas-rapido). Para verlo conectado con las demás áreas, revisa lo que construimos para [concesionarias](/industrias/concesionarias/) y el servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

@@ -10,6 +10,7 @@ tldr:
   - "Las marcas tienen reglas sobre precios, campañas y comunicación que hay que respetar."
   - "Ventas y taller son conversaciones distintas y necesitan flujos distintos."
   - "Sin soporte después de la entrega, las campañas y modelos nuevos dejan la IA desactualizada en semanas."
+  - "Un grupo mediano falla cuando cada sede usa el sistema a su manera y nadie es responsable de él."
 conversacion:
   negocio: "Concesionaria Llanos del Sur"
   mensajes:
@@ -38,7 +39,12 @@ faq:
   - pregunta: "¿Cuánto tiempo de mi equipo requiere?"
     respuesta: "Al inicio, algunas horas para explicar cómo trabajan y revisar pruebas. Después, lo necesario para mantener inventario y campañas al día."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Un grupo de colegas revisa juntos una laptop"
+fuentes:
+  - titulo: "El ERP de Birmingham y sus sobrecostos, según los auditores"
+    fuente: "Computer Weekly"
+    url: "https://www.computerweekly.com/news/366619557/Auditor-2026-till-Birmingham-recovers-from-botched-Oracle-project"
 ---
 
 Los errores que más arruinan la automatización de una concesionaria son el inventario desactualizado, ignorar las reglas de la marca, dejar fuera a los vendedores, mezclar ventas y taller, no poner límites a la IA y quedarse sin soporte. Ninguno es técnico: todos son de cómo se arma el proyecto.
@@ -91,5 +97,9 @@ Las campañas cambian cada mes, llegan modelos nuevos, cambian las condiciones d
 | Sin soporte | Plan de actualización por escrito |
 
 Antes de elegir proveedor, revisa el [checklist para contratar automatización en una concesionaria](/blog/checklist-contratar-automatizacion-concesionaria).
+
+## El error de escala: Birmingham
+
+El Ayuntamiento de Birmingham reemplazó su sistema de gestión y terminó con [un sobrecosto de al menos 90 millones de libras](https://www.computerweekly.com/news/366619557/Auditor-2026-till-Birmingham-recovers-from-botched-Oracle-project). Sus auditores señalaron que faltó preparación y alguien interno capaz de cuestionar al proveedor. En una concesionaria mediana pasa a menor escala: se compra, se instala y el salón sigue en su cuaderno. El sistema necesita un dueño en tu empresa y vendedores que lo hayan probado antes.
 
 El alcance de este trabajo está en la página para [concesionarias](/industrias/concesionarias/) y en la de [sistema integral a medida](/servicios/sistema-integral-medida/).

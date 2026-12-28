@@ -11,6 +11,7 @@ tldr:
   - "Ten una lista de requisitos por cada mina, actualizada, y revísala antes de enviar."
   - "Examen médico, inducción y documentos se pueden tramitar en paralelo, no uno tras otro."
   - "Un legajo digital por trabajador hace que la segunda acreditación tome una fracción del tiempo."
+  - "En una contratista mediana, un sistema con los legajos de todas las cuadrillas acredita grupos completos y no persona por persona."
 conversacion:
   negocio: "Ingeniería Eléctrica Moquegua"
   mensajes:
@@ -36,6 +37,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Mineros con casco trabajando entre rocas"
+fuentes:
+  - titulo: "Las Bambas digitaliza su sistema de seguridad y homologa a sus contratistas"
+    fuente: "Energiminas"
+    url: "https://energiminas.com/2023/02/24/las-bambas-culminara-digitalizacion-de-su-sistema-de-seguridad-y-salud-ocupacional-en-2024"
 ---
 
 ## Por qué la acreditación se demora
@@ -84,5 +89,9 @@ Todo lo anterior se puede hacer con disciplina y un Excel. El problema es que de
 ## La acreditación vista desde operaciones, no solo desde el papel
 
 Para una contratista con varios contratos, cada persona sin acreditar es un puesto vacío en la guardia. Por eso recursos humanos, seguridad y operaciones deberían mirar la misma lista: quién sube en la próxima rotación, qué le falta y en manos de quién está el pendiente. Si un trabajador puede moverse entre unidades, conviene saber qué requisitos ya cumple para la otra mina antes de reasignarlo.
+
+## Un caso real para comparar: la homologación en Las Bambas
+
+En febrero de 2023, Las Bambas contó que [había evaluado a 304 empresas contratistas y que solo el 6 % ya tenía su constancia de homologación](https://energiminas.com/2023/02/24/las-bambas-culminara-digitalizacion-de-su-sistema-de-seguridad-y-salud-ocupacional-en-2024), en un proceso de seis etapas con un máximo de 30 días. Esa es la vara con la que te miden del otro lado. Una contratista mediana no controla los plazos de la mina, pero sí puede llegar con el legajo completo de cada trabajador, y eso lo da un sistema donde recursos humanos, salud y seguridad cargan una sola vez.
 
 Te puede servir el [checklist de ingreso de personal a mina](/blog/checklist-ingreso-personal-mina). Para verlo conectado con las demás áreas, revisa lo que construimos para [contratistas mineras](/industrias/mineria/) y el servicio de [automatización del trabajo administrativo](/servicios/automatizacion-back-office/).

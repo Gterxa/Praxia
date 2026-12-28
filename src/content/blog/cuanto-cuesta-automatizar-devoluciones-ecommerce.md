@@ -11,6 +11,7 @@ tldr:
   - "Conectar el courier para programar recojos suma trabajo, pero es lo que más horas ahorra."
   - "Que la tienda apruebe sola los casos simples cambia mucho el resultado y algo el costo."
   - "Antes de cotizar, escribe tu política: sin reglas claras no hay nada que automatizar."
+  - "En una tienda mediana, la inversión depende de conectar el sistema con almacén, courier y caja."
 conversacion:
   negocio: "Vértice Outdoor"
   mensajes:
@@ -41,6 +42,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Persona sacando ropa doblada de una caja"
+fuentes:
+  - titulo: "Devoluciones en el comercio minorista de EE. UU., 2024"
+    fuente: "National Retail Federation"
+    url: "https://nrf.com/research/2024-consumer-returns-retail-industry"
 ---
 
 El costo de automatizar los cambios y devoluciones de una tienda online depende de cuatro cosas: qué tan compleja es tu política, si hay que conectar el courier, quién aprueba cada caso y cuántas solicitudes llegan al mes. No existe un precio estándar porque una tienda de café y una de ropa con muchas tallas viven devoluciones muy distintas. Lo que sí puedes hacer es entender qué mueve el costo antes de pedir propuestas.
@@ -100,5 +105,9 @@ Antes de pedir cualquier propuesta, escribe tu política completa: plazos, condi
 ## En una marca con almacén y tiendas físicas
 
 El alcance crece cuando una compra en línea puede devolverse en tienda, cuando hay varios almacenes o cuando la prenda debe pasar por revisión antes del reembolso. Cada paso agrega una regla y un responsable. Pide que la propuesta dibuje el recorrido completo, incluido el reingreso al stock y el asiento en contabilidad. Una devolución que el cliente ve resuelta y el inventario no, reaparece como faltante.
+
+## El tamaño del problema en el comercio
+
+La federación de comercio de Estados Unidos estimó en [890 mil millones de dólares las devoluciones de 2024, y el 76 % de los consumidores mira si son gratis antes de comprar](https://nrf.com/research/2024-consumer-returns-retail-industry). Es un mercado distinto al tuyo, pero la tensión es la misma. En una tienda mediana, mide lo que gastas hoy en flete, revisión y tiempo por cada cambio. Ahí está el número contra el que se compara la inversión en el sistema.
 
 Para verlo conectado con las demás áreas, revisa lo que construimos para [marcas que venden en línea](/industrias/ecommerce/) y el servicio de [automatización del trabajo administrativo](/servicios/automatizacion-back-office/).

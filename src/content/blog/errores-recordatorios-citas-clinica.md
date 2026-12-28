@@ -11,6 +11,7 @@ tldr:
   - "Si el paciente responde y nadie mueve la agenda, el recordatorio no sirvió de nada."
   - "La sede equivocada es una de las causas más tontas y frecuentes de llegar tarde o no llegar."
   - "No todas las citas necesitan el mismo recordatorio: primeras consultas y procedimientos piden más."
+  - "Con varias especialidades, el sistema permite cambiar texto, hora y canal según el tipo de cita."
 conversacion:
   negocio: "Clínica Ginecológica Lirio"
   mensajes:
@@ -38,6 +39,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Ginecóloga conversando con su paciente"
+fuentes:
+  - titulo: "Ensayo clínico: el texto del recordatorio y las faltas a citas"
+    fuente: "PLOS ONE"
+    url: "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0137306"
 ---
 
 ## Error 1: el recordatorio no se puede contestar
@@ -96,5 +101,9 @@ Sin comparar las faltas antes y después, nadie sabe si los recordatorios funcio
 ## Error 8: recordar una cita que otra área ya cambió
 
 Pasa en clínicas donde la agenda y los recordatorios viven en sistemas separados. El especialista canceló, admisión lo anotó, y aun así el paciente recibe el aviso y llega. El recordatorio debe leer la agenda real en el momento de salir. También conviene que incluya lo que otra área necesita, como la orden, la autorización del seguro o un examen previo, para que el paciente no viaje en vano.
+
+## Avisar es bueno, avisar bien es mejor
+
+Todos los pacientes del ensayo de Londres recibieron un recordatorio y aun así [las faltas variaron entre 8.4 % y 11.1 % según el texto](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0137306). El error común es dar el mensaje por resuelto. En una clínica mediana, el sistema debe permitir cambiar el contenido, la hora y el canal por especialidad, y mostrar qué combinación funciona, en vez de repetir por años el texto que venía de fábrica.
 
 Lee también [recordatorios que sí bajan las faltas](/blog/recordatorios-citas-whatsapp-clinica). Para verlo conectado con las demás áreas, revisa lo que construimos para [clínicas privadas](/industrias/clinicas/) y el servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

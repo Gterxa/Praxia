@@ -10,6 +10,7 @@ tldr:
   - "La IA contesta, califica, agenda y recuerda; el asesor recibe al interesado ya ordenado."
   - "Lo que define una venta inmobiliaria (confianza, negociación, criterio) sigue siendo humano."
   - "El asesor que adopta la IA atiende más interesados con la misma energía."
+  - "En un equipo de varios asesores, la IA rinde si el sistema le da inventario, historial y reglas claras."
 conversacion:
   negocio: "Praxia para Inmobiliaria Horizonte"
   mensajes:
@@ -40,6 +41,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Asesora inmobiliaria hablando por teléfono en una propiedad"
+fuentes:
+  - titulo: "Lomas de Angelópolis: respuesta inmediata a interesados"
+    fuente: "WhatsApp Business"
+    url: "https://whatsappbusiness.com/es-la/resources/success-stories/lomas-de-angelopolis/"
 ---
 
 La IA le quita al asesor inmobiliario lo repetitivo (contestar lo mismo, coordinar horarios, recordar a quién escribir, armar fichas) y le deja lo que vende: mostrar, leer al cliente, negociar y acompañar la firma. El resultado es más tiempo para visitas y cierres.
@@ -91,5 +96,9 @@ Para ver cómo encaja en la inmobiliaria completa, lee [automatizar una inmobili
 ## Lo que cambia para el jefe de ventas
 
 Con un equipo grande, la jefatura gasta buena parte de la semana preguntando en qué va cada cliente. Si las conversaciones, visitas y propuestas quedan registradas, puede dedicar ese tiempo a acompañar las negociaciones difíciles. Es útil acordar antes con el equipo qué se mide y para qué. Un registro que se percibe como vigilancia se llena mal; uno que ahorra trabajo se usa.
+
+## Qué hizo la IA y qué hizo el asesor
+
+En Lomas de Angelópolis, la IA saludaba, informaba precios de lotes y pedía datos; [los asesores se quedaron con las citas y los cierres](https://whatsappbusiness.com/es-la/resources/success-stories/lomas-de-angelopolis/). Esa división funciona porque cada parte hace lo que mejor sabe. En una inmobiliaria mediana, el sistema puede además resumir la conversación y sugerir inmuebles parecidos. Negociar, acompañar una visita y leer la duda de una familia sigue siendo trabajo del asesor.
 
 El alcance de este trabajo está en la página para [inmobiliarias](/industrias/inmobiliarias/) y en la de [sistema integral a medida](/servicios/sistema-integral-medida/).

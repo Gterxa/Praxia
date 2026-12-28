@@ -11,6 +11,7 @@ tldr:
   - "Necesita ver la propiedad por video o videollamada con alguien que le muestre lo que él miraría."
   - "Sus preguntas son distintas: pago desde el exterior, firma a distancia, administración del alquiler."
   - "La respuesta rápida en su horario es lo que lo convence de que puede confiar a distancia."
+  - "Una inmobiliaria con varios proyectos necesita un sistema que guarde idioma, zona horaria y documentos del comprador."
 conversacion:
   negocio: "Encino Bienes Raíces"
   mensajes:
@@ -44,6 +45,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Pareja en una videollamada desde la sala de su casa"
+fuentes:
+  - titulo: "Sanción a una inmobiliaria por un departamento en preventa no entregado"
+    fuente: "Gestión"
+    url: "https://gestion.pe/peru/indecopi-sanciona-a-inmobiliaria-por-no-entregar-departamento-adquirido-en-preventa-noticia/"
 ---
 
 Para atender bien a un comprador latino que vive en Estados Unidos hay que responder en su horario, resolver a distancia lo que el comprador local resuelve visitando y tener lista la respuesta a sus preguntas de siempre: cómo pagar desde afuera, cómo firmar sin viajar y quién administra la propiedad si la alquila.
@@ -96,5 +101,9 @@ Algunos compradores escriben en español, otros en inglés y muchos mezclan. Res
 ## Lo que cambia para legal y finanzas
 
 Vender a alguien que vive afuera mueve a otras áreas. Legal revisa poderes otorgados en el extranjero y su validez, finanzas recibe transferencias internacionales y debe sustentar el origen de los fondos, y ventas maneja otro huso horario. Tener una ruta definida para este tipo de comprador, con requisitos, responsables y plazos, evita que cada operación se resuelva desde cero. Los requisitos concretos los confirma tu asesor legal.
+
+## Comprar desde lejos exige más pruebas
+
+Una compradora de Huancavelica pagó S/ 40,000 por separar un departamento en preventa que nunca se construyó, e [Indecopi ordenó devolverle el dinero con intereses](https://gestion.pe/peru/indecopi-sanciona-a-inmobiliaria-por-no-entregar-departamento-adquirido-en-preventa-noticia/). Quien compra desde Estados Unidos conoce historias así y pregunta el doble. Una inmobiliaria mediana gana esa confianza con un sistema que le muestre avance con fotos fechadas, contrato, pagos y un contacto que responde en su zona horaria.
 
 Lee también [cómo atender clientes fuera de horario](/blog/como-atender-clientes-inmobiliaria-fuera-horario). El alcance de este trabajo está en la página para [inmobiliarias](/industrias/inmobiliarias/) y en la de [recepcionistas con IA](/servicios/recepcionistas-ia/).

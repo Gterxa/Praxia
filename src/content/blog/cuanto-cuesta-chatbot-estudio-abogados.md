@@ -11,6 +11,7 @@ tldr:
   - "Atender en dos idiomas y en otra zona horaria suma trabajo de diseño y de pruebas."
   - "Meta cobra aparte ciertos mensajes de WhatsApp según su tarifa publicada."
   - "La comparación útil es contra lo que hoy cuesta no responder a tiempo."
+  - "La inversión cambia según las áreas, las agendas y el sistema de casos que el chatbot tenga que leer."
 conversacion:
   negocio: "Estudio Guzmán Tributario"
   mensajes:
@@ -44,6 +45,13 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Abogado mayor revisando papeles en su oficina"
+fuentes:
+  - titulo: "Air Canada debe pagar a un cliente al que su chatbot informó mal"
+    fuente: "The Guardian"
+    url: "https://www.theguardian.com/world/2024/feb/16/air-canada-chatbot-lawsuit"
+  - titulo: "Precios de la Plataforma de WhatsApp Business"
+    fuente: "Meta"
+    url: "https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing"
 ---
 
 ## Tres estudios, tres chatbots distintos
@@ -100,5 +108,9 @@ Además de lo que cobra el proveedor, armar el chatbot pide horas del estudio: d
 ## Un cuarto estudio: varias áreas y varias oficinas
 
 Imagina una firma con cinco áreas de práctica y dos oficinas. El chatbot necesita reglas de reparto por materia y ciudad, revisión de conflictos contra la base de clientes, permisos por equipo y conexión con el sistema de expedientes. La inversión pasa a depender de esas conexiones mucho más que de la conversación. Ayuda cotizarlo como parte de un sistema del estudio, dividido en etapas.
+
+## El costo de una respuesta inventada
+
+Air Canada tuvo que compensar a un cliente porque [su chatbot le explicó mal una política](https://www.theguardian.com/world/2024/feb/16/air-canada-chatbot-lawsuit), y el tribunal no aceptó que la culpa fuera del bot. En un estudio, una respuesta así puede costar un cliente y una queja. Por eso, en una firma mediana, la inversión en el sistema debe cubrir límites de lo que se dice, textos revisados por socios y paso a una persona, además de [las tarifas de mensajería](https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing).
 
 Para seguir, lee [chatbot de WhatsApp para estudios](/blog/chatbot-whatsapp-estudio-abogados). Praxia construye este proceso para [estudios de abogados](/industrias/legal/): revisa el servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

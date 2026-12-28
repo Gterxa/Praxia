@@ -11,6 +11,7 @@ tldr:
   - "El cliente no debería tener que preguntar dónde está su pedido: se le avisa."
   - "El cuidado de la pieza es la excusa más natural para seguir en contacto."
   - "Un problema bien resuelto deja al cliente más fiel que una compra sin incidentes."
+  - "En una marca con ventas, taller y logística, el sistema cuida la postventa de cada pieza."
 conversacion:
   negocio: "Platina Joyería Contemporánea"
   mensajes:
@@ -39,7 +40,12 @@ faq:
   - pregunta: "¿Qué se automatiza y qué no?"
     respuesta: "Se automatizan los avisos, el calendario de cuidados y el registro. La conversación personal y la solución de problemas la lleva su asesor."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Collar en una vitrina iluminada de joyería"
+fuentes:
+  - titulo: "Magalu: compra completa dentro de WhatsApp"
+    fuente: "WhatsApp Business"
+    url: "https://whatsappbusiness.com/es-la/resources/success-stories/magalu/"
 ---
 
 La postventa de una tienda online de lujo es el tramo que convierte una compra en una relación. Va desde el despacho hasta años después: avisos para que el cliente nunca tenga que preguntar por su pedido, una pregunta genuina sobre cómo le fue, el cuidado de la pieza en las fechas correctas y una solución inmediata cuando algo falla. Esta guía recorre cada etapa y qué se automatiza en cada una.
@@ -102,5 +108,9 @@ Si vendes piezas de lujo a clientes en Estados Unidos o Europa, la postventa tie
 ## Cómo saber si funciona
 
 Mira cuántos clientes vuelven a comprar dentro del año, cuántos problemas se detectan por la pregunta de los días siguientes antes de que el cliente reclame y cuántos servicios de cuidado se agendan.
+
+## El mensaje después de la compra
+
+Magalu, en Brasil, llevó la compra completa a WhatsApp y reportó [una mejora de 85 puntos en la satisfacción de sus clientes](https://whatsappbusiness.com/es-la/resources/success-stories/magalu/). Vende de todo, no lujo, pero muestra que la conversación puede seguir después del pago. En una tienda de lujo mediana, el sistema recuerda la fecha de entrega, envía los cuidados de la pieza y avisa a la persona a cargo si hubo un inconveniente, antes de proponer otra compra.
 
 Lo construimos a medida para [marcas que venden en línea](/industrias/ecommerce/), dentro de nuestro servicio de [CRM a medida](/servicios/crm-medida/).

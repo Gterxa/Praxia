@@ -11,6 +11,7 @@ tldr:
   - "Las preguntas que llegan por WhatsApp son la mejor fuente de publicaciones."
   - "Todo lo que habla de un tratamiento lo revisa la profesional antes de salir."
   - "Antes y después: solo con autorización por escrito, y sin prometer resultados."
+  - "Con varias sedes, un sistema de aprobación evita que cada una publique por su cuenta."
 conversacion:
   negocio: "Lirio Medicina Estética"
   mensajes:
@@ -41,6 +42,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Especialista en estética con una tablet"
+fuentes:
+  - titulo: "Multa a una clínica por publicidad engañosa en Facebook"
+    fuente: "Diario Oficial El Peruano"
+    url: "https://elperuano.pe/noticia/290266-publicidad-en-facebook-tambien-fiscaliza-indecopi-revisa-tu-contenido"
 ---
 
 Un medspa puede tener redes constantes sin agencia si arma su contenido desde lo que ya sabe: sus tratamientos, sus temporadas y las preguntas que las pacientes hacen todos los días. Los textos se preparan con el tono del centro, la profesional revisa todo lo que habla de tratamientos y las fotos de antes y después se publican solo con autorización escrita. Lo que se automatiza es la preparación; la aprobación sigue siendo de tu equipo.
@@ -101,5 +106,9 @@ El cuello de botella de este flujo suele ser la revisión de la profesional, que
 ## Con varias profesionales y sedes que aprueban
 
 En una cadena, cada contenido puede esperar a tres personas. Define quién aprueba por tema y no por sede: la dirección médica revisa lo clínico una sola vez y sirve para todos los locales. Las administradoras aportan fotos del equipo y novedades. Ayuda mirar la agenda antes de publicar, porque impulsar un tratamiento cuya profesional está llena en dos sedes llena también el chat de personas sin horario.
+
+## La publicación que terminó en multa
+
+Indecopi sancionó a una clínica de Arequipa con 11.15 UIT porque [un anuncio en Facebook daba a entender que un profesional tenía una especialidad que no pudo sustentar](https://elperuano.pe/noticia/290266-publicidad-en-facebook-tambien-fiscaliza-indecopi-revisa-tu-contenido). Un medspa mediano publica títulos, equipos y resultados todas las semanas. Conviene que el contenido pase por un sistema con aprobación clínica, donde quede guardado quién revisó cada afirmación y con qué respaldo.
 
 Te puede servir [cómo conseguir más reseñas para tu spa](/blog/resenas-google-spa). Para verlo conectado con las demás áreas, revisa lo que construimos para [centros de bienestar con varias sedes](/industrias/wellness/) y el servicio de [ventas y marketing con IA](/servicios/ventas-marketing/).

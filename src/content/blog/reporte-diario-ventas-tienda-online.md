@@ -11,6 +11,7 @@ tldr:
   - "Cada cifra tiene que responder una pregunta que te haces todos los días."
   - "Comparar contra lo normal dice más que el número solo."
   - "Si lo armas a mano, no va a durar: tiene que llegar solo."
+  - "Con varios canales y pasarelas, el sistema arma el reporte cada mañana y marca lo que no cuadra."
 conversacion:
   negocio: "Mar de Lino Home"
   mensajes:
@@ -41,6 +42,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Persona con una pila de telas dobladas"
+fuentes:
+  - titulo: "Cómo una hoja de cálculo dejó fuera 15,841 resultados en Inglaterra"
+    fuente: "The Guardian"
+    url: "https://www.theguardian.com/politics/2020/oct/05/how-excel-may-have-caused-loss-of-16000-covid-tests-in-england"
 ---
 
 Un reporte diario de ventas para una tienda online no es un tablero lleno de gráficos: es un mensaje corto que llega cada mañana y te dice si ayer fue un día normal, qué se trabó y qué tienes que hacer hoy. Se arma con unas pocas cifras de tu tienda, tu pasarela y tu inventario, comparadas contra lo habitual, y llega solo a tu WhatsApp o tu correo.
@@ -108,5 +113,9 @@ Cuando el reporte diario funciona, la pregunta que suele aparecer es qué anunci
 ## El reporte del dueño y el de cada jefatura
 
 En una marca con varias áreas, la gerencia necesita cinco cifras y cada jefe necesita las suyas: almacén los pedidos sin preparar, compras los productos por agotarse, finanzas los pagos sin conciliar, atención los casos abiertos. Todos salen de la misma base y a la misma hora. Cuando una cifra general se mueve, el responsable ya tiene el detalle y la reunión de la mañana empieza por la decisión.
+
+## El problema de juntar archivos cada mañana
+
+La historia de los [15,841 registros perdidos en una hoja de cálculo](https://www.theguardian.com/politics/2020/oct/05/how-excel-may-have-caused-loss-of-16000-covid-tests-in-england) empezó con una rutina parecida a la de muchas tiendas: recibir un archivo, abrirlo y pegarlo en otro. En una tienda mediana, el reporte diario debe armarse solo desde la tienda, la pasarela y el almacén. El sistema envía el resumen temprano y marca lo raro, como un canal sin ventas o un pago que no llegó.
 
 Para verlo conectado con las demás áreas, revisa lo que construimos para [marcas que venden en línea](/industrias/ecommerce/) y el servicio de [integración de sistemas](/servicios/integracion-sistemas/).

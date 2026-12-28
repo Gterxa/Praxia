@@ -11,6 +11,7 @@ tldr:
   - "El cobro sorpresa convierte a un miembro que dudaba en uno que se va molesto."
   - "Los beneficios que nadie recuerda no generan valor percibido."
   - "Una pausa bien ofrecida salva membresías que una cancelación pierde para siempre."
+  - "Con cientos de miembros, solo un sistema puede avisar a tiempo quién dejó de venir."
 conversacion:
   negocio: "Arena Club de Bienestar"
   mensajes:
@@ -41,6 +42,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Toallas blancas enrolladas en una bandeja"
+fuentes:
+  - titulo: "Pagar por no ir al gimnasio"
+    fuente: "American Economic Review"
+    url: "https://www.aeaweb.org/articles?id=10.1257/aer.96.3.694"
 ---
 
 Las membresías de un centro de bienestar se pierden por errores que se repiten: cobros que llegan sin aviso, beneficios que el miembro no sabe que tiene, ausencias que nadie nota, cancelaciones difíciles, ninguna opción de pausa, membresías confusas y bajas sin una sola pregunta. Corregir estos errores retiene más miembros que cualquier promoción de captación.
@@ -118,5 +123,9 @@ Si tuvieras que corregir solo uno de estos errores este mes, que sea el tercero:
 ## 10. No mirar las bajas por sede
 
 El total de miembros puede mantenerse estable mientras un local pierde gente y otro compensa. Separar altas, pausas y bajas por sede, plan y antigüedad muestra el problema a tiempo. Si las bajas de un local se concentran en el tercer mes, conviene revisar clases, horarios y equipo de ese lugar. Finanzas necesita el mismo detalle para proyectar los ingresos recurrentes de la empresa.
+
+## Pagar sin ir, medido en 7,752 personas
+
+Dos economistas siguieron a 7,752 socios de gimnasios y encontraron que quienes pagaban una mensualidad de más de 70 dólares [iban 4.3 veces al mes y gastaban más de 17 por visita, cuando podían pagar 10](https://www.aeaweb.org/articles?id=10.1257/aer.96.3.694). El socio que no va termina yéndose. En un centro mediano, el sistema debe avisar cuando alguien deja de asistir, no cuando ya pidió la baja.
 
 Lee también [cómo retener a los miembros de un centro de bienestar](/blog/retener-miembros-centro-bienestar). Para verlo conectado con las demás áreas, revisa lo que construimos para [centros de bienestar con varias sedes](/industrias/wellness/) y el servicio de [CRM a medida](/servicios/crm-medida/).

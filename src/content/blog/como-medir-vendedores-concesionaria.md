@@ -11,6 +11,7 @@ tldr:
   - "La prueba de manejo es el indicador intermedio más útil en autos."
   - "Comparar vendedores solo tiene sentido con leads parecidos: mismo canal, misma marca, mismo tipo."
   - "Los datos tienen que salir de la operación diaria, no de lo que cada uno anota."
+  - "En un grupo mediano, un sistema mide a todos con las mismas etapas y separa el trabajo de marketing del de salón."
 conversacion:
   negocio: "Praxia para Grupo Motor Andino"
   mensajes:
@@ -39,7 +40,12 @@ faq:
   - pregunta: "¿Los vendedores deberían ver sus propios números?"
     respuesta: "Sí. Un reporte diario corto con sus leads, pruebas y cotizaciones pendientes los ayuda a ordenar su día sin esperar la reunión."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Dos mujeres conversan en una mesa junto a la ventana"
+fuentes:
+  - titulo: "Stellantis: calificación de interesados con IA"
+    fuente: "WhatsApp Business"
+    url: "https://whatsappbusiness.com/es-la/resources/success-stories/stellantis/"
 ---
 
 Medir a un vendedor de autos solo por unidades vendidas es mirar el final de la película. El embudo completo (respuesta, prueba de manejo, cotización y venta), comparado con los leads que recibió cada uno, te dice en qué etapa necesita ayuda y qué conversación tener con él.
@@ -92,5 +98,9 @@ Con la atención automatizada, la agenda de pruebas y el seguimiento de cotizaci
 4. **Reparto de leads con datos**: más leads de un canal a quien mejor los convierte.
 
 El formato del reporte está en la [guía del reporte diario para concesionarias](/blog/guia-reporte-diario-concesionaria).
+
+## Medir el pase, no solo la venta
+
+El dato que siguió Stellantis en su piloto no fue cuántos autos vendió, sino [qué parte de las conversaciones llegaba calificada al vendedor: pasó de 30 % a 58 %](https://whatsappbusiness.com/es-la/resources/success-stories/stellantis/). Ese indicador separa el trabajo de marketing del trabajo del salón. En una concesionaria mediana, un sistema que mida respuesta, calificación, prueba de manejo y cierre por vendedor muestra dónde ayudar, algo que las unidades vendidas no dicen.
 
 Mira qué construimos para [concesionarias](/industrias/concesionarias/) y cómo funciona nuestro servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

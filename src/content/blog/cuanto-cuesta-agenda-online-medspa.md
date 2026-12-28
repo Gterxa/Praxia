@@ -11,6 +11,7 @@ tldr:
   - "Cuantas más reglas clínicas hay que cargar, más trabajo de armado y de prueba."
   - "Conectarse a tu sistema actual suele ser más conveniente que cambiarlo, si se puede."
   - "Fichas, consentimientos y adelantos son piezas aparte que suman valor y trabajo."
+  - "La inversión depende de cuántas sedes, equipos y profesionales tiene que coordinar el sistema."
 conversacion:
   negocio: "Dermia Estética Integral"
   mensajes:
@@ -44,6 +45,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Equipo láser en una cabina de estética"
+fuentes:
+  - titulo: "VIO Med Spa: mensajes automáticos en 28 locales"
+    fuente: "Zenoti"
+    url: "https://www.zenoti.com/resources/vio-med-spa"
 ---
 
 Una agenda online para un medspa cuesta más o menos según cuántas condiciones tiene que respetar cada reserva. No es lo mismo ofrecer horarios libres de un masaje que agendar una depilación láser que requiere evaluación previa, una profesional habilitada, el único equipo del centro y un intervalo mínimo desde la sesión anterior. Cada una de esas reglas es trabajo de armado y de prueba, y también es lo que evita errores caros.
@@ -101,5 +106,9 @@ Ten a mano tu lista de tratamientos con duración, quién los hace y qué equipo
 ## La agenda y lo que cuelga de ella
 
 En una cadena, de la agenda dependen comisiones, consumo de insumos, paquetes, caja y reportes por sede. Una agenda aislada tiene una inversión menor y deja todo eso en hojas de cálculo. Al pedir propuesta, separa ambos alcances y solicita que la primera etapa ya registre los datos que las siguientes van a necesitar. Migrar dos veces la historia de tus pacientes sale más caro que pensarlo antes.
+
+## Contra qué comparar la inversión
+
+El ahorro que publicó el proveedor de VIO Med Spa fue de [más de 45 horas mensuales en 28 locales](https://www.zenoti.com/resources/vio-med-spa). Repartido entre sedes es menos de lo que suena, y por eso conviene que hagas tu propia cuenta. En un medspa mediano, suma las horas de confirmar, reprogramar y corregir cruces de cabina, y añade el valor de las citas vacías. Ese número te dice cuánto puede valer un sistema de agenda.
 
 El alcance de este trabajo está en la página para [centros de bienestar con varias sedes](/industrias/wellness/) y en la de [recepcionistas con IA](/servicios/recepcionistas-ia/).

@@ -11,6 +11,7 @@ tldr:
   - "Si el paciente no puede llegar a una persona cuando lo pide, el chatbot se vuelve un muro."
   - "Un horario o un seguro desactualizado genera más molestia que no tener chatbot."
   - "Un chatbot que nadie revisa después de encenderlo empeora cada semana."
+  - "Con varias áreas involucradas, el chatbot falla si no está conectado al sistema y no sabe cuándo callar."
 conversacion:
   negocio: "Clínica Cardiológica Pulso"
   mensajes:
@@ -41,6 +42,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Doctora revisando su celular en la clínica"
+fuentes:
+  - titulo: "Retiran un chatbot de salud que dio consejos dañinos"
+    fuente: "NPR"
+    url: "https://www.npr.org/sections/health-shots/2023/06/08/1181131532/eating-disorder-helpline-chatbot-disabled"
 ---
 
 ## Error 1: dejar que conteste temas médicos
@@ -88,5 +93,9 @@ Ese tipo de situación no se arregla con un chatbot «más inteligente». Se arr
 ## Error 8: que cada sede tenga el suyo
 
 Cuando cada local contrata su propia solución, el paciente recibe respuestas distintas sobre precios, seguros y horarios de la misma clínica. Además nadie puede medir el conjunto. Conviene una sola base de información aprobada, con las diferencias por sede marcadas, y un responsable central que revise las conversaciones cada semana. Los jefes de sede proponen cambios y dirección médica aprueba lo que roza un tema de salud.
+
+## El error de contestar todo
+
+El chatbot de la organización NEDA llegó a recomendar [un déficit de calorías, un consejo riesgoso para alguien con un trastorno alimentario](https://www.npr.org/sections/health-shots/2023/06/08/1181131532/eating-disorder-helpline-chatbot-disabled). La organización no lo buscaba; faltaba un límite. En una clínica mediana, el sistema debe responder horarios, sedes, seguros y requisitos, y negarse a interpretar síntomas. Pruébalo tú con preguntas incómodas antes de que lo haga un paciente.
 
 Praxia construye este proceso para [clínicas privadas](/industrias/clinicas/): revisa el servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

@@ -11,6 +11,7 @@ tldr:
   - "La venta que importa es la pagada y no devuelta, no la registrada."
   - "Un reporte que nadie lee no sirve, por completo que sea."
   - "Si depende de que alguien lo arme a mano, en temporada alta deja de existir."
+  - "Con varias áreas usando el reporte, el sistema debe explicar cada cifra hasta el pedido."
 conversacion:
   negocio: "Bosque Urbano Plantas"
   mensajes:
@@ -41,6 +42,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Macetas con plantas en una tienda"
+fuentes:
+  - titulo: "Cómo una hoja de cálculo dejó fuera 15,841 resultados en Inglaterra"
+    fuente: "The Guardian"
+    url: "https://www.theguardian.com/politics/2020/oct/05/how-excel-may-have-caused-loss-of-16000-covid-tests-in-england"
 ---
 
 Los reportes de ventas de una tienda online fallan menos por falta de datos que por cómo se leen. Cifras sin comparación, ventas registradas que nunca se cobraron, devoluciones que no aparecen, reportes eternos que nadie lee y armados a mano que se dejan de hacer en la primera temporada alta. Estos errores llevan a decisiones equivocadas aunque los números estén ahí.
@@ -114,5 +119,9 @@ El error final es tener un buen reporte y no cambiar nada. Si cada semana muestr
 ## 10. Sumar canales sin separar su margen
 
 Una marca que vende en su web, en marketplaces y en tiendas puede crecer en ventas y ganar menos, porque cada canal tiene comisiones, envíos y devoluciones distintas. El reporte de gerencia debería mostrar el margen por canal después de esos descuentos. Finanzas valida las reglas de cálculo una vez y luego se aplican siempre igual. Con eso se decide dónde poner el siguiente lote de mercadería.
+
+## Cuando el total parece correcto
+
+Los 15,841 casos que Inglaterra dejó de reportar [se perdieron porque el archivo no avisó que estaba lleno](https://www.theguardian.com/politics/2020/oct/05/how-excel-may-have-caused-loss-of-16000-covid-tests-in-england). El error de un reporte de ventas suele ser así de silencioso: pedidos cancelados que siguen sumando, devoluciones del mes pasado, la comisión que nadie restó. En una tienda mediana, el sistema debe explicar cada cifra y permitir abrirla hasta el pedido, para que la reunión no se gaste en discutir el número.
 
 Sigue con [cómo armar un reporte diario de ventas](/blog/reporte-diario-ventas-tienda-online). Mira qué construimos para [marcas que venden en línea](/industrias/ecommerce/) y cómo funciona nuestro servicio de [integración de sistemas](/servicios/integracion-sistemas/).

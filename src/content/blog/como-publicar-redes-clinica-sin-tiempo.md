@@ -11,6 +11,7 @@ tldr:
   - "El médico no escribe: recibe un borrador y lo aprueba o lo corrige en minutos."
   - "Un calendario chico que se cumple vale más que uno ambicioso que se abandona en un mes."
   - "Nada se publica sin revisión, sin promesas de resultados y sin datos de pacientes."
+  - "En una clínica con varias especialidades, un sistema de aprobación médica permite publicar con menos riesgos."
 conversacion:
   negocio: "Clínica Pediátrica Pasitos"
   mensajes:
@@ -41,6 +42,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Pediatra revisando a una niña con el estetoscopio"
+fuentes:
+  - titulo: "Multa a una clínica por publicidad engañosa en Facebook"
+    fuente: "Diario Oficial El Peruano"
+    url: "https://elperuano.pe/noticia/290266-publicidad-en-facebook-tambien-fiscaliza-indecopi-revisa-tu-contenido"
 ---
 
 ## Por qué las redes de una clínica se quedan quietas
@@ -93,5 +98,9 @@ Con cinco formatos rotando, el calendario de un año se llena sin repetir. Y com
 ## Con varias especialidades, el problema es el turno de cada una
 
 En una clínica grande, las especialidades que más insisten acaban ocupando todo el calendario. Ayuda repartir los espacios según lo que la clínica quiere impulsar este trimestre y la capacidad de cada agenda: promocionar un servicio sin cupos genera molestias. Marketing propone, el jefe de la especialidad aprueba con plazo y, si no responde, entra la pieza siguiente. Así la publicación no se detiene por una persona.
+
+## Una campaña con buena intención y una multa
+
+La clínica de Arequipa que sancionó Indecopi anunciaba un despistaje de cáncer de próstata. El problema fue que [daba a entender una especialidad médica que no se pudo acreditar](https://elperuano.pe/noticia/290266-publicidad-en-facebook-tambien-fiscaliza-indecopi-revisa-tu-contenido). En una clínica mediana, con marketing por un lado y médicos por otro, eso ocurre sin mala fe. Un sistema con aprobación médica obligatoria, y con los registros de cada especialista a la mano, corta el error antes de publicar.
 
 Para verlo conectado con las demás áreas, revisa lo que construimos para [clínicas privadas](/industrias/clinicas/) y el servicio de [ventas y marketing con IA](/servicios/ventas-marketing/).

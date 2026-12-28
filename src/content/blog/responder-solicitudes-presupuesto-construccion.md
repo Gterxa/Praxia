@@ -11,6 +11,7 @@ tldr:
   - "Las preguntas correctas transmiten que sabes lo que haces."
   - "No des un precio sin ver la obra: lleva la conversación a una visita."
   - "Después de enviar el presupuesto, el trabajo recién empieza: hay que hacer seguimiento."
+  - "Una constructora mediana responde primero si su sistema reúne planos, metraje y ubicación desde el primer mensaje."
 conversacion:
   negocio: "Constructora Sánchez Cerro"
   mensajes:
@@ -42,6 +43,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Topógrafo midiendo un terreno"
+fuentes:
+  - titulo: "Informe Legal Trends: 500 estudios puestos a prueba"
+    fuente: "Clio"
+    url: "https://www.clio.com/about/press/clio-latest-legal-trends-report/"
 ---
 
 ## Lo que pasa del otro lado
@@ -86,5 +91,9 @@ La primera respuesta inmediata a cualquier hora, las preguntas de calificación,
 ## Qué pedidos merecen el tiempo de presupuestos
 
 Cuando el área de presupuestos recibe más pedidos de los que puede atender, responder a todos por orden de llegada es una mala regla. Ayuda calificar primero: tipo de obra, ubicación, monto estimado, plazo y si existe expediente técnico. Comercial descarta o prioriza con esos datos y la gerencia ve la carga de trabajo por presupuestista, junto con el porcentaje de propuestas que terminan en contrato.
+
+## Responder primero ya es una ventaja
+
+En la prueba de Clio con 500 estudios de abogados, [el 48 % resultó prácticamente inalcanzable por teléfono](https://www.clio.com/about/press/clio-latest-legal-trends-report/). El rubro es otro, pero la oportunidad es igual: cuando la mitad no contesta, contestar bien te pone adelante. Una constructora mediana puede hacerlo con un sistema que reciba la solicitud, pida planos, metraje y ubicación, y le entregue al presupuestador un caso completo.
 
 Lee también [cómo agendar visitas técnicas de obra](/blog/agendar-visitas-tecnicas-obra). Praxia construye este proceso para [constructoras](/industrias/constructoras/): revisa el servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

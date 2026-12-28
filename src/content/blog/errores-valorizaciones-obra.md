@@ -11,6 +11,7 @@ tldr:
   - "Un cliente privado aprueba más rápido lo que entiende: fotos y explicaciones simples."
   - "Un adicional sin aprobación metido en la valorización hace que observen todo."
   - "La amortización del adelanto mal calculada genera desconfianza en el cliente."
+  - "Con varias obras en marcha, el sistema revisa el sustento antes de enviar y guarda las observaciones anteriores."
 conversacion:
   negocio: "Constructora Linares Soto"
   mensajes:
@@ -36,6 +37,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Zanja de cimentación en una obra"
+fuentes:
+  - titulo: "Completing Crossrail, resumen del informe"
+    fuente: "National Audit Office del Reino Unido"
+    url: "https://www.nao.org.uk/wp-content/uploads/2019/05/Completing-Crossrail-Summary.pdf"
 ---
 
 ## Por qué la valorización tarda en convertirse en plata
@@ -89,5 +94,9 @@ Lee [cómo cobrar las valorizaciones de obra a tiempo](/blog/cobrar-valorizacion
 ## Dónde se cruza la valorización con otras áreas
 
 Muchos retrasos nacen fuera de la oficina técnica. Un adicional ejecutado que legal todavía no formalizó, un certificado de calidad que nadie adjuntó o una factura emitida con el concepto equivocado detienen el cobro igual que un metrado mal hecho. Sirve una lista de requisitos por contrato, con el área responsable de cada uno, revisada una semana antes del corte y no el mismo día.
+
+## Reclamos que se acumulan por falta de orden
+
+En Crossrail, los pagos por compensaciones acumuladas con los contratistas sumaron [cerca de mil millones de libras del aumento de costos](https://www.nao.org.uk/wp-content/uploads/2019/05/Completing-Crossrail-Summary.pdf). Se fueron juntando y hubo que negociarlos de golpe. En una constructora mediana, los adicionales sin aprobar y los metrados observados se acumulan igual, mes tras mes. Un sistema que muestre cada observación abierta, con fecha y monto, permite cerrarla antes de la siguiente valorización.
 
 Mira qué construimos para [constructoras](/industrias/constructoras/) y cómo funciona nuestro servicio de [CRM a medida](/servicios/crm-medida/).

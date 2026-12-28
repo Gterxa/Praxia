@@ -11,6 +11,7 @@ tldr:
   - "Pedir el relato completo por chat expone información confidencial que solo debía conversarse con el abogado."
   - "Una consulta con plazo corriendo que espera al lunes puede costarle el caso al cliente."
   - "El cliente siempre tiene que poder hablar con una persona del estudio."
+  - "En un estudio con varias áreas, el chatbot necesita un sistema con límites claros y paso a un abogado."
 conversacion:
   negocio: "Estudio Navarro Civil"
   mensajes:
@@ -41,6 +42,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Mujer leyendo una carta en su casa"
+fuentes:
+  - titulo: "Air Canada debe pagar a un cliente al que su chatbot informó mal"
+    fuente: "The Guardian"
+    url: "https://www.theguardian.com/world/2024/feb/16/air-canada-chatbot-lawsuit"
 ---
 
 ## Error 1: dar orientación legal
@@ -97,5 +102,9 @@ Toma veinte conversaciones de la última semana y busca tres cosas: respuestas q
 ## Error 9: no revisar conflictos antes de escuchar
 
 En una firma con muchos clientes, el chatbot puede recibir datos sensibles de alguien cuya contraparte ya es cliente del estudio. Por eso debería pedir primero los nombres de las partes y dejar los hechos para después de la revisión. También conviene un aviso claro de que escribir por ese canal no crea todavía una relación profesional, con un texto que aprueben los socios.
+
+## Cuando el chatbot habla por la empresa
+
+El tribunal que revisó el caso de Air Canada fue claro: [la compañía responde por toda la información de su web, también la que da un chatbot](https://www.theguardian.com/world/2024/feb/16/air-canada-chatbot-lawsuit). Un estudio debería leer eso dos veces. En una firma mediana, el sistema no debe decir si un caso se gana, cuánto se cobrará de indemnización ni qué plazo queda. Debe recoger los hechos, avisar que no es asesoría y pasar la conversación a un abogado.
 
 El alcance de este trabajo está en la página para [estudios de abogados](/industrias/legal/) y en la de [recepcionistas con IA](/servicios/recepcionistas-ia/).

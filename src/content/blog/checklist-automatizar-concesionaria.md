@@ -10,6 +10,7 @@ tldr:
   - "El inventario al día es la base de todo lo que la IA responde."
   - "Las reglas de comunicación de la marca se revisan antes, no después."
   - "Saber tus números de hoy permite medir si la automatización funcionó."
+  - "Una concesionaria mediana debe ordenar datos y responsables por área antes de encender el sistema."
 conversacion:
   negocio: "Grupo Automotor Brisas"
   mensajes:
@@ -40,6 +41,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Asesora de ventas con un portapapeles en una concesionaria"
+fuentes:
+  - titulo: "AutoNation y el ataque informático a CDK Global"
+    fuente: "SecurityWeek"
+    url: "https://www.securityweek.com/autonation-says-cdk-global-ransomware-attack-impacted-earnings/"
 ---
 
 La forma más útil de saber si tu concesionaria está lista para automatizar es revisar área por área: inventario, canales, salón, seminuevos, taller, marca y medición. Marca lo que ya tienes. Lo que falte no te descalifica: es el plan de las primeras semanas.
@@ -105,5 +110,9 @@ Para elegir proveedor con criterio, sigue con el [checklist para contratar autom
 ## La conexión entre áreas
 
 Después de revisar cada área, revisa los pasos entre ellas. Anota cómo se entera taller de que se vendió un auto con accesorios, cómo sabe ventas que un cliente de taller está por renovar, quién descuenta el repuesto usado y cómo llega todo eso a facturación. Si la respuesta es una llamada o una hoja que alguien reenvía, ese traspaso es candidato a ser el primer proyecto.
+
+## Una pregunta que dejó el ataque a CDK
+
+El ataque de 2024 a CDK Global afectó [ventas, taller, inventario y atención al cliente a la vez](https://www.securityweek.com/autonation-says-cdk-global-ransomware-attack-impacted-earnings/) en AutoNation, porque todo pasaba por la misma plataforma. Agrega esta línea a tu lista: ¿qué haríamos mañana si el sistema no abre? Una concesionaria mediana debe saber qué datos puede exportar, quién tiene las contraseñas y cómo se atiende un sábado sin conexión.
 
 Para verlo conectado con las demás áreas, revisa lo que construimos para [concesionarias](/industrias/concesionarias/) y el servicio de [sistema integral a medida](/servicios/sistema-integral-medida/).

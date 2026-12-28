@@ -10,6 +10,7 @@ tldr:
   - "Hay un costo de armado y, casi siempre, un costo mensual por los servicios que usa la automatización."
   - "La forma correcta de evaluarlo es contra la plata que hoy se va en ventas perdidas y horas de tu equipo."
   - "Desconfía de un precio cerrado sin que nadie haya visto tu tienda ni tus conversaciones."
+  - "El precio lo define cuántas áreas une el sistema: tienda, inventario, atención, envíos y finanzas."
 conversacion:
   negocio: "Raíces Skincare"
   mensajes:
@@ -41,7 +42,12 @@ faq:
   - pregunta: "¿El precio cambia si mi tienda crece?"
     respuesta: "El armado no, pero los costos por uso suben con el volumen de mensajes. Por eso conviene saber desde el principio cómo se calculan."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Frascos de cuidado de la piel sobre una bandeja"
+fuentes:
+  - titulo: "Lidl abandona un proyecto SAP de 500 millones de euros"
+    fuente: "Computer Weekly"
+    url: "https://www.computerweekly.com/news/252446965/Lidl-dumps-500m-SAP-project"
 ---
 
 Automatizar una tienda online no tiene un precio de lista porque depende de qué se automatiza, con qué herramientas se conecta, cuánto volumen maneja y cuánto acompañamiento necesitas después. Lo que sí puedes saber antes de pedir una cotización es qué mueve ese precio, para entender cualquier propuesta y compararlas bien.
@@ -103,5 +109,9 @@ Las respuestas definen qué conviene automatizar primero y, con eso, el tamaño 
 Dos tiendas con el mismo número de mensajes pueden necesitar cosas muy distintas. Una vende ropa con muchas tallas y devoluciones; otra vende café y casi no tiene cambios, pero despacha a todo el país. Sin ver tus conversaciones, tus herramientas y tus números, cualquier precio es una adivinanza. Por eso el primer paso es el diagnóstico, donde vemos dónde se pierde la plata y armamos opciones a la medida de lo que buscas resolver y de lo que puedes invertir hoy.
 
 Si quieres entender por partes, mira cuánto depende de cada proceso: [cuánto cuesta un chatbot de WhatsApp para ecommerce](/blog/cuanto-cuesta-chatbot-whatsapp-ecommerce), [cuánto cuesta automatizar devoluciones](/blog/cuanto-cuesta-automatizar-devoluciones-ecommerce) y [cuánto cuesta un reporte de ventas automático](/blog/cuanto-cuesta-reporte-ventas-automatico-tienda).
+
+## Lo que cuesta adaptar a la fuerza
+
+La cadena Lidl gastó cerca de [500 millones de euros en un sistema que terminó descartando](https://www.computerweekly.com/news/252446965/Lidl-dumps-500m-SAP-project). Una tienda mediana puede repetir la historia en pequeño: una app para cada problema, mensualidades que se suman y un equipo copiando datos entre todas. Antes de pedir precio, haz la lista de lo que ya pagas. A veces un sistema propio, conectado y con el código a tu nombre, reemplaza cinco licencias.
 
 Lo construimos a medida para [marcas que venden en línea](/industrias/ecommerce/), dentro de nuestro servicio de [sistema integral a medida](/servicios/sistema-integral-medida/).

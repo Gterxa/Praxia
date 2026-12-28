@@ -11,6 +11,7 @@ tldr:
   - "Conectar cobros recurrentes es la pieza más delicada y la que más tiempo ahorra."
   - "El mayor valor no está en cobrar: está en avisar a tiempo a la clienta que se está alejando."
   - "Sin la agenda conectada, no sabes quién usa su membresía y quién solo la paga."
+  - "Con cientos de miembros, el valor está en un sistema que una cobros, asistencia y bajas."
 conversacion:
   negocio: "Prana Club de Bienestar"
   mensajes:
@@ -41,6 +42,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Mujer con toalla frente a los lockers"
+fuentes:
+  - titulo: "Acuerdo de 2,500 millones de dólares con Amazon por suscripciones"
+    fuente: "Comisión Federal de Comercio de EE. UU."
+    url: "https://www.ftc.gov/news-events/news/press-releases/2025/09/ftc-secures-historic-25-billion-settlement-against-amazon"
 ---
 
 El costo de automatizar las membresías de un centro de bienestar depende menos del número de clientas y más de cómo están armadas tus membresías: cuántos tipos hay, qué incluye cada una, cómo se cobran y qué tan conectadas están con tu agenda. Lo más valioso no suele ser el cobro automático, sino avisar a tiempo a la clienta que no está usando lo que paga, antes de que decida no renovar.
@@ -91,5 +96,9 @@ Escribe tus tipos de membresía con lo que incluye cada una, cómo cobras hoy, c
 ## Membresías que se usan en cualquier sede
 
 Permitir que un miembro entrene o se atienda en cualquier local es atractivo para vender y exigente para administrar. Hay que validar el ingreso en cada puerta, repartir el ingreso entre sedes y evitar que un beneficio se use dos veces. Esas reglas las definen gerencia y finanzas antes de construir. Si todavía no existen, reserva tiempo para acordarlas, porque pesan en la inversión más que los avisos.
+
+## Lo que cuesta una cancelación mal diseñada
+
+En septiembre de 2025, Amazon aceptó pagar [2,500 millones de dólares por inscribir personas en Prime sin su consentimiento y dificultar la cancelación](https://www.ftc.gov/news-events/news/press-releases/2025/09/ftc-secures-historic-25-billion-settlement-against-amazon). Un centro wellness mediano no enfrenta esa cifra, pero sí el reclamo. Al comparar propuestas, revisa que el sistema incluya aviso de renovación, baja clara y registro de lo que aceptó cada miembro. Quitar esa parte abarata el proyecto y encarece el problema.
 
 Mira qué construimos para [centros de bienestar con varias sedes](/industrias/wellness/) y cómo funciona nuestro servicio de [CRM a medida](/servicios/crm-medida/).

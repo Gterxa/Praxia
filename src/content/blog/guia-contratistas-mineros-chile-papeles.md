@@ -11,6 +11,7 @@ tldr:
   - "La acreditación del personal es el primer cuello de botella de una contratista que llega a una faena nueva."
   - "Si trabajas en Chile y en Perú a la vez, las normas son distintas: cada país con su propio legajo de requisitos."
   - "Atendemos contratistas en Chile en remoto, por videollamada y WhatsApp."
+  - "Si tu empresa atiende varias faenas, un solo sistema con las reglas de cada mandante evita duplicar papeles."
 conversacion:
   negocio: "Servicios Hidráulicos Atacama"
   mensajes:
@@ -36,6 +37,13 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Camino de tierra en el desierto de Atacama"
+fuentes:
+  - titulo: "Las Bambas digitaliza su sistema de seguridad y homologa a sus contratistas"
+    fuente: "Energiminas"
+    url: "https://energiminas.com/2023/02/24/las-bambas-culminara-digitalizacion-de-su-sistema-de-seguridad-y-salud-ocupacional-en-2024"
+  - titulo: "Reglamento de Seguridad y Salud Ocupacional en Minería, D. S. 024-2016-EM"
+    fuente: "Diario Oficial El Peruano"
+    url: "https://busquedas.elperuano.pe/dispositivo/NL/1409579-1"
 ---
 
 ## El marco: norma común, mandantes distintos
@@ -88,5 +96,9 @@ Trabajamos en remoto con contratistas en Chile, por videollamada y WhatsApp. Arm
 ## Para grupos que operan en dos países
 
 Si tu empresa tiene operaciones en Perú y en Chile, conviene separar lo que cambia de lo que no. Cambian la norma, los nombres de los documentos y las exigencias de cada mandante. No cambia la lógica: una persona, sus requisitos, sus fechas y su faena. Un solo sistema puede manejar ambos juegos de reglas y darle a la gerencia una sola vista del personal habilitado en cada país.
+
+## Una referencia peruana que ayuda a comparar
+
+Del otro lado de la frontera, Las Bambas contó que evalúa a sus contratistas [en seis etapas que incluyen un cuestionario, una auditoría y la entrega de una constancia](https://energiminas.com/2023/02/24/las-bambas-culminara-digitalizacion-de-su-sistema-de-seguridad-y-salud-ocupacional-en-2024). Los nombres de los papeles cambian entre Chile y el Perú, pero la lógica es la misma: la faena quiere pruebas, no promesas. Si tu empresa mediana trabaja en los dos países, conviene un solo sistema de documentos con las reglas de cada mandante.
 
 Para verlo conectado con las demás áreas, revisa lo que construimos para [contratistas mineras](/industrias/mineria/) y el servicio de [automatización del trabajo administrativo](/servicios/automatizacion-back-office/).

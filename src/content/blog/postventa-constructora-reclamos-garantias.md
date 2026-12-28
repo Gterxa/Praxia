@@ -11,6 +11,7 @@ tldr:
   - "Un canal único evita que el reclamo llegue al celular de alguien que ya no está en la empresa."
   - "Cada reclamo con foto, fecha y plazo de respuesta deja de ser una queja y pasa a ser una tarea."
   - "El cierre con conformidad escrita termina el tema y protege a los dos."
+  - "Con cientos de unidades entregadas, un sistema de postventa muestra qué falla se repite y quién la atiende."
 conversacion:
   negocio: "Constructora Tello Navarro"
   mensajes:
@@ -39,6 +40,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Técnico con casco revisando la pared de un departamento"
+fuentes:
+  - titulo: "Sanción a dos inmobiliarias por fallas y entrega incumplida"
+    fuente: "Caretas"
+    url: "https://caretas.pe/nacional/indecopi-sanciona-a-dos-inmobiliarias-por-entregar-edificio-con-fallas-y-no-cumplir-con-entrega-de-lote/"
 ---
 
 ## Por qué la postventa importa tanto
@@ -86,5 +91,9 @@ Recibir el reclamo a cualquier hora, pedir fotos, registrar, responder con un pl
 ## Los reclamos que le enseñan algo a la empresa
 
 Un reclamo suelto se repara. Veinte reclamos por la misma filtración en tres edificios señalan un detalle constructivo, un material o un subcontratista. Para verlo, cada caso debe registrar partida, proveedor, obra y gasto de reparación. Con ese historial, calidad corrige el procedimiento, compras reclama la garantía al proveedor y presupuestos incluye una reserva realista en los próximos proyectos.
+
+## Una entrega que terminó en Indecopi
+
+En el edificio Qalma, los compradores tuvieron aniegos por instalaciones de desagüe antitécnicas e Indecopi [ordenó corregir los accesorios sanitarios además de la multa](https://caretas.pe/nacional/indecopi-sanciona-a-dos-inmobiliarias-por-entregar-edificio-con-fallas-y-no-cumplir-con-entrega-de-lote/). La obra ya estaba vendida, pero la responsabilidad no había terminado. Una constructora mediana necesita un sistema de postventa que registre cada reclamo con foto, plazo y responsable, y que muestre si la misma falla aparece en otras unidades.
 
 Para seguir, lee el [checklist de entrega de obra](/blog/checklist-entrega-obra). Para verlo conectado con las demás áreas, revisa lo que construimos para [constructoras](/industrias/constructoras/) y el servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

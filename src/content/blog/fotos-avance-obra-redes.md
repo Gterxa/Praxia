@@ -11,6 +11,7 @@ tldr:
   - "El antes y después es el contenido que mejor muestra lo que haces."
   - "Siempre con permiso del dueño de la obra y sin mostrar datos que lo identifiquen si no quiere."
   - "Una publicación constante vale más que diez de golpe y luego nada."
+  - "En una constructora mediana, un sistema ordena las fotos por obra y fecha para que marketing y obra usen las mismas."
 conversacion:
   negocio: "Constructora Zevallos Remodelaciones"
   mensajes:
@@ -36,6 +37,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Cocina blanca recién remodelada"
+fuentes:
+  - titulo: "Multa a una clínica por publicidad engañosa en Facebook"
+    fuente: "Diario Oficial El Peruano"
+    url: "https://elperuano.pe/noticia/290266-publicidad-en-facebook-tambien-fiscaliza-indecopi-revisa-tu-contenido"
 ---
 
 ## Tu mejor material ya existe
@@ -83,5 +88,9 @@ Separar las mejores fotos de cada etapa, pedir permiso al cliente al terminar la
 ## Una biblioteca de fotos que usan marketing, comercial y obra
 
 Las mismas fotos sirven para más que las redes. Comercial las usa para mostrar obras parecidas a la que está cotizando, oficina técnica para sustentar una valorización y postventa para saber qué hay detrás de un muro. Conviene guardarlas una sola vez, con obra, partida, fecha y autorización de uso. Marketing trabaja solo con las que tienen permiso del cliente y nadie vuelve a pedirlas por chat.
+
+## Cuidado con lo que promete la publicación
+
+Indecopi también revisa redes. En 2026 se conoció la multa a una clínica de Arequipa [por una campaña en Facebook que inducía a error](https://elperuano.pe/noticia/290266-publicidad-en-facebook-tambien-fiscaliza-indecopi-revisa-tu-contenido). Para una constructora mediana, la regla práctica es publicar avances reales, con fecha, y no acabados que el contrato no incluye. Un sistema donde el residente sube fotos y marketing elige las aprobadas mantiene las dos áreas diciendo lo mismo.
 
 Para seguir, lee [cómo informar el avance al cliente](/blog/informar-avance-obra-cliente). Praxia construye este proceso para [constructoras](/industrias/constructoras/): revisa el servicio de [ventas y marketing con IA](/servicios/ventas-marketing/).

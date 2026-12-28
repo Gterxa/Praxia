@@ -11,6 +11,7 @@ tldr:
   - "El mensaje funciona cuando habla de ella: su último tratamiento, su terapeuta, su ritmo."
   - "Algunas no vuelven porque algo salió mal; preguntar es la forma de enterarte."
   - "La promoción para todas enseña a esperar descuentos; el mensaje personal no."
+  - "En un spa mediano hay cientos de clientas sin volver; el sistema las encuentra por servicio y fecha."
 conversacion:
   negocio: "Almendro Spa & Ritual"
   mensajes:
@@ -41,6 +42,13 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Frascos de aceites esenciales"
+fuentes:
+  - titulo: "OdontoPrev: volver a contactar pacientes por WhatsApp"
+    fuente: "WhatsApp Business"
+    url: "https://whatsappbusiness.com/es-la/resources/success-stories/odontoprev/"
+  - titulo: "Política de mensajería de WhatsApp Business"
+    fuente: "WhatsApp"
+    url: "https://whatsappbusiness.com/policy/"
 ---
 
 Reactivar a las clientas que dejaron de venir a tu spa es una de las formas más rentables de llenar la agenda, porque ya te conocen. Funciona con un mensaje personal por WhatsApp que recuerda su último tratamiento y su terapeuta, ofrece un horario concreto y deja espacio para que cuente si algo salió mal. Lo que no funciona es la promoción masiva para toda la base.
@@ -110,5 +118,9 @@ En un spa de lujo, la reactivación de las clientas más importantes la hace una
 ## Una clienta puede haberse mudado de sede
 
 Antes de escribir «te extrañamos», revisa si esa persona sigue viniendo a otro local. En una cadena con bases separadas, ese error es frecuente y se nota. Con una ficha única, la lista muestra a quien dejó de visitar la empresa y a quien solo cambió de sede. Si muchas clientas migran de un local a otro, la gerencia tiene una pregunta interesante sobre servicio, equipo u horarios.
+
+## Escribir a quien ya no viene, con permiso
+
+OdontoPrev, una empresa dental de Brasil, dejó de insistir por teléfono con pacientes que no contestaban y pasó a WhatsApp. Reportó [44 % menos tiempo para volver a contactarlos](https://whatsappbusiness.com/es-la/resources/success-stories/odontoprev/). Tu spa mediano tiene la misma lista de clientas que dejaron de venir. Un sistema puede elegirlas por último servicio y fecha, y respetar a quienes [no dieron su permiso para recibir mensajes](https://whatsappbusiness.com/policy/).
 
 El alcance de este trabajo está en la página para [centros de bienestar con varias sedes](/industrias/wellness/) y en la de [CRM a medida](/servicios/crm-medida/).

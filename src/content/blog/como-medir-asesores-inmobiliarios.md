@@ -11,6 +11,7 @@ tldr:
   - "Cuatro indicadores bastan: tiempo de respuesta, lead a visita, visita a separación y separación a cierre."
   - "Siempre en relación a los leads que recibió cada uno, por fuente y por zona."
   - "Los datos tienen que salir del trabajo diario, no de lo que cada asesor reporta."
+  - "En un equipo de varios asesores, un sistema mide etapas y no solo cierres, con las mismas reglas para todos."
 conversacion:
   negocio: "Praxia para Inmobiliaria Faro"
   mensajes:
@@ -39,7 +40,12 @@ faq:
   - pregunta: "¿De dónde salen los datos?"
     respuesta: "De las conversaciones, la agenda de visitas y el registro de operaciones. Si esos procesos están automatizados, los datos se generan solos."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Dos ejecutivos conversan frente a una pizarra"
+fuentes:
+  - titulo: "QuintoAndar: coordinar con propietarios por WhatsApp"
+    fuente: "WhatsApp Business"
+    url: "https://whatsappbusiness.com/es-la/resources/success-stories/quintoandar/"
 ---
 
 Medir a tus asesores inmobiliarios con justicia es mirar su embudo completo con los leads que recibió cada uno: tiempo de respuesta, cuántos leads pasan a visita, cuántas visitas avanzan y cuántas cierran. Si solo cuentas cierres, premias al que recibió mejores leads, no al que trabaja mejor.
@@ -85,5 +91,9 @@ Si la atención de leads y la agenda de visitas están automatizadas, estos dato
 4. **Reparto con datos.** Si un asesor convierte muy bien un tipo de lead, que reciba más de ese tipo.
 
 El objetivo no es vigilar: es que cada asesor sepa en qué mejorar y que los leads lleguen a quien mejor los trabaja. Para el formato del reporte, revisa la [guía del reporte semanal](/blog/guia-reporte-semanal-inmobiliaria).
+
+## Qué midió QuintoAndar
+
+Antes de cambiar su forma de contactar propietarios, QuintoAndar ya sabía [cuántos estaban activos en la etapa y cuántos respondían: 22 % y 30 %](https://whatsappbusiness.com/es-la/resources/success-stories/quintoandar/). Con esos números pudo probar algo nuevo y compararlo. Una inmobiliaria mediana puede evaluar igual a sus asesores: respuesta, visitas, ofertas y cierres por etapa. Si el sistema registra cada paso, la conversación deja de ser sobre quién tuvo suerte con un cliente.
 
 Para verlo conectado con las demás áreas, revisa lo que construimos para [inmobiliarias](/industrias/inmobiliarias/) y el servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

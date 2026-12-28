@@ -11,6 +11,7 @@ tldr:
   - "Agendar en el calendario real de los ingenieros suma una conexión, pero evita cruces."
   - "El seguimiento de presupuestos enviados es un alcance adicional con alto retorno."
   - "WhatsApp cobra por conversaciones según sus reglas: va aparte y detallado."
+  - "La inversión depende de cuántos pedidos recibe tu empresa y de si el sistema se conecta con presupuestos."
 conversacion:
   negocio: "Constructora Ríos del Norte"
   mensajes:
@@ -36,6 +37,13 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Plano de una vivienda con lentes y lapicero"
+fuentes:
+  - titulo: "Lomas de Angelópolis: respuesta inmediata a interesados"
+    fuente: "WhatsApp Business"
+    url: "https://whatsappbusiness.com/es-la/resources/success-stories/lomas-de-angelopolis/"
+  - titulo: "Precios de la Plataforma de WhatsApp Business"
+    fuente: "Meta"
+    url: "https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing"
 ---
 
 ## Lo que mueve el costo
@@ -84,5 +92,9 @@ Ten a la mano los tipos de obra que haces, las zonas donde trabajas y una muestr
 ## Qué cambia la inversión en una empresa con varias líneas
 
 Si atiendes vivienda, obras comerciales y licitaciones, cada línea hace preguntas distintas y tiene otro responsable. Eso pesa más que la cantidad de mensajes. También influye si el pedido debe crear la oportunidad en tu sistema comercial, consultar la agenda de los ingenieros y avisar a presupuestos. Pide que la propuesta separe esas conexiones, para decidir cuáles entran en la primera etapa y cuáles después.
+
+## Qué justifica la inversión
+
+Lomas de Angelópolis tenía 13 vendedores que no alcanzaban a responder. Tras conectar un asistente, reportó que [cerca del 30 % de las conversaciones de sus anuncios se atendieron sin intervención](https://whatsappbusiness.com/es-la/resources/success-stories/lomas-de-angelopolis/). Ese es el cálculo que conviene hacer en tu constructora mediana: cuántos pedidos llegan, cuántos quedan sin respuesta y qué vale una obra ganada. Al sistema se le suma [la tarifa de Meta por mensaje entregado](https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing).
 
 Te puede servir [cómo responder solicitudes de presupuesto de construcción](/blog/responder-solicitudes-presupuesto-construccion). Mira qué construimos para [constructoras](/industrias/constructoras/) y cómo funciona nuestro servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

@@ -11,6 +11,7 @@ tldr:
   - "Conviene mandarlo con tiempo para que el horario libre se pueda ofrecer a otro paciente."
   - "La respuesta del paciente tiene que mover la agenda sin que recepción la copie a mano."
   - "Un recordatorio sin respuesta es una alerta para tu equipo, no una cita confirmada."
+  - "Con cientos de citas, el recordatorio útil es el que actualiza la agenda del sistema cuando el paciente responde."
 conversacion:
   negocio: "Clínica Pediátrica Arcoíris"
   mensajes:
@@ -41,6 +42,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Madre e hija mirando un celular en el sofá"
+fuentes:
+  - titulo: "Contacto por WhatsApp con IA e inasistencias en un hospital de Valparaíso"
+    fuente: "Universidad de Valparaíso"
+    url: "https://congresospye.uv.cl/files/e-poster/dia1/CIAE_402/1584.pdf"
 ---
 
 ## Lo que buscas cuando buscas recordatorios
@@ -104,5 +109,9 @@ Para una consulta de control, un buen recordatorio podría ser: «Hola Ana, te r
 ## Lo que cada sede puede cambiar y lo que no
 
 En una red conviene fijar un estándar: el mismo número, la misma estructura de mensaje y las mismas reglas de reprogramación. Cada sede agrega solo lo propio, como la dirección, el piso o el estacionamiento. Dirección médica aprueba las indicaciones previas por tipo de cita. Con un formato común, la gerencia puede comparar la tasa de confirmación entre locales y copiar lo que funciona en el mejor.
+
+## De la llamada al mensaje, con números de un hospital
+
+El hospital Dr. Eduardo Pereira hizo [9,993 contactos por WhatsApp hasta junio de 2025 y registró 9.7 % de inasistencias, frente a 14.7 % del año anterior](https://congresospye.uv.cl/files/e-poster/dia1/CIAE_402/1584.pdf). Antes, cada paciente era una llamada. Una clínica mediana puede hacer la misma transición por etapas, una especialidad a la vez, con un sistema que anote la respuesta en la agenda sin que nadie la copie.
 
 Para verlo conectado con las demás áreas, revisa lo que construimos para [clínicas privadas](/industrias/clinicas/) y el servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

@@ -11,6 +11,7 @@ tldr:
   - "Un menú de «elige una opción» rompe la experiencia desde el primer mensaje."
   - "Las promociones masivas tratan al cliente de lujo como a cualquier suscriptor."
   - "La rapidez importa, pero sin la memoria del cliente no alcanza."
+  - "En una marca de lujo mediana, un sistema con historial compartido evita que la clienta repita su pedido."
 conversacion:
   negocio: "Casa Ivory Perfumería de Nicho"
   mensajes:
@@ -41,6 +42,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Frascos de perfume sobre una mesa"
+fuentes:
+  - titulo: "Larroudé: de línea de ayuda a canal de venta"
+    fuente: "WhatsApp Business"
+    url: "https://whatsappbusiness.com/es-la/resources/success-stories/larroude/"
 ---
 
 Una tienda de lujo pierde clientes en WhatsApp por errores que en una boutique física nunca cometería: recibir al cliente con un menú de opciones, hacerlo esperar horas, mandarle la misma promoción que a todos, no reconocerlo aunque compre hace años o dejar que un mensaje automático responda su reclamo. Cada uno de estos errores le dice al cliente que es uno más, y eso es lo contrario de lo que paga.
@@ -109,5 +114,9 @@ Para ver cómo responder sin perder el trato, lee [respuestas automáticas en In
 ## 9. Que la boutique y la tienda en línea no se conozcan
 
 El cliente pregunta por WhatsApp por una pieza que vio ayer en la boutique y nadie sabe de qué habla. Para él es la misma casa. Las asesoras de ambos lados deberían ver su historial, las piezas reservadas y los servicios pendientes. Ayuda acordar también cómo se reparte la comisión cuando la venta empieza en un canal y termina en otro, porque ahí nace buena parte del silencio.
+
+## Qué hizo diferente una marca de zapatos
+
+Larroudé tenía WhatsApp como una línea de ayuda, y ahí estaba el límite. Cuando el mismo canal empezó a [recuperar carritos, enviar campañas y conversar](https://whatsappbusiness.com/es-la/resources/success-stories/larroude/), se volvió parte de la venta. En una tienda de lujo mediana, los errores vienen de lo contrario: tres personas contestan sin ver lo que dijo la otra. Un sistema con historial compartido evita que tu mejor clienta tenga que repetir su talla.
 
 Mira qué construimos para [marcas que venden en línea](/industrias/ecommerce/) y cómo funciona nuestro servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

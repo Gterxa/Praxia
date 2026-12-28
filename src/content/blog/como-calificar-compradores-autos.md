@@ -11,6 +11,7 @@ tldr:
   - "Forma de pago y plazo son las dos preguntas que más separan al comprador del curioso."
   - "La parte de pago cambia toda la negociación: hay que saberlo antes."
   - "El que no está listo no se descarta: entra a seguimiento con su información anotada."
+  - "En una concesionaria mediana, el sistema califica igual a todos los interesados, sin depender de quién contesta."
 conversacion:
   negocio: "Concesionaria Cerro Alto"
   mensajes:
@@ -44,6 +45,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Camioneta de trabajo junto a pacas de paja"
+fuentes:
+  - titulo: "Stellantis: calificación de interesados con IA"
+    fuente: "WhatsApp Business"
+    url: "https://whatsappbusiness.com/es-la/resources/success-stories/stellantis/"
 ---
 
 Calificar a un comprador de autos es saber, antes de la visita, para qué usará el auto, cómo va a pagar, si deja otro en parte de pago, para cuándo lo necesita y quién más decide. Con eso, el vendedor sabe a quién darle su tarde y llega preparado para cerrar.
@@ -97,5 +102,9 @@ La IA responde con datos del inventario, hace las preguntas de calificación de 
 ## Repartir según el tipo de comprador
 
 En una concesionaria con muchos vendedores, calificar también sirve para asignar. Una empresa que busca diez unidades necesita a alguien que maneje flotas; quien deja su auto en parte de pago necesita al tasador temprano. La gerencia puede ver además qué perfil llega por cada canal y sede. Si los compradores con crédito preaprobado llegan por un solo medio, marketing sabe dónde poner más presupuesto.
+
+## Qué cambia cuando se califica antes
+
+El problema de Stellantis era conocido: ventas recibía muchos contactos sin filtrar. Con un asistente que conversa y pregunta, reportó [28 puntos más de interesados calificados](https://whatsappbusiness.com/es-la/resources/success-stories/stellantis/). En una concesionaria mediana basta con pocas preguntas: uso del auto, forma de pago, plazo y auto en parte de pago. El sistema las hace en el chat, guarda las respuestas y le entrega al vendedor una ficha, no un número de teléfono suelto.
 
 Lo construimos a medida para [concesionarias](/industrias/concesionarias/), dentro de nuestro servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

@@ -11,6 +11,7 @@ tldr:
   - "El filtro pregunta en qué estado vive la persona, porque cambia qué abogado puede ayudarla."
   - "El chat nunca da orientación legal: agenda con un abogado autorizado para ejercer en ese estado."
   - "Los documentos en otro idioma se piden igual; el estudio decide si necesita traducción."
+  - "Un estudio con varias áreas necesita un sistema que guarde el idioma y el historial de cada familia."
 conversacion:
   negocio: "Estudio Delgado & Associates"
   mensajes:
@@ -44,6 +45,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Hombre escribiendo en el celular de noche en la ciudad"
+fuentes:
+  - titulo: "Cómo evitar las estafas de inmigración"
+    fuente: "USCIS"
+    url: "https://www.uscis.gov/es/evite-las-estafas-de-inmigracion"
 ---
 
 ## El cliente que no se anima a llamar
@@ -104,5 +109,9 @@ Muchas personas de la comunidad trabajan en turnos largos, en construcción, lim
 ## Si la firma tiene oficinas en varios estados
 
 La licencia para ejercer es por estado, así que el filtro inicial debe ubicar dónde ocurrieron los hechos y dónde está el cliente antes de asignar oficina. Una recepción central en español puede atender a todas y entregar el caso al abogado habilitado. Los socios ven cuántas consultas llegan de estados donde no tienen presencia, un dato útil para decidir alianzas o una oficina nueva.
+
+## La advertencia de la propia autoridad migratoria
+
+USCIS mantiene una página en español para [ayudar a reconocer y evitar estafas de inmigración](https://www.uscis.gov/es/evite-las-estafas-de-inmigracion). Tu cliente potencial llega con esa desconfianza. Un estudio mediano que atiende latinos puede responder a ella con hechos: licencia visible, abogado con nombre, costos por escrito. El sistema ayuda si contesta en español desde el primer mensaje, sin prometer resultados, y guarda en qué idioma prefiere hablar cada familia.
 
 El alcance de este trabajo está en la página para [estudios de abogados](/industrias/legal/) y en la de [recepcionistas con IA](/servicios/recepcionistas-ia/).

@@ -11,6 +11,7 @@ tldr:
   - "Registrar entrada y salida en el momento toma minutos y evita discusiones."
   - "Asignar horas a partidas te dice cuánto te cuesta de verdad cada parte de la obra."
   - "Las horas extra se aprueban el mismo día, no se reconocen a fin de mes."
+  - "En una constructora mediana, un sistema de asistencia muestra quién estuvo en qué obra y lo pasa solo a planilla."
 conversacion:
   negocio: "Constructora Huallaga Construcciones"
   mensajes:
@@ -36,6 +37,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Cuadrilla de trabajadores con casco y chaleco"
+fuentes:
+  - titulo: "Cómo una hoja de cálculo dejó fuera 15,841 resultados en Inglaterra"
+    fuente: "The Guardian"
+    url: "https://www.theguardian.com/politics/2020/oct/05/how-excel-may-have-caused-loss-of-16000-covid-tests-in-england"
 ---
 
 ## El tareo de memoria
@@ -82,5 +87,9 @@ La lista en el celular, el recordatorio al capataz, el registro de faltas y el c
 ## El mismo registro para obra, planilla y seguridad
 
 El dato de quién entró hoy lo usan tres áreas. Producción calcula rendimiento por cuadrilla, planilla calcula horas y extras, y seguridad verifica que esa persona tenga su inducción y su seguro vigentes. Si cada una lleva su lista, las diferencias aparecen el día de pago. Con un solo registro, la persona sin documentos vigentes se detecta en la puerta y la planilla recibe horas ya revisadas.
+
+## Qué pasa cuando el registro vive en una hoja
+
+En 2020, Inglaterra dejó sin contar 15,841 casos de covid porque [una hoja de cálculo llegó a su límite y nadie recibió un aviso](https://www.theguardian.com/politics/2020/oct/05/how-excel-may-have-caused-loss-of-16000-covid-tests-in-england). El tareo de una obra mediana también suele vivir en hojas que se copian cada semana. Cuando falta una fila, falta un jornal o sobra un pago. Un sistema de asistencia con foto y ubicación registra en el momento y muestra lo que no cuadra.
 
 Sigue con [cómo hacer el parte diario sin papel](/blog/parte-diario-obra-sin-papel). Para verlo conectado con las demás áreas, revisa lo que construimos para [constructoras](/industrias/constructoras/) y el servicio de [integración de sistemas](/servicios/integracion-sistemas/).

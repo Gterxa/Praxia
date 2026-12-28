@@ -11,6 +11,7 @@ tldr:
   - "El dato que más importa es avance real contra programado, por partida."
   - "Paralizaciones y adicionales pendientes son plata y plazo: siempre van."
   - "Las decisiones que necesitas tomar tú van arriba, no escondidas al final."
+  - "Con varias obras, un sistema arma el reporte semanal desde los partes y deja a gerencia comparar entre ellas."
 conversacion:
   negocio: "Inmobiliaria y Constructora Chávez Ríos"
   mensajes:
@@ -36,6 +37,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Grúas junto a edificios en construcción"
+fuentes:
+  - titulo: "Crossrail: informe de avance"
+    fuente: "National Audit Office del Reino Unido"
+    url: "https://www.nao.org.uk/press-releases/crossrail-progress-update/"
 ---
 
 ## Para qué sirve
@@ -98,5 +103,9 @@ Si los residentes registran el día en el parte diario, todo lo de arriba ya exi
 ## Del reporte por obra al tablero de la gerencia
 
 Con varias obras, el valor está en comparar. Para eso todas tienen que medir igual: el mismo corte semanal, las mismas partidas y la misma forma de calcular el avance. La gerencia mira primero las obras que se salieron del rango, y solo entonces baja al detalle. Un reporte que cada residente arma a su estilo obliga a leerlos todos para descubrir cuál tiene el problema.
+
+## Un reporte optimista también cuesta
+
+En Crossrail, los contratistas cumplieron [solo el 30 % de los hitos en promedio durante 2019 y comienzos de 2020](https://www.nao.org.uk/press-releases/crossrail-progress-update/), y aun así los planes siguieron suponiendo un ritmo mejor. El reporte semanal sirve si muestra lo comprometido contra lo cumplido. Para una constructora mediana con varias obras, un sistema que calcula ese porcentaje desde los partes diarios quita la tentación de redondear hacia arriba.
 
 Lee también [cómo hacer el parte diario sin papel](/blog/parte-diario-obra-sin-papel). Para verlo conectado con las demás áreas, revisa lo que construimos para [constructoras](/industrias/constructoras/) y el servicio de [integración de sistemas](/servicios/integracion-sistemas/).

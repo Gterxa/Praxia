@@ -11,6 +11,7 @@ tldr:
   - "La carpeta de empresa al día ahorra buena parte del trabajo de cada propuesta."
   - "Las consultas temprano evitan presupuestar algo distinto de lo que quiere el cliente."
   - "Después de presentar, el seguimiento y el registro de resultados te hacen mejor en el siguiente concurso."
+  - "Con varias licitaciones abiertas, un sistema con fechas y responsables evita perder una por un documento."
 conversacion:
   negocio: "Constructora Gálvez Medina"
   mensajes:
@@ -36,6 +37,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Arquitectas revisando el plano de un proyecto"
+fuentes:
+  - titulo: "De dónde vienen los reclamos por mala práctica legal"
+    fuente: "Illinois State Bar Association"
+    url: "https://www.isba.org/node/52494"
 ---
 
 ## Cómo funcionan los concursos privados
@@ -86,5 +91,9 @@ Registrar las fechas al recibir las bases, recordar cada una al responsable, arm
 ## Una licitación involucra a media empresa
 
 Presupuestos calcula, legal revisa las bases, finanzas consigue la carta fianza, recursos humanos junta los currículos y gerencia firma. El riesgo está en el eslabón que se enteró tarde. Un tablero por concurso, con cada entregable, su responsable y su fecha interna (varios días antes de la real), muestra qué falta. Al cerrar, se guarda el resultado y la diferencia contra el ganador para la siguiente.
+
+## Fechas que otros rubros aprendieron a no perder
+
+En el estudio sobre reclamos por mala práctica legal en Estados Unidos, los errores administrativos bajaron [de 30.13 % a 23.15 %, y los autores lo asocian en parte a mejores calendarios electrónicos](https://www.isba.org/node/52494). Una licitación también vive de plazos: consultas, visita, entrega, aclaraciones. En una constructora mediana, un sistema con avisos por responsable cuida esas fechas mejor que la memoria del gerente comercial.
 
 Lee también los [errores al hacer seguimiento a presupuestos](/blog/errores-seguimiento-presupuestos-construccion). Para verlo conectado con las demás áreas, revisa lo que construimos para [constructoras](/industrias/constructoras/) y el servicio de [CRM a medida](/servicios/crm-medida/).

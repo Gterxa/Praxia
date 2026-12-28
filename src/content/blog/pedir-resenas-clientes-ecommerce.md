@@ -11,6 +11,7 @@ tldr:
   - "El momento es después de usar el producto, no el día del pago."
   - "Un enlace directo a la reseña hace la diferencia entre la intención y la acción."
   - "Las reseñas se piden, nunca se compran ni se inventan."
+  - "En una tienda mediana, el sistema pide la reseña cuando la entrega está confirmada, no antes."
 conversacion:
   negocio: "Lumbre Velas y Aromas"
   mensajes:
@@ -41,6 +42,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Difusor de aromas con varillas"
+fuentes:
+  - titulo: "Regla final contra las reseñas falsas"
+    fuente: "Comisión Federal de Comercio de EE. UU."
+    url: "https://www.ftc.gov/news-events/news/press-releases/2024/08/federal-trade-commission-announces-final-rule-banning-fake-reviews-testimonials"
 ---
 
 La forma más efectiva de pedir reseñas en una tienda online es escribirle al cliente por WhatsApp unos días después de que recibió su pedido, preguntarle cómo le fue y, si está contento, enviarle un enlace directo para dejar su opinión. Si responde con un problema, la reseña espera: primero se resuelve lo que pasó.
@@ -101,5 +106,9 @@ El pedido de reseña es una pieza del seguimiento después de la venta, junto co
 ## Llevar las reseñas a producto, compras y almacén
 
 En una marca con muchas referencias, las reseñas son una encuesta permanente que casi nadie clasifica. Agruparlas por producto y tema (calidad, talla, empaque, tiempo de entrega) permite que cada área reciba lo suyo. Compras puede reclamar a un proveedor con evidencia y almacén corregir un empaque. No conviene filtrar a quién se le pide según su satisfacción; la muestra pierde valor y las plataformas suelen prohibirlo.
+
+## Comprar reseñas ya tiene multa
+
+Desde 2024, en Estados Unidos rige una norma que [permite sancionar a quien compra o vende reseñas falsas a sabiendas](https://www.ftc.gov/news-events/news/press-releases/2024/08/federal-trade-commission-announces-final-rule-banning-fake-reviews-testimonials). Si vendes allá, te alcanza; si no, igual marca el rumbo. En una tienda mediana, el sistema puede pedir la opinión unos días después de la entrega confirmada, a todos los compradores, y avisar al equipo cuando alguien cuenta un problema que todavía se puede resolver.
 
 Te puede servir [cómo aumentar la recompra](/blog/aumentar-recompra-tienda-lujo). Para verlo conectado con las demás áreas, revisa lo que construimos para [marcas que venden en línea](/industrias/ecommerce/) y el servicio de [CRM a medida](/servicios/crm-medida/).

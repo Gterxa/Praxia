@@ -11,6 +11,7 @@ tldr:
   - "Antes de aceptar el cambio, se revisa que la talla nueva exista; si no, se ofrece otra solución."
   - "Reservar la unidad evita que se venda mientras el cliente devuelve la suya."
   - "Registrar cada cambio dice qué modelos tallan mal y hay que corregir en la ficha."
+  - "Con cientos de cambios al mes, el sistema mueve stock, guía y pago en un solo paso."
 conversacion:
   negocio: "Lienzo Moda Consciente"
   mensajes:
@@ -44,6 +45,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Mujer mirando ropa en un perchero"
+fuentes:
+  - titulo: "Zara empieza a cobrar algunas devoluciones"
+    fuente: "Which?"
+    url: "https://www.which.co.uk/news/article/how-to-avoid-paying-zaras-new-1.95-returns-charge-aW4qW6I5oBPc"
 ---
 
 Ordenar los cambios de talla en una tienda de ropa online es convertir un ida y vuelta de mensajes en un flujo de pocos pasos: el cliente pide el cambio, se revisa el pedido y el estado de la prenda, se confirma que la talla nueva existe, se reserva y se coordina el recojo y la entrega. Cuando cada paso tiene reglas claras, la mayoría de cambios se resuelve en minutos y queda registrado.
@@ -97,5 +102,9 @@ La otra cara del cambio de talla es la consulta antes de comprar. Si el chat de 
 ## Lo que el cambio de talla mueve en inventario
 
 Cada cambio saca una prenda del stock y promete el regreso de otra que todavía viaja. En una marca con volumen, esas unidades en tránsito pueden ser cientos y conviene verlas aparte. Almacén sabe qué va a recibir, revisa su estado y decide si vuelve a la venta. Producto recibe el resumen por modelo: si una referencia concentra los cambios hacia una talla mayor, el molde necesita revisión.
+
+## Zara también tuvo que decidir
+
+En 2022, Zara empezó a cobrar 1.95 libras por las devoluciones en puntos de entrega y [mantuvo gratis el cambio en tienda](https://www.which.co.uk/news/article/how-to-avoid-paying-zaras-new-1.95-returns-charge-aW4qW6I5oBPc). Con eso orientó el comportamiento sin prohibir nada. Una tienda de ropa mediana puede hacer algo parecido si tiene los datos: qué prendas se cambian, por qué talla y en qué sede. El sistema separa la talla nueva, emite la guía y actualiza el stock en el mismo paso.
 
 Lee también [cuánto cuesta automatizar cambios y devoluciones](/blog/cuanto-cuesta-automatizar-devoluciones-ecommerce). Praxia construye este proceso para [marcas que venden en línea](/industrias/ecommerce/): revisa el servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

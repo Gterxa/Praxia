@@ -11,6 +11,7 @@ tldr:
   - "La IA no reemplaza al supervisor ni al jefe de seguridad: les quita el trabajo de transcribir y perseguir."
   - "Un proceso a la vez, probado con un frente o una cuadrilla, antes de extenderlo."
   - "Los proyectos de operación (predicción de fallas, optimización) vienen cuando lo básico ya funciona."
+  - "En una empresa mediana, la IA rinde cuando se apoya en un sistema que ya junta los datos de operaciones y oficina."
 conversacion:
   negocio: "Mantenimiento de Molinos Sur Andino"
   mensajes:
@@ -36,6 +37,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Faja transportadora descargando material en una cantera"
+fuentes:
+  - titulo: "Asistente virtual con IA en Antamina (AVA), trabajo técnico TT-338"
+    fuente: "PERUMIN 37"
+    url: "https://perumin.com/perumin37/public/uploads/shares/programas-doc/foro-tis/salas/Mineria_4.0/TT-338%20Miner%C3%ADa%204.0.pdf"
 ---
 
 ## La pregunta correcta
@@ -76,5 +81,9 @@ Llevamos la tecnología a la operación, no la operación a la tecnología: arma
 ## El orden importa más cuando hay varias unidades
 
 La tentación es automatizar todo en la unidad más grande. Suele resultar mejor tomar un proceso que todas comparten, como el parte diario, dejarlo funcionando en una operación y llevarlo a las demás con el mismo criterio. Cada unidad nueva cuesta menos esfuerzo que la anterior y la gerencia empieza a comparar. Los procesos que solo existen en un contrato pueden esperar a la siguiente etapa.
+
+## Por dónde empezó Antamina
+
+Antamina arrancó su asistente AVA por un problema concreto: el personal de mantenimiento [dejaba su labor para buscar en una computadora el stock o el estado de un pedido](https://perumin.com/perumin37/public/uploads/shares/programas-doc/foro-tis/salas/Mineria_4.0/TT-338%20Miner%C3%ADa%204.0.pdf). Recién después sumó recursos humanos y salud ocupacional, y dejó seguridad y finanzas para más adelante. Una contratista mediana puede copiar ese orden: elegir la consulta que más horas consume, resolverla con un sistema conectado y crecer desde ahí.
 
 Lee también el [checklist antes de automatizar](/blog/checklist-antes-automatizar-contratista-minero). El alcance de este trabajo está en la página para [contratistas mineras](/industrias/mineria/) y en la de [sistema integral a medida](/servicios/sistema-integral-medida/).

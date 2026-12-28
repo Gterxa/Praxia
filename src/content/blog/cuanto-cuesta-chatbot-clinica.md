@@ -11,6 +11,7 @@ tldr:
   - "Cada especialidad y cada sede suma reglas, horarios y respuestas que hay que armar y probar."
   - "WhatsApp cobra aparte ciertos mensajes según la tarifa oficial de Meta; conviene saberlo desde el inicio."
   - "El número que importa no es el precio: es cuánto tardas en recuperarlo con citas que hoy se pierden."
+  - "En una clínica mediana, el precio lo define la conexión con el sistema de citas y el control de los textos."
 conversacion:
   negocio: "Clínica Materno Infantil Nido"
   mensajes:
@@ -44,6 +45,16 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Especialista haciendo una ecografía"
+fuentes:
+  - titulo: "Retiran un chatbot de salud que dio consejos dañinos"
+    fuente: "NPR"
+    url: "https://www.npr.org/sections/health-shots/2023/06/08/1181131532/eating-disorder-helpline-chatbot-disabled"
+  - titulo: "Contacto por WhatsApp con IA e inasistencias en un hospital de Valparaíso"
+    fuente: "Universidad de Valparaíso"
+    url: "https://congresospye.uv.cl/files/e-poster/dia1/CIAE_402/1584.pdf"
+  - titulo: "Precios de la Plataforma de WhatsApp Business"
+    fuente: "Meta"
+    url: "https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing"
 ---
 
 ## La respuesta corta
@@ -99,5 +110,9 @@ Algunas propuestas parecen convenientes al inicio y se encarecen en el camino. D
 ## El chatbot dentro de un sistema mayor
 
 Para una clínica con varias áreas, la inversión en un chatbot aislado tiene un límite: contesta, pero no sabe si el resultado está listo ni si el seguro autorizó. Lo que cambia la experiencia es conectarlo con admisión, agenda, laboratorio y caja. Pide que la propuesta separe la conversación de las conexiones y que muestre un plan por etapas, para que lo construido primero sirva también después.
+
+## Por qué dos chatbots no valen lo mismo
+
+El de NEDA daba respuestas sobre salud y [terminó fuera de servicio en 2023](https://www.npr.org/sections/health-shots/2023/06/08/1181131532/eating-disorder-helpline-chatbot-disabled). El del hospital de Valparaíso se concentró en confirmar citas y [acompañó una baja de inasistencias](https://congresospye.uv.cl/files/e-poster/dia1/CIAE_402/1584.pdf). La diferencia está en el alcance. En una clínica mediana, la inversión depende de cuántas agendas conecta el sistema, qué tan controlados están sus textos y cómo deriva a una persona, además de los mensajes que cobra Meta.
 
 Lo construimos a medida para [clínicas privadas](/industrias/clinicas/), dentro de nuestro servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

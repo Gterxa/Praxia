@@ -11,6 +11,7 @@ tldr:
   - "El enlace va directo a escribir la reseña: cada paso extra hace que menos personas la dejen."
   - "Tu clínica decide a quién se le pide: después de controles y procedimientos simples, no después de noticias difíciles."
   - "Las reseñas negativas las responde una persona, con calma y sin datos del paciente."
+  - "Con varias sedes, el sistema pide la reseña después de cada atención y cuida lo que se contesta."
 conversacion:
   negocio: "Clínica de Medicina Familiar Raíces"
   mensajes:
@@ -38,6 +39,13 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Doctora sonriendo durante una consulta"
+fuentes:
+  - titulo: "Acuerdo con Elite Dental por revelar datos de pacientes en reseñas"
+    fuente: "Departamento de Salud de EE. UU."
+    url: "https://www.hhs.gov/hipaa/for-professionals/compliance-enforcement/agreements/elite/index.html"
+  - titulo: "Regla final contra las reseñas falsas"
+    fuente: "Comisión Federal de Comercio de EE. UU."
+    url: "https://www.ftc.gov/news-events/news/press-releases/2024/08/federal-trade-commission-announces-final-rule-banning-fake-reviews-testimonials"
 ---
 
 ## Por qué las reseñas pesan tanto en salud
@@ -97,5 +105,9 @@ Mira cada mes cuántas reseñas nuevas llegaron, qué calificación promedio tie
 ## Reseñas por sede, no un promedio de la clínica
 
 Cada local tiene su ficha y su nota. Una red con buen promedio puede esconder una sede con quejas repetidas por la espera. Vale la pena enviar el enlace de la sede donde se atendió el paciente, revisar los comentarios por local cada mes y llevar los temas que se repiten al jefe que puede resolverlos. La respuesta pública sigue un mismo criterio, sin confirmar jamás que esa persona es paciente.
+
+## Diez mil dólares por una respuesta
+
+Elite Dental pagó 10,000 dólares tras [revelar datos de un paciente al contestar su reseña](https://www.hhs.gov/hipaa/for-professionals/compliance-enforcement/agreements/elite/index.html). La respuesta correcta era más corta. En una clínica mediana, el sistema puede pedir la opinión después de cada atención, sin filtrar a los descontentos, y sugerir una respuesta que no confirme que la persona fue paciente. Comprar opiniones queda descartado: en Estados Unidos ya está [prohibido por regla federal](https://www.ftc.gov/news-events/news/press-releases/2024/08/federal-trade-commission-announces-final-rule-banning-fake-reviews-testimonials).
 
 Praxia construye este proceso para [clínicas privadas](/industrias/clinicas/): revisa el servicio de [ventas y marketing con IA](/servicios/ventas-marketing/).

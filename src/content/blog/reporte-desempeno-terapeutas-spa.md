@@ -11,6 +11,7 @@ tldr:
   - "La señal más fuerte es la clienta que vuelve a reservar con la misma terapeuta."
   - "Las inasistencias por terapeuta muestran dónde reforzar la confirmación, no a quién culpar."
   - "El reporte se conversa con cada terapeuta; usado como castigo, el equipo se va."
+  - "Con equipos grandes, el sistema junta ocupación, recompra y quejas para evaluar con justicia."
 conversacion:
   negocio: "Ciprés Spa & Masajes"
   mensajes:
@@ -41,6 +42,13 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Terapeuta dando un masaje de espalda"
+fuentes:
+  - titulo: "El asistente de IA de Klarna en su primer mes"
+    fuente: "Klarna"
+    url: "https://www.klarna.com/international/press/klarna-ai-assistant-handles-two-thirds-of-customer-service-chats-in-its-first-month/"
+  - titulo: "El CEO de Klarna, sobre los límites de atender solo con IA"
+    fuente: "CNBC"
+    url: "https://www.cnbc.com/2025/05/14/klarna-ceo-says-ai-helped-company-shrink-workforce-by-40percent.html"
 ---
 
 Medir el desempeño de las terapeutas de un spa es útil cuando se miran los números correctos y se usan para ayudar. La ocupación sola engaña, porque depende de los turnos que le tocaron a cada una. Lo que mejor muestra el trabajo de una terapeuta es si sus clientas vuelven a reservar con ella. Junto con las inasistencias, los paquetes renovados y las reseñas, eso arma un reporte justo que se conversa cada mes.
@@ -102,5 +110,9 @@ Con dos o tres terapeutas, la dueña sabe de memoria cómo trabaja cada una. Con
 ## Terapeutas que trabajan en más de una sede
 
 Una terapeuta puede llenar su agenda en un local y tener poca demanda en otro. Si cada sede la evalúa por separado, ninguna ve el cuadro completo. Un registro único muestra dónde rinde mejor y ayuda a armar los turnos de la empresa. También permite calcular las comisiones con la misma regla en todos los locales y mostrarle a cada persona el detalle de su pago.
+
+## Medir sin perder calidad
+
+El caso de Klarna sirve de advertencia. La empresa celebró que respondía [en menos de 2 minutos en lugar de 11](https://www.klarna.com/international/press/klarna-ai-assistant-handles-two-thirds-of-customer-service-chats-in-its-first-month/) y después [admitió que la calidad había caído](https://www.cnbc.com/2025/05/14/klarna-ceo-says-ai-helped-company-shrink-workforce-by-40percent.html). Si a una terapeuta la mides solo por servicios atendidos, pasará lo mismo. En un spa mediano, el sistema debe mostrar juntos ocupación, clientas que vuelven a pedirla, productos y quejas, para que el número no premie la prisa.
 
 Lee también [cómo medir la ocupación de las cabinas](/blog/medir-ocupacion-cabinas-spa). Para verlo conectado con las demás áreas, revisa lo que construimos para [centros de bienestar con varias sedes](/industrias/wellness/) y el servicio de [integración de sistemas](/servicios/integracion-sistemas/).

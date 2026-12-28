@@ -11,6 +11,7 @@ tldr:
   - "Sin WhatsApp conectado, el vendedor sigue conversando en su celular y el CRM queda vacío."
   - "Migrar clientes antiguos y del taller abre una fuente de recompra que muchos olvidan."
   - "Un CRM que el equipo no usa cuesta lo mismo y no sirve."
+  - "En una empresa mediana, compara la licencia por usuario con un sistema propio que ya trabaje como tu salón."
 conversacion:
   negocio: "Concesionaria Los Andes Premium"
   mensajes:
@@ -41,6 +42,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Asesora conversando con una clienta en una concesionaria"
+fuentes:
+  - titulo: "Lidl abandona un proyecto SAP de 500 millones de euros"
+    fuente: "Computer Weekly"
+    url: "https://www.computerweekly.com/news/252446965/Lidl-dumps-500m-SAP-project"
 ---
 
 Un CRM para concesionaria cuesta la suscripción por usuario más cuatro cosas que no vienen en la licencia: integrar tus fuentes de leads, migrar tu base de clientes y del taller, configurar etapas y reglas, y lograr que los vendedores lo usen. La última es la que más falla.
@@ -91,5 +96,9 @@ Algunas concesionarias no necesitan cambiar de CRM: necesitan que el que ya tien
 ## Un CRM cubre ventas; el negocio tiene más áreas
 
 Los CRM automotrices ordenan prospectos. Taller, repuestos, almacén y facturación quedan en otros programas, y la gerencia sigue juntando reportes a mano. Antes de decidir, calcula las horas mensuales que tu equipo dedica a unir esos datos y los errores que aparecen en el camino. En un grupo con varias empresas, esa cuenta ayuda a comparar una suscripción con un sistema propio que conecte todo.
+
+## Cuando adaptar cuesta más que la licencia
+
+Lidl, la cadena de supermercados, abandonó un sistema SAP a los tres años de estrenarlo, [después de gastar cerca de 500 millones de euros](https://www.computerweekly.com/news/252446965/Lidl-dumps-500m-SAP-project). Una concesionaria mediana no llega a esas cifras, pero conoce el camino: la licencia es barata y adaptar el programa a tu forma de vender no. Pide que el presupuesto separe licencia, adaptación, datos viejos y soporte, y compáralo con un sistema hecho a tu proceso.
 
 El alcance de este trabajo está en la página para [concesionarias](/industrias/concesionarias/) y en la de [CRM a medida](/servicios/crm-medida/).

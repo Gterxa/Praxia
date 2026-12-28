@@ -11,6 +11,7 @@ tldr:
   - "Con la placa se sabe el modelo, el historial y qué servicio le toca."
   - "Los horarios se ofrecen según la duración del servicio y los puestos libres, no solo la hora."
   - "Avisar cuando el auto está listo evita decenas de llamadas preguntando."
+  - "En un grupo con varios talleres, el sistema ofrece horas según técnicos, repuestos y capacidad de cada sede."
 conversacion:
   negocio: "Servicio Autorizado Ruta Sur"
   mensajes:
@@ -41,6 +42,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Asesora de servicio y cliente revisando el motor de un auto en el taller"
+fuentes:
+  - titulo: "Toyota Zento: recordatorios de mantenimiento"
+    fuente: "WhatsApp Business"
+    url: "https://whatsappbusiness.com/es-la/resources/success-stories/toyota-zento/"
 ---
 
 Agendar citas de taller por WhatsApp funciona cuando el cliente manda su placa, recibe horarios según el servicio y la capacidad del taller, y después recibe recordatorio, avances y aviso de auto listo. El teléfono deja de sonar todo el día y el cliente vuelve al siguiente mantenimiento.
@@ -92,5 +97,9 @@ Si te preocupan los clientes que dejan de venir, lee [cómo recuperar clientes d
 ## La cita como punto de partida para repuestos
 
 En un grupo con varias sedes, una cita confirmada debería avisar a almacén qué repuestos necesita ese servicio. Si falta uno, se puede traer de otra sede antes de que llegue el cliente. También permite repartir la carga: cuando un taller está lleno y otro tiene elevadores libres, se ofrece la segunda opción al agendar. La gerencia compara así la ocupación real de cada local y no solo sus ventas.
+
+## Lo que logró una concesionaria argentina
+
+Toyota Zento notó que muchos clientes dejaban el taller oficial al vencer la garantía. Empezó a mandar recordatorios de mantenimiento por WhatsApp y, según la propia concesionaria, [consiguió 5 veces más conversiones que con su centro de llamadas](https://whatsappbusiness.com/es-la/resources/success-stories/toyota-zento/). Es un resultado suyo, no una promesa para el tuyo. Lo que sí se puede copiar en un grupo mediano es la base: un sistema que sabe kilometraje, última visita y capacidad del taller antes de ofrecer una hora.
 
 Para verlo conectado con las demás áreas, revisa lo que construimos para [concesionarias](/industrias/concesionarias/) y el servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

@@ -11,6 +11,7 @@ tldr:
   - "Cada documento necesita un nombre fijo: paciente, tipo y fecha."
   - "La automatización pide el documento correcto según la cita, lo recibe y lo guarda en su carpeta."
   - "Recepción encuentra lo que necesita en segundos, sin revisar el celular de nadie."
+  - "Con admisión, seguros y facturación, un sistema evita pedir el mismo papel tres veces."
 conversacion:
   negocio: "Clínica Traumatológica Andes"
   mensajes:
@@ -41,6 +42,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Trabajadora de salud frente a un archivador"
+fuentes:
+  - titulo: "Tiqs: acompañar un trámite de 18 pasos por WhatsApp"
+    fuente: "WhatsApp Business"
+    url: "https://whatsappbusiness.com/es-la/resources/success-stories/tiqs/"
 ---
 
 ## Cinco canales, ninguna carpeta
@@ -93,5 +98,9 @@ El primer mes conviene hacer una limpieza: revisar los celulares de recepción y
 ## El documento que cruza áreas es el que se pierde
 
 Los papeles de una sola área suelen estar en orden. Los que se extravían son los que pasan de mano: una carta de garantía que llega a admisión, la necesita el médico y la cobra facturación. Para esos conviene registrar en qué área están, quién los tiene y desde cuándo. En una clínica que trabaja con aseguradoras, un expediente incompleto se convierte en una factura rechazada semanas después.
+
+## El trámite que se destraba conversando
+
+Tiqs, una empresa de la India, tenía usuarios detenidos en un registro de 18 pasos. Según sus datos, con un asistente que explicaba cada error [2.3 veces más personas llegaron al final](https://whatsappbusiness.com/es-la/resources/success-stories/tiqs/). Una autorización de seguro o una orden médica se traban igual. En una clínica mediana, el sistema dice qué papel falta, revisa que la foto se lea y se lo muestra a admisión y a facturación al mismo tiempo.
 
 Lo construimos a medida para [clínicas privadas](/industrias/clinicas/), dentro de nuestro servicio de [automatización del trabajo administrativo](/servicios/automatizacion-back-office/).

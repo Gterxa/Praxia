@@ -10,6 +10,7 @@ tldr:
   - "Propiedades, canales, equipo, límites y medición: cinco frentes, cuatro puntos cada uno."
   - "No hace falta tener todo listo: el checklist muestra qué falta para que lo veamos juntos."
   - "Llegar con esto al diagnóstico ahorra semanas."
+  - "Una inmobiliaria mediana define primero qué decide el sistema y qué sigue decidiendo su gente."
 conversacion:
   negocio: "Caoba Inmobiliaria"
   mensajes:
@@ -43,6 +44,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Casco, planos de una vivienda y un juego de llaves"
+fuentes:
+  - titulo: "Zillow cierra su negocio de compra de casas"
+    fuente: "Zillow Group, ante la SEC"
+    url: "https://www.sec.gov/Archives/edgar/data/1617640/000161764021000085/q32021991.htm"
 ---
 
 Antes de automatizar tu inmobiliaria conviene revisar cinco frentes: propiedades, canales de leads, equipo, límites de la IA y medición. Marca lo que ya tienes; lo que falte es exactamente lo que se resuelve al inicio del proyecto.
@@ -101,5 +106,9 @@ Si llegas al diagnóstico con este checklist revisado, la conversación va direc
 ## Frente 6: lo que pasa después de la separación
 
 Si tu empresa desarrolla o comercializa varios proyectos, revisa además cuatro puntos: que cada unidad tenga un código único usado por ventas, legal y finanzas; que los descuentos tengan un aprobador según el monto; que los cronogramas de pago estén en un solo lugar, y que postventa reciba los datos del comprador sin pedirlos otra vez. Esos traspasos suelen consumir más horas que la atención.
+
+## El punto que faltó en Zillow
+
+En 2021 Zillow cerró su compra directa de casas porque [la dificultad de predecir los precios superó lo que esperaba](https://www.sec.gov/Archives/edgar/data/1617640/000161764021000085/q32021991.htm). La tecnología funcionaba; la decisión que le habían dejado era demasiado riesgosa. Suma ese punto a tu lista: qué decide el sistema y qué decide una persona. En una inmobiliaria mediana, la máquina ordena leads, citas y papeles. El precio, el descuento y la aprobación siguen siendo tuyos.
 
 Praxia construye este proceso para [inmobiliarias](/industrias/inmobiliarias/): revisa el servicio de [sistema integral a medida](/servicios/sistema-integral-medida/).

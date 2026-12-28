@@ -11,6 +11,7 @@ tldr:
   - "El mejor momento es unas horas después de la cita, cuando todavía siente el efecto."
   - "Un enlace directo convierte la intención en reseña."
   - "A quien responde con una queja no se le pide la reseña: se la atiende."
+  - "En un spa con varias sedes, el sistema pide la reseña a todas las clientas y avisa a la sede si algo salió mal."
 conversacion:
   negocio: "Vetiver Spa Holístico"
   mensajes:
@@ -41,6 +42,13 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Mujer en bata usando su celular"
+fuentes:
+  - titulo: "Regla final contra las reseñas falsas"
+    fuente: "Comisión Federal de Comercio de EE. UU."
+    url: "https://www.ftc.gov/news-events/news/press-releases/2024/08/federal-trade-commission-announces-final-rule-banning-fake-reviews-testimonials"
+  - titulo: "Cómo mejorar tu posición en las búsquedas locales"
+    fuente: "Google"
+    url: "https://support.google.com/business/answer/7091"
 ---
 
 Las reseñas en Google llegan cuando se piden en el momento correcto, a la clienta correcta y con el camino más corto. Para un spa, eso significa escribir por WhatsApp unas horas después de la cita, preguntar cómo se sintió y, si la respuesta es buena, enviar el enlace directo a tu perfil. Si la respuesta es un problema, la reseña espera: primero se atiende a la clienta.
@@ -100,5 +108,9 @@ El pedido de reseña se conecta a la agenda: cuando una cita se marca como hecha
 ## Cada sede con su ficha y su responsable
 
 Una cadena tiene tantas reputaciones como locales. El mensaje debe llevar a la ficha de la sede visitada, y conviene que cada administradora responda por la suya con un tono común. La gerencia mira la nota, la cantidad de reseñas nuevas y los temas repetidos por local. Si tres comentarios seguidos hablan de la limpieza de una sede, eso se atiende esa semana y no en la reunión del mes.
+
+## Lo que ya es ilegal en Estados Unidos
+
+En agosto de 2024, la autoridad de comercio de Estados Unidos aprobó una regla que [prohíbe comprar y vender reseñas falsas](https://www.ftc.gov/news-events/news/press-releases/2024/08/federal-trade-commission-announces-final-rule-banning-fake-reviews-testimonials). La alternativa es pedirlas bien. En un spa mediano, el sistema puede invitar a todas las clientas atendidas, sin escoger solo a las contentas, y avisar a la sede cuando alguien deja una crítica. Google recuerda que [la relevancia, la distancia y la prominencia](https://support.google.com/business/answer/7091) definen tu posición local.
 
 Mira qué construimos para [centros de bienestar con varias sedes](/industrias/wellness/) y cómo funciona nuestro servicio de [ventas y marketing con IA](/servicios/ventas-marketing/).

@@ -11,6 +11,7 @@ tldr:
   - "Los documentos con muchas variantes por caso cuestan más que los de estructura fija."
   - "Pedir los datos al cliente de forma guiada por WhatsApp suma valor, y también alcance."
   - "Conviene empezar por los tres o cuatro documentos que más se repiten en tu estudio."
+  - "En un estudio mediano, el precio depende de cuántas plantillas y áreas entran al sistema."
 conversacion:
   negocio: "Estudio Flores Arrendamientos"
   mensajes:
@@ -36,7 +37,12 @@ faq:
   - pregunta: "¿Qué pasa cuando cambia una norma y hay que actualizar una plantilla?"
     respuesta: "El abogado responsable actualiza la plantilla y desde ese momento los borradores salen con la versión nueva. Cómo se piden esos cambios queda escrito en el acompañamiento."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Libros de derecho abiertos sobre un escritorio de madera"
+fuentes:
+  - titulo: "Santamarina + Steta: seis meses de evaluación antes de adoptar IA"
+    fuente: "Harvey"
+    url: "https://www.harvey.ai/customers/santamarina-steta"
 ---
 
 ## No hay precio de lista, y hay una razón
@@ -96,5 +102,9 @@ Hay un beneficio que no aparece en ninguna propuesta: el tiempo que el estudio p
 - ¿Por qué canal llegan hoy los datos de los clientes?
 
 Con esas respuestas, cualquier propuesta se vuelve comparable, y el diagnóstico es mucho más corto. Si alguna pregunta no tiene respuesta, ya encontraste algo para ordenar, automatices o no.
+
+## Qué parte del ahorro es real
+
+El proveedor de Santamarina + Steta publica un ahorro de [6 a 10 horas por abogado a la semana](https://www.harvey.ai/customers/santamarina-steta). Tómalo con cautela: es una firma con más de 34 áreas de práctica y lo cuenta quien vende la herramienta. En un estudio mediano, mide cuánto tarda hoy un contrato típico, desde el pedido hasta la firma. Con ese tiempo puedes decidir si la inversión en un sistema de documentos se paga y con qué plantillas empezar.
 
 El alcance de este trabajo está en la página para [estudios de abogados](/industrias/legal/) y en la de [automatización del trabajo administrativo](/servicios/automatizacion-back-office/).

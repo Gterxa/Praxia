@@ -11,6 +11,7 @@ tldr:
   - "Empieza por la fuga más grande que además se pueda resolver con poco cambio en tu forma de trabajar."
   - "La agenda suele ser el primer paso porque el resultado se ve en la ocupación en pocas semanas."
   - "Lo segundo se elige con los datos de lo primero, no con un plan hecho de antemano."
+  - "Una clínica mediana empieza por la agenda, porque todas las demás áreas dependen de ese sistema."
 conversacion:
   negocio: "Clínica Integral del Sur"
   mensajes:
@@ -41,6 +42,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Equipo de una clínica en reunión"
+fuentes:
+  - titulo: "Recordatorios por mensaje para asistir a citas de salud"
+    fuente: "Cochrane"
+    url: "https://www.cochrane.org/CD007458/COMMUN_mobile-phone-messaging-reminders-for-attendance-at-healthcare-appointments"
 ---
 
 ## La tentación de empezar por lo vistoso
@@ -87,5 +92,9 @@ La propuesta va por escrito, con alcance cerrado y un precio fijo desglosado. Al
 ## Cuando las fugas están entre dos áreas
 
 En una clínica con varias áreas, la fuga más grande puede no estar en la agenda. Revisa los traspasos: atenciones realizadas que no llegaron a facturación, expedientes de seguros devueltos, órdenes que el paciente nunca se hizo. Pide a cada jefatura el número del último mes. Si una de esas cifras supera lo que pierdes por inasistencias, ahí conviene empezar, aunque se vea menos.
+
+## El punto de partida con más evidencia
+
+Si buscas por dónde empezar, los recordatorios son lo más estudiado: Cochrane reunió [ocho ensayos con 6,615 participantes y encontró más asistencia que sin aviso](https://www.cochrane.org/CD007458/COMMUN_mobile-phone-messaging-reminders-for-attendance-at-healthcare-appointments), con evidencia de calidad baja a moderada. En una clínica mediana tienen otra ventaja, porque obligan a ordenar la agenda. Con ese sistema funcionando, sumar reservas, documentos y reportes es seguir por el mismo camino.
 
 Para verlo conectado con las demás áreas, revisa lo que construimos para [clínicas privadas](/industrias/clinicas/) y el servicio de [integración de sistemas](/servicios/integracion-sistemas/).

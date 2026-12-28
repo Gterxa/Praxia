@@ -11,6 +11,7 @@ tldr:
   - "Cada asiento importante debería tener su sustento guardado aparte: foto, parte, correo."
   - "Las actas sin firma de todos, o sin copia, son una discusión esperando ocurrir."
   - "Una copia digital ordenada evita depender del cuaderno físico que está en obra."
+  - "Con varias obras, un sistema de actas y anotaciones permite encontrar un acuerdo en segundos."
 conversacion:
   negocio: "Ingenieros Constructores Rimachi"
   mensajes:
@@ -36,6 +37,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Casco, planos y documentos de obra sobre una mesa"
+fuentes:
+  - titulo: "Cuaderno de Obra Digital del OSCE"
+    fuente: "Agencia Andina"
+    url: "https://andina.pe/agencia/noticia-cuaderno-obra-digital-del-osce-supera-los-10344-usuarios-registrados-926026.aspx"
 ---
 
 ## Por qué el cuaderno no te respalda cuando debería
@@ -83,5 +88,9 @@ El recordatorio al residente para fotografiar el cuaderno, el archivo de cada fo
 ## Que legal lo encuentre sin llamar al residente
 
 El valor del cuaderno aparece meses después, en una controversia, cuando el residente quizá ya no trabaja en la empresa. Por eso cada anotación debería poder buscarse por obra, fecha, partida y tema, con las fotos y las cartas relacionadas al lado. Legal arma la cronología en una tarde y la gerencia sabe cuántas consultas al supervisor siguen sin respuesta en todas sus obras.
+
+## El antecedente del cuaderno digital
+
+El OSCE llevó el cuaderno de obra pública a un entorno digital, que [superó los 10,344 usuarios registrados](https://andina.pe/agencia/noticia-cuaderno-obra-digital-del-osce-supera-los-10344-usuarios-registrados-926026.aspx), para dar más transparencia y orden a las anotaciones. El reglamento de contrataciones cambió después, así que conviene revisar la regla vigente si trabajas con el Estado. En lo privado, una constructora mediana puede tomar la idea: un sistema con anotaciones fechadas, con autor y sin hojas arrancadas.
 
 Sigue con el [checklist de inicio de obra](/blog/checklist-inicio-obra). Mira qué construimos para [constructoras](/industrias/constructoras/) y cómo funciona nuestro servicio de [automatización del trabajo administrativo](/servicios/automatizacion-back-office/).

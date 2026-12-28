@@ -11,6 +11,7 @@ tldr:
   - "El cruce se hace pedido por pedido con un identificador que esté en los dos lados."
   - "Lo valioso no es el total: es la lista de casos que no calzan."
   - "Revisarlo cada semana evita descubrir el problema cuando ya pasó un mes."
+  - "Con miles de pagos al mes, un sistema cruza pedido, cobro, comisión y depósito, y muestra lo que no calza."
 conversacion:
   negocio: "Aroma Andino Velas"
   mensajes:
@@ -39,7 +40,12 @@ faq:
   - pregunta: "¿Qué hago con los casos que no cuadran?"
     respuesta: "Revisarlos uno por uno. Casi siempre son errores de registro, pagos pendientes o reembolsos que alguien olvidó anotar."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Pago con el celular en un lector sin contacto"
+fuentes:
+  - titulo: "Cómo una hoja de cálculo dejó fuera 15,841 resultados en Inglaterra"
+    fuente: "The Guardian"
+    url: "https://www.theguardian.com/politics/2020/oct/05/how-excel-may-have-caused-loss-of-16000-covid-tests-in-england"
 ---
 
 Cuadrar los pagos de la pasarela con los pedidos de tu tienda online es cruzar, uno por uno, cada pedido con su cobro, y quedarte con la lista de los que no calzan. El total del mes casi nunca coincide a la primera, y no importa tanto: lo que importa son los casos sueltos, porque cada uno es plata que no entró, un cobro duplicado o un reembolso mal registrado.
@@ -96,5 +102,9 @@ Dinero que se recupera (pagos pendientes que se cobran a tiempo), errores que no
 ## Para seguir
 
 Si todavía no tienes un reporte base, empieza por [cómo armar un reporte diario de ventas](/blog/reporte-diario-ventas-tienda-online). Y si vendes mucho contra entrega, mira [cómo confirmar pedidos contra entrega por WhatsApp](/blog/confirmar-pedidos-contraentrega-whatsapp).
+
+## Un límite de filas que nadie vigilaba
+
+El archivo que usaba Inglaterra para contar casos de covid [llegó a su tope y dejó fuera 15,841 registros sin mostrar un error](https://www.theguardian.com/politics/2020/oct/05/how-excel-may-have-caused-loss-of-16000-covid-tests-in-england). La conciliación de una tienda mediana se hace muchas veces igual: se exporta la pasarela, se pega en una hoja y se busca a mano. Con mil pedidos ya se escapa alguno. Un sistema compara pedido, pago, comisión y depósito, y enseña solo lo que no calza.
 
 Mira qué construimos para [marcas que venden en línea](/industrias/ecommerce/) y cómo funciona nuestro servicio de [integración de sistemas](/servicios/integracion-sistemas/).

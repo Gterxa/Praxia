@@ -11,6 +11,7 @@ tldr:
   - "En proyectos nuevos, las observaciones de entrega son inevitables: lo que molesta es que nadie las siga."
   - "Cada observación necesita registro, responsable, plazo y aviso al comprador."
   - "Un comprador satisfecho es la fuente de leads con más confianza que existe."
+  - "Con muchas unidades entregadas, un sistema de postventa asigna cada solicitud y muestra las que se repiten."
 conversacion:
   negocio: "Residencial Los Cipreses"
   mensajes:
@@ -44,6 +45,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Técnico trabajando en una puerta de vidrio"
+fuentes:
+  - titulo: "Inmobiliarias obligadas a resarcir demoras en la entrega"
+    fuente: "Diario Oficial El Peruano"
+    url: "https://elperuano.pe/noticia/244047-tribunal-del-indecopi-inmobiliarias-obligadas-a-resarcir-demoras-en-entrega-de-inmuebles"
 ---
 
 La postventa inmobiliaria ordena lo que pasa después de la firma: entrega de llaves, observaciones, reparaciones, garantías y contacto en fechas que importan. Bien hecha, convierte al comprador en referido. Mal hecha, en el comentario que lee tu próximo interesado.
@@ -104,5 +109,9 @@ Lo que no se automatiza es la reparación ni la conversación con un comprador m
 ## Postventa le devuelve información al resto de la empresa
 
 En una inmobiliaria con varios proyectos, las observaciones de los compradores muestran qué contratista, acabado o proveedor falla. Si se registran con unidad, partida y responsable, el equipo de obra corrige en el siguiente edificio y administración puede retener un pago con sustento. La gerencia ve cuántos días toma cerrar una observación por proyecto, un número que los compradores comentan entre ellos antes de recomendar.
+
+## Un año de alquiler por no responder a tiempo
+
+El Tribunal de Indecopi resolvió en 2024 que una inmobiliaria debía [cubrir el alquiler de los compradores hasta entregarles su departamento](https://elperuano.pe/noticia/244047-tribunal-del-indecopi-inmobiliarias-obligadas-a-resarcir-demoras-en-entrega-de-inmuebles). La pareja reclamaba además que la empresa no contaba con un servicio de posventa adecuado. Una inmobiliaria mediana puede evitar ese desgaste con un sistema que registre cada solicitud después de la firma, asigne un responsable con plazo y le muestre al cliente en qué va.
 
 Para seguir, lee [cómo vender departamentos en preventa](/blog/como-vender-preventa-departamentos). Para verlo conectado con las demás áreas, revisa lo que construimos para [inmobiliarias](/industrias/inmobiliarias/) y el servicio de [automatización del trabajo administrativo](/servicios/automatizacion-back-office/).

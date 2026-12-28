@@ -11,6 +11,7 @@ tldr:
   - "Una mala noticia dada a tiempo y con un plan genera confianza; descubierta tarde, la rompe."
   - "Las decisiones del cliente (acabados, cambios) tienen fecha: si no se la pides, atrasa la obra."
   - "Un solo canal y una sola voz evitan versiones contradictorias."
+  - "En una empresa con varias obras, un sistema registra cada pedido del cliente y muestra cuál sigue sin respuesta."
 conversacion:
   negocio: "Construcciones Del Águila"
   mensajes:
@@ -36,6 +37,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Clientes con casco conversando en una obra"
+fuentes:
+  - titulo: "Inmobiliarias obligadas a resarcir demoras en la entrega"
+    fuente: "Diario Oficial El Peruano"
+    url: "https://elperuano.pe/noticia/244047-tribunal-del-indecopi-inmobiliarias-obligadas-a-resarcir-demoras-en-entrega-de-inmuebles"
 ---
 
 ## La mayoría de conflictos no son técnicos
@@ -86,5 +91,9 @@ El cliente escribe a las 10 de la noche porque es cuando tiene tiempo. Si nadie 
 ## Un error propio de las empresas con varias áreas: tres versiones
 
 El cliente le pregunta al residente por el plazo, a comercial por el adicional y a administración por la factura, y recibe respuestas que no coinciden. No hay mala intención, cada uno responde con lo que tiene. Se corrige con una ficha de obra compartida donde estén la fecha vigente, los adicionales aprobados y el estado de pagos, y con una sola persona encargada de comunicar los cambios.
+
+## Cuatro correos sin respuesta
+
+En la Resolución 0905-2024, el Tribunal de Indecopi ordenó a una inmobiliaria pagar el alquiler de una pareja que no recibió su departamento a tiempo. En la denuncia constaba también que [la empresa no atendió de forma adecuada sus cuatro correos](https://elperuano.pe/noticia/244047-tribunal-del-indecopi-inmobiliarias-obligadas-a-resarcir-demoras-en-entrega-de-inmuebles). El atraso ya era un problema; el silencio lo agrandó. En una constructora mediana, un sistema que registre cada pedido del cliente y avise si nadie contestó evita llegar a ese punto.
 
 El alcance de este trabajo está en la página para [constructoras](/industrias/constructoras/) y en la de [recepcionistas con IA](/servicios/recepcionistas-ia/).

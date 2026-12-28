@@ -11,6 +11,7 @@ tldr:
   - "Automatizar solo el parte diario es un alcance; que alimente la valorización es otro."
   - "Conectarse a la plataforma de la mina o a tu sistema contable suma trabajo."
   - "El retorno se mide en horas de transcripción ahorradas y en valorizaciones que salen antes."
+  - "En una empresa mediana, pesa más conectar las áreas en un sistema que diseñar el reporte final."
 conversacion:
   negocio: "Mantenimiento Electromecánico Rímac"
   mensajes:
@@ -36,6 +37,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Mina a tajo abierto vista desde arriba"
+fuentes:
+  - titulo: "Digitalización de la perforación en Cuajone y Toquepala, trabajo técnico TT-248"
+    fuente: "PERUMIN 37"
+    url: "https://perumin.com/perumin37/public/uploads/shares/programas-doc/foro-tis/totems/Mineria_4.0/TT-248%20Miner%C3%ADa%204.0.pdf"
 ---
 
 ## La respuesta corta
@@ -88,5 +93,9 @@ Con eso, el diagnóstico es corto y la cotización llega con números concretos.
 ## El reporte suelto y el sistema completo son dos inversiones
 
 Automatizar el parte de un contrato es un alcance corto. Lograr que ese parte alimente valorización, mantenimiento, planilla y almacén de todas tus unidades es un sistema de la empresa, y se cotiza de otra manera. Muchas contratistas hacen lo primero y descubren después que no se conecta con nada. Aunque empieces por una unidad, pide que el diseño contemple las demás desde el primer día.
+
+## Qué hay detrás de un reporte en tiempo real
+
+El trabajo de Southern Copper en Cuajone y Toquepala separa la solución en cinco partes: [extraer el dato, enviarlo, transformarlo, generar el reporte y aplicar IA](https://perumin.com/perumin37/public/uploads/shares/programas-doc/foro-tis/totems/Mineria_4.0/TT-248%20Miner%C3%ADa%204.0.pdf). Tenía equipos de varias marcas y una red privada, algo que una contratista mediana casi nunca necesita. Pero el esquema sirve para leer una propuesta: si solo te cotizan el tablero final y nadie explica de dónde sale el dato, falta la mitad del sistema.
 
 Lee también [qué debe hacer un software de reportes diarios](/blog/software-reportes-diarios-contratista-minero). Lo construimos a medida para [contratistas mineras](/industrias/mineria/), dentro de nuestro servicio de [integración de sistemas](/servicios/integracion-sistemas/).

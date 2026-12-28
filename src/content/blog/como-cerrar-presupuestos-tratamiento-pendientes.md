@@ -11,6 +11,7 @@ tldr:
   - "El primer mensaje va a los pocos días, nombra el tratamiento y pregunta qué le quedó pendiente."
   - "Las preguntas de pago y plazos pasan a coordinación; el chat automático no negocia montos."
   - "Cada respuesta se registra, y con el tiempo sabes por qué tus pacientes dicen que sí o que no."
+  - "En una clínica mediana, el sistema reúne los presupuestos sin respuesta y dice a quién le toca retomarlos."
 conversacion:
   negocio: "Clínica Estética Dental Brillo"
   mensajes:
@@ -39,7 +40,12 @@ faq:
   - pregunta: "¿Qué tratamientos conviene seguir así?"
     respuesta: "Los que se deciden después de la consulta: ortodoncia, implantes, rehabilitación, tratamientos estéticos o paquetes de varias sesiones."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Odontólogo conversando con una paciente en su consultorio"
+fuentes:
+  - titulo: "OdontoPrev: volver a contactar pacientes por WhatsApp"
+    fuente: "WhatsApp Business"
+    url: "https://whatsappbusiness.com/es-la/resources/success-stories/odontoprev/"
 ---
 
 ## El presupuesto que se queda en la cartera
@@ -87,5 +93,9 @@ También ayuda que el plan se entregue por escrito y con nombre propio. «Plan d
 ## Cuándo dejar de escribir
 
 Un buen seguimiento sabe cuándo parar. Si el paciente no respondió dos mensajes, se lo pasa a la lista de coordinación y la automatización no insiste. Si dijo que lo hará más adelante, se le pregunta cuándo y se programa un único aviso para esa fecha. Y si dijo que no, se cierra con un agradecimiento. Respetar esas respuestas es lo que hace que, la próxima vez que la clínica le escriba, el paciente abra el mensaje.
+
+## Retomar el contacto sin insistir por teléfono
+
+OdontoPrev, en Brasil, veía cómo los pacientes no contestaban sus llamadas. Al pasar a WhatsApp, reportó [44 % menos tiempo para volver a contactarlos y una mejora de 5 % en satisfacción](https://whatsappbusiness.com/es-la/resources/success-stories/odontoprev/). Un presupuesto pendiente pide el mismo cambio. En una clínica mediana, el sistema recuerda el plan, ofrece resolver la duda y avisa a la coordinadora si el paciente menciona dolor, miedo o un problema de pago.
 
 Praxia construye este proceso para [clínicas privadas](/industrias/clinicas/): revisa el servicio de [CRM a medida](/servicios/crm-medida/).

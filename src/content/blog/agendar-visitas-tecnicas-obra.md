@@ -11,6 +11,7 @@ tldr:
   - "La agenda tiene que considerar el tiempo de traslado entre obras y visitas."
   - "La confirmación del día anterior evita la mayoría de visitas perdidas."
   - "Pedir planos, fotos o licencia antes de la visita la hace más productiva."
+  - "Con varias obras a la vez, un sistema de agenda asigna al técnico correcto y le entrega los planos antes de salir."
 conversacion:
   negocio: "Construcciones Mendoza Chávez"
   mensajes:
@@ -36,6 +37,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Trabajadora con casco y chaleco midiendo una pared con cinta métrica"
+fuentes:
+  - titulo: "Construction Disconnected: en qué se va el tiempo en obra"
+    fuente: "Autodesk y FMI"
+    url: "https://www.autodesk.com/blogs/construction/construction-disconnected-fmi-report/"
 ---
 
 ## Por qué las visitas se caen
@@ -81,5 +86,9 @@ Ofrecer horarios libres según el calendario de cada ingeniero, agendar, confirm
 ## Cuando varias áreas piden al mismo ingeniero
 
 En una constructora con varias obras, al mismo ingeniero lo buscan comercial para una visita de presupuesto, producción para una revisión y postventa para un reclamo. Si cada área lleva su agenda, los cruces aparecen el mismo día. Conviene una sola agenda con el tipo de visita, la prioridad y el tiempo de traslado, y que la gerencia vea cuántas visitas de presupuesto terminaron en propuesta.
+
+## En qué se va el tiempo de una obra
+
+Un estudio de Autodesk y FMI encontró que el personal de construcción dedica [el 35 % de su tiempo, más de 14 horas por semana, a buscar información, resolver conflictos y corregir errores](https://www.autodesk.com/blogs/construction/construction-disconnected-fmi-report/). Una visita técnica mal coordinada suma a esa cuenta: el especialista llega y falta el plano o el acceso. En una constructora mediana, un sistema de agenda que confirme responsable, dirección y documentos evita ese viaje perdido.
 
 Para seguir, lee [cómo responder solicitudes de presupuesto de construcción](/blog/responder-solicitudes-presupuesto-construccion). Lo construimos a medida para [constructoras](/industrias/constructoras/), dentro de nuestro servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

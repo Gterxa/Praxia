@@ -11,6 +11,7 @@ tldr:
   - "La mayoría de devoluciones evitables vienen de expectativas mal puestas: talla, color, tamaño o material."
   - "Una pregunta respondida antes de la compra vale más que un cambio después."
   - "Algunos productos siempre se van a devolver más; la meta es bajar las evitables, no llegar a cero."
+  - "En una tienda mediana, el sistema cruza producto, motivo y anuncio para atacar la causa."
 conversacion:
   negocio: "Hilo Fino Camisería"
   mensajes:
@@ -41,6 +42,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Sastre tomando medidas con una cinta métrica"
+fuentes:
+  - titulo: "ASOS cobra a quienes devuelven demasiado y les muestra su tasa"
+    fuente: "Which?"
+    url: "https://www.which.co.uk/news/article/asos-updates-returns-policy-with-new-personal-return-rate-tool-a6tF27Z9yym1"
 ---
 
 Reducir las devoluciones de una tienda online empieza por saber por qué ocurren. Con el motivo de cada devolución registrado, aparecen patrones que se corrigen en la ficha del producto, en la tabla de tallas o en la conversación antes de la compra. La meta no es llegar a cero, es eliminar las devoluciones evitables, que son las que más plata se comen en envíos de ida y vuelta.
@@ -98,5 +103,9 @@ Estas medidas bajan las devoluciones en el corto plazo y las ventas en el largo.
 ## Paso 6: que cada motivo tenga un área responsable
 
 En una marca mediana, las devoluciones son de todos y por eso no son de nadie. Asigna el motivo «talla» a producto, «llegó dañado» a almacén y courier, «no era como en la foto» a marketing y «demoró demasiado» a logística. Cada área recibe su número mensual y propone una corrección. Finanzas calcula cuánto representó cada motivo, incluidos envíos y mercadería que ya no se puede vender.
+
+## Mostrar el dato cambió la conversación
+
+La herramienta de ASOS deja que cada cliente [vea qué porcentaje de lo que compra termina devolviendo](https://www.which.co.uk/news/article/asos-updates-returns-policy-with-new-personal-return-rate-tool-a6tF27Z9yym1). Antes de llegar a eso, una tienda mediana puede mirar sus propios números: qué producto vuelve, con qué motivo y desde qué anuncio se vendió. El sistema cruza esas tres cosas y suele señalar una tabla de tallas o una foto, que se corrigen en una tarde y sin cobrarle a nadie.
 
 Praxia construye este proceso para [marcas que venden en línea](/industrias/ecommerce/): revisa el servicio de [automatización del trabajo administrativo](/servicios/automatizacion-back-office/).

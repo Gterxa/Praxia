@@ -11,6 +11,7 @@ tldr:
   - "Un anuncio que trae muchas compras que después se devuelven no es un buen anuncio."
   - "Marcar el origen de cada visita es el primer paso y casi siempre está a medias."
   - "Las conversaciones de WhatsApp que vienen de anuncios también cuentan, y se pierden si nadie las marca."
+  - "Con varias campañas a la vez, el sistema une anuncio, conversación, pedido y devolución."
 conversacion:
   negocio: "Kora Accesorios"
   mensajes:
@@ -41,6 +42,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Laptop junto a reportes con gráficos"
+fuentes:
+  - titulo: "Kavak: calificar compradores desde el primer mensaje"
+    fuente: "WhatsApp Business"
+    url: "https://whatsappbusiness.com/es-la/resources/success-stories/kavak/"
 ---
 
 La forma de saber qué anuncios venden de verdad es cruzar cada campaña con los pedidos que se pagaron y no se devolvieron en tu tienda. Los resultados que muestra la plataforma de anuncios son una referencia, pero cuentan a su manera y no saben qué pasó después: si el pago se rechazó, si el pedido se canceló o si el cliente devolvió el producto. La decisión de qué campaña subir o bajar se toma con tus ventas reales.
@@ -98,5 +103,9 @@ Este análisis puede llegar como parte del reporte semanal de tu tienda, con una
 ## De las ventas al margen por campaña
 
 Para una marca con muchas categorías, una campaña puede vender mucho de lo que menos deja. El cruce completo suma el margen del producto, la comisión del canal, el envío y las devoluciones. Esa información está en compras, finanzas y logística, y rara vez llega a quien maneja los anuncios. Acordar una fórmula común permite que marketing decida con el mismo número que mira la gerencia.
+
+## El anuncio no termina en el clic
+
+Kavak midió sus anuncios por compradores que llegaban listos a su equipo, y así vio que los que abrían un chat eran [ocho veces más eficientes que enviar solo mensajes de marketing](https://whatsappbusiness.com/es-la/resources/success-stories/kavak/). Vende autos, pero la pregunta es la tuya: ¿qué anuncio trajo una venta que se cobró y no se devolvió? En una tienda mediana, eso exige un sistema que una anuncio, conversación, pedido y devolución.
 
 Te puede servir [cómo armar un reporte diario de ventas](/blog/reporte-diario-ventas-tienda-online). Lo construimos a medida para [marcas que venden en línea](/industrias/ecommerce/), dentro de nuestro servicio de [integración de sistemas](/servicios/integracion-sistemas/).

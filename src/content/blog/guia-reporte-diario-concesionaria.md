@@ -11,6 +11,7 @@ tldr:
   - "Tres bloques: ayer, hoy y en riesgo."
   - "Cada vendedor recibe su versión con sus pendientes."
   - "Los lunes, además, la comparación con la semana anterior."
+  - "Con varias sedes, un sistema arma el reporte de ventas, taller y caja con la misma definición para todas."
 conversacion:
   negocio: "Praxia para Concesionaria Horizonte Sur"
   mensajes:
@@ -39,7 +40,12 @@ faq:
   - pregunta: "¿Incluye métricas de la marca?"
     respuesta: "Si tu marca te pide reportar ciertos indicadores, se pueden incluir siempre que los datos existan en tu operación."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Hombre revisando su celular al volante de un auto"
+fuentes:
+  - titulo: "Cómo una hoja de cálculo dejó fuera 15,841 resultados en Inglaterra"
+    fuente: "The Guardian"
+    url: "https://www.theguardian.com/politics/2020/oct/05/how-excel-may-have-caused-loss-of-16000-covid-tests-in-england"
 ---
 
 El reporte diario de una concesionaria responde tres preguntas antes de abrir el salón: qué pasó ayer, qué hay hoy y qué está en riesgo. Se arma solo con los datos de la operación y llega al celular del gerente en un formato que se lee en un minuto.
@@ -94,5 +100,9 @@ Los lunes, además del reporte diario, llega un resumen de la semana comparado c
 - Ventas y entregas: del sistema de la concesionaria o del registro de documentos.
 
 Si alguna fuente todavía es manual, el reporte lo marca como incompleto. Mejor saber que falta que decidir con un número que no refleja la realidad.
+
+## Qué pasa cuando el reporte depende de un archivo
+
+En 2020, las autoridades de salud inglesas publicaron cifras incompletas durante días porque [un archivo de Excel se quedó sin espacio y dejó fuera 15,841 casos](https://www.theguardian.com/politics/2020/oct/05/how-excel-may-have-caused-loss-of-16000-covid-tests-in-england). Un reporte diario que alguien arma copiando ventas, taller y caja tiene la misma debilidad. En un grupo mediano, el sistema debe leer cada área directo de su fuente y avisar cuando una sede no cerró el día.
 
 Praxia construye este proceso para [concesionarias](/industrias/concesionarias/): revisa el servicio de [integración de sistemas](/servicios/integracion-sistemas/).

@@ -11,6 +11,7 @@ tldr:
   - "El primero se llena con una lista de espera avisada en minutos."
   - "El segundo se llena con clientas que ya pagaron sesiones y con contenido pensado para esa franja."
   - "Rebajar precios para llenar huecos enseña a las clientas a esperar la rebaja."
+  - "En un spa mediano, el sistema detecta el hueco y lo ofrece a quien ya pidió ese servicio."
 conversacion:
   negocio: "Ceiba Spa Natural"
   mensajes:
@@ -38,6 +39,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Masaje con piedras calientes"
+fuentes:
+  - titulo: "Recordatorios por mensaje para asistir a citas de salud"
+    fuente: "Cochrane"
+    url: "https://www.cochrane.org/CD007458/COMMUN_mobile-phone-messaging-reminders-for-attendance-at-healthcare-appointments"
 ---
 
 Llenar los horarios vacíos de un spa se resuelve distinto según el tipo de hueco. El de último momento, por una cancelación, se llena avisando en minutos a una lista de espera. El que se repite cada semana, como los lunes en la mañana, se llena ofreciéndolo a clientas con sesiones pendientes y trabajando esa franja en particular. Rebajar precios es la última opción, no la primera.
@@ -94,5 +99,9 @@ La lista de espera solo funciona si las cancelaciones llegan con tiempo, y eso d
 ## Repartir la demanda entre sedes
 
 Un local lleno el jueves y otro vacío a diez minutos es un problema de coordinación. Con una agenda común se ofrece la segunda sede en el momento de reservar. A nivel de empresa conviene mirar también los turnos: si las mañanas de martes están vacías en todos los locales, mover horas de terapeutas a la tarde puede ayudar más que una promoción. Es una decisión de gerencia con datos de agenda.
+
+## La revisión médica que respalda el recordatorio
+
+Cochrane analizó ocho ensayos y concluyó que [los mensajes de recordatorio aumentan la asistencia frente a no avisar](https://www.cochrane.org/CD007458/COMMUN_mobile-phone-messaging-reminders-for-attendance-at-healthcare-appointments). Es el primer paso para no tener huecos: saber antes quién no viene. El segundo es ofrecer esa hora. En un spa mediano, el sistema libera la cabina cuando alguien cancela y escribe a las clientas en lista de espera que piden ese servicio, no a toda la base.
 
 Lee también [cómo reducir las inasistencias en tu spa](/blog/reducir-inasistencias-spa). Para verlo conectado con las demás áreas, revisa lo que construimos para [centros de bienestar con varias sedes](/industrias/wellness/) y el servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

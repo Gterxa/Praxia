@@ -11,6 +11,7 @@ tldr:
   - "Con el historial de servicios se sabe quién debía volver y no volvió."
   - "El mensaje funciona si trae un motivo concreto para ese auto, no una promoción genérica."
   - "Las razones por las que se fueron son información para mejorar el taller."
+  - "En un grupo con ventas y taller, el sistema cruza ambas bases y muestra qué clientes dejaron de volver."
 conversacion:
   negocio: "Servicio Oficial Costa Verde"
   mensajes:
@@ -41,6 +42,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Mecánico cambiando la llanta de una camioneta en el taller"
+fuentes:
+  - titulo: "Toyota Zento: recordatorios de mantenimiento"
+    fuente: "WhatsApp Business"
+    url: "https://whatsappbusiness.com/es-la/resources/success-stories/toyota-zento/"
 ---
 
 Recuperar clientes de taller empieza por saber quién debía volver y no volvió. Después se les escribe con un motivo concreto para su auto, se agenda en el mismo chat y se escucha a quien cuenta por qué se fue. Esa última parte es la que hace que no se vuelvan a ir.
@@ -101,5 +106,9 @@ Todo esto se automatiza desde la agenda del taller. Ver [cómo agendar citas de 
 ## Comparar la retención entre sedes
 
 Un grupo puede saber qué porcentaje de los autos que vendió vuelve a su taller, por sede y por año de venta. Esa cifra dice más del servicio que las ventas del mes. Si un local retiene mucho menos, conviene mirar tiempos de entrega, disponibilidad de repuestos y reclamos antes de lanzar una campaña. Traer de vuelta a un cliente para repetirle la mala experiencia lo aleja del todo.
+
+## Un taller que atacó el problema de la garantía vencida
+
+Toyota Zento, en Argentina, le puso nombre a esto: [el abismo posgarantía, cuando el cliente se pasa a un taller independiente](https://whatsappbusiness.com/es-la/resources/success-stories/toyota-zento/). Respondió con recordatorios calculados para cada auto y reportó un retorno de 40 veces la inversión en su campaña. Un grupo mediano puede empezar con lo que ya tiene: un sistema que cruce ventas con visitas al taller y muestre quién no volvió, por sede y por año.
 
 Praxia construye este proceso para [concesionarias](/industrias/concesionarias/): revisa el servicio de [CRM a medida](/servicios/crm-medida/).

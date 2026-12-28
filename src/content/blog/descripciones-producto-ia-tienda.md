@@ -11,6 +11,7 @@ tldr:
   - "La guía de tu marca evita que todas las fichas suenen igual a las de cualquier tienda."
   - "Una buena ficha responde las dudas que hoy llegan al chat: medida, calce, material, cuidado."
   - "Siempre revisa antes de publicar: un material equivocado es una devolución segura."
+  - "Con cientos de productos, el sistema toma los datos del catálogo y una persona aprueba cada texto."
 conversacion:
   negocio: "Tramas del Sur Alfombras"
   mensajes:
@@ -41,6 +42,13 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Persona enrollando una alfombra tejida"
+fuentes:
+  - titulo: "CarMax: resúmenes de reseñas con IA"
+    fuente: "Microsoft"
+    url: "https://www.microsoft.com/en/customers/story/1501304071775762777-carmax-retailer-azure-openai-service"
+  - titulo: "Contenido generado con IA en la Búsqueda"
+    fuente: "Google"
+    url: "https://developers.google.com/search/blog/2023/02/google-search-and-ai-content"
 ---
 
 Las descripciones de producto escritas con IA venden cuando la IA trabaja con datos reales del producto, con una guía clara de cómo habla tu marca y con las preguntas que tus clientes hacen de verdad. Lo que se automatiza es la redacción; lo que no se automatiza es la revisión, porque un dato equivocado en una ficha se convierte en una consulta, una devolución o una mala reseña.
@@ -99,5 +107,9 @@ Elige diez productos que más preguntas generan en el chat y reescribe sus ficha
 ## Con miles de productos y varios equipos
 
 A esa escala, la dificultad está en los datos: compras tiene la composición, almacén las medidas y marketing las fotos. Conviene una ficha maestra por producto de la que salgan la web, los marketplaces y los catálogos. La IA redacta a partir de ella y marca lo que falta en lugar de inventarlo. Un responsable por categoría aprueba, y cada cambio de composición actualiza todos los canales.
+
+## Cinco mil textos y un editor que decide
+
+CarMax resumió con IA las opiniones de clientes para 5,000 páginas, y su equipo editorial [aprobó alrededor del 80 % de los textos](https://www.microsoft.com/en/customers/story/1501304071775762777-carmax-retailer-azure-openai-service). El otro 20 % se corrigió. Ese dato ayuda a planificar. En una tienda mediana, el sistema toma medidas, materiales y fotos del catálogo, propone la descripción y espera el visto bueno. [Google valora el contenido útil](https://developers.google.com/search/blog/2023/02/google-search-and-ai-content), sea quien sea que lo escriba.
 
 Para verlo conectado con las demás áreas, revisa lo que construimos para [marcas que venden en línea](/industrias/ecommerce/) y el servicio de [ventas y marketing con IA](/servicios/ventas-marketing/).

@@ -10,6 +10,7 @@ tldr:
   - "El orden lo define la plata: primero lo que hoy hace perder más operaciones."
   - "La IA contesta, agenda, recuerda y ordena; tus asesores muestran, negocian y cierran."
   - "Empezar por un solo proceso permite medir el cambio antes de seguir."
+  - "En una inmobiliaria mediana, el sistema une ventas, legal, cobranza y postventa alrededor del mismo inmueble."
 conversacion:
   negocio: "Grupo Cedro Inmobiliario"
   mensajes:
@@ -43,6 +44,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Equipo reunido en una oficina frente a una pizarra"
+fuentes:
+  - titulo: "Lomas de Angelópolis: respuesta inmediata a interesados"
+    fuente: "WhatsApp Business"
+    url: "https://whatsappbusiness.com/es-la/resources/success-stories/lomas-de-angelopolis/"
 ---
 
 Automatizar una inmobiliaria con IA no es comprar un sistema que lo haga todo: es elegir la tarea que más operaciones te hace perder y resolverla primero. En casi todas las inmobiliarias con volumen esa tarea es la primera respuesta al lead.
@@ -101,5 +106,9 @@ Si trabajas solo con pocas propiedades, probablemente todavía no lo necesitas. 
 ## Del lead a la entrega: el recorrido que conecta áreas
 
 En una empresa con varios proyectos, el lead es solo el inicio. Marketing lo trae, ventas lo atiende, legal prepara el contrato, cobranza sigue las cuotas y postventa entrega. Automatizar un tramo ayuda, y lo que más alivia a la gerencia es que la unidad tenga un único estado visible para todos. Así nadie ofrece un departamento separado ni redacta un contrato con un precio que ya cambió.
+
+## Dónde empezó una desarrolladora con volumen
+
+Lomas de Angelópolis vende entre 60 y 70 lotes al mes con 13 personas en ventas. Empezó por el cuello de botella: mensajes sin contestar mientras el equipo estaba en citas. Según la empresa, [su ciclo de venta se acortó 33 %](https://whatsappbusiness.com/es-la/resources/success-stories/lomas-de-angelopolis/). Una inmobiliaria mediana puede seguir el mismo orden: respuesta y citas primero, después documentos y cobranza, siempre dentro de un sistema que comparta la información entre áreas.
 
 Praxia construye este proceso para [inmobiliarias](/industrias/inmobiliarias/): revisa el servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

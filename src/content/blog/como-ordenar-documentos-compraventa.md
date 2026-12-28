@@ -11,6 +11,7 @@ tldr:
   - "Cada tipo de operación necesita su propia lista, acordada con tu notario y tus bancos."
   - "Cada parte (comprador, vendedor, banco) recibe solo lo que le toca."
   - "Una carpeta por operación y un estado visible reemplazan el chat del asesor como archivo."
+  - "Con varias operaciones abiertas, el sistema revisa cada documento al llegar y avisa a legal lo que no sirve."
 conversacion:
   negocio: "Ocre Inmobiliaria"
   mensajes:
@@ -41,6 +42,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Sello de madera sobre un documento"
+fuentes:
+  - titulo: "Tiqs: acompañar un trámite de 18 pasos por WhatsApp"
+    fuente: "WhatsApp Business"
+    url: "https://whatsappbusiness.com/es-la/resources/success-stories/tiqs/"
 ---
 
 Ordenar los documentos de una compraventa requiere cuatro cosas: una lista por tipo de operación, pedirle a cada parte solo lo suyo, una carpeta por operación y un estado visible de lo que falta. Con eso la firma deja de depender de la memoria de alguien.
@@ -94,5 +99,9 @@ La revisión legal, la minuta y la firma siguen siendo de tu notario y tu abogad
 ## La carpeta que siguen ventas, legal y finanzas
 
 En una empresa con varios proyectos, la misma carpeta la consultan tres áreas con preguntas distintas. Ventas quiere saber qué falta para firmar, legal qué está observado y finanzas qué se pagó. Una vista por área sobre un único expediente evita correos de ida y vuelta. Conviene también limitar el acceso a los documentos personales y financieros del comprador a quienes intervienen en su operación.
+
+## Cuando la información llega por piezas
+
+Tiqs descubrió que la gente no abandonaba su trámite por falta de interés, sino porque [se quedaba en un error y nadie le explicaba qué hacer](https://whatsappbusiness.com/es-la/resources/success-stories/tiqs/). En una compraventa ocurre con la partida, el certificado o el poder que llegó vencido. Una inmobiliaria mediana lo resuelve con un sistema que revisa cada archivo al llegar, avisa qué está mal y mantiene al comprador, al notario y al banco viendo la misma lista.
 
 Te puede servir el [checklist de cierre de compraventa](/blog/checklist-cierre-compraventa-documentos). Mira qué construimos para [inmobiliarias](/industrias/inmobiliarias/) y cómo funciona nuestro servicio de [automatización del trabajo administrativo](/servicios/automatizacion-back-office/).

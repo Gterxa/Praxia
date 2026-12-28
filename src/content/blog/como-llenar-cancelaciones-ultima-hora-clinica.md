@@ -11,6 +11,7 @@ tldr:
   - "El aviso sale a varios pacientes a la vez y el horario se asigna al primero que confirma."
   - "Los demás reciben un mensaje de que ya se tomó, para que nadie llegue a un horario ocupado."
   - "Los procedimientos con preparación tienen su propia lista, porque no se pueden llenar con cualquiera."
+  - "Con varias especialidades, el sistema ofrece la hora libre a quien espera por ese mismo servicio."
 conversacion:
   negocio: "Clínica Dental Puerto Azul"
   mensajes:
@@ -41,6 +42,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Consultorio dental con el sillón vacío"
+fuentes:
+  - titulo: "Departamento de Salud de Maceió: citas por WhatsApp"
+    fuente: "WhatsApp Business"
+    url: "https://whatsappbusiness.com/es-la/resources/success-stories/municipal-health-department-maceio/"
 ---
 
 ## Por qué casi nunca se llena un hueco hoy
@@ -103,5 +108,9 @@ La lista de espera crece cuando se ofrece en el momento justo: cuando el pacient
 ## La lista de espera compartida entre sedes
 
 Con varias sedes, el hueco de una puede servirle al paciente que espera en otra, si acepta trasladarse. Para ofrecerlo hace falta una lista única con especialidad, sede preferida, días posibles y seguro. También conviene avisar a las áreas que dependen de la cita: si se libera un procedimiento, quedan libres la sala, el equipo y el asistente. Ese espacio vale más que el de una consulta.
+
+## Miles de cupos que volvieron a usarse
+
+En Maceió, el sistema de salud de la ciudad contó que los avisos por WhatsApp [permitieron recuperar miles de citas](https://whatsappbusiness.com/es-la/resources/success-stories/municipal-health-department-maceio/) que de otro modo se habrían perdido. El paciente que avisa con tiempo le regala el cupo a otro. En una clínica mediana, el sistema debe facilitar esa cancelación y ofrecer la hora a quien espera por la misma especialidad, con un tiempo límite para responder.
 
 Lee también [cómo reducir las inasistencias](/blog/como-reducir-inasistencias-clinica). Praxia construye este proceso para [clínicas privadas](/industrias/clinicas/): revisa el servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

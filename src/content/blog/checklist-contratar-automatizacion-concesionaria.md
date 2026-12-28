@@ -10,6 +10,7 @@ tldr:
   - "Pide ver el sistema respondiendo con tu propio inventario antes de comprometer el proyecto."
   - "Las campañas cambian cada mes: el soporte posterior no es opcional en la práctica."
   - "Formalidad: contrato, factura, pagos por hitos y datos a tu nombre."
+  - "Para un grupo de varias sedes, el contrato debe dejar claro de quién es el sistema, el código y los datos."
 conversacion:
   negocio: "Hispano Motors Dealer"
   mensajes:
@@ -40,6 +41,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Clienta y vendedor revisando un contrato junto a un auto"
+fuentes:
+  - titulo: "AutoNation y el ataque informático a CDK Global"
+    fuente: "SecurityWeek"
+    url: "https://www.securityweek.com/autonation-says-cdk-global-ransomware-attack-impacted-earnings/"
 ---
 
 Antes de firmar con un proveedor de automatización, pide por escrito que se conecta a tu inventario y canales, que respeta tu marca, que separa ventas y taller, que los datos son tuyos, qué soporte tienes y cómo sales si quieres irte. Si algo de esto queda en promesas verbales, no está.
@@ -102,5 +107,9 @@ Antes de este checklist, revisa si tu operación está lista con el [checklist p
 ## Si el grupo tiene varias sedes o razones sociales
 
 Pide que la propuesta responda cinco preguntas más: si factura desde cada empresa por separado, si consolida los reportes, si transfiere stock entre sedes con su guía, si los permisos se manejan por sede y por cargo, y cómo se conecta con el sistema que ya usas. Pide verlo funcionando con dos empresas a la vez, porque muchas herramientas se diseñaron para un solo local.
+
+## Lo que conviene preguntar después de CDK
+
+Cuando CDK Global cayó en 2024, miles de concesionarias descubrieron que dependían de un solo proveedor para casi todo. AutoNation incluso [pagó una compensación garantizada a sus vendedores a comisión mientras duró el problema](https://www.securityweek.com/autonation-says-cdk-global-ransomware-attack-impacted-earnings/). Antes de firmar, una concesionaria mediana debería tener por escrito de quién es el código, dónde viven los datos, cómo se respaldan y en cuánto tiempo se recupera el sistema.
 
 Praxia construye este proceso para [concesionarias](/industrias/concesionarias/): revisa el servicio de [sistema integral a medida](/servicios/sistema-integral-medida/).

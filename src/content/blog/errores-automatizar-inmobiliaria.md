@@ -10,6 +10,7 @@ tldr:
   - "La IA responde tan bien como los datos de las propiedades que lee."
   - "Si los asesores no participan desde el inicio, buscan cómo saltarse el sistema."
   - "El proveedor que entrega y desaparece deja un sistema que nadie sabe ajustar."
+  - "Una inmobiliaria mediana falla cuando automatiza un área y las demás siguen trabajando fuera del sistema."
 conversacion:
   negocio: "Galería Hábitat Inmobiliaria"
   mensajes:
@@ -40,6 +41,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Oficina vacía con computadoras apagadas"
+fuentes:
+  - titulo: "Zillow cierra su negocio de compra de casas"
+    fuente: "Zillow Group, ante la SEC"
+    url: "https://www.sec.gov/Archives/edgar/data/1617640/000161764021000085/q32021991.htm"
 ---
 
 Los errores que más arruinan un proyecto de automatización inmobiliaria son querer hacerlo todo a la vez, no ordenar los datos de las propiedades, dejar fuera a los asesores, permitir que la IA responda lo que no debe, no medir y elegir un proveedor que desaparece. Todos se evitan con un arranque chico, reglas escritas y acompañamiento.
@@ -96,5 +101,9 @@ Antes de elegir proveedor, revisa el [checklist para contratar automatización i
 ## 7. Automatizar ventas y dejar igual el resto
 
 Si ventas separa el doble y legal sigue armando contratos a mano, el atasco solo cambia de lugar. Antes de empezar, mira cuántas operaciones puede procesar cada área por semana. En una inmobiliaria con varios proyectos conviene planificar las etapas juntas: atención, separación, contrato y cobranza. No hace falta construir todo de golpe, basta con saber qué área recibe el volumen que se va a generar.
+
+## Dejarle a la máquina la decisión equivocada
+
+Zillow despidió a cerca del 25 % de su personal al cerrar su compra de casas, después de [pagar por muchas de ellas más de lo que valdrían al venderlas](https://www.sec.gov/Archives/edgar/data/1617640/000161764021000085/q32021991.htm). Su error no fue usar tecnología, sino dejarle una apuesta que no podía acertar siempre. En una inmobiliaria mediana, usa el sistema para responder, ordenar y avisar. Deja precio, negociación y aprobación en manos de tu gente.
 
 Lo construimos a medida para [inmobiliarias](/industrias/inmobiliarias/), dentro de nuestro servicio de [integración de sistemas](/servicios/integracion-sistemas/).

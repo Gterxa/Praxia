@@ -11,6 +11,7 @@ tldr:
   - "Cada entrega debe tener fecha, equipo, talla y firma de quien recibe."
   - "Los pedidos de reposición por WhatsApp quedan registrados en lugar de perderse en el chat."
   - "El registro ordenado sirve de sustento en auditorías y en la investigación de un incidente."
+  - "En una contratista mediana, el sistema une el cargo de EPP con almacén y compras, así se repone antes de que falte."
 conversacion:
   negocio: "Servicios Mecánicos Junín"
   mensajes:
@@ -36,6 +37,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Casco amarillo y guantes de seguridad"
+fuentes:
+  - titulo: "Asistente virtual con IA en Antamina (AVA), trabajo técnico TT-338"
+    fuente: "PERUMIN 37"
+    url: "https://perumin.com/perumin37/public/uploads/shares/programas-doc/foro-tis/salas/Mineria_4.0/TT-338%20Miner%C3%ADa%204.0.pdf"
 ---
 
 ## Por qué el cuaderno no alcanza
@@ -85,5 +90,9 @@ El EPP es parte del legajo del trabajador, junto con sus exámenes y capacitacio
 ## El EPP conectado con almacén y compras
 
 Cada entrega baja un stock y anuncia una reposición futura. Si el registro de seguridad y el kárdex de almacén son el mismo, compras sabe con semanas de anticipación cuántas botas de cada talla va a necesitar y en qué unidad. También aparece lo inusual: un equipo que dura la mitad de lo previsto puede señalar mala calidad, uso incorrecto o una condición de trabajo que hay que revisar.
+
+## El stock es lo que más se pregunta en Antamina
+
+En el primer año de AVA, el asistente por WhatsApp de Antamina, [el 70 % de las interacciones fueron consultas sobre stock y estado de pedidos](https://perumin.com/perumin37/public/uploads/shares/programas-doc/foro-tis/salas/Mineria_4.0/TT-338%20Miner%C3%ADa%204.0.pdf). El EPP de una contratista mediana genera la misma pregunta todos los días: si hay talla, si ya se pidió, cuándo llega. La diferencia es que aquí además queda en juego el cargo firmado. Un sistema que une almacén, compras y legajo responde las dos cosas a la vez.
 
 Para verlo conectado con las demás áreas, revisa lo que construimos para [contratistas mineras](/industrias/mineria/) y el servicio de [automatización del trabajo administrativo](/servicios/automatizacion-back-office/).

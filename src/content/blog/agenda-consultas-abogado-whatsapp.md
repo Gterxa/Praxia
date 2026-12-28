@@ -11,6 +11,7 @@ tldr:
   - "Las opciones que recibe son del abogado que ve su tema, y solo las que están libres."
   - "Junto con la confirmación le llega qué papeles conviene tener según su tema."
   - "El aviso previo trae el link de la reunión o cómo llegar, y deja mover la hora."
+  - "Con varias áreas de práctica, el sistema ofrece la hora del abogado correcto y reúne los documentos antes."
 conversacion:
   negocio: "Estudio Paredes Inmigración"
   mensajes:
@@ -41,6 +42,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Dos profesionales en una videollamada frente a una laptop"
+fuentes:
+  - titulo: "Informe Legal Trends: 500 estudios puestos a prueba"
+    fuente: "Clio"
+    url: "https://www.clio.com/about/press/clio-latest-legal-trends-report/"
 ---
 
 ## El ida y vuelta que nadie extraña
@@ -96,5 +101,9 @@ Cuando el estudio tiene oficina en dos ciudades, o abogados que alternan entre l
 ## Que la consulta agendada abra la ficha del cliente
 
 En un estudio con varias áreas, la cita debería crear una ficha preliminar con el nombre de las partes, la materia y quién lo derivó. Eso permite revisar conflictos de interés antes de la reunión, algo que en una firma con decenas de abogados no puede depender de la memoria. Si la consulta se convierte en encargo, esa misma ficha pasa a ser el expediente y administración no vuelve a pedir los datos.
+
+## Cuatro de cada diez contestaron el teléfono
+
+Clio llamó a estudios de Estados Unidos como si fuera un cliente y [solo el 40 % respondió, contra 56 % en 2019](https://www.clio.com/about/press/clio-latest-legal-trends-report/). El que no contesta pierde la consulta antes de demostrar lo que sabe. En un estudio mediano con varias áreas, el sistema puede recibir el mensaje, entender si es laboral, familia o corporativo, y ofrecer la hora del abogado correcto, sin que la secretaria tenga que perseguir agendas.
 
 Lo construimos a medida para [estudios de abogados](/industrias/legal/), dentro de nuestro servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

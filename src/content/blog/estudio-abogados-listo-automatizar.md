@@ -11,6 +11,7 @@ tldr:
   - "Señal clara: consultas buenas que esperan más de un día por una respuesta."
   - "Otra señal: abogados que dedican horas por semana a leer consultas, devolver llamadas o copiar datos."
   - "Si no tienes volumen, la prioridad es conseguir clientes, no automatizar."
+  - "Un estudio mediano está listo cuando sabe qué proceso duele y quién se hará cargo del sistema."
 conversacion:
   negocio: "Estudio Ibáñez Abogados"
   mensajes:
@@ -41,11 +42,15 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Abogado joven trabajando en su escritorio"
+fuentes:
+  - titulo: "Santamarina + Steta: seis meses de evaluación antes de adoptar IA"
+    fuente: "Harvey"
+    url: "https://www.harvey.ai/customers/santamarina-steta"
 ---
 
 ## Automatizar no es para todos, todavía
 
-La automatización sirve cuando hay trabajo repetitivo en exceso. Si tu estudio recibe pocas consultas y las respondes todas el mismo día, si haces un par de contratos al mes y los armas con calma, la automatización no te va a cambiar mucho. Para un abogado que recién empieza, la respuesta correcta suele ser «todavía no». En cambio, el estudio del ejemplo, que dejó un desalojo sin respuesta todo un fin de semana, ya está perdiendo clientes.
+La automatización sirve cuando hay trabajo repetitivo en exceso. Si tu estudio recibe pocas consultas y las respondes todas el mismo día, si haces un par de contratos al mes y los armas con calma, la automatización no te va a cambiar mucho. Para un abogado que recién empieza, la respuesta correcta suele ser «todavía no». En cambio, un estudio con varias áreas que deja una consulta de desalojo sin respuesta todo un fin de semana ya está perdiendo clientes.
 
 ## Las señales de que ya lo necesitas
 
@@ -94,5 +99,9 @@ Muchos estudios cruzan la línea sin notarlo. Un buen mes de publicaciones, una 
 ## Señales propias de un estudio con varias áreas
 
 Hay síntomas que solo aparecen al crecer: dos áreas cotizan al mismo cliente sin saberlo, nadie puede decir cuántos expedientes activos hay, los socios se enteran de la rentabilidad de un cliente a fin de año y cada oficina archiva distinto. Si reconoces dos o más, el siguiente paso útil es conectar expedientes, horas y facturación, antes que sumar otra herramienta aislada a un solo equipo.
+
+## Cómo se ve un estudio que sí estaba listo
+
+Lo que preparó Santamarina + Steta antes de adoptar IA fue humano: [un grupo de transformación digital, pruebas en toda la firma y ajustes cada dos semanas](https://www.harvey.ai/customers/santamarina-steta). La tecnología llegó después. Un estudio mediano está listo cuando puede nombrar a la persona a cargo, tiene sus plantillas en orden y sabe qué tarea quiere quitarse de encima. Si falta eso, el sistema puede esperar un mes.
 
 El alcance de este trabajo está en la página para [estudios de abogados](/industrias/legal/) y en la de [integración de sistemas](/servicios/integracion-sistemas/).

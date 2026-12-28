@@ -11,6 +11,7 @@ tldr:
   - "Responde bien cuando trabaja con información que tu clínica aprobó; inventa cuando no la tiene."
   - "Todo lo que toca la salud del paciente pasa a una persona: es una regla de diseño, no una opción."
   - "Lo que más rinde hoy es quitarle a tu equipo el trabajo repetitivo para que atienda mejor lo que importa."
+  - "En una clínica con varias áreas, la IA trabaja dentro del sistema en lo administrativo; lo médico es del médico."
 conversacion:
   negocio: "Clínica de Otorrinolaringología Eco"
   mensajes:
@@ -41,6 +42,13 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Médico examinando el oído de un paciente"
+fuentes:
+  - titulo: "Contacto por WhatsApp con IA e inasistencias en un hospital de Valparaíso"
+    fuente: "Universidad de Valparaíso"
+    url: "https://congresospye.uv.cl/files/e-poster/dia1/CIAE_402/1584.pdf"
+  - titulo: "Retiran un chatbot de salud que dio consejos dañinos"
+    fuente: "NPR"
+    url: "https://www.npr.org/sections/health-shots/2023/06/08/1181131532/eating-disorder-helpline-chatbot-disabled"
 ---
 
 ## La IA dejó de ser un menú con números
@@ -97,5 +105,9 @@ Pregunta qué tareas hará, con qué información responderá, qué hará cuando
 ## El aporte menos visible: unir lo que cada área ya registra
 
 En una clínica con varias sedes, buena parte de la información ya existe, repartida entre admisión, caja, laboratorio y farmacia. La IA puede leer esos registros, señalar diferencias (una atención sin facturar, una orden sin resultado) y armar el resumen diario para gerencia. El sistema de historias clínicas se mantiene como registro oficial. La IA lee lo que se le autoriza y las decisiones siguen siendo de las personas.
+
+## Dónde ayudó y dónde hizo daño
+
+Dos experiencias marcan la línea. En Valparaíso, la IA sirvió para [confirmar citas y bajar las inasistencias](https://congresospye.uv.cl/files/e-poster/dia1/CIAE_402/1584.pdf). En la línea de ayuda de NEDA, un chatbot [aconsejó sobre salud y tuvo que retirarse](https://www.npr.org/sections/health-shots/2023/06/08/1181131532/eating-disorder-helpline-chatbot-disabled). En una clínica mediana, usa el sistema para agenda, papeles, recordatorios y reportes. Lo que implica diagnosticar, recetar o tranquilizar a alguien asustado se queda con tu equipo médico.
 
 Para verlo conectado con las demás áreas, revisa lo que construimos para [clínicas privadas](/industrias/clinicas/) y el servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

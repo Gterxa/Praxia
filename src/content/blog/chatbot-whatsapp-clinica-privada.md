@@ -11,6 +11,7 @@ tldr:
   - "Debe contestar lo administrativo con información que tu clínica aprobó, no con lo que encuentre en internet."
   - "Nunca responde sobre síntomas, medicamentos ni resultados: eso pasa a una persona con el mensaje completo."
   - "Lo bueno se nota en recepción: menos copiar y pegar, más tiempo para el paciente que está enfrente."
+  - "Con varias especialidades y sedes, el chatbot tiene que leer y escribir en el sistema de citas."
 conversacion:
   negocio: "Clínica Traumatológica Movimiento"
   mensajes:
@@ -44,6 +45,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Médico conversando con un paciente en el consultorio"
+fuentes:
+  - titulo: "Contacto por WhatsApp con IA e inasistencias en un hospital de Valparaíso"
+    fuente: "Universidad de Valparaíso"
+    url: "https://congresospye.uv.cl/files/e-poster/dia1/CIAE_402/1584.pdf"
 ---
 
 ## La señal de que lo necesitas
@@ -113,5 +118,9 @@ En las semanas siguientes cambia el tipo de trabajo de recepción. Disminuye el 
 ## Con varias especialidades y sedes
 
 Un paciente escribe a la clínica, no a un área. El asistente tiene que saber que ese examen se hace solo en una sede, que tal especialista atiende los martes y que ese seguro no cubre el procedimiento en todos los locales. Esa información vive en admisión, convenios y dirección médica. Ayuda nombrar un responsable por tema que la mantenga al día, porque un dato viejo confunde a cientos de pacientes.
+
+## Un hospital chileno pasó de llamar a escribir
+
+El Hospital Dr. Eduardo Pereira, en Valparaíso, reemplazó las llamadas por WhatsApp con IA. En su informe, [las inasistencias bajaron de 14.7 % en 2024 a 9.7 % en el mismo periodo de 2025](https://congresospye.uv.cl/files/e-poster/dia1/CIAE_402/1584.pdf). Es un hospital público y no fue un ensayo controlado, así que otras causas pudieron influir. Para una clínica mediana, la enseñanza es conectar el chatbot al sistema de citas, porque sin agenda solo contesta preguntas.
 
 Praxia construye este proceso para [clínicas privadas](/industrias/clinicas/): revisa el servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

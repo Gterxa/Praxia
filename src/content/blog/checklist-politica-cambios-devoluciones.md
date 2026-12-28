@@ -11,6 +11,7 @@ tldr:
   - "Lo que no está escrito se negocia caso por caso, y eso cuesta horas y clientes."
   - "Cada regla tiene que poder aplicarse sin interpretación."
   - "Revisa siempre las reglas de consumo de tu país: algunas condiciones no se pueden pactar."
+  - "Con varios canales de venta, el sistema aplica la misma política y guarda la prueba de cada caso."
 conversacion:
   negocio: "Barro Fino Cerámica Utilitaria"
   mensajes:
@@ -41,6 +42,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Platos y tazas de cerámica apilados"
+fuentes:
+  - titulo: "ASOS cobra a quienes devuelven demasiado y les muestra su tasa"
+    fuente: "Which?"
+    url: "https://www.which.co.uk/news/article/asos-updates-returns-policy-with-new-personal-return-rate-tool-a6tF27Z9yym1"
 ---
 
 Una política de cambios y devoluciones bien escrita es la base para atender rápido, evitar discusiones y, si quieres, automatizar la postventa. Tiene que responder en lenguaje simple el plazo, las condiciones, quién paga el envío, qué productos no se cambian, cómo se devuelve la plata, cómo funcionan las garantías y qué excepciones existen. Este checklist te ayuda a revisar que no falte nada.
@@ -117,5 +122,9 @@ Si pasa las cuatro pruebas, tu política está lista para que la atención la ap
 ## La política aplicada por varias áreas
 
 En una marca mediana, atención promete, almacén revisa la prenda, finanzas devuelve la plata y tienda acepta cambios en persona. Si cada una interpreta distinto, el cliente recibe tres respuestas. Escribe la política pública y, aparte, una versión interna con responsables, plazos por área y qué hacer en las excepciones. Medir los días entre la solicitud y el reembolso muestra dónde se detiene el proceso.
+
+## Una política que se explica con un número
+
+ASOS cobra 3.95 libras a quienes devuelven demasiado, y agregó una herramienta para que [cada cliente vea su propia tasa de devolución](https://www.which.co.uk/news/article/asos-updates-returns-policy-with-new-personal-return-rate-tool-a6tF27Z9yym1). Se puede discutir la medida, pero nadie puede decir que no la conocía. En una tienda mediana, el sistema debe mostrar la política antes de pagar, aplicarla igual en todos los canales y guardar la fecha de entrega, que es de donde salen casi todas las discusiones.
 
 Lee también [cómo reducir las devoluciones de tu tienda online](/blog/reducir-devoluciones-tienda-online). Lo construimos a medida para [marcas que venden en línea](/industrias/ecommerce/), dentro de nuestro servicio de [automatización del trabajo administrativo](/servicios/automatizacion-back-office/).

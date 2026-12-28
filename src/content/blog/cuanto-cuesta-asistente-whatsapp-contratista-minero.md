@@ -11,6 +11,7 @@ tldr:
   - "Cada fuente de datos que hay que conectar (tareo, planillas, rotaciones) suma trabajo."
   - "WhatsApp cobra por conversaciones según sus propias reglas: va aparte y detallado."
   - "El retorno está en las horas que recupera tu supervisor y en el personal que no se va por desorden."
+  - "La inversión depende de a cuántas áreas conecta el sistema y de cuántas unidades mineras atiende."
 conversacion:
   negocio: "Limpieza Industrial Los Andes"
   mensajes:
@@ -36,6 +37,13 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Trabajador secándose la frente en una pausa"
+fuentes:
+  - titulo: "Asistente virtual con IA en Antamina (AVA), trabajo técnico TT-338"
+    fuente: "PERUMIN 37"
+    url: "https://perumin.com/perumin37/public/uploads/shares/programas-doc/foro-tis/salas/Mineria_4.0/TT-338%20Miner%C3%ADa%204.0.pdf"
+  - titulo: "Precios de la Plataforma de WhatsApp Business"
+    fuente: "Meta"
+    url: "https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing"
 ---
 
 ## Lo que mueve el costo
@@ -81,5 +89,9 @@ Lleva una semana de chats como ejemplo (con permiso de tu equipo), el formato de
 ## Lo que pesa en una contratista con varios contratos
 
 La inversión sube cuando cada unidad tiene su propio régimen, su transporte y sus reglas de pago, porque el asistente debe distinguir a qué contrato pertenece cada trabajador. También influye el estado de tus fuentes: consultar una planilla ordenada es sencillo, y reconstruir datos repartidos en hojas sueltas es un proyecto previo. Pide que la propuesta diga cuántas fuentes incluye y quién las mantiene.
+
+## Qué tuvo que incluir el de Antamina
+
+AVA, el asistente de Antamina, muestra dónde está el trabajo de un proyecto así. El equipo describe [diez etapas, conexión con los sistemas internos, revisión de ciberseguridad y seguimiento del uso](https://perumin.com/perumin37/public/uploads/shares/programas-doc/foro-tis/salas/Mineria_4.0/TT-338%20Miner%C3%ADa%204.0.pdf). El chat fue solo la cara visible. En una contratista mediana la inversión se mueve por lo mismo: a qué sistemas se conecta, cuántos temas responde y quién mantiene la información al día. A eso se suma [la tarifa de Meta por mensaje entregado](https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing).
 
 Te puede servir [qué contesta y qué no un asistente para trabajadores de mina](/blog/asistente-whatsapp-trabajadores-mina). Para verlo conectado con las demás áreas, revisa lo que construimos para [contratistas mineras](/industrias/mineria/) y el servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

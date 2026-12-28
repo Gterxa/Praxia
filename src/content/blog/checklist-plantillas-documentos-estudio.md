@@ -11,6 +11,7 @@ tldr:
   - "Cada dato que cambia entre clientes se marca: nombre, documento, dirección, montos, fechas."
   - "Las cláusulas que a veces van y a veces no se anotan con la regla que decide cuándo."
   - "Cada plantilla tiene un abogado responsable que la actualiza cuando cambia una norma."
+  - "Con muchos abogados, un sistema con una sola versión vigente evita modelos viejos en cada computadora."
 conversacion:
   negocio: "Estudio Salas Laboral Empresarial"
   mensajes:
@@ -41,6 +42,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Persona escribiendo en una laptop junto a un contrato"
+fuentes:
+  - titulo: "Barros & Errázuriz: IA con reglas de confidencialidad"
+    fuente: "Harvey"
+    url: "https://www.harvey.ai/customers/barros-errazuriz"
 ---
 
 ## El estado real de las plantillas en un estudio
@@ -123,5 +128,9 @@ Una biblioteca ordenada ayuda a cualquier abogado nuevo a trabajar desde el prim
 ## Gobernar las plantillas entre varias áreas
 
 Con varias áreas de práctica, una cláusula común (confidencialidad, solución de controversias, protección de datos) aparece en decenas de modelos. Si cada equipo la edita por su lado, el estudio firma versiones distintas de la misma idea. Conviene mantener esas cláusulas una sola vez, con un socio responsable, y que los modelos las tomen de ahí. Cuando cambia la norma, se actualiza un texto y no cuarenta.
+
+## Del modelo suelto al estándar de la firma
+
+Barros & Errázuriz, en Chile, contó que sus abogados [gastaban demasiado tiempo en investigación repetitiva y en estandarizar plantillas](https://www.harvey.ai/customers/barros-errazuriz). Le ocurre a cualquier estudio que creció guardando modelos en la computadora de cada uno. En un estudio mediano, el sistema debe tener una sola versión vigente por documento, con dueño y fecha de revisión, para que nadie copie una cláusula derogada de un caso de hace tres años.
 
 El alcance de este trabajo está en la página para [estudios de abogados](/industrias/legal/) y en la de [automatización del trabajo administrativo](/servicios/automatizacion-back-office/).

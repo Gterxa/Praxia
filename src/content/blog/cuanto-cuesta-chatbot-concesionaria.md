@@ -11,6 +11,7 @@ tldr:
   - "Leer el inventario actualizado y agendar en la agenda real son lo que más trabajo pide."
   - "El costo mensual de uso depende de cuántas conversaciones tienes."
   - "Lo que el chatbot no hace (negociar, aprobar crédito) también debe estar en la propuesta."
+  - "Para un grupo de varias sedes, el precio depende de los sistemas que el chatbot tiene que leer."
 conversacion:
   negocio: "Motores del Norte"
   mensajes:
@@ -41,6 +42,13 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Madre e hija mirando una camioneta en el salón"
+fuentes:
+  - titulo: "Stellantis: calificación de interesados con IA"
+    fuente: "WhatsApp Business"
+    url: "https://whatsappbusiness.com/es-la/resources/success-stories/stellantis/"
+  - titulo: "Precios de la Plataforma de WhatsApp Business"
+    fuente: "Meta"
+    url: "https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing"
 ---
 
 Un chatbot para concesionaria cuesta según el nivel que necesitas: un menú de respuestas fijas, un asistente que lee tu inventario y entiende preguntas libres, o uno que además califica, agenda y hace seguimiento. A eso se suma el costo de uso mensual, que depende de cuántas conversaciones tienes.
@@ -92,5 +100,9 @@ WhatsApp para empresas cobra por conversaciones y los modelos de IA por el uso. 
 ## El cuarto nivel: parte del sistema del grupo
 
 Para una empresa con ventas, taller, repuestos y varias sedes, el chatbot es la puerta de entrada de un sistema más grande. Consulta stock en vivo, agenda contra la capacidad del taller, crea la oportunidad y avisa a la sede correcta. La inversión se reparte entre la conversación y las conexiones con cada área. Vale la pena cotizar ambas por separado y definir qué conexión se construye primero.
+
+## Qué se compró Stellantis con el cambio
+
+El asistente que probó Stellantis sostuvo [1,497 conversaciones en 15 días, de unos 6 minutos en promedio](https://whatsappbusiness.com/es-la/resources/success-stories/stellantis/). Antes, el menú hacía que la gente se fuera rápido. Esa diferencia explica por qué dos chatbots tienen precios tan distintos. En una concesionaria mediana, pagas por conectar el sistema con stock, precios y agenda, por el paso a una persona y, aparte, por [los mensajes que cobra Meta](https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing).
 
 Te puede servir [cuánto cuesta automatizar una concesionaria](/blog/cuanto-cuesta-automatizar-concesionaria). Mira qué construimos para [concesionarias](/industrias/concesionarias/) y cómo funciona nuestro servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

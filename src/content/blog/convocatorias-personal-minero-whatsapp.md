@@ -11,6 +11,7 @@ tldr:
   - "Los requisitos claros en el aviso filtran antes de que alguien escriba."
   - "Las preguntas de filtro se hacen igual para todos, con las mismas reglas."
   - "Cada postulante recibe respuesta, incluso los que no pasan, y queda registrado para la próxima."
+  - "Una contratista mediana llena puestos más rápido con un sistema que guarda a cada postulante y sus documentos."
 conversacion:
   negocio: "Perforación Diamantina Huancavelica"
   mensajes:
@@ -36,6 +37,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Pueblo andino rodeado de cerros"
+fuentes:
+  - titulo: "Empleo directo en la minería peruana por tipo de empleador"
+    fuente: "Energiminas, con datos del Minem"
+    url: "https://energiminas.com/2025/07/18/mineria-empleo-de-manera-directa-un-total-de-256-134-trabajadores-en-mayo/"
 ---
 
 ## El problema: la avalancha de mensajes
@@ -82,5 +87,9 @@ Cuando el postulante es contratado, sus documentos pasan directo a su legajo y a
 ## El postulante de hoy es la base para el próximo contrato
 
 Una contratista que gana un contrato grande necesita gente en semanas. Quien ya guardó a los postulantes anteriores por puesto, experiencia, licencias y disponibilidad arranca con ventaja. Vale la pena anotar también quién trabajó antes, en qué unidad y si se recomienda volver a llamarlo. Operaciones pide el perfil, recursos humanos filtra sobre la base y seguridad revisa los documentos sin pedirlos de nuevo.
+
+## El tamaño del problema en cifras
+
+En mayo de 2025, las empresas contratistas y conexas generaron [el 71.2 % del empleo directo en la minería peruana](https://energiminas.com/2025/07/18/mineria-empleo-de-manera-directa-un-total-de-256-134-trabajadores-en-mayo/). Todas buscan a los mismos operadores, perforistas y mecánicos. Por eso una contratista mediana no puede manejar sus convocatorias desde el celular de una persona: necesita un sistema que guarde a cada postulante con su experiencia y sus documentos, y que le responda por WhatsApp antes de que acepte en otra empresa.
 
 Praxia construye este proceso para [contratistas mineras](/industrias/mineria/): revisa el servicio de [ventas y marketing con IA](/servicios/ventas-marketing/).

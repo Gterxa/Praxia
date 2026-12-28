@@ -11,6 +11,7 @@ tldr:
   - "La velocidad del primer mensaje pesa mucho: el cliente con un problema legal escribe a varios estudios."
   - "Una primera reunión con los papeles leídos genera más confianza que cualquier presentación."
   - "Sin seguimiento, el «lo voy a pensar» casi siempre termina en otro estudio."
+  - "En un estudio con varias áreas, el sistema muestra qué consultas esperan propuesta y a quién le toca."
 conversacion:
   negocio: "Estudio Lazo Consultores Laborales"
   mensajes:
@@ -41,6 +42,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Panadero en su local con pan recién hecho"
+fuentes:
+  - titulo: "Informe Legal Trends: 500 estudios puestos a prueba"
+    fuente: "Clio"
+    url: "https://www.clio.com/about/press/clio-latest-legal-trends-report/"
 ---
 
 ## Los cinco puntos donde se pierde un cliente
@@ -98,5 +103,9 @@ No hace falta duplicar ninguna tasa. Mejorar un poco la respuesta, un poco la ag
 ## Lo que muestran los números por área de práctica
 
 Un estudio puede convertir muy bien en una materia y casi nada en otra, y el promedio lo oculta. Separar por área, por abogado y por origen del cliente permite hacer preguntas concretas: si las propuestas de corporativo demoran diez días, el problema está en su elaboración. También conviene medir los clientes de un área que contratan otra, porque ahí crece una firma sin gastar en captación.
+
+## Por qué tantos clientes se fueron con mala impresión
+
+Después de su prueba con 500 estudios, Clio contó que [el 73 % de sus compradores encubiertos no recomendaría a la firma que contactó](https://www.clio.com/about/press/clio-latest-legal-trends-report/). No por falta de conocimiento legal, sino por respuestas incompletas. Un estudio mediano puede ganar solo con hacer bien esa parte: un sistema que confirme la consulta, envíe la propuesta el mismo día y le recuerde al abogado quién quedó esperando una respuesta.
 
 Lo construimos a medida para [estudios de abogados](/industrias/legal/), dentro de nuestro servicio de [CRM a medida](/servicios/crm-medida/).

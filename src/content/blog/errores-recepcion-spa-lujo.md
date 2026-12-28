@@ -11,6 +11,7 @@ tldr:
   - "Una recepcionista que atiende el celular y a la clienta a la vez no atiende bien a ninguna."
   - "Las preferencias de la clienta habitual tienen que estar a la vista, no en la memoria de alguien."
   - "Todo lo administrativo que se puede hacer antes de llegar, se hace antes."
+  - "En un spa con varias sedes, el sistema registra lo que recepción no alcanzó a contestar."
 conversacion:
   negocio: "Alma de Agua Spa"
   mensajes:
@@ -38,6 +39,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Orquídeas blancas"
+fuentes:
+  - titulo: "Informe Legal Trends: 500 estudios puestos a prueba"
+    fuente: "Clio"
+    url: "https://www.clio.com/about/press/clio-latest-legal-trends-report/"
 ---
 
 En un spa de lujo, la experiencia empieza en la recepción. Si la clienta llega y la recepcionista está respondiendo el celular, si nadie recuerda que prefiere aceite sin aroma, si tiene que llenar una ficha en papel con el ritual a punto de empezar o si espera sin que nadie le explique por qué, la cabina tiene que remontar una mala primera impresión. Estos son los errores que más se repiten y cómo evitarlos.
@@ -113,5 +118,9 @@ Para ver cómo se cuida la experiencia desde el primer mensaje, lee la [guía de
 ## 10. Lo que pasó en otra sede no aparece
 
 Una clienta tuvo una mala experiencia en un local y visita otro, donde la reciben como si nada. En una cadena, la recepción debería ver los comentarios, compensaciones y preferencias registrados en cualquier sede. No hace falta mencionarlo, basta con atender ese detalle. La gerencia puede seguir además cuántos casos quedan abiertos por local y cuánto demora en resolverse cada uno.
+
+## El silencio que nadie registra
+
+En una prueba con 500 estudios de abogados en Estados Unidos, [el 48 % resultó casi imposible de contactar por teléfono](https://www.clio.com/about/press/clio-latest-legal-trends-report/). Eran negocios caros, con recepción y buena imagen. A un spa de lujo mediano puede pasarle sin enterarse, porque la llamada perdida no deja rastro. Un sistema que registre llamadas y mensajes sin respuesta, por sede y por hora, muestra el problema antes que una reseña.
 
 Para verlo conectado con las demás áreas, revisa lo que construimos para [centros de bienestar con varias sedes](/industrias/wellness/) y el servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

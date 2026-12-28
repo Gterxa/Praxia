@@ -11,6 +11,7 @@ tldr:
   - "Cada tipo de cita con su duración, sede y preparación es una regla más que se arma y se prueba."
   - "Lista de espera, indicaciones de preparación y cobros anticipados se suman por partes, no todo de golpe."
   - "Se compara con lo que vale cada hora vacía de tus especialistas, que es la cuenta que de verdad importa."
+  - "La inversión depende de cuántas agendas, especialidades y sedes tiene que conectar el sistema."
 conversacion:
   negocio: "Centro de Imágenes Diagnósticas Horizonte"
   mensajes:
@@ -42,7 +43,12 @@ faq:
   - pregunta: "¿Qué pasa si después cambio horarios o sumo especialistas?"
     respuesta: "Se actualiza dentro del acompañamiento que acordemos. En la propuesta dice qué cambios entran y cuáles se cotizan aparte."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Sala de espera de una clínica con sillas azules"
+fuentes:
+  - titulo: "Recordatorios por mensaje para asistir a citas de salud"
+    fuente: "Cochrane"
+    url: "https://www.cochrane.org/CD007458/COMMUN_mobile-phone-messaging-reminders-for-attendance-at-healthcare-appointments"
 ---
 
 ## Por qué no hay un precio de lista
@@ -101,5 +107,9 @@ Al comparar propuestas, revisa si estas cosas están incluidas o son extras: las
 ## La inversión por etapas
 
 Para muchas clínicas tiene sentido no hacer todo de una vez. Una primera etapa con recordatorios con respuesta ya cambia la agenda en pocas semanas, y lo que se aprende ahí sirve para diseñar mejor la reserva por WhatsApp y la lista de espera. Pagar por etapas también reduce el riesgo: si la primera no funciona como se esperaba, se corrige antes de seguir.
+
+## Un argumento para hacer la cuenta
+
+Cochrane encontró dos estudios donde [recordar por mensaje costó menos por cita atendida que hacerlo por teléfono](https://www.cochrane.org/CD007458/COMMUN_mobile-phone-messaging-reminders-for-attendance-at-healthcare-appointments). No dice cuánto te costará a ti, pero sí qué comparar. En una clínica mediana, suma las horas de recepción en llamadas y el valor de los cupos que quedan vacíos. Con esos dos números puedes medir la inversión en un sistema y saber en cuántos meses debería notarse.
 
 Mira qué construimos para [clínicas privadas](/industrias/clinicas/) y cómo funciona nuestro servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

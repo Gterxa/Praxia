@@ -11,6 +11,7 @@ tldr:
   - "Cada etapa tiene su lista, su responsable y su fecha límite."
   - "La lista exacta de documentos la define tu notario o abogado según el país y la operación."
   - "La entrega de llaves también tiene su checklist: medidores, inventario, actas."
+  - "Con muchos cierres en paralelo, un sistema muestra qué papel falta en cada operación y quién lo debe."
 conversacion:
   negocio: "Quinta Esencia Bienes Raíces"
   mensajes:
@@ -41,6 +42,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Entrega de llaves entre dos personas"
+fuentes:
+  - titulo: "Tiqs: acompañar un trámite de 18 pasos por WhatsApp"
+    fuente: "WhatsApp Business"
+    url: "https://whatsappbusiness.com/es-la/resources/success-stories/tiqs/"
 ---
 
 El cierre de una compraventa se ordena por etapas: separación, documentos de cada parte, revisión legal, crédito si aplica, firma y entrega de llaves. Cada etapa con su lista, su responsable y una fecha límite calculada hacia atrás desde la firma.
@@ -111,5 +116,9 @@ Los plazos de esta tabla son un ejemplo de cómo organizarse; los reales los fij
 ## Muchos cierres a la vez
 
 Una empresa que cierra decenas de operaciones al mes necesita ver el conjunto. Un tablero por etapa muestra cuántas están esperando al banco, cuántas a legal y cuántas al cliente, con los días que llevan ahí. Finanzas proyecta sus ingresos con esa información y la gerencia detecta si el atraso se repite con un banco, una notaría o un tipo de documento. El caso puntual se resuelve y la causa también.
+
+## Un trámite de 18 pasos, acompañado
+
+Tiqs, una empresa financiera de la India, tenía clientes que abandonaban un registro de 18 pasos. Al ayudarlos por WhatsApp justo donde se trababan, [2.3 veces más personas completaron la verificación](https://whatsappbusiness.com/es-la/resources/success-stories/tiqs/), según reportó. Un cierre de compraventa también tiene muchos pasos y varias partes. En una inmobiliaria mediana, el sistema debe saber qué documento falta, quién lo debe y qué mensaje le explica cómo conseguirlo.
 
 Lee también [cómo ordenar documentos de compraventa](/blog/como-ordenar-documentos-compraventa). Praxia construye este proceso para [inmobiliarias](/industrias/inmobiliarias/): revisa el servicio de [automatización del trabajo administrativo](/servicios/automatizacion-back-office/).

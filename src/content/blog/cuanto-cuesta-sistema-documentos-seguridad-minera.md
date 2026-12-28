@@ -11,6 +11,7 @@ tldr:
   - "La carga inicial pesa mucho: no es lo mismo partir de un Excel ordenado que de carpetas físicas."
   - "Llevar ATS, IPERC y permisos al celular es un alcance aparte del control de vencimientos."
   - "El retorno se mide en trabajadores que no se quedan abajo y en observaciones de auditoría evitadas."
+  - "El precio cambia según cuántas unidades, trabajadores y mineras tenga que manejar el sistema."
 conversacion:
   negocio: "Andamios y Estructuras Huancayo"
   mensajes:
@@ -34,7 +35,12 @@ faq:
   - pregunta: "¿Puedo empezar solo con los vencimientos?"
     respuesta: "Sí. Es la opción más común para empezar: control de vencimientos con alertas, y después se suman los formatos de campo."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Pilas de documentos y carpetas en una oficina"
+fuentes:
+  - titulo: "Las Bambas digitaliza su sistema de seguridad y homologa a sus contratistas"
+    fuente: "Energiminas"
+    url: "https://energiminas.com/2023/02/24/las-bambas-culminara-digitalizacion-de-su-sistema-de-seguridad-y-salud-ocupacional-en-2024"
 ---
 
 ## Por qué no hay precio de lista
@@ -76,5 +82,9 @@ Cada propuesta va con su plazo, lo que incluye y lo que no, por escrito. Durante
 ## Antes de pedir la cotización
 
 Ten a la mano la lista de requisitos de cada mina, la cantidad de personal y una muestra de cómo tienes hoy los documentos. Con eso el diagnóstico es más corto.
+
+## Cómo lo encaró Las Bambas
+
+Las Bambas planteó la digitalización de su sistema de seguridad [en cuatro fases, con la meta de terminar en 2024 y una plataforma al alcance de todos los usuarios](https://energiminas.com/2023/02/24/las-bambas-culminara-digitalizacion-de-su-sistema-de-seguridad-y-salud-ocupacional-en-2024). Hasta una operación de ese tamaño lo dividió. Una contratista mediana puede hacer lo mismo a su escala: primero legajos y vencimientos, después ATS e IPERC de campo y al final auditorías. Así la inversión se entiende por etapas dentro de un solo alcance.
 
 Para seguir, lee [cómo elegir un sistema de documentación de seguridad](/blog/sistema-documentacion-seguridad-contratista-minero). Mira qué construimos para [contratistas mineras](/industrias/mineria/) y cómo funciona nuestro servicio de [automatización del trabajo administrativo](/servicios/automatizacion-back-office/).

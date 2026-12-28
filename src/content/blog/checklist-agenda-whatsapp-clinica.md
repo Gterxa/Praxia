@@ -11,6 +11,7 @@ tldr:
   - "La disponibilidad que ve el paciente tiene que ser la real, leída de tu agenda en el momento."
   - "Algunas citas conviene que pasen siempre por recepción: procedimientos, primeras consultas de alta complejidad."
   - "Las reglas de cancelación se dicen al reservar, no cuando el paciente ya faltó."
+  - "En una clínica mediana, el sistema debe conocer las reglas de cada especialidad antes de abrir la agenda."
 conversacion:
   negocio: "Clínica de Nutrición y Metabolismo Equilibrio"
   mensajes:
@@ -44,6 +45,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Nutricionista tomando notas con frutas sobre la mesa"
+fuentes:
+  - titulo: "Departamento de Salud de Maceió: citas por WhatsApp"
+    fuente: "WhatsApp Business"
+    url: "https://whatsappbusiness.com/es-la/resources/success-stories/municipal-health-department-maceio/"
 ---
 
 ## Antes de abrir la reserva por WhatsApp
@@ -117,5 +122,9 @@ Las primeras dos semanas, revisa a diario las reservas hechas por WhatsApp: que 
 ## Si la agenda es de varias sedes
 
 Agrega tres puntos a la lista: que cada especialista tenga una sola agenda aunque atienda en dos locales, que los consultorios y equipos también se reserven, y que caja sepa qué citas requieren pago o autorización previa del seguro. Una cita bien agendada que llega sin autorización termina en una discusión en el mostrador. Por eso convenios debe participar en la definición de los tipos de cita.
+
+## Cómo se ve a gran escala
+
+El departamento de salud de Maceió, en Brasil, reportó [150,000 confirmaciones de citas por WhatsApp y miles de citas recuperadas](https://whatsappbusiness.com/es-la/resources/success-stories/municipal-health-department-maceio/). Recuperar es la palabra clave: el cupo que alguien suelta vuelve a ofrecerse. Revisa en tu lista que el sistema de tu clínica mediana haga ese recorrido completo, desde el aviso hasta la reasignación, y que respete las reglas de cada especialidad.
 
 Mira qué construimos para [clínicas privadas](/industrias/clinicas/) y cómo funciona nuestro servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

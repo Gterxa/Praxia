@@ -11,6 +11,7 @@ tldr:
   - "Un número único es más simple para el cliente; varios números sirven cuando cada área tiene mucho volumen."
   - "La bandeja compartida evita que dos personas respondan lo mismo o que nadie responda."
   - "Recordatorios de prueba, cita de taller y seguimiento salen con plantillas aprobadas."
+  - "Un grupo con ventas, taller y seminuevos necesita un número conectado a su sistema, no tres celulares."
 conversacion:
   negocio: "Concesionaria Sol de Oriente"
   mensajes:
@@ -41,6 +42,13 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Asesora de ventas sonriendo junto a un auto rojo"
+fuentes:
+  - titulo: "Toyota Zento: recordatorios de mantenimiento"
+    fuente: "WhatsApp Business"
+    url: "https://whatsappbusiness.com/es-la/resources/success-stories/toyota-zento/"
+  - titulo: "Política de mensajería de WhatsApp Business"
+    fuente: "WhatsApp"
+    url: "https://whatsappbusiness.com/policy/"
 ---
 
 En una concesionaria, WhatsApp funciona cuando hay un número de la empresa, una bandeja compartida con responsables por conversación, una IA que reconoce si el cliente busca auto nuevo, seminuevo o taller, y plantillas aprobadas para los recordatorios. Así nadie se queda sin respuesta y nadie responde dos veces.
@@ -98,5 +106,9 @@ Cuando atienden más de dos o tres personas, cuando los leads llegan de varios c
 ## Varias sedes, varias marcas: cómo definir los números
 
 Un número por marca puede tener sentido si cada una exige su identidad. Un número por sede suele sobrar, porque el cliente no sabe a cuál escribir. Sea cual sea la elección, todas las líneas deberían alimentar el mismo registro de clientes. Así, cuando alguien de taller pregunta por un auto nuevo, ventas recibe la conversación con su historial y no un teléfono anotado en un papel.
+
+## Un número que también recuerda al taller
+
+El mismo canal que usa ventas le sirvió a Toyota Zento para el taller: sus recordatorios por WhatsApp tuvieron [32.5 veces más respuestas que el correo](https://whatsappbusiness.com/es-la/resources/success-stories/toyota-zento/), según la concesionaria. Por eso conviene pensar el número para toda la empresa. En una concesionaria mediana, el sistema separa ventas, taller y seminuevos dentro de la misma línea, y respeta [la regla de WhatsApp de escribir solo a quien aceptó](https://whatsappbusiness.com/policy/).
 
 Te puede servir [errores de vendedores de autos en WhatsApp](/blog/errores-whatsapp-vendedores-autos). Mira qué construimos para [concesionarias](/industrias/concesionarias/) y cómo funciona nuestro servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

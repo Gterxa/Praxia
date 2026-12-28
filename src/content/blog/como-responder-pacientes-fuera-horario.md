@@ -11,6 +11,7 @@ tldr:
   - "Lo administrativo (horarios, sedes, seguros, reservas) se contesta solo, con lo que tu clínica aprobó."
   - "Lo que puede esperar recibe un mensaje claro de cuándo lo atiende una persona, no un silencio."
   - "Lo urgente recibe indicaciones de inmediato y avisa a quien tu clínica defina, a la hora que sea."
+  - "En una clínica con varias sedes, el sistema agenda de noche y deriva las urgencias a la persona de guardia."
 conversacion:
   negocio: "Clínica Veterinaria y de Especialidades San Roque"
   mensajes:
@@ -41,6 +42,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Mujer usando el celular en la cama con la lámpara encendida"
+fuentes:
+  - titulo: "Agro Amazônia: soporte técnico las 24 horas"
+    fuente: "WhatsApp Business"
+    url: "https://whatsappbusiness.com/es-la/resources/success-stories/agro-amazonia/"
 ---
 
 ## Quién escribe de noche
@@ -90,5 +95,9 @@ También conviene definir qué pasa el domingo en la noche: muchas personas escr
 ## Con varias sedes, el fuera de horario no es igual para todas
 
 Una sede puede cerrar a las seis y otra atender hasta las diez. El paciente que escribe de noche debería recibir la opción que sí está abierta y saber qué servicios ofrece. Para eso los horarios y servicios por local deben estar en un solo lugar que administración actualice, incluidos los feriados. A la mañana siguiente, cada sede recibe solo sus pendientes y la gerencia ve cuánta demanda llega de noche.
+
+## Rapidez con un límite claro
+
+Agro Amazônia, que da soporte técnico a agricultores en Brasil, bajó su respuesta [de 15 a 45 minutos a 3 segundos](https://whatsappbusiness.com/es-la/resources/success-stories/agro-amazonia/), según la empresa. La velocidad es posible en cualquier rubro. En salud hace falta algo más: saber cuándo no contestar. En una clínica mediana, el sistema agenda y orienta de noche, pero ante una señal de urgencia indica a dónde acudir y avisa al personal de guardia.
 
 Mira qué construimos para [clínicas privadas](/industrias/clinicas/) y cómo funciona nuestro servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

@@ -11,6 +11,7 @@ tldr:
   - "Confirmar antes de despachar filtra pedidos falsos, impulsivos o con datos errados."
   - "La dirección y el horario se validan en la misma conversación, no el día de la entrega."
   - "Los pedidos sin confirmar esperan; no salen con la esperanza de que alguien esté."
+  - "Con cientos de pedidos contra entrega, el sistema confirma antes de despachar y separa los dudosos."
 conversacion:
   negocio: "Fiera Fitness Store"
   mensajes:
@@ -41,6 +42,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Par de mancuernas sobre el piso"
+fuentes:
+  - titulo: "Recordatorios por mensaje para asistir a citas de salud"
+    fuente: "Cochrane"
+    url: "https://www.cochrane.org/CD007458/COMMUN_mobile-phone-messaging-reminders-for-attendance-at-healthcare-appointments"
 ---
 
 Confirmar los pedidos contra entrega por WhatsApp es escribirle a cada cliente apenas compra para que confirme qué pidió, dónde lo recibe, a qué hora hay alguien y cómo va a pagar, y despachar solo los que responden. Es una de las automatizaciones más simples y de las que más plata ahorran en tiendas de Latinoamérica, donde el pago contra entrega sigue siendo muy común.
@@ -103,5 +108,9 @@ Algunos clientes acumulan pedidos que no reciben o no pagan. Con el registro de 
 ## El dato que le sirve a operaciones y a finanzas
 
 Con cientos de pedidos contra entrega al día, conviene mirar los rechazos por zona, producto, courier y campaña. Una zona con muchos puede pasar a pago anticipado. Una campaña con muchos trae curiosos. Finanzas necesita además conciliar lo que el courier cobró con lo que depositó, pedido por pedido. Si la confirmación, la entrega y el depósito comparten el número de orden, esa conciliación se vuelve sencilla.
+
+## Confirmar funciona cuando es fácil responder
+
+Una revisión de Cochrane con ocho ensayos mostró que [un recordatorio por mensaje mejora la asistencia tanto como una llamada](https://www.cochrane.org/CD007458/COMMUN_mobile-phone-messaging-reminders-for-attendance-at-healthcare-appointments). Eran citas médicas. La entrega contra pago también es una cita: alguien tiene que estar y querer recibir. En una tienda mediana, el sistema confirma dirección, monto y horario antes de despachar, y separa los pedidos sin respuesta para que una persona decida qué hacer.
 
 Lee también el [«¿dónde está mi pedido?» automático](/blog/automatizar-donde-esta-mi-pedido). Lo construimos a medida para [marcas que venden en línea](/industrias/ecommerce/), dentro de nuestro servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

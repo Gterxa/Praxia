@@ -10,6 +10,7 @@ tldr:
   - "La carta en lenguaje de clienta es la base de cualquier respuesta automática."
   - "En un medspa, las reglas clínicas las define la profesional antes de encender nada."
   - "Sin una línea base de inasistencias y consultas, no vas a saber si funcionó."
+  - "Un spa mediano ordena primero carta, precios y reglas por sede, y después enciende el sistema."
 conversacion:
   negocio: "Jade Spa Boutique"
   mensajes:
@@ -40,6 +41,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Velas encendidas y toallas en un spa"
+fuentes:
+  - titulo: "El ERP de Birmingham y sus sobrecostos, según los auditores"
+    fuente: "Computer Weekly"
+    url: "https://www.computerweekly.com/news/366619557/Auditor-2026-till-Birmingham-recovers-from-botched-Oracle-project"
 ---
 
 Antes de automatizar la atención y las citas de tu spa, la base tiene que estar ordenada: una sola agenda, la carta escrita para clientas, las políticas por escrito, un WhatsApp del spa, reglas de derivación, el cuidado de los datos de salud si eres medspa y una forma de medir. Este checklist recorre cada punto, agrupado en seis bloques.
@@ -121,5 +126,9 @@ Para ver qué conviene evitar, lee [errores al llevar la agenda de un spa por Wh
 ## Bloque 7: lo que administración necesita
 
 En una empresa con varios locales, revisa además el lado administrativo: cómo se calculan las comisiones de terapeutas, cómo cuadra cada caja con la agenda, quién controla los productos usados en cabina y cómo se registran las tarjetas de regalo pendientes de uso. Son tareas que hoy ocupan días a fin de mes. Si la agenda registra bien cada servicio, casi todo ese cálculo sale de ahí.
+
+## El orden que le faltó a un proyecto enorme
+
+La auditoría del sistema que falló en Birmingham concluyó que la solución [tardaría años y tendría un sobrecosto de al menos 90 millones de libras](https://www.computerweekly.com/news/366619557/Auditor-2026-till-Birmingham-recovers-from-botched-Oracle-project). Era un gobierno local, no un spa, pero la causa le sirve a cualquiera: se cambió el programa antes de ordenar cómo se trabajaba. Un spa mediano debe llegar con su carta de servicios, sus duraciones y sus reglas por escrito antes de encender cualquier sistema.
 
 Praxia construye este proceso para [centros de bienestar con varias sedes](/industrias/wellness/): revisa el servicio de [sistema integral a medida](/servicios/sistema-integral-medida/).

@@ -11,6 +11,7 @@ tldr:
   - "El cuaderno paralelo es la raíz de las dobles reservas."
   - "Una reserva que tarda horas en confirmarse muchas veces ya no se concreta."
   - "Si solo una persona sabe cómo está la agenda, el día que falta todo se traba."
+  - "Con varias personas contestando, la agenda debe vivir en un sistema y no en el chat."
 conversacion:
   negocio: "Tilo Spa de Barrio"
   mensajes:
@@ -41,6 +42,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Agenda abierta con un lapicero junto a una laptop"
+fuentes:
+  - titulo: "VIO Med Spa: mensajes automáticos en 28 locales"
+    fuente: "Zenoti"
+    url: "https://www.zenoti.com/resources/vio-med-spa"
 ---
 
 Llevar la agenda de un spa por WhatsApp a mano funciona mientras el spa es chico y una persona tiene todo en la cabeza. Cuando crece, aparecen los mismos errores: citas anotadas en un cuaderno que no coincide con la agenda, horarios ofrecidos que ya estaban tomados, reservas que se confirman tarde, cancelaciones que se pierden entre mensajes y una recepción que no puede faltar porque nadie más sabe cómo está el día.
@@ -112,5 +117,9 @@ Si reconoces varios de estos errores, empieza por el primero: una sola agenda. C
 ## 9. Una agenda distinta por local
 
 En una cadena, la clienta pide cambiar su cita a otra sede y dos recepcionistas tienen que llamarse. Una agenda común con vista por local, cabina y terapeuta resuelve el cambio en el momento. También protege del doble turno a las terapeutas que rotan. La gerencia ve el sábado completo de la empresa y puede ofrecer la sede con espacio antes de decir que no hay horario.
+
+## Lo que pasa cuando nadie ve el mensaje completo
+
+VIO Med Spa tenía un sistema de textos que [no permitía responder fuera de horario ni ver toda la conversación](https://www.zenoti.com/resources/vio-med-spa), y recepción quedaba sin pruebas ante un reclamo. Una agenda llevada por WhatsApp desde el celular de alguien sufre lo mismo. En un spa mediano, el sistema debe reunir reserva, conversación y pago en la ficha de la clienta, visible para todas las sedes y todos los turnos.
 
 El alcance de este trabajo está en la página para [centros de bienestar con varias sedes](/industrias/wellness/) y en la de [recepcionistas con IA](/servicios/recepcionistas-ia/).

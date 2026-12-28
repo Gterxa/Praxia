@@ -11,6 +11,7 @@ tldr:
   - "Cada mensaje de seguimiento debe aportar algo: una aclaración, una foto, una respuesta."
   - "Las dudas del cliente sobre el presupuesto son una señal de interés: responderlas rápido es clave."
   - "Registrar el motivo de cada «no» te dice qué corregir en tus propuestas."
+  - "Una constructora mediana necesita un sistema que recuerde cada presupuesto enviado y a quién le toca retomarlo."
 conversacion:
   negocio: "Constructora Paredes Linares"
   mensajes:
@@ -36,6 +37,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Notas adhesivas y un planificador sobre la mesa"
+fuentes:
+  - titulo: "Informe Legal Trends: 500 estudios puestos a prueba"
+    fuente: "Clio"
+    url: "https://www.clio.com/about/press/clio-latest-legal-trends-report/"
 ---
 
 ## Por qué se pierden los presupuestos
@@ -86,5 +91,9 @@ El cliente que dijo «el próximo año» es un cliente para el próximo año. Si
 ## El error que se ve recién al sumar todos los presupuestos
 
 Un presupuesto perdido parece mala suerte. Cincuenta perdidos en un año muestran un patrón, siempre que alguien haya anotado el motivo. En una constructora con equipo comercial conviene registrar tipo de obra, monto, días hasta la entrega de la propuesta, seguimientos hechos y razón de la pérdida. Con eso la gerencia decide qué obras dejar de cotizar y presupuestos sabe dónde está quedando fuera de mercado.
+
+## Lo que mostró una prueba con 500 estudios de abogados
+
+No es construcción, pero el experimento es claro. Clio escribió a 500 estudios como si fuera un cliente y [solo el 33 % respondió el correo](https://www.clio.com/about/press/clio-latest-legal-trends-report/). Todos querían clientes; pocos tenían un sistema para no perderlos. Una constructora mediana que manda presupuestos y espera cae en lo mismo. Con cada propuesta registrada, el sistema puede avisar a los tres días y a la semana, y tú decides el tono.
 
 Praxia construye este proceso para [constructoras](/industrias/constructoras/): revisa el servicio de [CRM a medida](/servicios/crm-medida/).

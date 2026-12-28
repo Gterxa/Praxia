@@ -11,6 +11,7 @@ tldr:
   - "Cada plazo necesita cuatro datos: caso, fecha, responsable y estado."
   - "Las alertas llegan con anticipación al responsable y, si no se marca como hecho, a un segundo abogado."
   - "La automatización no calcula plazos ni lee notificaciones: avisa sobre lo que el estudio registró."
+  - "Con cientos de expedientes, los plazos van en un sistema con responsable, suplente y aviso al socio."
 conversacion:
   negocio: "Estudio Ortega Litigios"
   mensajes:
@@ -38,6 +39,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Calendario con una fecha límite marcada"
+fuentes:
+  - titulo: "De dónde vienen los reclamos por mala práctica legal"
+    fuente: "Illinois State Bar Association"
+    url: "https://www.isba.org/node/52494"
 ---
 
 ## El riesgo real
@@ -106,5 +111,9 @@ No todo lo que vence está en un juzgado. Renovaciones de contratos de clientes,
 ## Cuando el estudio tiene cientos de expedientes activos
 
 Con ese volumen, el control individual no alcanza y hace falta una segunda mirada. Cada plazo debería tener un titular y un suplente, porque las vacaciones y las renuncias existen. Los socios ven los vencimientos de la semana por área y los que siguen sin confirmar a pocos días. Al cambiar un abogado de equipo, el sistema muestra qué plazos deja, para reasignarlos el mismo día.
+
+## Los calendarios sí redujeron errores
+
+Un estudio sobre reclamos por mala práctica en Estados Unidos encontró que los errores administrativos bajaron [de 30.13 % a 23.15 % de los casos en cinco años; los autores mencionan mejores sistemas de calendario](https://www.isba.org/node/52494). Sigue siendo casi uno de cada cuatro. En un estudio mediano, un plazo no puede depender de una agenda personal. El sistema debe tener responsable, suplente y avisos que suban al socio si nadie confirma.
 
 Lo construimos a medida para [estudios de abogados](/industrias/legal/), dentro de nuestro servicio de [integración de sistemas](/servicios/integracion-sistemas/).

@@ -11,6 +11,7 @@ tldr:
   - "Personalizada con versión, color y forma de pago, el cliente la entiende y la compara mejor."
   - "La vigencia y lo que incluye evitan malentendidos al momento de cerrar."
   - "Cada cotización enviada necesita una fecha de seguimiento."
+  - "Con muchos vendedores, el sistema arma la cotización con precio, gastos y vigencia aprobados."
 conversacion:
   negocio: "Autos Bahía Concesionaria"
   mensajes:
@@ -44,6 +45,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Vendedor atendiendo a dos clientes en su escritorio"
+fuentes:
+  - titulo: "Acción contra Coulter Motor Company por precios engañosos"
+    fuente: "Comisión Federal de Comercio de EE. UU."
+    url: "https://www.ftc.gov/news-events/news/press-releases/2024/08/ftc-state-arizona-take-action-against-coulter-motor-company-deceptive-pricing-discriminatory"
 ---
 
 Una cotización de auto por WhatsApp funciona cuando nombra la versión, el color y la forma de pago que pidió el cliente, explica qué incluye, tiene una vigencia clara y termina con un siguiente paso. El seguimiento empieza al día siguiente de enviarla.
@@ -99,5 +104,9 @@ La IA pregunta forma de pago y preferencias, arma la cotización con los precios
 ## La cotización que respeta las reglas del grupo
 
 Con varias sedes, el mismo auto puede cotizarse con tres descuentos distintos. Ayuda que la cotización tome el precio vigente, el bono de la marca y los accesorios desde una sola fuente, y que un descuento mayor al permitido pida aprobación. Todas quedan registradas con vendedor, modelo y resultado. La gerencia puede revisar cuánto margen se cede por sede y si ese descuento de verdad ayudó a cerrar.
+
+## El precio que se escribe se cumple
+
+En Arizona, Coulter Motor Company aceptó pagar 2.6 millones de dólares tras una demanda que la acusaba de [anunciar en internet precios que no respetaba al llegar el cliente](https://www.ftc.gov/news-events/news/press-releases/2024/08/ftc-state-arizona-take-action-against-coulter-motor-company-deceptive-pricing-discriminatory). Una cotización por WhatsApp también queda escrita. En un grupo mediano con varios vendedores, el sistema debe armarla con el precio, los gastos y la vigencia aprobados, para que todos ofrezcan lo mismo y nadie tenga que explicar una diferencia en el salón.
 
 Mira qué construimos para [concesionarias](/industrias/concesionarias/) y cómo funciona nuestro servicio de [CRM a medida](/servicios/crm-medida/).

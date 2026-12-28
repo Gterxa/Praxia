@@ -11,6 +11,7 @@ tldr:
   - "Si el parte diario está bien hecho, la valorización es una suma, no una investigación."
   - "Cada parada no imputable necesita su hora, causa y foto, registradas cuando pasaron."
   - "La valorización que sale antes es factura que sale antes, y caja que llega antes."
+  - "Con varias unidades a la vez, un sistema que une parte, metrado y tarifa evita armar cada valorización desde cero."
 conversacion:
   negocio: "Perforadora Vilcanota"
   mensajes:
@@ -36,6 +37,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Ingeniero trabajando con planos en dos monitores"
+fuentes:
+  - titulo: "Digitalización de la perforación en Cuajone y Toquepala, trabajo técnico TT-248"
+    fuente: "PERUMIN 37"
+    url: "https://perumin.com/perumin37/public/uploads/shares/programas-doc/foro-tis/totems/Mineria_4.0/TT-248%20Miner%C3%ADa%204.0.pdf"
 ---
 
 ## Por qué la valorización siempre sale tarde
@@ -81,5 +86,9 @@ Más sobre este proceso en reportes para contratistas mineros y en [cómo cobrar
 ## Lo que la gerencia puede comparar entre contratos
 
 Cuando todas las valorizaciones salen del mismo registro, la gerencia puede comparar unidades mineras con el mismo criterio: horas cobradas contra horas trabajadas, paradas reconocidas contra paradas reales y días entre el cierre y la aprobación. Esos tres números muestran qué contrato deja margen y cuál lo está perdiendo por falta de sustento. Contabilidad recibe además el detalle listo para facturar, sin volver a digitar.
+
+## Qué hizo Southern con sus datos de campo
+
+En Cuajone y Toquepala, Southern Copper partía de [reportes manuales al final de cada turno, sin indicadores a la vista en tiempo real](https://perumin.com/perumin37/public/uploads/shares/programas-doc/foro-tis/totems/Mineria_4.0/TT-248%20Miner%C3%ADa%204.0.pdf), y pasó a capturar el dato en el equipo y a generar reportes a medida. Una valorización tiene el mismo problema a otra escala: si el metraje o la hora máquina se escribe a mano y se vuelve a digitar, llega tarde y con diferencias. Una contratista mediana lo resuelve con un sistema que toma el parte del turno y lo lleva hasta la factura.
 
 Lo construimos a medida para [contratistas mineras](/industrias/mineria/), dentro de nuestro servicio de [integración de sistemas](/servicios/integracion-sistemas/).

@@ -11,6 +11,7 @@ tldr:
   - "Cada parada necesita su hora, su causa y, si se puede, una foto del momento."
   - "La conformidad del cliente en el mismo turno vale más que cualquier sustento posterior."
   - "Registrar en campo y revisar el mismo día evita la mayoría de descuentos."
+  - "Con decenas de equipos en varias unidades, un sistema une horómetro, paradas y conformidad en un solo parte."
 conversacion:
   negocio: "Alquiler de Maquinaria Pesada Ccoyllur"
   mensajes:
@@ -36,6 +37,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Excavadora amarilla en movimiento de tierras"
+fuentes:
+  - titulo: "Digitalización de la perforación en Cuajone y Toquepala, trabajo técnico TT-248"
+    fuente: "PERUMIN 37"
+    url: "https://perumin.com/perumin37/public/uploads/shares/programas-doc/foro-tis/totems/Mineria_4.0/TT-248%20Miner%C3%ADa%204.0.pdf"
 ---
 
 ## Por qué se pierden horas
@@ -78,5 +83,9 @@ No hace falta cambiar el formato que te pide la mina. Lo que cambia es dónde se
 ## El horómetro lo miran cuatro áreas
 
 Operaciones lo usa para medir producción, valorizaciones para cobrar, mantenimiento para programar el siguiente servicio y combustible para controlar el consumo por hora. Si cada una toma su lectura, habrá cuatro cifras distintas para la misma máquina. Con una sola lectura revisada al día siguiente, la gerencia puede comparar equipos propios contra alquilados y decidir cuál conviene mantener en cada contrato.
+
+## El dato que sale del equipo
+
+En sus minas de Cuajone y Toquepala, Southern Copper conectó perforadoras de distintas marcas para [capturar y guardar los datos de operación sin depender del reporte manual del turno](https://perumin.com/perumin37/public/uploads/shares/programas-doc/foro-tis/totems/Mineria_4.0/TT-248%20Miner%C3%ADa%204.0.pdf). Una contratista mediana no siempre puede instrumentar cada máquina, pero sí puede exigir foto del horómetro, motivo de parada y conformidad en un sistema el mismo día. Es lo que evita discutir a fin de mes con un cuaderno contra otro.
 
 Para seguir, lee los [errores más comunes en reportes diarios](/blog/errores-reportes-diarios-contratista-minero). Lo construimos a medida para [contratistas mineras](/industrias/mineria/), dentro de nuestro servicio de [integración de sistemas](/servicios/integracion-sistemas/).

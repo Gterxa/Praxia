@@ -11,6 +11,7 @@ tldr:
   - "Si el tratamiento tiene un valor fijo, darlo con lo que incluye genera confianza."
   - "Si depende de la evaluación, se explica de qué depende y se ofrece la evaluación."
   - "La respuesta siempre cierra con un horario concreto, no con «cualquier duda me escribes»."
+  - "Con varias personas respondiendo, el sistema mantiene un solo precio y una sola explicación."
 conversacion:
   negocio: "Esmeralda Medical Spa"
   mensajes:
@@ -44,6 +45,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Consultorio de estética con sillón y equipos"
+fuentes:
+  - titulo: "Multa a una clínica por publicidad engañosa en Facebook"
+    fuente: "Diario Oficial El Peruano"
+    url: "https://elperuano.pe/noticia/290266-publicidad-en-facebook-tambien-fiscaliza-indecopi-revisa-tu-contenido"
 ---
 
 Responder «¿cuánto cuesta?» en un medspa sin espantar a la paciente es un equilibrio: ni esquivar la pregunta ni lanzar un número sin contexto. Lo que mejor funciona es dar el valor cuando el tratamiento lo tiene fijo, explicar de qué depende cuando varía según la evaluación, y cerrar siempre con un siguiente paso concreto, como un horario para evaluarse.
@@ -99,5 +104,9 @@ Si además atiendes pacientes en inglés, lee [cómo atender en inglés y españ
 ## El mismo precio en todos los canales y sedes
 
 En una cadena, la paciente pregunta por Instagram, llama a un local y revisa la web. Si encuentra tres valores, duda de todos. Las tarifas deberían vivir en un solo lugar, con las diferencias por sede explicadas y la fecha de vigencia de cada promoción. Medir cuántas consultas de precio terminan en evaluación, por local y por tratamiento, muestra dónde la respuesta funciona y dónde hay que ajustarla.
+
+## Prometer de más también tiene precio
+
+La clínica de Arequipa que Indecopi multó con 11.15 UIT había publicado [información que no pudo respaldar durante el procedimiento](https://elperuano.pe/noticia/290266-publicidad-en-facebook-tambien-fiscaliza-indecopi-revisa-tu-contenido). Por chat pasa lo mismo cuando alguien ofrece un resultado para cerrar la cita. En un medspa mediano, el sistema debe responder con rango, qué incluye y quién evalúa, usando textos aprobados. Así todas las sedes dicen lo mismo y ninguna promesa sale del celular de una persona.
 
 El alcance de este trabajo está en la página para [centros de bienestar con varias sedes](/industrias/wellness/) y en la de [recepcionistas con IA](/servicios/recepcionistas-ia/).

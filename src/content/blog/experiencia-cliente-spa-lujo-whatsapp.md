@@ -11,6 +11,7 @@ tldr:
   - "Cada momento tiene un objetivo: escuchar, reservar, preparar, recordar, acompañar."
   - "Lo automático aporta rapidez; lo personal aporta memoria y criterio."
   - "La voz de la casa se escribe una vez y se respeta en cada mensaje."
+  - "En un spa mediano, la experiencia se cuida con un sistema que recuerda gustos y visitas en todas las sedes."
 conversacion:
   negocio: "Rosa Mosqueta Spa & Retreat"
   mensajes:
@@ -42,7 +43,12 @@ faq:
   - pregunta: "¿Se pueden detectar fechas especiales como cumpleaños?"
     respuesta: "Si la clienta lo cuenta se anota y el equipo puede preparar un detalle. Nunca se usan datos que la clienta no compartió."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Piscina interior de un spa con tumbonas"
+fuentes:
+  - titulo: "Larroudé: de línea de ayuda a canal de venta"
+    fuente: "WhatsApp Business"
+    url: "https://whatsappbusiness.com/es-la/resources/success-stories/larroude/"
 ---
 
 La experiencia de una clienta de spa de lujo por WhatsApp no es una sucesión de mensajes: es el lobby del spa, abierto a cualquier hora. Se diseña momento a momento, desde la primera respuesta hasta el mensaje del día siguiente, con un objetivo claro en cada contacto y la voz de la casa en todos. Lo automático aporta rapidez; lo personal aporta memoria y criterio.
@@ -107,5 +113,9 @@ Se automatizan la rapidez de la primera respuesta, la reserva sobre la agenda, l
 ## Cómo saber si funciona
 
 Más que contar mensajes, mira cuántas consultas nocturnas terminan en reserva, cuántas clientas vuelven dentro de los meses siguientes y qué dicen las reseñas sobre la atención antes y después de la visita. Para profundizar, lee [automatización de WhatsApp para un spa de lujo](/blog/automatizacion-whatsapp-spa-lujo) y [errores en la recepción de un spa de lujo](/blog/errores-recepcion-spa-lujo).
+
+## De canal de ayuda a canal de relación
+
+Larroudé, una marca de zapatos de Estados Unidos, usaba WhatsApp solo para soporte. Cuando lo unió a su sistema para dar atención personal, reportó que [el canal pasó de influir en 3.6 % de sus ingresos a 10.7 % en unos meses](https://whatsappbusiness.com/es-la/resources/success-stories/larroude/). Vende moda, no bienestar, pero comparte el tipo de clienta. En un spa de lujo mediano, eso empieza con una ficha que recuerde gustos, fechas y visitas.
 
 Mira qué construimos para [centros de bienestar con varias sedes](/industrias/wellness/) y cómo funciona nuestro servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

@@ -12,6 +12,7 @@ tldr:
   - "Las primeras consultas y las citas reservadas con mucha anticipación necesitan un aviso más."
   - "Cada cancelación avisada a tiempo es un horario que se puede ofrecer a la lista de espera."
   - "Para procedimientos largos, un adelanto o una política clara de cancelación cambia el compromiso."
+  - "Con cientos de citas por semana, el sistema confirma, reprograma y mide las faltas por especialidad."
 conversacion:
   negocio: "Clínica de Fisioterapia Avanza"
   mensajes:
@@ -42,6 +43,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Fisioterapeuta trabajando con la rodilla de un paciente"
+fuentes:
+  - titulo: "Ensayo clínico: el texto del recordatorio y las faltas a citas"
+    fuente: "PLOS ONE"
+    url: "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0137306"
 ---
 
 ## Paso 1: mide antes de cambiar nada
@@ -98,5 +103,9 @@ Además, ese mensaje recupera a muchos pacientes que, por vergüenza de haber fa
 ## Comparar inasistencias entre sedes y especialidades
 
 El promedio de la clínica dice poco. La gerencia necesita ver qué especialidad, sede, franja y canal de reserva concentra las faltas, porque cada caso se corrige distinto. Una consulta agendada con seis semanas de anticipación se olvida; una que depende de la autorización del seguro se cae por un trámite. Con ese detalle, admisión, convenios y dirección médica saben qué parte les toca corregir.
+
+## Lo que cambió con una sola frase
+
+En los hospitales de Barts, en Londres, el recordatorio que decía cuánto le costaba al sistema de salud una cita perdida [llevó las faltas a 8.4 %, contra 11.1 % del texto de siempre](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0137306). Fue un ensayo con asignación al azar. Tu clínica mediana puede hacer su propia versión: el sistema manda dos textos distintos a grupos parecidos y al mes te dice cuál trajo más pacientes. Mejorar así no requiere más gente.
 
 Lo construimos a medida para [clínicas privadas](/industrias/clinicas/), dentro de nuestro servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

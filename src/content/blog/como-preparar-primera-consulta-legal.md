@@ -11,6 +11,7 @@ tldr:
   - "La lista de documentos depende de la materia, y se explica en palabras simples."
   - "El abogado recibe todo junto antes de la reunión, no en el celular minutos antes."
   - "Una consulta preparada genera confianza, que es lo que decide si el cliente contrata."
+  - "En un estudio con varias áreas, el sistema entrega al abogado el caso ordenado antes de la reunión."
 conversacion:
   negocio: "Estudio Benites Familia"
   mensajes:
@@ -41,6 +42,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Abogada leyendo un documento en su escritorio"
+fuentes:
+  - titulo: "Machado Meyer: revisión de documentos con IA"
+    fuente: "Harvey"
+    url: "https://www.harvey.ai/customers/machado-meyer"
 ---
 
 ## La diferencia entre dos primeras consultas
@@ -94,5 +99,9 @@ La preparación no termina cuando empieza la consulta. Si el abogado anota al fi
 ## Preparar una reunión con un cliente corporativo
 
 La primera reunión con una empresa pide otra ficha: razón social, representante con facultades, contratos vigentes, si tiene abogados internos y qué otras áreas del estudio la han atendido. Llegar sin saber que un colega le lleva un tema laboral deja mala impresión. Si el estudio tiene un registro único de clientes, esa historia aparece al agendar y el socio puede invitar a la persona adecuada.
+
+## Llegar con el caso leído
+
+Machado Meyer contó que una revisión de cientos de informes técnicos y actuados judiciales [pasó de semanas a días al ordenarlos por tema y fecha](https://www.harvey.ai/customers/machado-meyer). La primera consulta es una versión pequeña del mismo trabajo. En un estudio mediano, el sistema reúne lo que mandó el cliente, arma una línea de tiempo y se la entrega al abogado la noche anterior. La hora de reunión se usa para pensar, no para buscar.
 
 Mira qué construimos para [estudios de abogados](/industrias/legal/) y cómo funciona nuestro servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

@@ -11,6 +11,7 @@ tldr:
   - "El momento importa: la misma mañana es tarde para llenar el hueco."
   - "El tono de amenaza espanta; el tono de servicio hace que la clienta avise."
   - "Si las respuestas no actualizan la agenda, alguien tiene que hacerlo a mano."
+  - "Con cientos de citas al mes, el sistema prueba textos, mide respuestas y corrige por sede."
 conversacion:
   negocio: "Kaia Wellness Studio"
   mensajes:
@@ -41,6 +42,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Estudio de pilates con máquinas reformer"
+fuentes:
+  - titulo: "Ensayo clínico: el texto del recordatorio y las faltas a citas"
+    fuente: "PLOS ONE"
+    url: "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0137306"
 ---
 
 Los recordatorios de citas bajan las inasistencias solo si se hacen bien. Muchos spas, medspas y estudios de bienestar mandan recordatorios y siguen con cabinas vacías, porque cometen errores que vuelven inútil el mensaje: que no se pueda responder, que llegue tarde, que suene a amenaza, que no ofrezca mover la cita o que las respuestas no lleguen a la agenda.
@@ -120,5 +125,9 @@ Para hacerlo bien desde el principio, lee [recordatorios de citas por WhatsApp p
 ## 10. Confirmar la cita y no avisar al equipo
 
 En una empresa con varias sedes, la respuesta de la clienta debe llegar a quien prepara la cabina, a la terapeuta y al local correcto. Si confirma y cambia de sede en el mismo mensaje, las dos agendas tienen que moverse juntas. Un resumen al cierre con las citas de mañana, confirmadas y en duda, permite que cada administradora ajuste turnos antes de que el equipo salga de casa.
+
+## Cambiar una frase cambió el resultado
+
+Un ensayo en hospitales de Londres probó varios textos de recordatorio. El que mencionaba lo que costaba la cita perdida [dejó las faltas en 8.4 %, frente a 11.1 % del mensaje habitual](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0137306). No era un centro wellness, así que no copies la cifra: copia el método. En una empresa mediana, el sistema permite probar dos versiones por sede y quedarse con la que más clientas confirman.
 
 Lo construimos a medida para [centros de bienestar con varias sedes](/industrias/wellness/), dentro de nuestro servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

@@ -12,6 +12,7 @@ tldr:
   - "Lo que importa no es la cantidad de funciones, sino que cada interesado tenga un próximo paso visible."
   - "Las conversaciones pasan a ser de la inmobiliaria, no del celular de cada asesor."
   - "Puedes empezar con algo simple y crecer: no hace falta el sistema más grande del mercado."
+  - "En una inmobiliaria mediana, el CRM debe ser el sistema donde trabajan todos, con WhatsApp adentro."
 conversacion:
   negocio: "Bosque Claro Propiedades"
   mensajes:
@@ -40,7 +41,12 @@ faq:
   - pregunta: "¿Cuánto tarda mi equipo en acostumbrarse?"
     respuesta: "Si el CRM se llena solo desde WhatsApp, el cambio para el asesor es mínimo: sigue conversando como siempre. Lo nuevo es revisar su lista de pendientes cada mañana."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Ejecutivo trabajando en su laptop junto a la ventana"
+fuentes:
+  - titulo: "QuintoAndar: coordinar con propietarios por WhatsApp"
+    fuente: "WhatsApp Business"
+    url: "https://whatsappbusiness.com/es-la/resources/success-stories/quintoandar/"
 ---
 
 Un CRM con WhatsApp para inmobiliaria vale la pena cuando registra solo cada conversación, le pone a cada interesado un próximo paso y le dice al asesor a quién escribir hoy. Si depende de que el asesor copie los chats a mano, no va a funcionar.
@@ -102,5 +108,9 @@ Te conviene si se cumplen al menos dos de estas:
 - Tus interesados de hace meses nunca recibieron un segundo mensaje.
 
 Si manejas pocas propiedades y contestas todo tú en minutos, todavía no lo necesitas. Primero conviene crecer la cartera.
+
+## El canal que la gente ya usa
+
+QuintoAndar tenía su propia app y aun así sumó WhatsApp, porque era ahí donde los propietarios contestaban. Reportó [el doble de interacciones y sus analistas podían seguir la conversación en el mismo hilo](https://whatsappbusiness.com/es-la/resources/success-stories/quintoandar/). Ese es el criterio para tu CRM. En una inmobiliaria mediana, el asesor debe escribir desde el sistema como si fuera su WhatsApp, y la empresa debe conservar la historia aunque el asesor se vaya.
 
 Para seguir, lee [cuánto cuesta un CRM inmobiliario](/blog/cuanto-cuesta-crm-inmobiliario). El alcance de este trabajo está en la página para [inmobiliarias](/industrias/inmobiliarias/) y en la de [recepcionistas con IA](/servicios/recepcionistas-ia/).

@@ -5,12 +5,13 @@ tipo: "como"
 titulo: "Cómo evitar que los clientes falten a su consulta"
 seoTitulo: "Cómo reducir las ausencias en consultas legales"
 seoDescripcion: "Por qué los clientes faltan a la primera consulta con un abogado y qué hacer: confirmación con respuesta, reprogramación fácil y recordatorio con enlace."
-respuesta: "Las ausencias en consultas legales bajan cuando el cliente recibe un recordatorio que puede contestar para confirmar o reprogramar, con el enlace de videollamada o la dirección a mano, y cuando ya invirtió algo en la consulta: respondió preguntas o subió documentos. Quien preparó la reunión falta mucho menos."
+respuesta: "Las ausencias en consultas legales bajan cuando el cliente recibe un recordatorio que puede contestar para confirmar o reprogramar, con el enlace de videollamada o la dirección a mano, y cuando ya invirtió algo en la consulta: respondió preguntas o subió documentos. Quien ya preparó la reunión tiene más razones para llegar."
 tldr:
   - "La primera consulta es la que más falla: el cliente todavía no tiene compromiso con el estudio."
   - "El recordatorio tiene que permitir reprogramar respondiendo, sin llamar."
   - "El enlace de videollamada en el recordatorio evita la ausencia más tonta: no encontrar cómo conectarse."
   - "Pedir documentos antes de la reunión aumenta el compromiso y la utilidad de la consulta."
+  - "Con varias agendas, el sistema recuerda, reprograma y libera la hora del abogado sin llamadas."
 conversacion:
   negocio: "Estudio Herrera Migraciones"
   mensajes:
@@ -41,6 +42,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Sala de reuniones vacía"
+fuentes:
+  - titulo: "Recordatorios por mensaje para asistir a citas de salud"
+    fuente: "Cochrane"
+    url: "https://www.cochrane.org/CD007458/COMMUN_mobile-phone-messaging-reminders-for-attendance-at-healthcare-appointments"
 ---
 
 ## Por qué faltan a una consulta legal
@@ -99,5 +104,9 @@ Cuando alguien cancela con tiempo, ese espacio puede ofrecerse a quien estaba es
 ## Medir la ausencia por área y por tipo de reunión
 
 En un estudio grande, la ausencia rara vez se reparte de forma pareja. Las consultas virtuales gratuitas pueden concentrar casi todas, mientras las reuniones con empresas se cumplen. Separarlas evita aplicar un cobro previo a quien no lo necesita. Con el registro por área, los socios deciden dónde pedir un adelanto, dónde basta un recordatorio y en qué horarios conviene no comprometer a un abogado sénior.
+
+## Qué se sabe de los recordatorios
+
+La evidencia más ordenada viene de la salud. Cochrane revisó ocho ensayos y encontró que [los mensajes suben la asistencia tanto como una llamada, y en dos estudios costaron menos](https://www.cochrane.org/CD007458/COMMUN_mobile-phone-messaging-reminders-for-attendance-at-healthcare-appointments). Una consulta legal tiene otra carga emocional, pero también se olvida. En un estudio mediano, el sistema recuerda fecha, enlace y documentos, y deja que el cliente cambie la hora sin explicarle el motivo a nadie.
 
 Te puede servir [agenda de consultas por WhatsApp](/blog/agenda-consultas-abogado-whatsapp). Para verlo conectado con las demás áreas, revisa lo que construimos para [estudios de abogados](/industrias/legal/) y el servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

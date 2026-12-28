@@ -11,6 +11,7 @@ tldr:
   - "Pide la aprobación con una fecha concreta, no con un «cuando pueda»."
   - "Factura el mismo día que te aprueban: cada día sin factura es un día más sin cobrar."
   - "Un recordatorio antes de la fecha de pago funciona mejor que un reclamo después."
+  - "Una constructora mediana cobra antes cuando el sistema junta metrados, fotos y conformidades desde el primer día del mes."
 conversacion:
   negocio: "Construcciones Gamarra Lozada"
   mensajes:
@@ -36,6 +37,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Ingenieros y clienta recorriendo una vivienda en obra"
+fuentes:
+  - titulo: "Obras paralizadas en el Perú y sus causas"
+    fuente: "La República, con datos de la Contraloría"
+    url: "https://larepublica.pe/economia/2025/09/18/obras-paralizadas-superan-los-s44000-millones-en-el-peru-a-junio-del-2025-hnews-1199736"
 ---
 
 ## Dónde se atrasa el cobro
@@ -84,5 +89,9 @@ El borrador de la valorización con el avance y las fotos del periodo, el envío
 ## Quién ve la valorización además de obra
 
 Una valorización pendiente afecta a más de un área. Tesorería la necesita para proyectar pagos, compras para negociar plazos con proveedores y gerencia para decidir si puede arrancar otra obra. Por eso conviene que cada valorización tenga un estado visible para todos (en corte, enviada, observada, aprobada, facturada, cobrada) y los días que lleva en cada uno. Ahí se ve en qué paso se queda la plata.
+
+## Por qué se detienen las obras en el Perú
+
+Según la Contraloría, la primera causa de paralización de obras públicas es [el incumplimiento contractual, con 25.1 %, seguido por la falta de recursos, con 21.3 %](https://larepublica.pe/economia/2025/09/18/obras-paralizadas-superan-los-s44000-millones-en-el-peru-a-junio-del-2025-hnews-1199736). El contrato pesa tanto como la caja. En una obra privada pasa algo parecido: la valorización se traba por un sustento incompleto. Una constructora mediana cobra mejor cuando su sistema junta metrados, fotos, conformidades y plazos en el mismo expediente.
 
 Para seguir, lee los [errores más comunes en valorizaciones de obra](/blog/errores-valorizaciones-obra). El alcance de este trabajo está en la página para [constructoras](/industrias/constructoras/) y en la de [CRM a medida](/servicios/crm-medida/).

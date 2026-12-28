@@ -10,6 +10,7 @@ tldr:
   - "Todo lo que no está por escrito en el alcance, en la práctica no existe."
   - "El costo mensual tiene que estar explicado antes, no descubrirse en la primera factura."
   - "Si no te explican lo que hicieron en palabras simples, el día que se vayan no vas a poder seguir solo."
+  - "Una tienda mediana debe exigir una prueba con pedidos reales y quedarse con el sistema y el código."
 conversacion:
   negocio: "Ruta Café Equipos de Barismo"
   mensajes:
@@ -40,6 +41,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Dueña de una cafetería en su mostrador"
+fuentes:
+  - titulo: "Cómo fracasó el despliegue del ERP del Ayuntamiento de Birmingham"
+    fuente: "CIO"
+    url: "https://www.cio.com/article/3831240/como-el-despliegue-del-erp-del-ayuntamiento-de-birmingham-se-convirtio-en-un-fracaso-de-48-millones-de-dolares.html"
 ---
 
 El miedo más común de un dueño de tienda al contratar a alguien para automatizar es que le cobren, le entreguen algo que no entiende y desaparezcan. Ese riesgo se previene antes de firmar, evitando errores concretos: aceptar sin alcance escrito, no preguntar por el costo mensual, no acordar el soporte, no saber de quién es lo construido, elegir por la demo y contratar a alguien que no explica lo que hace.
@@ -111,5 +116,9 @@ En Praxia trabajamos con dueños que ya pasaron por una mala experiencia. Por es
 ## 9. Comprar una herramienta por área
 
 Marketing contrata una, atención otra y almacén una tercera. Cada una funciona y ninguna comparte datos, así que alguien exporta archivos todas las noches. Antes de sumar otra suscripción, dibuja el recorrido de un pedido y marca dónde se copia información a mano. Pide que cualquier propuesta explique cómo se conecta con lo que ya tienes y qué herramientas podrías dejar de pagar.
+
+## Una compra grande que nadie cuestionó
+
+El sistema de Birmingham pasó de [38 a unos 90 millones de libras](https://www.cio.com/article/3831240/como-el-despliegue-del-erp-del-ayuntamiento-de-birmingham-se-convirtio-en-un-fracaso-de-48-millones-de-dolares.html), y la auditoría señaló que faltó gente capaz de discutir con el proveedor. Una tienda mediana puede evitarlo sin contratar expertos: pide una prueba con pedidos reales, un alcance que se entienda sin jerga y el código a tu nombre. Si el sistema solo funciona mientras pagas la mensualidad, no lo compraste.
 
 Lo construimos a medida para [marcas que venden en línea](/industrias/ecommerce/), dentro de nuestro servicio de [sistema integral a medida](/servicios/sistema-integral-medida/).

@@ -11,6 +11,7 @@ tldr:
   - "La historia clínica y los resultados no deberían ser parte de una automatización administrativa."
   - "Pregunta si los datos de tus pacientes se usan para algo más que tu proyecto, y pide la respuesta por escrito."
   - "Desconfía de quien promete certificaciones que no puede mostrar con un documento."
+  - "Con varias áreas usando los datos, el sistema debe limitar accesos y registrar quién abrió cada ficha."
 conversacion:
   negocio: "Clínica Oncológica Esperanza Viva"
   mensajes:
@@ -41,6 +42,13 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Doctora revisando documentos en su escritorio"
+fuentes:
+  - titulo: "Sanción a una empresa por el uso indebido de datos personales"
+    fuente: "Ministerio de Justicia y Derechos Humanos del Perú"
+    url: "https://www.gob.pe/institucion/minjus/noticias/1394841-minjusdh-sanciona-a-empresa-por-uso-indebido-de-datos-personales-y-aplica-multas-de-hasta-s-194-mil"
+  - titulo: "Ley 29733, de Protección de Datos Personales"
+    fuente: "Estado peruano"
+    url: "https://www.gob.pe/institucion/congreso-de-la-republica/normas-legales/243470-29733"
 ---
 
 ## Por qué esta lista
@@ -106,5 +114,9 @@ En una clínica, idealmente las hace la dirección junto con quien lleve los tem
 ## Sobre los permisos dentro de tu propia clínica
 
 El riesgo no viene solo del proveedor. En una clínica con decenas de usuarios, pregunta cómo se limita lo que ve cada cargo: caja no necesita el diagnóstico y marketing no necesita el resultado de un examen. Pide que quede registro de quién abrió qué ficha, que el acceso se corte el día que alguien deja la clínica y que exista un responsable interno de revisar esos accesos.
+
+## Multas que empezaron por no informar
+
+En el Perú, una empresa recibió multas de hasta S/ 194,350 por [no informar para qué usaba los datos, no registrar su banco de datos y obstaculizar la fiscalización](https://www.gob.pe/institucion/minjus/noticias/1394841-minjusdh-sanciona-a-empresa-por-uso-indebido-de-datos-personales-y-aplica-multas-de-hasta-s-194-mil). No era una clínica, y los datos de salud son todavía más sensibles. En una clínica mediana, pide al proveedor del sistema un documento que diga dónde se guardan, quién accede, cuánto tiempo y cómo se eliminan. La base es la [Ley 29733](https://www.gob.pe/institucion/congreso-de-la-republica/normas-legales/243470-29733).
 
 Para seguir, lee [cómo cuidar los datos de tus pacientes al automatizar](/blog/como-cuidar-datos-pacientes-automatizacion). Praxia construye este proceso para [clínicas privadas](/industrias/clinicas/): revisa el servicio de [automatización del trabajo administrativo](/servicios/automatizacion-back-office/).

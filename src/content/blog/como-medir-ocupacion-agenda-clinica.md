@@ -11,6 +11,7 @@ tldr:
   - "Las citas a las que el paciente no llegó no cuentan como atendidas, aunque estuvieran agendadas."
   - "El promedio de toda la clínica engaña: la información útil está en cada especialista y cada franja."
   - "Con el número a la vista se deciden cosas concretas: mover bloques, sumar recordatorios, enfocar publicidad."
+  - "En una clínica mediana, la ocupación se mide en el sistema por especialidad, consultorio y franja."
 conversacion:
   negocio: "Centro Médico Integral Lomas"
   mensajes:
@@ -41,6 +42,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Pasillo de una clínica con pacientes sentados"
+fuentes:
+  - titulo: "Contacto por WhatsApp con IA e inasistencias en un hospital de Valparaíso"
+    fuente: "Universidad de Valparaíso"
+    url: "https://congresospye.uv.cl/files/e-poster/dia1/CIAE_402/1584.pdf"
 ---
 
 ## La fórmula
@@ -96,5 +101,9 @@ Un error común es dejar abiertos en la agenda horarios que el especialista en r
 ## Qué compara la gerencia de una red
 
 La ocupación por especialista ayuda al jefe de área. La gerencia necesita otra lectura: ocupación por sede, por consultorio y por equipo de alto valor, con la misma fórmula en todos los locales. Si una sede rechaza pacientes mientras otra tiene consultorios vacíos, la solución puede ser mover horarios antes que ampliar. Cruzar esa ocupación con la facturación muestra qué franjas llenas dejan poco margen.
+
+## Medir antes y después, como un hospital
+
+El hospital de Valparaíso pudo mostrar su mejora porque comparó [el mismo periodo de dos años y registró 9,993 contactos](https://congresospye.uv.cl/files/e-poster/dia1/CIAE_402/1584.pdf). Sin ese punto de partida no habría nada que contar. Una clínica mediana debería hacer lo mismo por especialidad y franja. El sistema calcula horas ofrecidas, agendadas y atendidas, y permite saber si un cambio funcionó o si solo fue un buen mes.
 
 Lee también [qué números trae el reporte automático](/blog/reporte-automatico-clinica). Para verlo conectado con las demás áreas, revisa lo que construimos para [clínicas privadas](/industrias/clinicas/) y el servicio de [integración de sistemas](/servicios/integracion-sistemas/).

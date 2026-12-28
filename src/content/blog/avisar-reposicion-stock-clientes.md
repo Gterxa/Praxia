@@ -11,6 +11,7 @@ tldr:
   - "El aviso tiene que ser de la variante exacta: talla, color o medida que pidió."
   - "WhatsApp funciona mejor que el correo porque el cliente compra desde el mismo mensaje."
   - "La lista de espera también te dice qué reponer primero y en qué cantidad."
+  - "En una tienda con muchas tallas y colores, el sistema guarda cada pedido de aviso y escribe al entrar el stock."
 conversacion:
   negocio: "Andes Knit Tejidos"
   mensajes:
@@ -41,6 +42,13 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Repisas de una tienda con ropa doblada"
+fuentes:
+  - titulo: "Política de mensajería de WhatsApp Business"
+    fuente: "WhatsApp"
+    url: "https://whatsappbusiness.com/policy/"
+  - titulo: "Sanción a dos universidades por mensajes publicitarios sin consentimiento"
+    fuente: "Ministerio de Justicia y Derechos Humanos del Perú"
+    url: "https://www.gob.pe/institucion/minjus/noticias/1239735-minjusdh-sanciona-a-dos-universidades-por-emplear-datos-personales-para-fines-publicitarios-sin-consentimiento"
 ---
 
 Avisar a tus clientes cuando vuelve un producto convierte el «se agotó» en una venta pendiente. La mecánica es simple: guardas a quien quería el producto, con la variante exacta, y le escribes por WhatsApp apenas se repone, con un enlace que lo deja a un paso de pagar. Lo difícil no es el mensaje, es tener la lista ordenada y el aviso conectado al stock real.
@@ -100,5 +108,9 @@ El aviso de reposición es una de las tres piezas del seguimiento que más vende
 ## La lista de espera como dato para compras
 
 En una marca con muchas referencias, saber que ciento veinte personas esperan una talla cambia una orden de compra. Ese número debería llegar a quien planifica, junto con las ventas y el stock en tránsito. También importa el reparto: si la mercadería entra a varios almacenes y tiendas, conviene reservar primero lo que ya tiene demanda registrada. Así el aviso sale con unidades reales detrás.
+
+## Avisar solo a quien lo pidió
+
+WhatsApp exige que la persona [haya dado su número y su permiso para recibir mensajes](https://whatsappbusiness.com/policy/) antes de que la empresa le escriba. En el Perú, dos universidades fueron [multadas por no respetar algo parecido](https://www.gob.pe/institucion/minjus/noticias/1239735-minjusdh-sanciona-a-dos-universidades-por-emplear-datos-personales-para-fines-publicitarios-sin-consentimiento). Un aviso de reposición cumple de forma natural, porque el cliente lo pidió. En una tienda mediana, el sistema guarda ese pedido por talla y color, avisa al entrar el stock y no usa el número para nada más.
 
 Praxia construye este proceso para [marcas que venden en línea](/industrias/ecommerce/): revisa el servicio de [integración de sistemas](/servicios/integracion-sistemas/).

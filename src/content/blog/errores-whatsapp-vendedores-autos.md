@@ -11,6 +11,7 @@ tldr:
   - "La presión con «solo por hoy» genera desconfianza en una compra grande."
   - "Negociar por chat antes de la visita baja el precio sin acercar la venta."
   - "El número personal del vendedor mezcla horarios y deja la cartera fuera de la concesionaria."
+  - "Con muchos vendedores, las conversaciones deben vivir en el sistema de la empresa y no en cada celular."
 conversacion:
   negocio: "Mundo Auto Concesionaria"
   mensajes:
@@ -41,6 +42,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Pantalla en el tablero de un auto"
+fuentes:
+  - titulo: "Sanción a dos universidades por mensajes publicitarios sin consentimiento"
+    fuente: "Ministerio de Justicia y Derechos Humanos del Perú"
+    url: "https://www.gob.pe/institucion/minjus/noticias/1239735-minjusdh-sanciona-a-dos-universidades-por-emplear-datos-personales-para-fines-publicitarios-sin-consentimiento"
 ---
 
 Los errores de WhatsApp que más espantan compradores de autos son los audios largos, el catálogo completo, la presión falsa, el descuento por chat, los mensajes a deshoras desde el número personal y el silencio ante preguntas difíciles. Cada uno se corrige con una regla simple.
@@ -95,5 +100,9 @@ El vendedor atiende desde su celular, a cualquier hora, y a veces escribe de noc
 ## 7. Promesas que las otras áreas no conocen
 
 Un vendedor ofrece por chat láminas de regalo, entrega el viernes y un mantenimiento gratis. Almacén, trámites y taller se enteran cuando el cliente reclama. En una empresa con varias áreas, lo ofrecido debe quedar en la venta, con aprobación si tiene un gasto asociado, y llegar a quien lo cumple. El cliente recibe lo que le prometieron y la gerencia sabe cuánto se regala al mes.
+
+## Escribir sin permiso también es un error
+
+En 2025, la autoridad peruana de datos personales multó a dos universidades, por más de S/ 161,000 en total, por [enviar publicidad sin consentimiento y no atender los pedidos de baja](https://www.gob.pe/institucion/minjus/noticias/1239735-minjusdh-sanciona-a-dos-universidades-por-emplear-datos-personales-para-fines-publicitarios-sin-consentimiento). Un vendedor que usa su propio celular para mandar ofertas pone a la empresa en ese mismo lugar. En una concesionaria mediana, el sistema guarda quién aceptó recibir mensajes y quién pidió que no.
 
 Para seguir, lee la [guía de WhatsApp Business para concesionarias](/blog/guia-whatsapp-business-concesionarias). Praxia construye este proceso para [concesionarias](/industrias/concesionarias/): revisa el servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

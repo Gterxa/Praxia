@@ -11,6 +11,7 @@ tldr:
   - "Los cambios de turno de palabra son la primera causa de confusión en el embarque."
   - "Sin una lista de reemplazos por puesto, cada falta se resuelve con sobretiempo."
   - "La bajada también se comunica: el trabajador organiza su vida alrededor de esa fecha."
+  - "Una contratista mediana necesita un sistema de turnos que lea descansos, exámenes y pases, no una hoja por supervisor."
 conversacion:
   negocio: "Servicios Topográficos Huaraz"
   mensajes:
@@ -36,6 +37,10 @@ faq:
 fecha: 2026-11-10
 actualizado: 2026-12-28
 portadaAlt: "Bus vacío con asientos azules"
+fuentes:
+  - titulo: "Empleo directo en la minería peruana por tipo de empleador"
+    fuente: "Energiminas, con datos del Minem"
+    url: "https://energiminas.com/2025/07/18/mineria-empleo-de-manera-directa-un-total-de-256-134-trabajadores-en-mayo/"
 ---
 
 ## El costo de un asiento vacío
@@ -87,5 +92,9 @@ Si no registras quién faltó y por qué, no puedes ver patrones: el mismo traba
 ## Lo que un cambio de turno mueve en otras áreas
 
 Cambiar a una persona de guardia mueve su bus o vuelo, su habitación, su alimentación, sus días de descanso y su planilla. Si el cambio se conversa por teléfono, cada área se entera por separado y alguna no se entera. Con un registro único, el supervisor lo solicita, el sistema verifica que el reemplazo tenga documentos vigentes y logística y planilla reciben el aviso al mismo tiempo.
+
+## Por qué cada asiento cuenta
+
+La minería peruana se mueve con contratistas: en mayo de 2025 sumaban [el 71.2 % del empleo directo del sector](https://energiminas.com/2025/07/18/mineria-empleo-de-manera-directa-un-total-de-256-134-trabajadores-en-mayo/). Eso significa muchas empresas programando a la vez el mismo tipo de personal, con regímenes distintos. Una gran operación tiene un área para eso; una contratista mediana suele tener a una persona con una hoja de cálculo. Un sistema de turnos que lea descansos, exámenes y pases evita descubrir al faltante el día del embarque.
 
 Te puede servir [cómo programar la rotación de turnos en mina](/blog/programar-rotacion-turnos-mina). Para verlo conectado con las demás áreas, revisa lo que construimos para [contratistas mineras](/industrias/mineria/) y el servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).
