@@ -35,10 +35,11 @@ faq:
   - pregunta: "¿El reporte muestra datos de clientes?"
     respuesta: "El resumen usa cantidades. Las listas con nombres, como cobranzas pendientes, van solo a quien las gestiona."
   - pregunta: "¿Se puede preguntarle cosas al reporte?"
-    respuesta: "Sí, preguntas simples sobre los datos que incluye, como en el ejemplo. Si la respuesta necesita un dato que no está conectado, lo dice."
+    respuesta: "Sí, preguntas simples sobre los datos que incluye. Si la respuesta necesita un dato que no está conectado, lo dice."
   - pregunta: "¿Cada socio recibe lo mismo?"
     respuesta: "Se define en el diagnóstico. Lo usual es un consolidado para socios y un resumen propio para cada abogado."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Reunión de socios de un estudio de abogados con un celular sobre la mesa mostrando el resumen semanal"
 ---
 
@@ -62,7 +63,7 @@ Cada número va con la comparación contra la semana anterior. Un número suelto
 
 ## Lo que se descubre
 
-Como en el ejemplo, el reporte muestra patrones que nadie había notado: cuatro semanas seguidas con consultas penales que el estudio no atiende. ¿Vale la pena sumar esa materia, o derivarla a un colega con un acuerdo de referidos? Esa conversación no existía antes del reporte.
+El reporte muestra patrones que nadie había notado: cuatro semanas seguidas con consultas penales que el estudio no atiende. ¿Vale la pena sumar esa materia, o derivarla a un colega con un acuerdo de referidos? Esa conversación no existía antes del reporte.
 
 Otros hallazgos típicos:
 
@@ -83,7 +84,7 @@ Otros hallazgos típicos:
 
 El primer reporte casi siempre muestra cosas desordenadas: consultas sin registrar, casos cerrados que figuran abiertos, plazos anotados en dos lugares. Es la foto real del estudio. Ordenarlo es parte del trabajo y, muchas veces, la parte más valiosa.
 
-El proceso completo está en [consultas, casos y plazos de la semana en un mensaje](/soluciones/abogados/reportes). Para el bloque de carga, lee [cómo medir la carga de trabajo de tus abogados](/blog/como-medir-carga-trabajo-estudio), y para los plazos, [cómo ordenar los plazos del estudio](/blog/como-controlar-plazos-estudio-abogados).
+Para el bloque de carga, lee [cómo medir la carga de trabajo de tus abogados](/blog/como-medir-carga-trabajo-estudio), y para los plazos, [cómo ordenar los plazos del estudio](/blog/como-controlar-plazos-estudio-abogados).
 
 ## Mensual y anual
 
@@ -96,3 +97,9 @@ El reporte está pensado para leerse antes de entrar a la reunión. Primero, la 
 ## Lo que los socios suelen decidir con él
 
 En los primeros meses, las decisiones típicas son simples: reasignar consultas a quien tiene espacio, llamar a los clientes con cuotas atrasadas antes de que se acumulen, revisar por qué una materia con muchas consultas convierte poco. Con el tiempo aparecen decisiones más grandes: abrir una materia nueva, sumar a alguien al equipo o cambiar cómo se cobra cierto tipo de caso. Todas salen de la misma fuente.
+
+## Un reporte por socio y uno para la firma
+
+En un estudio con varias áreas, cada socio necesita ver la suya y el comité de dirección, el conjunto. Los dos deben salir de los mismos datos. A los cinco bloques conviene sumar uno económico: horas registradas, monto facturado y monto cobrado por área. Una práctica con mucho movimiento y poca facturación merece una conversación, y es mejor tenerla en marzo que en el cierre del año.
+
+Mira qué construimos para [estudios de abogados](/industrias/legal/) y cómo funciona nuestro servicio de [integración de sistemas](/servicios/integracion-sistemas/).

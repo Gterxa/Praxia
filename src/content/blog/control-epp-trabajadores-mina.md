@@ -34,6 +34,7 @@ faq:
   - pregunta: "¿Controla el stock del almacén?"
     respuesta: "Puede llevar también el stock por talla y avisar cuando algo está por acabarse, si lo incluimos en el alcance."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Estante de almacén de campamento minero con cascos, respiradores y botas ordenados por talla"
 ---
 
@@ -79,4 +80,10 @@ Antes de cada subida, revisa qué trabajadores tienen reposiciones pendientes o 
 
 La ficha de cada trabajador muestra su EPP actual en segundos. Los pedidos llegan ordenados al almacén. Las compras se planifican por talla. Y si la mina pide el cargo de entregas de una cuadrilla, sale en un PDF.
 
-El EPP es parte del legajo del trabajador, junto con sus exámenes y capacitaciones. Revisa el proceso completo en [documentación de seguridad para contratistas mineros](/soluciones/mineria/documentos) o los pedidos del personal en [atención al personal en turno](/soluciones/mineria/atencion).
+El EPP es parte del legajo del trabajador, junto con sus exámenes y capacitaciones.
+
+## El EPP conectado con almacén y compras
+
+Cada entrega baja un stock y anuncia una reposición futura. Si el registro de seguridad y el kárdex de almacén son el mismo, compras sabe con semanas de anticipación cuántas botas de cada talla va a necesitar y en qué unidad. También aparece lo inusual: un equipo que dura la mitad de lo previsto puede señalar mala calidad, uso incorrecto o una condición de trabajo que hay que revisar.
+
+Para verlo conectado con las demás áreas, revisa lo que construimos para [contratistas mineras](/industrias/mineria/) y el servicio de [automatización del trabajo administrativo](/servicios/automatizacion-back-office/).

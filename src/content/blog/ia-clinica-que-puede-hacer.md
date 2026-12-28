@@ -39,6 +39,7 @@ faq:
   - pregunta: "¿Reemplaza a recepción?"
     respuesta: "No. Le quita el trabajo repetitivo para que recepción se dedique a lo que necesita a una persona: el paciente que está enfrente, las coordinaciones y los casos delicados."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Consultorio de otorrinolaringología con el equipo de examen y una tablet con la agenda del día"
 ---
 
@@ -83,7 +84,7 @@ La IA no reemplaza a nadie en una clínica bien llevada. Lo que hace es mover el
 3. Prueba con conversaciones reales antes de encender.
 4. Revisa las primeras semanas con cuidado y ajusta.
 
-Para ver cómo se ve esto aplicado a la atención, lee [tu clínica contesta a sus pacientes a cualquier hora](/soluciones/clinicas/atencion). Si te preocupa la información de los pacientes, [cómo cuidar los datos de tus pacientes al automatizar](/blog/como-cuidar-datos-pacientes-automatizacion).
+Si te preocupa la información de los pacientes, [cómo cuidar los datos de tus pacientes al automatizar](/blog/como-cuidar-datos-pacientes-automatizacion).
 
 ## Una regla para recordar
 
@@ -92,3 +93,9 @@ Si una tarea requiere el criterio de un profesional de la salud, no se automatiz
 ## Qué preguntarle a quien te ofrezca IA para tu clínica
 
 Pregunta qué tareas hará, con qué información responderá, qué hará cuando no sepa algo y quién revisará las conversaciones. Si alguna respuesta incluye «orienta a los pacientes sobre sus síntomas», pide que te muestren exactamente qué dice y quién responde si se equivoca.
+
+## El aporte menos visible: unir lo que cada área ya registra
+
+En una clínica con varias sedes, buena parte de la información ya existe, repartida entre admisión, caja, laboratorio y farmacia. La IA puede leer esos registros, señalar diferencias (una atención sin facturar, una orden sin resultado) y armar el resumen diario para gerencia. El sistema de historias clínicas se mantiene como registro oficial. La IA lee lo que se le autoriza y las decisiones siguen siendo de las personas.
+
+Para verlo conectado con las demás áreas, revisa lo que construimos para [clínicas privadas](/industrias/clinicas/) y el servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

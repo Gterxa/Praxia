@@ -39,6 +39,7 @@ faq:
   - pregunta: "¿Quién debería recibir el reporte?"
     respuesta: "Quien toma decisiones con él. Cada persona, la parte que le toca."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Plantas en macetas listas para despacho en cajas de cartón con relleno protector"
 ---
 
@@ -58,7 +59,7 @@ Una venta registrada no es plata en la cuenta. Hay pagos rechazados, transferenc
 
 ## 3. Ignorar las devoluciones
 
-En el ejemplo de esta página, una tienda de plantas vendió más que nunca, pero las devoluciones por plantas dañadas en los envíos a provincia se comieron buena parte del crecimiento. Sin cruzar ventas con devoluciones, el dueño habría seguido empujando ventas a provincia con el mismo empaque.
+Por ejemplo, una tienda de plantas vendió más que nunca, pero las devoluciones por plantas dañadas en los envíos a provincia se comieron buena parte del crecimiento. Sin cruzar ventas con devoluciones, el dueño habría seguido empujando ventas a provincia con el mismo empaque.
 
 **Mejor:** mostrar devoluciones por producto, por destino y por motivo, al lado de las ventas.
 
@@ -110,4 +111,8 @@ El error final es tener un buen reporte y no cambiar nada. Si cada semana muestr
 | Armado a mano | Desaparece cuando más importa | Automático |
 | Para todos | Cada uno busca lo suyo | A cada persona su parte |
 
-Para armar uno que funcione, lee [cómo armar un reporte diario de ventas](/blog/reporte-diario-ventas-tienda-online), y para el proceso completo, [el reporte diario de tu tienda online](/soluciones/ecommerce/reportes).
+## 10. Sumar canales sin separar su margen
+
+Una marca que vende en su web, en marketplaces y en tiendas puede crecer en ventas y ganar menos, porque cada canal tiene comisiones, envíos y devoluciones distintas. El reporte de gerencia debería mostrar el margen por canal después de esos descuentos. Finanzas valida las reglas de cálculo una vez y luego se aplican siempre igual. Con eso se decide dónde poner el siguiente lote de mercadería.
+
+Sigue con [cómo armar un reporte diario de ventas](/blog/reporte-diario-ventas-tienda-online). Mira qué construimos para [marcas que venden en línea](/industrias/ecommerce/) y cómo funciona nuestro servicio de [integración de sistemas](/servicios/integracion-sistemas/).

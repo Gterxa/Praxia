@@ -39,6 +39,7 @@ faq:
   - pregunta: "¿Se puede automatizar la recuperación?"
     respuesta: "Sí. La detección de quién no volvió, el envío de mensajes por tandas, la agenda y el registro de motivos se automatizan. La mejora del taller la hace tu equipo."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Mecánico revisando los frenos de una camioneta elevada en el taller de una concesionaria"
 ---
 
@@ -74,7 +75,7 @@ Un buen mensaje de recuperación nombra el auto, dice qué le toca y por qué, y
 
 ## Paso 4: escuchar por qué se fue
 
-En el ejemplo de esta página, el cliente responde con la razón real: la última vez demoraron todo el día y nadie le avisaba. Esa respuesta vale más que la cita. Si muchos clientes dicen lo mismo, el problema no es de marketing, es del taller.
+Por ejemplo, un cliente responde con la razón real: la última vez demoraron todo el día y nadie le avisaba. Esa respuesta vale más que la cita. Si muchos clientes dicen lo mismo, el problema no es de marketing, es del taller.
 
 Las razones más comunes:
 
@@ -95,4 +96,10 @@ Recuperar a un cliente sirve poco si vuelve a pasar lo mismo. Lo que más ayuda 
 - Recordar el siguiente servicio a tiempo.
 - Preguntar cómo le fue después de cada visita.
 
-Todo esto se automatiza desde la agenda del taller. Ver [cómo agendar citas de taller por WhatsApp](/blog/agendar-citas-taller-concesionaria) y los [errores más comunes en postventa](/blog/errores-postventa-taller). El servicio completo está en [seguimiento para concesionarias](/soluciones/concesionarias/seguimiento).
+Todo esto se automatiza desde la agenda del taller. Ver [cómo agendar citas de taller por WhatsApp](/blog/agendar-citas-taller-concesionaria) y los [errores más comunes en postventa](/blog/errores-postventa-taller).
+
+## Comparar la retención entre sedes
+
+Un grupo puede saber qué porcentaje de los autos que vendió vuelve a su taller, por sede y por año de venta. Esa cifra dice más del servicio que las ventas del mes. Si un local retiene mucho menos, conviene mirar tiempos de entrega, disponibilidad de repuestos y reclamos antes de lanzar una campaña. Traer de vuelta a un cliente para repetirle la mala experiencia lo aleja del todo.
+
+Praxia construye este proceso para [concesionarias](/industrias/concesionarias/): revisa el servicio de [CRM a medida](/servicios/crm-medida/).

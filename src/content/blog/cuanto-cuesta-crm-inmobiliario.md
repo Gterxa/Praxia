@@ -39,6 +39,7 @@ faq:
   - pregunta: "¿Qué pasa con mis datos si cambio de CRM?"
     respuesta: "Antes de elegir, pregunta si puedes exportar contactos, propiedades e historial. Si la automatización la armamos nosotros, dejamos por escrito que los datos son tuyos."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Pantalla de un CRM con fichas de interesados y propiedades sobre el escritorio de una inmobiliaria"
 ---
 
@@ -81,8 +82,12 @@ Un CRM cambia la forma de trabajar. Hay que definir quién atiende cada lead, c�
 
 Muchas inmobiliarias no necesitan el CRM más completo del mercado para empezar. Necesitan que cada conversación de WhatsApp quede registrada, que cada interesado tenga un próximo paso y que el gerente vea el embudo. Eso se puede armar con un registro simple conectado a WhatsApp y una IA que hace el seguimiento de rutina, y pasar a un CRM más grande cuando el volumen lo pida.
 
-En la [comparativa CRM inmobiliario vs Excel](/comparativas/crm-inmobiliario-vs-excel) explicamos cuándo conviene cada uno, y en [CRM con WhatsApp para inmobiliaria](/blog/crm-whatsapp-inmobiliaria) qué debe hacer para que tus asesores lo usen.
-
 ## Cómo lo vemos en el diagnóstico
 
-Revisamos cuántos asesores tienes, cuántos leads recibes y dónde están tus datos. Te decimos si te conviene un CRM, cuál tipo, o si basta con un registro conectado a WhatsApp por ahora. Te presentamos tres opciones por escrito, con lo que incluye cada una, y tú decides.
+Revisamos cuántos asesores tienes, cuántos leads recibes y dónde están tus datos. Te decimos si te conviene un CRM, cuál tipo, o si basta con un registro conectado a WhatsApp por ahora. Cada propuesta de Praxia tiene un precio fijo según el alcance, por escrito y con lo que incluye y lo que no. El código y los datos son tuyos al pago total.
+
+## Lo que un CRM suele dejar afuera en una inmobiliaria con proyectos
+
+La mayoría de CRM llega hasta la venta. Después vienen separación, contrato, cronograma de cuotas, cobranza, entrega y postventa, que quedan en hojas de cálculo. Al comparar, dibuja el recorrido completo de una unidad y marca qué tramo cubre cada opción. Suma también el trabajo de pasar datos entre sistemas. A veces conviene un sistema a tu medida que una esos tramos y conserve lo que ya funciona.
+
+Lee también [CRM con WhatsApp para inmobiliaria](/blog/crm-whatsapp-inmobiliaria). Mira qué construimos para [inmobiliarias](/industrias/inmobiliarias/) y cómo funciona nuestro servicio de [CRM a medida](/servicios/crm-medida/).

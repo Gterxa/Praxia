@@ -83,8 +83,10 @@ En una clínica grande, el reporte por especialista es imprescindible. Muestra q
 
 ## Cómo empezar
 
-Empieza por una especialidad con varios profesionales y una sola sede. Carga sus reglas, prueba la reserva guiada y mide durante unas semanas. Después suma especialidades y sedes. Para preparar todo, usa la [checklist de agenda por WhatsApp](/blog/checklist-agenda-whatsapp-clinica), y para el proceso completo, [agenda y recordatorios para tu clínica](/soluciones/clinicas/citas).
+Empieza por una especialidad con varios profesionales y una sola sede. Carga sus reglas, prueba la reserva guiada y mide durante unas semanas. Después suma especialidades y sedes.
 
 ## Lo que recepción deja de hacer
 
 Recepción deja de ser un directorio humano. Ya no tiene que recordar quién ve qué ni en qué sede: eso está en las reglas. Puede concentrarse en los pacientes que no saben qué necesitan, en los casos que no encajan en ninguna regla y en la atención presencial, que es donde una persona marca la diferencia.
+
+Te puede servir la [checklist de agenda por WhatsApp](/blog/checklist-agenda-whatsapp-clinica). Mira qué construimos para [clínicas privadas](/industrias/clinicas/) y cómo funciona nuestro servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

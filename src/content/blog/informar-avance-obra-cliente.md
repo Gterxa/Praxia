@@ -34,6 +34,7 @@ faq:
   - pregunta: "¿Funciona para obras con supervisión o con un cliente empresa?"
     respuesta: "Sí. Con un cliente empresa el informe suele ser más formal y puede ir en PDF por correo; el contenido sale igual del parte diario."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Pareja revisando en una tablet fotos del avance de su casa en construcción, sentados en la sala de su departamento actual"
 ---
 
@@ -75,4 +76,10 @@ Si hubo una paralización o un atraso, va en el informe con la causa y el plan. 
 
 Elegir las mejores fotos de la semana del parte diario, redactar el resumen en lenguaje sencillo, enviarlo el mismo día de siempre y recordar las decisiones pendientes. El residente o el dueño lo revisa antes de que salga, si quiere.
 
-Con el permiso del cliente, esas mismas fotos sirven para tu portafolio. Lo explicamos en [cómo usar las fotos de avance de obra en redes](/blog/fotos-avance-obra-redes). Revisa el proceso completo en [avance para el cliente y redes](/soluciones/constructoras/contenido).
+Con el permiso del cliente, esas mismas fotos sirven para tu portafolio. Lo explicamos en [cómo usar las fotos de avance de obra en redes](/blog/fotos-avance-obra-redes).
+
+## Un informe que sale del mismo dato que ve la gerencia
+
+Cuando el informe al cliente se redacta aparte, tarde o temprano dice algo distinto del reporte interno. En una empresa con varias obras conviene que ambos salgan del mismo registro y cambie solo el nivel de detalle: el cliente ve avance, fotos y próximos pasos; la gerencia ve además gasto y desviaciones. Antes de enviarse, el jefe de proyecto lo aprueba, así nada sale sin revisión.
+
+Para verlo conectado con las demás áreas, revisa lo que construimos para [constructoras](/industrias/constructoras/) y el servicio de [ventas y marketing con IA](/servicios/ventas-marketing/).

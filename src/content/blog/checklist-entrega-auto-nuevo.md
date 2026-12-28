@@ -39,6 +39,7 @@ faq:
   - pregunta: "¿Qué se le manda al cliente después?"
     respuesta: "Un mensaje a los pocos días preguntando cómo le va, y el recordatorio del primer servicio en su momento. Si tuvo alguna duda, se resuelve rápido."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Pareja recibiendo las llaves de una SUV nueva en el área de entregas de una concesionaria"
 ---
 
@@ -69,7 +70,7 @@ La entrega de un auto nuevo tiene tres momentos: antes, durante y después. Ante
 - [ ] Sabe cuánto dura la entrega.
 - [ ] Invitado a traer a quien también manejará el auto.
 
-En el ejemplo de esta página, el mensaje previo resuelve las dudas de la clienta (qué traer, cuánto dura, si están las placas) antes del día. Así la entrega se dedica al auto.
+El mensaje previo resuelve las dudas de la clienta (qué traer, cuánto dura, si están las placas) antes del día. Así la entrega se dedica al auto.
 
 ## Durante la entrega
 
@@ -94,4 +95,10 @@ En el ejemplo de esta página, el mensaje previo resuelve las dudas de la client
 
 ## Lo que se automatiza
 
-Los avisos previos, los recordatorios de qué traer, el registro de la entrega, el mensaje de los días siguientes y el recordatorio del primer servicio. La revisión del auto, la explicación y la entrega misma son del vendedor. Detalle en [documentos para concesionarias](/soluciones/concesionarias/documentos), y si el crédito aún no está listo, lee [cómo ordenar el expediente de financiamiento](/blog/como-ordenar-expediente-financiamiento-auto).
+Los avisos previos, los recordatorios de qué traer, el registro de la entrega, el mensaje de los días siguientes y el recordatorio del primer servicio. La revisión del auto, la explicación y la entrega misma son del vendedor.
+
+## La entrega coordina a cinco áreas
+
+Para que el auto salga el día prometido, administración confirma el pago, trámites la placa, almacén los accesorios, taller la inspección y ventas la cita. Con decenas de entregas al mes, un tablero por unidad muestra qué falta y en manos de quién. El gerente ve las entregas de la semana en riesgo mientras todavía hay tiempo de resolverlas, y el cliente recibe una fecha que se cumple.
+
+Lee también [cómo ordenar el expediente de financiamiento](/blog/como-ordenar-expediente-financiamiento-auto). Mira qué construimos para [concesionarias](/industrias/concesionarias/) y cómo funciona nuestro servicio de [automatización del trabajo administrativo](/servicios/automatizacion-back-office/).

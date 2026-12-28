@@ -39,6 +39,7 @@ faq:
   - pregunta: "¿Qué pasa si me bloquean muchos clientes?"
     respuesta: "WhatsApp puede limitar tu número. Por eso el permiso, la frecuencia y la relevancia de los mensajes importan tanto."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Ropa de yoga doblada en tonos pastel junto a un celular con el catálogo de WhatsApp"
 ---
 
@@ -129,3 +130,9 @@ Aunque todavía no automatices nada, empieza a anotar tres datos: cuántas conve
 ## El mostrador también se limpia
 
 Un WhatsApp con cientos de conversaciones sin leer, sin etiquetas y con mensajes de hace meses sin respuesta es como una tienda física con cajas en el piso. Dedica un rato a la semana a cerrar lo pendiente y archivar lo resuelto.
+
+## Si varias áreas escriben al mismo cliente
+
+En una marca con ventas, atención, despacho y marketing, el cliente ve un solo nombre y espera una sola voz. Acuerden qué área puede iniciar mensajes, cuáles tienen prioridad y cuántos promocionales se permiten por mes. Cada conversación debería mostrar el pedido relacionado y quién la atiende ahora. Los permisos por cargo importan: no todo el personal necesita exportar la base de contactos.
+
+Lo construimos a medida para [marcas que venden en línea](/industrias/ecommerce/), dentro de nuestro servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

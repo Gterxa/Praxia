@@ -36,6 +36,7 @@ faq:
   - pregunta: "¿Qué pasa si un paciente se queja en el chat en vez de dejar la reseña?"
     respuesta: "Mejor así. La queja pasa a una persona de tu equipo de inmediato, que tiene la oportunidad de resolverla antes de que termine en Google."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Paciente sonriendo mientras escribe una reseña en su celular a la salida de una clínica"
 ---
 
@@ -81,7 +82,7 @@ La automatización puede avisarte cuando entra una reseña nueva y proponerte un
 - Las reglas de a quién pedirla y a quién no.
 - Una persona que responda las negativas.
 
-El pedido de reseñas es parte de [redes y reseñas para clínicas](/soluciones/clinicas/contenido). Si además quieres publicar con constancia, lee [cómo publicar en redes sin tiempo](/blog/como-publicar-redes-clinica-sin-tiempo).
+Si además quieres publicar con constancia, lee [cómo publicar en redes sin tiempo](/blog/como-publicar-redes-clinica-sin-tiempo).
 
 ## Qué hacer con las reseñas que ya tienes
 
@@ -92,3 +93,9 @@ Revisa también que la ficha de Google tenga los datos correctos: horarios, tel�
 ## Cómo saber si está funcionando
 
 Mira cada mes cuántas reseñas nuevas llegaron, qué calificación promedio tienen las del último trimestre y qué temas se repiten en los comentarios. Si muchas reseñas mencionan la espera en sala o lo difícil que es comunicarse por teléfono, esas son pistas concretas de qué mejorar, más allá de la calificación.
+
+## Reseñas por sede, no un promedio de la clínica
+
+Cada local tiene su ficha y su nota. Una red con buen promedio puede esconder una sede con quejas repetidas por la espera. Vale la pena enviar el enlace de la sede donde se atendió el paciente, revisar los comentarios por local cada mes y llevar los temas que se repiten al jefe que puede resolverlos. La respuesta pública sigue un mismo criterio, sin confirmar jamás que esa persona es paciente.
+
+Praxia construye este proceso para [clínicas privadas](/industrias/clinicas/): revisa el servicio de [ventas y marketing con IA](/servicios/ventas-marketing/).

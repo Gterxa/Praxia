@@ -39,6 +39,7 @@ faq:
   - pregunta: "¿El propietario puede ver los pagos?"
     respuesta: "Sí. Puede recibir un resumen mensual con los pagos de su propiedad, sin tener que preguntar a tu equipo."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Llaves de departamento y un celular con una constancia de transferencia sobre una mesa de entrada"
 ---
 
@@ -72,7 +73,7 @@ Y cuando el inquilino tiene un problema, un mensaje que le permite explicarlo (�
 
 ## El mismo canal sirve para mantenimiento
 
-El ejemplo de esta página muestra algo que pasa siempre: el inquilino que escribe para mandar su comprobante aprovecha para reportar un desperfecto. Si el mismo número atiende cobranza y mantenimiento, el reporte llega ordenado, con foto, y se coordina sin que el inquilino tenga que buscar a quién llamar. Para el propietario, eso significa una propiedad mejor cuidada.
+Pasa a menudo: el inquilino que escribe para mandar su comprobante aprovecha para reportar un desperfecto. Si el mismo número atiende cobranza y mantenimiento, el reporte llega ordenado, con foto, y se coordina sin que el inquilino tenga que buscar a quién llamar. Para el propietario, eso significa una propiedad mejor cuidada.
 
 ## Lo que el propietario recibe
 
@@ -84,4 +85,10 @@ Los propietarios que te confían su propiedad quieren saber dos cosas: si el inq
 - La negociación de un acuerdo de pago con un inquilino en dificultades.
 - La renovación o el aumento pactado del contrato.
 
-Esas decisiones las toma tu equipo, con el historial completo a la vista. La parte de documentos y vencimientos de contrato está en [documentos para inmobiliarias](/soluciones/inmobiliarias/documentos), y el seguimiento general en [seguimiento para inmobiliarias](/soluciones/inmobiliarias/seguimiento).
+Esas decisiones las toma tu equipo, con el historial completo a la vista.
+
+## Cuando administras cientos de unidades
+
+Con ese volumen, el reto pasa a ser la conciliación. Cada depósito debe encontrar su contrato, su mes y su propietario, y las diferencias deben quedar a la vista. También conviene conectar la cobranza con los contratos: reajustes, vencimientos y garantías tienen fecha. La gerencia ve la morosidad por edificio y por antigüedad, y finanzas liquida a cada propietario con el detalle de ingresos, reparaciones y comisión.
+
+Lo construimos a medida para [inmobiliarias](/industrias/inmobiliarias/), dentro de nuestro servicio de [automatización del trabajo administrativo](/servicios/automatizacion-back-office/).

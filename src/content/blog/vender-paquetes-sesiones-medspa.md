@@ -39,6 +39,7 @@ faq:
   - pregunta: "¿La IA puede recomendar un paquete?"
     respuesta: "Puede informar el paquete que indicó tu profesional. La recomendación clínica de cuántas sesiones hacen falta es siempre de la profesional."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Bandeja con instrumental estético estéril en un consultorio de medspa"
 ---
 
@@ -92,4 +93,10 @@ Los mensajes de seguimiento en un medspa hablan de tratamientos, que es informac
 
 ## Para seguir
 
-El seguimiento de paquetes es parte del proceso de [paquetes, membresías y clientas que vuelven](/soluciones/wellness/seguimiento). Si además te preocupa el cuidado después de cada sesión, lee [seguimiento postratamiento en un medspa](/blog/seguimiento-postratamiento-medspa).
+Si además te preocupa el cuidado después de cada sesión, lee [seguimiento postratamiento en un medspa](/blog/seguimiento-postratamiento-medspa).
+
+## Paquetes en una cadena: saldo único
+
+La paciente compra diez sesiones y espera usarlas donde le quede cerca. Cada local debe ver el saldo real, las fechas permitidas entre sesiones y las notas de la profesional anterior. Para la gerencia, las sesiones vendidas y pendientes son una obligación que ocupará cabinas en los próximos meses. Compararlas con la capacidad de cada sede evita vender más de lo que el equipo puede atender bien.
+
+Lo construimos a medida para [centros de bienestar con varias sedes](/industrias/wellness/), dentro de nuestro servicio de [CRM a medida](/servicios/crm-medida/).

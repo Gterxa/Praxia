@@ -35,7 +35,7 @@ faq:
   - pregunta: "¿Cuánto tarda en armarse?"
     respuesta: "Depende de cuántos sistemas hay que conectar. Un reporte que sale solo de la agenda es lo más rápido; sumar facturación lleva más. El plazo va por escrito en la propuesta."
   - pregunta: "¿Puedo hacerle preguntas al reporte?"
-    respuesta: "Sí, como en el ejemplo: preguntas simples sobre los datos del reporte. Si la pregunta necesita un dato que no está conectado, te lo dice."
+    respuesta: "Sí, preguntas simples sobre los datos del reporte. Si la pregunta necesita un dato que no está conectado, te lo dice."
   - pregunta: "¿Los datos de pacientes salen en el reporte?"
     respuesta: "El resumen usa cantidades. Las listas con nombres van solo a quien hace ese seguimiento, nunca al grupo general."
 fecha: 2026-11-10
@@ -77,7 +77,7 @@ El reporte diario es para actuar hoy. El semanal es para ver patrones:
 - Tipos de cita con más faltas.
 - Semanas con menos primeras consultas.
 
-Para calcular la ocupación con tus propios números, está [cómo medir la ocupación de la agenda de una clínica](/blog/como-medir-ocupacion-agenda-clinica). Y el proceso completo de reportes está en [reportes para clínicas](/soluciones/clinicas/reportes).
+Para calcular la ocupación con tus propios números, está [cómo medir la ocupación de la agenda de una clínica](/blog/como-medir-ocupacion-agenda-clinica).
 
 ## Lo que se necesita para pedirlo
 
@@ -96,3 +96,5 @@ No interpreta datos médicos, no evalúa a los profesionales por la cantidad de 
 ## Cuando hay varias sedes
 
 En una clínica con varias sedes, el reporte consolidado puede esconder problemas de una sola. Por eso conviene que cada coordinador reciba su sede con el mismo formato, y que dirección vea el consolidado con una línea por sede. Así se compara de un vistazo: si una sede tiene muchas más faltas que las otras, puede ser un problema de ubicación, de horarios o de cómo se agendan las citas ahí, y se puede investigar sin adivinar.
+
+Praxia construye este proceso para [clínicas privadas](/industrias/clinicas/): revisa el servicio de [integración de sistemas](/servicios/integracion-sistemas/).

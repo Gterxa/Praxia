@@ -39,6 +39,7 @@ faq:
   - pregunta: "¿Qué garantía tengo del proveedor?"
     respuesta: "La que esté firmada. En Praxia no anunciamos sellos que no tenemos: firmamos antes de empezar qué información usamos, para qué y quién accede."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Abogado penalista atendiendo una llamada urgente de madrugada en su oficina"
 ---
 
@@ -48,7 +49,7 @@ Hablar de confidencialidad en abstracto no ayuda mucho. Lo útil es seguir la in
 
 ### Paso 1: el primer mensaje
 
-El cliente escribe con angustia y tiende a contar todo. El filtro pregunta solo lo que necesita para derivar: materia, lugar, urgencia. Como en el ejemplo del estudio penal, incluso en una detención la automatización pide la ciudad y la dependencia, avisa al abogado de turno y le dice a la familia que los detalles se conversan con él. El relato no queda en un chat.
+El cliente escribe con angustia y tiende a contar todo. El filtro pregunta solo lo que necesita para derivar: materia, lugar, urgencia. Incluso en una detención la automatización pide la ciudad y la dependencia, avisa al abogado de turno y le dice a la familia que los detalles se conversan con él. El relato no queda en un chat.
 
 ### Paso 2: los documentos que sube
 
@@ -85,7 +86,7 @@ En Praxia ese acuerdo de reserva y tratamiento de datos se firma antes del prime
 
 ## Lo que suele mejorar respecto de hoy
 
-En muchos estudios, la información de clientes vive hoy en chats personales, correos y carpetas compartidas sin control. Ordenar la entrada por canales del estudio, con usuarios por persona, casi siempre deja al estudio mejor parado que antes. Para elegir proveedor, usa la [checklist de confidencialidad](/blog/checklist-proveedor-ia-confidencialidad); para ver cómo se aplica a los documentos, [documentos legales desde tu plantilla](/soluciones/abogados/documentos).
+En muchos estudios, la información de clientes vive hoy en chats personales, correos y carpetas compartidas sin control. Ordenar la entrada por canales del estudio, con usuarios por persona, casi siempre deja al estudio mejor parado que antes.
 
 ## Lo que le dices al cliente
 
@@ -94,3 +95,9 @@ Los clientes pocas veces preguntan por la tecnología del estudio, pero cuando l
 ## Revisar cada cierto tiempo
 
 Cada pocos meses conviene revisar quién tiene acceso a qué, si quedaron usuarios de personas que ya no están y si las reglas de conservación se están aplicando. Es una revisión corta que evita que el orden del primer día se desgaste.
+
+## Escribir una política para todo el estudio
+
+En una firma con muchos abogados, el riesgo más común es que cada uno use la herramienta que encontró. Una política de una página resuelve buena parte: qué herramientas están autorizadas, qué información nunca se ingresa, quién aprueba una excepción y qué se informa al cliente. Tiene más efecto si el estudio ofrece una alternativa autorizada, porque prohibir sin dar opciones empuja el uso a escondidas.
+
+Sigue con la [checklist de confidencialidad](/blog/checklist-proveedor-ia-confidencialidad). Lo construimos a medida para [estudios de abogados](/industrias/legal/), dentro de nuestro servicio de [automatización del trabajo administrativo](/servicios/automatizacion-back-office/).

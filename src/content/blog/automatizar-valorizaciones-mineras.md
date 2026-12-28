@@ -34,6 +34,7 @@ faq:
   - pregunta: "¿Quién aprueba antes de enviar?"
     respuesta: "Siempre una persona de tu equipo. El sistema arma el borrador y señala lo que no cuadra; nada sale a la mina sin revisión."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Administrador de contrato revisando una hoja de valorización en dos monitores en una oficina de campamento minero"
 ---
 
@@ -75,4 +76,10 @@ Una parada por lluvia, por voladura, por falta de frente o por una orden de la m
 
 Tomamos la última valorización que hiciste a mano y el formato de parte diario. Armamos el flujo para un frente y, durante un mes, el sistema prepara su borrador mientras tu equipo hace la valorización como siempre. Al cierre comparamos las dos. Si coinciden, lo extendemos.
 
-Más sobre este proceso en [reportes para contratistas mineros](/soluciones/mineria/reportes) y en [cómo cobrar las valorizaciones mineras a tiempo](/blog/cobrar-valorizaciones-mineras-tiempo).
+Más sobre este proceso en reportes para contratistas mineros y en [cómo cobrar las valorizaciones mineras a tiempo](/blog/cobrar-valorizaciones-mineras-tiempo).
+
+## Lo que la gerencia puede comparar entre contratos
+
+Cuando todas las valorizaciones salen del mismo registro, la gerencia puede comparar unidades mineras con el mismo criterio: horas cobradas contra horas trabajadas, paradas reconocidas contra paradas reales y días entre el cierre y la aprobación. Esos tres números muestran qué contrato deja margen y cuál lo está perdiendo por falta de sustento. Contabilidad recibe además el detalle listo para facturar, sin volver a digitar.
+
+Lo construimos a medida para [contratistas mineras](/industrias/mineria/), dentro de nuestro servicio de [integración de sistemas](/servicios/integracion-sistemas/).

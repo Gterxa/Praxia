@@ -39,6 +39,7 @@ faq:
   - pregunta: "¿Qué hago con los clientes que devuelven todo?"
     respuesta: "Primero identifícalos con el registro. Después decide una regla clara para ellos; sin datos, es fácil castigar a buenos clientes por error."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Camisas oxford dobladas sobre una mesa de sastrería con una cinta métrica"
 ---
 
@@ -62,7 +63,7 @@ Lo primero es que cada devolución quede registrada con un motivo concreto. No s
 | Llegó tarde, ya no lo necesitaba | Plazo mal comunicado | Mensajes de envío |
 | Error de la tienda (producto equivocado) | Proceso de empaque | Revisión antes de despachar |
 
-Si las solicitudes de cambio llegan por WhatsApp de forma ordenada, el motivo se pide en el mismo flujo y queda guardado sin esfuerzo. Lo explicamos en [cambios, devoluciones y garantías sin Excel](/soluciones/ecommerce/documentos).
+Si las solicitudes de cambio llegan por WhatsApp de forma ordenada, el motivo se pide en el mismo flujo y queda guardado sin esfuerzo.
 
 ## Paso 2: mira los números una vez al mes
 
@@ -80,7 +81,7 @@ Muchas tiendas reaccionan a las devoluciones endureciendo la política: menos d�
 
 ## Paso 4: resuelve la duda antes de la compra
 
-Una parte importante de las compras equivocadas viene de clientes que tenían una duda y no la preguntaron, o la preguntaron y nadie les respondió a tiempo. Si el chat de la tienda puede ayudar a elegir la talla con medidas reales, como en el ejemplo de esta página, muchas devoluciones no llegan a existir. Para eso la [atención de preventa](/soluciones/ecommerce/atencion) tiene que tener la tabla de medidas de cada producto, no solo la talla.
+Una parte importante de las compras equivocadas viene de clientes que tenían una duda y no la preguntaron, o la preguntaron y nadie les respondió a tiempo. Si el chat de la tienda puede ayudar a elegir la talla con medidas reales, muchas devoluciones no llegan a existir. Para eso la atención de preventa tiene que tener la tabla de medidas de cada producto, no solo la talla.
 
 ## Paso 5: cuida el último tramo
 
@@ -93,3 +94,9 @@ Algunas devoluciones vienen de la logística: un paquete aplastado, un producto 
 - Tratar a todos los clientes como sospechosos por unos pocos que abusan.
 
 Estas medidas bajan las devoluciones en el corto plazo y las ventas en el largo. Si quieres ordenar la política, sigue el [checklist de política de cambios y devoluciones](/blog/checklist-politica-cambios-devoluciones), y si las tallas son tu mayor problema, mira [cómo ordenar cambios de talla en una tienda de ropa](/blog/ordenar-cambios-talla-tienda-ropa).
+
+## Paso 6: que cada motivo tenga un área responsable
+
+En una marca mediana, las devoluciones son de todos y por eso no son de nadie. Asigna el motivo «talla» a producto, «llegó dañado» a almacén y courier, «no era como en la foto» a marketing y «demoró demasiado» a logística. Cada área recibe su número mensual y propone una corrección. Finanzas calcula cuánto representó cada motivo, incluidos envíos y mercadería que ya no se puede vender.
+
+Praxia construye este proceso para [marcas que venden en línea](/industrias/ecommerce/): revisa el servicio de [automatización del trabajo administrativo](/servicios/automatizacion-back-office/).

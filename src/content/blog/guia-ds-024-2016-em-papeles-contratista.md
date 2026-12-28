@@ -87,4 +87,4 @@ La norma ha tenido modificaciones desde 2016, como el DS 023-2017-EM y el DS 034
 
 La norma dice qué documentos hacen falta; no dice que tengan que ser en papel ni que alguien los persiga a mano. Lo que automatizamos es el orden: que cada formato se llene completo en campo, que llegue a quien lo firma, que quede archivado y que los vencimientos avisen con tiempo. El criterio de seguridad sigue siendo de tu equipo.
 
-Revisa [documentación de seguridad para contratistas mineros](/soluciones/mineria/documentos) o la [guía para contratistas en Chile](/blog/guia-contratistas-mineros-chile-papeles).
+Sigue con la [guía para contratistas en Chile](/blog/guia-contratistas-mineros-chile-papeles). Lo construimos a medida para [contratistas mineras](/industrias/mineria/), dentro de nuestro servicio de [automatización del trabajo administrativo](/servicios/automatizacion-back-office/).

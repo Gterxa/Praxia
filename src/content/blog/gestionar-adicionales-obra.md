@@ -34,6 +34,7 @@ faq:
   - pregunta: "¿Y los deductivos?"
     respuesta: "Se gestionan igual: registro, presupuesto, aprobación y una línea aparte en la valorización."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Baño en obra gris con tuberías expuestas y un plano con anotaciones a mano pegado en la pared"
 ---
 
@@ -75,4 +76,8 @@ Si llevas cuaderno de obra, el pedido y su aprobación se anotan ahí también. 
 
 El registro del pedido cuando el cliente lo hace por WhatsApp, la confirmación escrita al cliente, el aviso al residente para preparar el presupuesto, el recordatorio de la fecha de aprobación y el archivo de la aprobación en la carpeta de la obra. Cuando llega la valorización, el adicional aprobado ya está listo para incluirse.
 
-Revisa [documentos de obra ordenados](/soluciones/constructoras/documentos).
+## El adicional visto por la gerencia
+
+Con varias obras en paralelo, la pregunta es cuánta plata hay en adicionales todavía sin aprobar. Un registro único la responde por obra, por cliente y por antigüedad. También permite poner una regla: a partir de cierto monto, la partida no se ejecuta sin aprobación escrita. Compras y almacén ven esa condición, de modo que el material del adicional no sale con cargo al contrato original.
+
+Praxia construye este proceso para [constructoras](/industrias/constructoras/): revisa el servicio de [automatización del trabajo administrativo](/servicios/automatizacion-back-office/).

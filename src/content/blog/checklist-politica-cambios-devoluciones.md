@@ -39,6 +39,7 @@ faq:
   - pregunta: "¿Qué hago con un caso que no está en la política?"
     respuesta: "Resolverlo con criterio y, si se repite, sumarlo a la política para que la próxima vez no sea una excepción."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Vajilla de cerámica artesanal apilada con papel de embalaje y una caja abierta"
 ---
 
@@ -111,4 +112,10 @@ Una política redactada en lenguaje legal protege poco y confunde mucho. Escribe
 | ¿Cabe en una página? | Si no cabe, hay reglas que sobran o que se pueden simplificar |
 | ¿Está visible? | En la ficha, en el pago y en el chat |
 
-Si pasa las cuatro pruebas, tu política está lista para que la atención la aplique sola en los casos simples. Lo explicamos en [cambios, devoluciones y garantías sin Excel](/soluciones/ecommerce/documentos), y para bajar las devoluciones desde el origen, en [cómo reducir las devoluciones de tu tienda online](/blog/reducir-devoluciones-tienda-online).
+Si pasa las cuatro pruebas, tu política está lista para que la atención la aplique sola en los casos simples.
+
+## La política aplicada por varias áreas
+
+En una marca mediana, atención promete, almacén revisa la prenda, finanzas devuelve la plata y tienda acepta cambios en persona. Si cada una interpreta distinto, el cliente recibe tres respuestas. Escribe la política pública y, aparte, una versión interna con responsables, plazos por área y qué hacer en las excepciones. Medir los días entre la solicitud y el reembolso muestra dónde se detiene el proceso.
+
+Lee también [cómo reducir las devoluciones de tu tienda online](/blog/reducir-devoluciones-tienda-online). Lo construimos a medida para [marcas que venden en línea](/industrias/ecommerce/), dentro de nuestro servicio de [automatización del trabajo administrativo](/servicios/automatizacion-back-office/).

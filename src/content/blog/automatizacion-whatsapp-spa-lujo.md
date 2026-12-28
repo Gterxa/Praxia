@@ -42,6 +42,7 @@ faq:
   - pregunta: "¿Qué pasa si una clienta escribe molesta?"
     respuesta: "La conversación pasa de inmediato a una persona de tu equipo, con la historia de la clienta a la vista. No se responde con textos automáticos."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Piscina termal de un spa de lujo con velas encendidas al atardecer"
 ---
 
@@ -95,4 +96,10 @@ En ciudades como Miami, Houston o Los Ángeles, muchas clientas escriben en espa
 
 ## Por dónde empezar
 
-Lo usual es empezar por las consultas y las reservas, porque ahí se nota en la agenda de la misma semana. Después se suma la confirmación del día anterior y el seguimiento de las clientas que no volvieron. Si quieres ver el proceso completo, mira [consultas de spa respondidas a cualquier hora](/soluciones/wellness/atencion) y, para comparar con contratar más personal, [recepcionista o asistente con IA en un spa](/comparativas/recepcionista-vs-asistente-ia-spa).
+Lo usual es empezar por las consultas y las reservas, porque ahí se nota en la agenda de la misma semana. Después se suma la confirmación del día anterior y el seguimiento de las clientas que no volvieron.
+
+## La misma casa en todas las sedes
+
+Una clienta frecuente espera que la segunda sede la conozca. Para eso sus preferencias, alergias declaradas, terapeuta habitual y paquetes vigentes deben estar en una ficha que todos los locales consultan. La concierge de cada sede mantiene su trato y trabaja con la misma información. La gerencia puede ver qué clientas visitan más de un local y qué rituales se piden donde todavía no se ofrecen.
+
+Para verlo conectado con las demás áreas, revisa lo que construimos para [centros de bienestar con varias sedes](/industrias/wellness/) y el servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

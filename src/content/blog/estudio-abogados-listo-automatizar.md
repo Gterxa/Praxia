@@ -39,6 +39,7 @@ faq:
   - pregunta: "¿El diagnóstico sirve aunque no esté listo?"
     respuesta: "Sí. Si en el diagnóstico vemos que todavía no te conviene, te lo decimos y te indicamos qué ordenar mientras tanto."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Abogado joven en su escritorio revisando una lista de pendientes con pocas carpetas abiertas"
 ---
 
@@ -78,7 +79,7 @@ Aunque no automatices, hay cosas que conviene ordenar desde ya, porque harán to
 
 ## Cómo lo vemos en el diagnóstico
 
-Cuando hacemos el diagnóstico, medimos tus números reales: consultas, tiempos, horas en tareas repetitivas. Si no te conviene automatizar todavía, te lo decimos y te indicamos qué ordenar. Si te conviene, te damos tres opciones con su alcance y su retorno. En los dos casos, sales con más claridad sobre tu estudio de la que tenías.
+Cuando hacemos el diagnóstico, medimos tus números reales: consultas, tiempos, horas en tareas repetitivas. Si no te conviene automatizar todavía, te lo decimos y te indicamos qué ordenar. La propuesta va por escrito, con alcance cerrado y un precio fijo desglosado. Al pago total eres dueño del código y de los datos, sin cobro por usuario. En los dos casos, sales con más claridad sobre tu estudio de la que tenías.
 
 Para ver qué conviene automatizar primero cuando llegue el momento, lee [qué automatizar primero en tu estudio](/blog/que-automatizar-primero-estudio-abogados). Y para medir tu situación con números, el [reporte semanal para los socios](/blog/reporte-semanal-socios-estudio) muestra qué datos conviene empezar a registrar desde ya.
 
@@ -89,3 +90,9 @@ Si no estás seguro de en qué lado estás, haz esta prueba durante cinco días 
 ## Lo que cambia cuando el estudio crece
 
 Muchos estudios cruzan la línea sin notarlo. Un buen mes de publicaciones, una nota en un medio o un cliente grande que recomienda, y de pronto el WhatsApp se llena. Lo que funcionaba con diez consultas por semana deja de funcionar con cuarenta. Tener ordenados el registro de consultas, las plantillas y los plazos antes de ese momento hace que automatizar después sea cuestión de semanas y no de meses.
+
+## Señales propias de un estudio con varias áreas
+
+Hay síntomas que solo aparecen al crecer: dos áreas cotizan al mismo cliente sin saberlo, nadie puede decir cuántos expedientes activos hay, los socios se enteran de la rentabilidad de un cliente a fin de año y cada oficina archiva distinto. Si reconoces dos o más, el siguiente paso útil es conectar expedientes, horas y facturación, antes que sumar otra herramienta aislada a un solo equipo.
+
+El alcance de este trabajo está en la página para [estudios de abogados](/industrias/legal/) y en la de [integración de sistemas](/servicios/integracion-sistemas/).

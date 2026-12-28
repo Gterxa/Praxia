@@ -5,7 +5,7 @@ tipo: "cuanto-cuesta"
 titulo: "¿Cuánto cuesta automatizar una constructora? Los factores que mueven la inversión"
 seoTitulo: "Cuánto cuesta automatizar una constructora: de qué depende"
 seoDescripcion: "De qué depende la inversión para automatizar procesos en una constructora: número de obras, procesos elegidos, formatos propios y sistemas que ya usas."
-respuesta: "Lo que cuesta automatizar una constructora depende de qué procesos eliges (parte diario, valorizaciones, seguimiento de presupuestos, atención a clientes), de cuántas obras llevas en paralelo, de cuántos formatos propios hay que respetar y de con qué sistemas hay que conectarse. No hay precio de lista: sale de un diagnóstico de tu operación, con tres opciones."
+respuesta: "Lo que cuesta automatizar una constructora depende de qué procesos eliges (parte diario, valorizaciones, seguimiento de presupuestos, atención a clientes), de cuántas obras llevas en paralelo, de cuántos formatos propios hay que respetar y de con qué sistemas hay que conectarse. No hay precio de lista: sale de un diagnóstico de tu operación, con precio fijo según el alcance."
 tldr:
   - "No se automatiza «la constructora»: se automatizan procesos concretos, y cada uno tiene su alcance."
   - "El número de obras y de residentes influye en el trabajo de puesta en marcha y prueba."
@@ -45,12 +45,12 @@ La pregunta más común en el primer contacto es cuánto cuesta automatizar todo
 
 | Proceso | Lo que más influye en el costo |
 |---|---|
-| [Parte diario y avance](/soluciones/constructoras/reportes) | Número de obras y residentes, si usan audio o formulario, si se compara con el cronograma |
-| [Valorizaciones y cobros](/soluciones/constructoras/seguimiento) | Condiciones de tus contratos, formatos de cada cliente, cuántas obras |
+| Parte diario y avance | Número de obras y residentes, si usan audio o formulario, si se compara con el cronograma |
+| Valorizaciones y cobros | Condiciones de tus contratos, formatos de cada cliente, cuántas obras |
 | Seguimiento de presupuestos | Volumen de presupuestos, canales (WhatsApp, correo), si se conecta con tu software de presupuestos |
-| [Atención a clientes](/soluciones/constructoras/atencion) | Qué temas responde, si consulta el parte diario, volumen de mensajes |
-| [Documentos de obra](/soluciones/constructoras/documentos) | Cantidad de documentos, tipos, dónde los guardas hoy |
-| [Visitas técnicas](/soluciones/constructoras/citas) | Número de ingenieros que visitan y cómo llevan su agenda |
+| Atención a clientes | Qué temas responde, si consulta el parte diario, volumen de mensajes |
+| Documentos de obra | Cantidad de documentos, tipos, dónde los guardas hoy |
+| Visitas técnicas | Número de ingenieros que visitan y cómo llevan su agenda |
 
 ## Lo que suma en cualquier proceso
 
@@ -62,21 +62,23 @@ La pregunta más común en el primer contacto es cuánto cuesta automatizar todo
 
 Compara con lo que hoy te cuesta no tenerlo. Algunas preguntas que ayudan:
 
-- ¿Cuántos presupuestos enviaste en los últimos meses que nadie volvió a seguir? Puedes estimarlo con la [calculadora de presupuestos sin seguimiento](/calculadoras/presupuestos-sin-seguimiento-constructora).
+- ¿Cuántos presupuestos enviaste en los últimos meses que nadie volvió a seguir?
 - ¿Cuántos días después del corte sale tu valorización?
 - ¿Cuántas horas a la semana pasan tus residentes armando reportes?
 - ¿Te pasó en el último año no poder cobrar un adicional o sustentar una paralización?
 
-## Las tres opciones
+## Tres tamaños de proyecto
 
-Toda cotización de Praxia trae tres alcances, con su plazo, lo que incluye y su retorno estimado:
+Recibes una propuesta con el alcance detallado y un solo precio fijo. El sistema queda en tu nube y el código es tuyo al pago total.
 
-- **El completo:** los procesos que más te duelen, conectados entre sí.
-- **El que de verdad te recomendamos:** el que mejor retorno tiene para tu caso.
-- **El que entra en tu presupuesto:** un proceso, en una obra, para empezar.
+- **Alcance completo:** los procesos que más te duelen, conectados entre sí.
+- **Alcance intermedio:** el que mejor retorno tiene para tu caso.
+- **Alcance inicial:** un proceso, en una obra, para empezar.
 
-Todo por escrito, con contrato y factura. Te lo explicamos sin jerga a ti y a tus residentes. Y cuando abres una obra nueva o cambias un formato, seguimos contigo.
+Todo por escrito, con contrato y factura. Te lo explicamos sin jerga a ti y a tus residentes. Si algo no funciona como se entregó, lo corregimos en los primeros 30 días; los cambios de alcance se cotizan aparte.
 
 ## Para llegar al diagnóstico
 
 Ten a la mano tus formatos actuales, la lista de obras activas y una idea de qué proceso te quita más el sueño. Si todavía estás ordenando ideas, lee [qué automatizar primero en una constructora](/blog/ia-constructoras-automatizar-primero).
+
+Praxia construye este proceso para [constructoras](/industrias/constructoras/): revisa el servicio de [CRM a medida](/servicios/crm-medida/).

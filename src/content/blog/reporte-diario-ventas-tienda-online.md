@@ -39,6 +39,7 @@ faq:
   - pregunta: "¿Qué hago si un día las ventas se caen?"
     respuesta: "El reporte debería avisarte ese mismo día, no al siguiente, para revisar si es la tienda, la pasarela o los anuncios."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Juego de sábanas blancas dobladas junto a un celular con el resumen de ventas del día"
 ---
 
@@ -102,4 +103,10 @@ Los repasamos con más detalle en [errores en los reportes de ventas de ecommerc
 
 ## El siguiente paso: los anuncios
 
-Cuando el reporte diario funciona, la pregunta que suele aparecer es qué anuncios están trayendo ventas de verdad. Esa respuesta necesita cruzar tus ventas con tus campañas, y la explicamos en [cómo saber qué anuncios venden](/blog/saber-anuncios-venden-tienda-online). Para el proceso completo, mira [el reporte diario de tu tienda online](/soluciones/ecommerce/reportes).
+Cuando el reporte diario funciona, la pregunta que suele aparecer es qué anuncios están trayendo ventas de verdad. Esa respuesta necesita cruzar tus ventas con tus campañas, y la explicamos en [cómo saber qué anuncios venden](/blog/saber-anuncios-venden-tienda-online).
+
+## El reporte del dueño y el de cada jefatura
+
+En una marca con varias áreas, la gerencia necesita cinco cifras y cada jefe necesita las suyas: almacén los pedidos sin preparar, compras los productos por agotarse, finanzas los pagos sin conciliar, atención los casos abiertos. Todos salen de la misma base y a la misma hora. Cuando una cifra general se mueve, el responsable ya tiene el detalle y la reunión de la mañana empieza por la decisión.
+
+Para verlo conectado con las demás áreas, revisa lo que construimos para [marcas que venden en línea](/industrias/ecommerce/) y el servicio de [integración de sistemas](/servicios/integracion-sistemas/).

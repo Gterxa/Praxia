@@ -39,6 +39,7 @@ faq:
   - pregunta: "¿Se puede probar antes de pagar todo?"
     respuesta: "El proyecto se arma por etapas y ves pruebas con conversaciones reales antes de encenderlo. Los hitos de pago se acuerdan por escrito al inicio."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Celular con un chat de inmobiliaria abierto junto a fotos impresas de terrenos y casas de campo"
 ---
 
@@ -60,8 +61,6 @@ El primero se arma en poco tiempo y hace poco. El segundo requiere más trabajo 
 | Respuestas fijas, iguales para todos | Respuestas con los datos de la propiedad consultada |
 | No entiende preguntas fuera del menú | Entiende preguntas libres y pide lo que falta |
 | Menos trabajo de armado | Más trabajo de armado y pruebas |
-
-En la [comparativa entre asistente con IA y recepcionista](/comparativas/asistente-ia-vs-recepcionista-inmobiliaria) vemos cuándo conviene cada camino.
 
 ### De dónde lee tus propiedades
 
@@ -95,6 +94,12 @@ Si una cotización no responde estas preguntas, pídelas por escrito antes de de
 
 ## Cómo lo trabajamos en Praxia
 
-En el diagnóstico revisamos cuántos leads recibes, por dónde llegan y dónde están tus propiedades. Te presentamos tres opciones: la completa, la que de verdad te recomendamos y la que entra en tu presupuesto, cada una con lo que hace y lo que no. Todo por escrito y con un plan de qué pasa después de la entrega.
+En el diagnóstico revisamos cuántos leads recibes, por dónde llegan y dónde están tus propiedades. Recibes una propuesta con el alcance detallado y un solo precio fijo. El sistema queda en tu nube y el código es tuyo al pago total. Todo por escrito y con un plan de qué pasa después de la entrega.
 
 Si estás evaluando todo el paquete, lee también [cuánto cuesta automatizar una inmobiliaria](/blog/cuanto-cuesta-automatizar-inmobiliaria).
+
+## Una quinta variable: cuántas áreas y proyectos toca
+
+Un chatbot para un proyecto lee una lista de unidades. Uno para una empresa con varios proyectos necesita precios por etapa, reglas de reparto por sala de ventas y conexión con el estado real de cada unidad. Ese último punto define su utilidad, porque ofrecer un departamento ya separado crea un problema con el cliente. Pide que esas conexiones aparezcan como partidas claras en la propuesta.
+
+Lo construimos a medida para [inmobiliarias](/industrias/inmobiliarias/), dentro de nuestro servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

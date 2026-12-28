@@ -55,7 +55,7 @@ Si la respuesta es sí, el estudio está usando su recurso más caro para filtra
 
 ### 2. ¿Hay consultas que esperan más de un día por respuesta?
 
-Si sí, el estudio está perdiendo clientes, porque quien tiene un problema legal escribe a varios estudios. En el ejemplo, la persona escribió a las 9 de la noche y a los cuatro minutos tenía consulta agendada. **Empieza también por la atención de consultas,** con foco en noches y fines de semana.
+Si sí, el estudio está perdiendo clientes, porque quien tiene un problema legal escribe a varios estudios. Por ejemplo, una persona escribe a las 9 de la noche y a los cuatro minutos tiene consulta agendada. **Empieza también por la atención de consultas,** con foco en noches y fines de semana.
 
 ### 3. ¿Armas los mismos documentos todas las semanas?
 
@@ -82,7 +82,7 @@ Si respondiste «no» a las cinco, tu estudio todavía no tiene el problema que 
 | Avisos de estado | Recordatorios de honorarios por etapa |
 | Registro de plazos | Reporte semanal para socios |
 
-No es una regla: los datos del primer mes dicen cuál es el segundo paso. Para medir la fuga de consultas, usa la [calculadora de consultas perdidas](/calculadoras/consultas-perdidas-estudio-abogados); para ver qué números mirar cada semana, [consultas, casos y plazos de la semana en un mensaje](/soluciones/abogados/reportes).
+No es una regla: los datos del primer mes dicen cuál es el segundo paso.
 
 ## Lo que no conviene hacer primero
 
@@ -99,3 +99,5 @@ Muchos socios eligen el primer paso por lo que más les molesta a ellos, no por 
 ## Qué medir para comparar después
 
 Antes de encender el primer paso, anota tres números de la semana actual: consultas que esperaron más de un día, horas de abogado dedicadas a mensajes y documentos armados a mano. Un mes después, vuelve a medirlos. Esa comparación es la que dice si el primer paso fue el correcto y cuál debería ser el siguiente.
+
+Mira qué construimos para [estudios de abogados](/industrias/legal/) y cómo funciona nuestro servicio de [integración de sistemas](/servicios/integracion-sistemas/).

@@ -34,6 +34,7 @@ faq:
   - pregunta: "¿Puede recibir reportes de condiciones inseguras?"
     respuesta: "Sí, como canal adicional: registra el reporte con foto y ubicación y lo pasa de inmediato a tu área de seguridad. No reemplaza tus canales formales de reporte."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Trabajadora de servicios en campamento minero con uniforme y casco mirando su celular en un pasillo de módulos"
 ---
 
@@ -72,4 +73,10 @@ Te conviene si tienes personal rotando en más de un contrato, si tu supervisor 
 
 Si tienes un equipo chico que ves todos los días, probablemente no lo necesitas todavía.
 
-Lee el detalle en [atención al personal para contratistas mineros](/soluciones/mineria/atencion). Si quieres saber qué influye en la inversión, revisa [de qué depende el costo de un asistente de WhatsApp](/blog/cuanto-cuesta-asistente-whatsapp-contratista-minero).
+Si quieres saber qué influye en la inversión, revisa [de qué depende el costo de un asistente de WhatsApp](/blog/cuanto-cuesta-asistente-whatsapp-contratista-minero).
+
+## De dónde sale cada respuesta cuando hay varias áreas detrás
+
+La fecha de pago la tiene planilla, el vuelo o bus lo tiene logística, la rotación la tiene operaciones y el examen médico lo tiene salud ocupacional. El asistente solo sirve si consulta esas cuatro fuentes y cada área mantiene la suya al día. También deja ver qué se pregunta más: si cien personas consultan por el mismo descuento, el problema está en la boleta.
+
+Para verlo conectado con las demás áreas, revisa lo que construimos para [contratistas mineras](/industrias/mineria/) y el servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

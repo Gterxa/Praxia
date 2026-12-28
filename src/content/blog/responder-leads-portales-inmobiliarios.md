@@ -42,6 +42,7 @@ faq:
   - pregunta: "¿Cómo sé qué portal me trae mejores leads?"
     respuesta: "Cuando cada lead se registra con su fuente, el reporte te muestra cuántos de cada portal llegan a visita y a cierre, no solo cuántos entran."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Pantalla de un portal inmobiliario en una laptop junto a un celular recibiendo un mensaje de WhatsApp"
 ---
 
@@ -86,4 +87,10 @@ Cada país tiene sus portales fuertes, y muchas inmobiliarias publican en dos o 
 - **Mantener publicadas propiedades vendidas.** Generan consultas que terminan en «ya no está» y frustran al interesado.
 - **No preguntar nada.** Si solo mandas fotos, no sabes si el interesado va en serio ni qué otra propiedad ofrecerle.
 
-Si quieres ver cuántas comisiones se te van hoy por responder tarde, usa la [calculadora de leads perdidos para inmobiliarias](/calculadoras/leads-perdidos-inmobiliaria). Y para el paso siguiente, revisa cómo [agendar visitas de inmuebles por WhatsApp](/blog/agendar-visitas-inmuebles-whatsapp).
+Y para el paso siguiente, revisa cómo [agendar visitas de inmuebles por WhatsApp](/blog/agendar-visitas-inmuebles-whatsapp).
+
+## Qué portal funciona para cada proyecto
+
+Una empresa con varios proyectos paga varios portales y suele renovarlos por costumbre. Si cada lead conserva su origen hasta la firma, la gerencia compara cuántas separaciones salieron de cada portal por proyecto y cuánto se invirtió en cada una. Es común descubrir que un portal trae volumen y otro trae compradores. Con esa evidencia, marketing negocia la siguiente renovación y mueve el presupuesto con criterio.
+
+Mira qué construimos para [inmobiliarias](/industrias/inmobiliarias/) y cómo funciona nuestro servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

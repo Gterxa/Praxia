@@ -39,6 +39,7 @@ faq:
   - pregunta: "¿Funciona también para el fin de semana?"
     respuesta: "Sí. El asistente no distingue días: responde igual un domingo que un martes."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Celular sobre una cama de noche con la pantalla mostrando mensajes de Instagram de una tienda deportiva"
 ---
 
@@ -93,3 +94,9 @@ Compara dos semanas antes y dos semanas después: cuántos DMs llegaron fuera de
 El cambio más visible no es en la noche, es en la mañana. Antes, tu equipo llegaba a una bandeja con cuarenta mensajes sin leer y empezaba a responder por orden de llegada. Ahora encuentra la mayoría ya resuelta, algunas compras hechas durante la noche y una lista corta de conversaciones marcadas para atender primero. El día empieza por lo que importa.
 
 Si tus clientes también escriben por WhatsApp, lo mismo aplica ahí: lee [automatización de WhatsApp para tiendas online](/blog/automatizacion-whatsapp-tienda-online). Y si vendes a otro país con otra zona horaria, mira [cómo vender a Estados Unidos desde una tienda latina](/blog/vender-estados-unidos-tienda-latina).
+
+## Lo que pasa con esos mensajes al abrir
+
+En una marca con varios equipos, el mensaje de la noche puede ser una venta, un reclamo de courier o un pedido de una tienda mayorista. Cada uno va a un área distinta. Conviene que al abrir ya estén clasificados, con el pedido vinculado y un plazo de respuesta. El jefe de atención ve cuántos siguen sin tomar y la gerencia cuánta venta nace fuera del horario de oficina.
+
+Mira qué construimos para [marcas que venden en línea](/industrias/ecommerce/) y cómo funciona nuestro servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

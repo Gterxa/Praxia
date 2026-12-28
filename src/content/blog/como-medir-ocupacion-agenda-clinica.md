@@ -39,6 +39,7 @@ faq:
   - pregunta: "¿Necesito un sistema especial para medirla?"
     respuesta: "No. Basta con que la agenda registre las horas disponibles y la asistencia. Con eso, el cálculo se puede automatizar y llegar cada semana."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Calendario semanal de una clínica impreso en la pared con bloques marcados por especialista"
 ---
 
@@ -80,7 +81,7 @@ Si en cambio agendadas y disponibles están lejos, el problema es de demanda en 
 
 ## Cómo automatizar la medición
 
-Hacer esta cuenta a mano cada semana es tedioso, y por eso nadie la hace. Si tu agenda registra disponibilidad y asistencia, el cálculo se arma una vez y llega solo cada lunes, con la comparación contra la semana anterior y las alertas de lo que se repite. El detalle está en [el reporte de tu clínica cada mañana](/soluciones/clinicas/reportes) y en [qué números trae el reporte automático](/blog/reporte-automatico-clinica).
+Hacer esta cuenta a mano cada semana es tedioso, y por eso nadie la hace. Si tu agenda registra disponibilidad y asistencia, el cálculo se arma una vez y llega solo cada lunes, con la comparación contra la semana anterior y las alertas de lo que se repite.
 
 ## Un ejemplo para hacer la cuenta tú mismo
 
@@ -91,3 +92,9 @@ Repite la cuenta por franja. Puede que las mañanas estén casi completas y las 
 ## La trampa de los bloques fantasma
 
 Un error común es dejar abiertos en la agenda horarios que el especialista en realidad nunca atiende, o bloquear horas que sí podría atender. Ambos distorsionan la ocupación. Antes de medir, revisa con cada profesional que su disponibilidad en el sistema sea la real.
+
+## Qué compara la gerencia de una red
+
+La ocupación por especialista ayuda al jefe de área. La gerencia necesita otra lectura: ocupación por sede, por consultorio y por equipo de alto valor, con la misma fórmula en todos los locales. Si una sede rechaza pacientes mientras otra tiene consultorios vacíos, la solución puede ser mover horarios antes que ampliar. Cruzar esa ocupación con la facturación muestra qué franjas llenas dejan poco margen.
+
+Lee también [qué números trae el reporte automático](/blog/reporte-automatico-clinica). Para verlo conectado con las demás áreas, revisa lo que construimos para [clínicas privadas](/industrias/clinicas/) y el servicio de [integración de sistemas](/servicios/integracion-sistemas/).

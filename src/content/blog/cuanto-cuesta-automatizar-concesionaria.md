@@ -30,7 +30,7 @@ conversacion:
       hora: "20:54"
 faq:
   - pregunta: "¿Por qué no hay precios publicados?"
-    respuesta: "Porque una concesionaria con un local y una marca necesita un trabajo muy distinto a un grupo con varias sucursales. Preferimos darte un presupuesto que corresponda a tu operación, con tres opciones para elegir."
+    respuesta: "Porque una concesionaria con un local y una marca necesita un trabajo muy distinto a un grupo con varias sucursales. Preferimos darte un presupuesto que corresponda a tu operación, con precio fijo según el alcance."
   - pregunta: "¿Qué costos mensuales existen?"
     respuesta: "WhatsApp para empresas cobra por conversaciones y los modelos de IA por uso. Si eliges acompañamiento posterior, también se cotiza. Todo se detalla por escrito antes de empezar."
   - pregunta: "¿Se puede empezar por una sola sucursal?"
@@ -89,8 +89,10 @@ Antes de ver presupuestos, haz esta cuenta con tus números del último mes:
 3. Qué porcentaje de esas podría haber cerrado con un buen seguimiento.
 4. El margen promedio que te deja un auto.
 
-El resultado es lo que se te va cada mes solo por falta de seguimiento. La [calculadora para concesionarias](/calculadoras/leads-sin-seguimiento-concesionaria) lo hace con tus números.
+El resultado es lo que se te va cada mes solo por falta de seguimiento.
 
 ## Cómo armamos la propuesta
 
-Después del diagnóstico recibes tres opciones: la completa, la que te recomendamos para empezar y la que entra en tu presupuesto, cada una con lo que incluye, lo que no y en cuánto tiempo podrías recuperarla. Contrato, factura y pagos por hitos. Si quieres el detalle de una pieza, lee [cuánto cuesta un chatbot para concesionaria](/blog/cuanto-cuesta-chatbot-concesionaria) o [cuánto cuesta un CRM para concesionaria](/blog/cuanto-cuesta-crm-concesionaria).
+Recibes una propuesta con el alcance detallado y un solo precio fijo. El sistema queda en tu nube y el código es tuyo al pago total. Contrato, factura y pagos por hitos. Si quieres el detalle de una pieza, lee [cuánto cuesta un chatbot para concesionaria](/blog/cuanto-cuesta-chatbot-concesionaria) o [cuánto cuesta un CRM para concesionaria](/blog/cuanto-cuesta-crm-concesionaria).
+
+Praxia construye este proceso para [concesionarias](/industrias/concesionarias/): revisa el servicio de [sistema integral a medida](/servicios/sistema-integral-medida/).

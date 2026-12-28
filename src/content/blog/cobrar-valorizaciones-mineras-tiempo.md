@@ -34,6 +34,7 @@ faq:
   - pregunta: "¿El factoring sirve en estos casos?"
     respuesta: "Es una herramienta financiera que algunas contratistas usan. No es parte de lo que hacemos; para eso conviene hablar con tu contador o tu banco."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Gerente de contratista revisando en su laptop una lista de facturas con estados de pago en una oficina"
 ---
 
@@ -77,4 +78,10 @@ Anota la fecha esperada de pago según el plazo de cada mina. Si pasa la fecha, 
 
 El armado temprano, el sustento adjunto, el aviso cuando la mina aprueba, la factura lista para emitir y el recordatorio cuando el pago se pasa de fecha. Todo eso lo puede hacer un sistema que conoce tus partes y tu calendario de cobros. La negociación de una observación difícil sigue siendo de tu equipo.
 
-Revisa también los [errores que retrasan las valorizaciones mineras](/blog/errores-valorizaciones-mineras) y el [checklist de cierre de mes](/blog/checklist-cierre-mes-contratista-minero). El panorama completo está en [contratistas mineros](/soluciones/mineria).
+Revisa también los [errores que retrasan las valorizaciones mineras](/blog/errores-valorizaciones-mineras) y el [checklist de cierre de mes](/blog/checklist-cierre-mes-contratista-minero).
+
+## Lo que finanzas necesita saber antes del pago
+
+Mientras la valorización está en revisión, la empresa sigue pagando planilla, combustible y repuestos. Por eso finanzas necesita ver, por contrato, cuánto está valorizado, cuánto observado, cuánto facturado y la fecha esperada de cobro. Con esa proyección se decide a tiempo si hace falta financiamiento. Y operaciones entiende por qué un sustento incompleto en una guardia termina afectando la caja de toda la empresa.
+
+Mira qué construimos para [contratistas mineras](/industrias/mineria/) y cómo funciona nuestro servicio de [sistema integral a medida](/servicios/sistema-integral-medida/).

@@ -34,6 +34,7 @@ faq:
   - pregunta: "¿Necesito fotos profesionales?"
     respuesta: "Para la entrega final ayuda una buena foto, pero el contenido de proceso funciona bien con fotos de celular, si están bien encuadradas y con buena luz."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Collage de una cocina antes de la remodelación con muebles viejos y después con muebles nuevos e iluminación cálida"
 ---
 
@@ -79,4 +80,8 @@ Las fotos de obras parecidas sirven también para adjuntar a cada presupuesto y 
 
 Separar las mejores fotos de cada etapa, pedir permiso al cliente al terminar la obra, armar el antes y después, redactar un borrador de publicación y dejarlo listo para que lo apruebes. Nada sale sin tu visto bueno.
 
-Revisa [cómo informar el avance al cliente](/blog/informar-avance-obra-cliente) o el proceso en [avance para el cliente y redes](/soluciones/constructoras/contenido).
+## Una biblioteca de fotos que usan marketing, comercial y obra
+
+Las mismas fotos sirven para más que las redes. Comercial las usa para mostrar obras parecidas a la que está cotizando, oficina técnica para sustentar una valorización y postventa para saber qué hay detrás de un muro. Conviene guardarlas una sola vez, con obra, partida, fecha y autorización de uso. Marketing trabaja solo con las que tienen permiso del cliente y nadie vuelve a pedirlas por chat.
+
+Para seguir, lee [cómo informar el avance al cliente](/blog/informar-avance-obra-cliente). Praxia construye este proceso para [constructoras](/industrias/constructoras/): revisa el servicio de [ventas y marketing con IA](/servicios/ventas-marketing/).

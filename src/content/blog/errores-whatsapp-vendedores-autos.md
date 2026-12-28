@@ -39,6 +39,7 @@ faq:
   - pregunta: "¿Cómo evito que los vendedores usen su número personal?"
     respuesta: "Dándoles un canal de la concesionaria que les traiga leads ordenados y les facilite el trabajo. Cuando el canal les sirve, lo usan."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Pantalla de celular con la vista de una cámara de retroceso en el tablero de un auto"
 ---
 
@@ -48,7 +49,7 @@ Los errores de WhatsApp que más espantan compradores de autos son los audios la
 
 El comprador pregunta si el auto tiene cámara de retroceso y recibe un audio largo. No siempre puede escucharlo, y si lo escucha, no puede buscar el dato después. Muchos compradores dejan el audio sin abrir y escriben a otra concesionaria.
 
-**Mejor:** responder la pregunta con texto corto, como en el ejemplo de esta página, y ofrecer un video o un audio si el cliente quiere más.
+**Mejor:** responder la pregunta con texto corto, y ofrecer un video o un audio si el cliente quiere más.
 
 ## 2. Mandar el catálogo completo
 
@@ -91,4 +92,8 @@ El vendedor atiende desde su celular, a cualquier hora, y a veces escribe de noc
 | Número personal | Número de la concesionaria y horarios definidos |
 | Silencio | Responder lo que se sabe y cuándo llega el resto |
 
-Para el canal completo, lee la [guía de WhatsApp Business para concesionarias](/blog/guia-whatsapp-business-concesionarias), y para la atención automatizada, [atención para concesionarias](/soluciones/concesionarias/atencion).
+## 7. Promesas que las otras áreas no conocen
+
+Un vendedor ofrece por chat láminas de regalo, entrega el viernes y un mantenimiento gratis. Almacén, trámites y taller se enteran cuando el cliente reclama. En una empresa con varias áreas, lo ofrecido debe quedar en la venta, con aprobación si tiene un gasto asociado, y llegar a quien lo cumple. El cliente recibe lo que le prometieron y la gerencia sabe cuánto se regala al mes.
+
+Para seguir, lee la [guía de WhatsApp Business para concesionarias](/blog/guia-whatsapp-business-concesionarias). Praxia construye este proceso para [concesionarias](/industrias/concesionarias/): revisa el servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

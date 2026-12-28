@@ -93,4 +93,4 @@ portadaAlt: "Casco de seguridad amarillo sobre una mesa"
 
 Con pocos trabajadores, esta lista se maneja en papel o en Excel. Con muchos trabajadores, varias minas y rotaciones distintas, revisar cada fila a mano antes de cada subida es un trabajo de horas. Un sistema puede hacer el cruce solo y mostrarte únicamente a los que les falta algo, con qué les falta y a quién avisar.
 
-Lee [cómo acreditar a tu personal para ingresar a mina](/blog/acreditar-personal-ingreso-mina-rapido) o revisa [documentación y acreditación para contratistas mineros](/soluciones/mineria/documentos).
+Para seguir, lee [cómo acreditar a tu personal para ingresar a mina](/blog/acreditar-personal-ingreso-mina-rapido). Mira qué construimos para [contratistas mineras](/industrias/mineria/) y cómo funciona nuestro servicio de [automatización del trabajo administrativo](/servicios/automatizacion-back-office/).

@@ -39,6 +39,7 @@ faq:
   - pregunta: "¿Puedo medir cuántas pruebas se pierden?"
     respuesta: "Sí, si la agenda registra el estado de cada cita: confirmada, realizada, cambiada o perdida. Ese dato va al reporte diario."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Unidad de prueba de un SUV híbrido estacionada frente a la concesionaria esperando a un cliente"
 ---
 
@@ -70,7 +71,7 @@ Un mensaje con día, hora, modelo y vendedor, que pida confirmar. Convierte una 
 
 ### 3. Recuerda qué estará listo para él
 
-El recordatorio no dice solo «te esperamos». Dice qué estará preparado: la unidad cargada, la simulación de crédito que pidió, el tasador para su auto. En el ejemplo de esta página, el mensaje menciona la simulación, y cuando la clienta cambia la cita, se la mandan antes para que la revise.
+El recordatorio no dice solo «te esperamos». Dice qué estará preparado: la unidad cargada, la simulación de crédito que pidió, el tasador para su auto. El mensaje menciona la simulación, y cuando la clienta cambia la cita, se la mandan antes para que la revise.
 
 ### 4. Haz fácil cambiar
 
@@ -91,4 +92,10 @@ Un mensaje amable, sin reproche, ofreciendo otro horario. Muchas pruebas perdida
 | Si no llega | Mensaje ese día ofreciendo otro horario |
 | Después de la prueba | Qué le pareció y siguiente paso |
 
-Todos estos mensajes se automatizan desde la agenda. El vendedor solo se entera de lo que cambia. Detalle en [citas para concesionarias](/soluciones/concesionarias/citas).
+Todos estos mensajes se automatizan desde la agenda. El vendedor solo se entera de lo que cambia.
+
+## El dato que marketing necesita de las pruebas fallidas
+
+En una concesionaria grande, las pruebas a las que nadie llega se atribuyen al vendedor. Al separarlas por canal, sede y anticipación puede verse otra causa: una campaña que promete algo que no se ofrece o un local lejos de quienes consultan. Compartir ese detalle entre marketing y ventas cambia la conversación. También ayuda a decidir cuántas unidades de demostración necesita cada sede en fin de semana.
+
+Mira qué construimos para [concesionarias](/industrias/concesionarias/) y cómo funciona nuestro servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

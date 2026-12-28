@@ -34,6 +34,7 @@ faq:
   - pregunta: "¿Quién debería hacer el cierre?"
     respuesta: "El administrador de cada contrato, con una revisión final del gerente. Lo importante es que sea siempre el mismo proceso, no que dependa de una persona."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Escritorio de administrador de contrato a fin de mes con partes diarios apilados, una laptop con una hoja de cálculo y un café"
 ---
 
@@ -87,4 +88,10 @@ Recórrelo en los primeros días de cada mes, antes de presentar la valorizació
 
 Si cada día el parte se registra en el momento y se revisa al cierre del turno, el cierre de mes se reduce a esta verificación. Si no, se convierte en una investigación. Un sistema que consolide los partes, arme el borrador de valorización y te muestre solo los puntos que fallan puede reducir el cierre a una revisión.
 
-Mide cuánto tiempo se te va hoy con la [calculadora de horas de papeleo](/calculadoras/horas-papeleo-contratista-minero). Revisa también [automatizar las valorizaciones mineras](/blog/automatizar-valorizaciones-mineras).
+Revisa también [automatizar las valorizaciones mineras](/blog/automatizar-valorizaciones-mineras).
+
+## El cierre de varias unidades a la vez
+
+Con varias operaciones, el cierre de la empresa termina cuando termina la última. Ayuda un calendario único con la fecha interna de cada entregable por unidad y un semáforo que muestre quién va atrasado. Administración no debería descubrir el día 30 que falta el parte de una guardia del día 12. Si cada parte se revisa al día siguiente, el cierre queda en sumar y confirmar.
+
+Mira qué construimos para [contratistas mineras](/industrias/mineria/) y cómo funciona nuestro servicio de [integración de sistemas](/servicios/integracion-sistemas/).

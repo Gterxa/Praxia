@@ -39,6 +39,7 @@ faq:
   - pregunta: "¿Llamar por teléfono funciona mejor que WhatsApp?"
     respuesta: "La llamada funciona si alguien tiene tiempo de hacerlas todas. El mensaje llega a todas a la vez y la clienta responde cuando puede."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Sala de reflexología con sillones reclinables y una lámpara de sal encendida"
 ---
 
@@ -57,7 +58,7 @@ Fíjate que solo la última se resuelve con un recordatorio simple. Las otras tr
 
 ## Paso 1: mide antes de cambiar nada
 
-Toma la agenda del último mes y marca cada cita: llegó, canceló con tiempo, o no llegó o canceló tarde. Separa por terapeuta, día de la semana y anticipación de la reserva. Muchas veces aparece un patrón: las inasistencias se concentran en ciertas franjas o en reservas hechas con mucha anticipación. Ese patrón dice dónde poner el esfuerzo. Para ponerle número a lo que se pierde, usa la [calculadora de inasistencias para spas](/calculadoras/perdida-inasistencias-spa).
+Toma la agenda del último mes y marca cada cita: llegó, canceló con tiempo, o no llegó o canceló tarde. Separa por terapeuta, día de la semana y anticipación de la reserva. Muchas veces aparece un patrón: las inasistencias se concentran en ciertas franjas o en reservas hechas con mucha anticipación. Ese patrón dice dónde poner el esfuerzo.
 
 ## Paso 2: confirma el día anterior, por WhatsApp
 
@@ -100,4 +101,8 @@ Las clientas que vienen por primera vez fallan más que las habituales, porque t
 - Usar un SMS o correo que no se puede responder.
 - Endurecer la política sin facilitar el aviso: la clienta deja de reservar.
 
-Para ver cómo funciona todo junto, mira [agenda, confirmaciones y lista de espera para spas](/soluciones/wellness/citas).
+## Paso 8: ponerle cifra por sede
+
+Una hora de cabina vacía tiene un valor distinto en cada local, según su alquiler, su equipo y sus tarifas. Calcula las horas perdidas al mes por sede y multiplícalas por su ingreso promedio por hora. Ese número ordena las prioridades: quizá el local con más faltas no sea el que más pierde. También sirve para decidir dónde pedir adelanto y dónde basta con confirmar mejor.
+
+Praxia construye este proceso para [centros de bienestar con varias sedes](/industrias/wellness/): revisa el servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

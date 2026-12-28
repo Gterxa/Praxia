@@ -76,7 +76,7 @@ En inmuebles, una semana puede ser una unidad razonable. En autos, el ritmo es m
 - Citas de taller con repuestos por llegar.
 - Seminuevos con muchos días sin publicar o sin consultas.
 
-En el ejemplo de esta página, el bloque «en riesgo» muestra leads de la noche que la IA atendió pero que pidieron un vendedor. Sin el reporte, se habrían quedado esperando hasta que alguien revisara.
+Por ejemplo, el bloque «en riesgo» muestra leads de la noche que la IA atendió pero que pidieron un vendedor. Sin el reporte, se habrían quedado esperando hasta que alguien revisara.
 
 ## La versión del vendedor
 
@@ -88,9 +88,11 @@ Los lunes, además del reporte diario, llega un resumen de la semana comparado c
 
 ## De dónde salen los datos
 
-- Leads y respuestas: de la [atención automatizada](/soluciones/concesionarias/atencion).
-- Pruebas y citas: de la [agenda de pruebas y taller](/soluciones/concesionarias/citas).
-- Cotizaciones y seguimiento: del [seguimiento de cotizaciones](/soluciones/concesionarias/seguimiento).
+- Leads y respuestas: de la atención automatizada.
+- Pruebas y citas: de la agenda de pruebas y taller.
+- Cotizaciones y seguimiento: del seguimiento de cotizaciones.
 - Ventas y entregas: del sistema de la concesionaria o del registro de documentos.
 
-Si alguna fuente todavía es manual, el reporte lo marca como incompleto. Mejor saber que falta que decidir con un número que no refleja la realidad. El servicio completo está en [reportes para concesionarias](/soluciones/concesionarias/reportes).
+Si alguna fuente todavía es manual, el reporte lo marca como incompleto. Mejor saber que falta que decidir con un número que no refleja la realidad.
+
+Praxia construye este proceso para [concesionarias](/industrias/concesionarias/): revisa el servicio de [integración de sistemas](/servicios/integracion-sistemas/).

@@ -34,6 +34,7 @@ faq:
   - pregunta: "¿Qué hago con los que nunca responden?"
     respuesta: "Un último mensaje cordial que deje la puerta abierta y registrarlos como perdidos sin respuesta. Algunos vuelven meses después."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Ingeniero en su oficina mirando una pila de presupuestos impresos con notas adhesivas de colores"
 ---
 
@@ -82,4 +83,8 @@ El cliente que dijo «el próximo año» es un cliente para el próximo año. Si
 | Si dice que no | Se registra el motivo |
 | Si posterga | Se agenda un nuevo contacto para la fecha que dijo |
 
-Mide cuánto se te escapa con la [calculadora de presupuestos sin seguimiento](/calculadoras/presupuestos-sin-seguimiento-constructora) y revisa el proceso en [seguimiento de presupuestos y cobros](/soluciones/constructoras/seguimiento).
+## El error que se ve recién al sumar todos los presupuestos
+
+Un presupuesto perdido parece mala suerte. Cincuenta perdidos en un año muestran un patrón, siempre que alguien haya anotado el motivo. En una constructora con equipo comercial conviene registrar tipo de obra, monto, días hasta la entrega de la propuesta, seguimientos hechos y razón de la pérdida. Con eso la gerencia decide qué obras dejar de cotizar y presupuestos sabe dónde está quedando fuera de mercado.
+
+Praxia construye este proceso para [constructoras](/industrias/constructoras/): revisa el servicio de [CRM a medida](/servicios/crm-medida/).

@@ -34,6 +34,7 @@ faq:
   - pregunta: "¿Quién revisa la calidad del análisis?"
     respuesta: "Tu supervisor de seguridad. El sistema verifica que el documento esté completo, no que el análisis de riesgos sea correcto."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Cuadrilla de mineros con lámparas en una labor subterránea firmando un formato en una tablet que sostiene el supervisor"
 ---
 
@@ -78,4 +79,8 @@ El formato es el mismo de tu mina, pero en el celular: los participantes firman 
 
 Para tu supervisor de seguridad, el cambio es que deja de perseguir papeles y puede dedicar su tiempo a revisar lo importante.
 
-Revisa también [cómo reducir las observaciones en auditorías](/blog/reducir-observaciones-auditoria-contratista-minero) y el proceso en [documentación de seguridad para contratistas mineros](/soluciones/mineria/documentos).
+## Lo que la gerencia de seguridad ve al juntar los formatos
+
+Un ATS bien llenado protege a la cuadrilla de hoy. Mil ATS ordenados muestran qué peligros se repiten, qué controles se copian sin pensar y qué tareas se hacen con más frecuencia de la prevista. Con esa información se actualiza el IPERC de línea base y se dirige la capacitación. El análisis en campo sigue siendo del equipo que hace el trabajo y de su supervisor.
+
+Para seguir, lee [cómo reducir las observaciones en auditorías](/blog/reducir-observaciones-auditoria-contratista-minero). Praxia construye este proceso para [contratistas mineras](/industrias/mineria/): revisa el servicio de [automatización del trabajo administrativo](/servicios/automatizacion-back-office/).

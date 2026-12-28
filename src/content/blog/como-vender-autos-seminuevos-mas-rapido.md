@@ -39,6 +39,7 @@ faq:
   - pregunta: "¿Se puede automatizar la publicación?"
     respuesta: "Sí. Con fotos y datos del tasador, se arma el anuncio de cada canal y se avisa dónde actualizar cuando cambia el precio o se vende."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Patio de seminuevos de una concesionaria con autos alineados y etiquetas de precio en el parabrisas"
 ---
 
@@ -59,7 +60,7 @@ Medir cuántos días pasa un auto en cada etapa muestra dónde está el cuello d
 
 ## Publicar el mismo día
 
-Es la mejora más simple y la que más se nota. Cuando las fotos y los datos están listos, el anuncio para cada canal sale de una sola carga. Cómo hacerlo está en [contenido para concesionarias](/soluciones/concesionarias/contenido), y qué no puede faltar en cada anuncio, en el [checklist de publicación de auto usado](/blog/checklist-publicacion-auto-usado).
+Es la mejora más simple y la que más se nota. Cuando las fotos y los datos están listos, el anuncio para cada canal sale de una sola carga.
 
 ## Vender confianza
 
@@ -71,7 +72,7 @@ El comprador de un usado tiene una duda de fondo: ¿qué le pasó a este auto? L
 - **Garantía de seminuevos** explicada con claridad, si la ofreces.
 - **Número de dueños** y uso anterior, si se conoce.
 
-En el ejemplo de esta página, el comprador pregunta por choques y recibe una respuesta concreta que menciona un retoque de pintura y la foto donde se ve. Esa respuesta vende más que un «está impecable».
+Por ejemplo, un comprador pregunta por choques y recibe una respuesta concreta que menciona un retoque de pintura y la foto donde se ve. Esa respuesta vende más que un «está impecable».
 
 ## Responder en minutos
 
@@ -86,4 +87,10 @@ Si un auto lleva semanas publicado con pocas consultas, algo no está funcionand
 3. ¿Está publicado en todos los canales?
 4. ¿El precio está alineado con autos parecidos publicados?
 
-Si las cuatro están bien y no hay interés, el ajuste de precio es la respuesta. Lo que se mide en el [reporte de la concesionaria](/soluciones/concesionarias/reportes) ayuda a decidir a tiempo.
+Si las cuatro están bien y no hay interés, el ajuste de precio es la respuesta. Lo que se mide en el reporte de la concesionaria ayuda a decidir a tiempo.
+
+## Controlar los días por etapa en todo el grupo
+
+Conviene medir por separado los días en espera de taller, en preparación, en fotos, publicado y en trámite. En un grupo con varias sedes, el promedio total esconde la etapa atascada. Si los seminuevos esperan dos semanas un elevador porque taller prioriza a los clientes externos, hay una decisión que le toca a la gerencia. Finanzas puede calcular además cuánto capital está detenido en cada etapa.
+
+Lee también el [checklist de publicación de auto usado](/blog/checklist-publicacion-auto-usado). Mira qué construimos para [concesionarias](/industrias/concesionarias/) y cómo funciona nuestro servicio de [ventas y marketing con IA](/servicios/ventas-marketing/).

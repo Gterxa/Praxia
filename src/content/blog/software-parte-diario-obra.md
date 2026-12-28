@@ -34,6 +34,7 @@ faq:
   - pregunta: "¿Funciona si en obra no hay buena señal?"
     respuesta: "El formulario guarda el registro y lo envía cuando hay conexión. Para obras en zonas alejadas, lo vemos en el diagnóstico."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Residente de obra con chaleco naranja dictando un audio en su celular frente a muros de ladrillo recién levantados"
 ---
 
@@ -65,7 +66,7 @@ Hay muchos programas de gestión de obra en el mercado, algunos muy completos. L
 
 ## Software de mercado o flujo armado a tu medida
 
-Un programa de mercado te da muchas funciones estándar, con su propia lógica. Un flujo armado sobre WhatsApp y formularios simples hace solo lo que tu constructora necesita, con tus formatos. Lo comparamos en [software de construcción o automatización a medida](/comparativas/software-construccion-vs-automatizacion-medida).
+Un programa de mercado te da muchas funciones estándar, con su propia lógica. Un flujo armado sobre WhatsApp y formularios simples hace solo lo que tu constructora necesita, con tus formatos.
 
 En Praxia armamos lo segundo. El residente registra por WhatsApp o en un formulario corto, el sistema ordena la información por obra y partida, y tú recibes cada noche el resumen de todas tus obras.
 
@@ -78,4 +79,8 @@ En Praxia armamos lo segundo. El residente registra por WhatsApp o en un formula
 
 Si llevas una sola obra y estás ahí todos los días, todavía puedes con una libreta ordenada.
 
-Revisa el proceso completo en [parte diario y avance para constructoras](/soluciones/constructoras/reportes) o mira [de qué depende el costo del control de obra digital](/blog/cuanto-cuesta-control-obra-digital).
+## Preguntas adicionales para una empresa con varias obras
+
+Antes de elegir, confirma cinco cosas: si compara obras entre sí, si respeta tus códigos de partida, si maneja permisos por obra y por cargo, si entrega los datos a tu contabilidad sin volver a digitarlos y si funciona cuando la obra se queda sin señal. Pregunta también de quién es la información el día que dejes de usarlo y en qué formato te la devuelven.
+
+Te puede servir [de qué depende el costo del control de obra digital](/blog/cuanto-cuesta-control-obra-digital). Para verlo conectado con las demás áreas, revisa lo que construimos para [constructoras](/industrias/constructoras/) y el servicio de [integración de sistemas](/servicios/integracion-sistemas/).

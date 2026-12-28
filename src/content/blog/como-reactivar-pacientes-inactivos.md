@@ -39,6 +39,7 @@ faq:
   - pregunta: "¿Qué hago con quien responde que se cambió de clínica?"
     respuesta: "Se le agradece, se le saca de la lista y se anota el motivo si lo dice. Esos motivos, juntos, te dicen mucho sobre qué mejorar."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Paciente mayor leyendo en su celular un mensaje de su centro oftalmológico"
 ---
 
@@ -87,7 +88,7 @@ Si muchos dicen que se cambiaron de clínica por los horarios, ahí tienes una d
 
 ## Para que no vuelva a pasar
 
-La reactivación es una limpieza que se hace una vez. Lo que evita tener que repetirla es registrar en cada consulta cuándo debe volver el paciente y que el aviso salga solo cuando toca. Ese proceso está descrito en [seguimiento de pacientes para clínicas](/soluciones/clinicas/seguimiento).
+La reactivación es una limpieza que se hace una vez. Lo que evita tener que repetirla es registrar en cada consulta cuándo debe volver el paciente y que el aviso salga solo cuando toca.
 
 ## Un ejemplo de tandas
 
@@ -99,3 +100,9 @@ Supón que tu clínica encuentra trescientos pacientes con un control vencido en
 - No escribir en horarios de noche o en fines de semana para algo que no es urgente.
 - No mencionar diagnósticos ni detalles médicos en el texto.
 - No insistir con quien no respondió dos veces.
+
+## Un paciente puede ser inactivo en un área y activo en otra
+
+Quien no vuelve a dermatología quizá viene cada mes a fisioterapia. Escribirle «hace tiempo que no te vemos» delata que las áreas no conversan. En una clínica con varias especialidades, la lista debería salir de un registro único del paciente. También conviene revisar antes la capacidad de la agenda: reactivar a doscientas personas para un especialista sin cupos hasta el próximo mes empeora la relación.
+
+El alcance de este trabajo está en la página para [clínicas privadas](/industrias/clinicas/) y en la de [CRM a medida](/servicios/crm-medida/).

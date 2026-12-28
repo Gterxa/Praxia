@@ -38,6 +38,7 @@ faq:
   - pregunta: "¿Qué pasa si ya contraté y me dejaron tirado?"
     respuesta: "En el diagnóstico revisamos qué quedó funcionando, qué se puede rescatar y qué conviene rehacer."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Dueño de una tienda de equipos de café revisando una propuesta impresa en su mostrador"
 ---
 
@@ -57,7 +58,7 @@ Casi toda automatización tiene costos que se pagan cada mes: lo que cobra Whats
 
 ## 3. No acordar qué pasa después de la entrega
 
-La tienda cambia: entran productos, cambian políticas, llegan temporadas. Una automatización sin nadie que la ajuste se desactualiza en semanas. En el ejemplo de esta página, el dueño nota que su propuesta no dice qué pasa cuando cambie el catálogo. Esa es la pregunta correcta.
+La tienda cambia: entran productos, cambian políticas, llegan temporadas. Una automatización sin nadie que la ajuste se desactualiza en semanas. Por ejemplo, un dueño nota que su propuesta no dice qué pasa cuando cambie el catálogo. Esa es la pregunta correcta.
 
 **Pregunta:** ¿quién ajusta las respuestas cuando cambio algo, cómo lo pido y en cuánto tiempo responden?
 
@@ -106,3 +107,9 @@ En muchos proyectos, quien vende no es quien después atiende. Conviene saber de
 ## Por qué escribimos esto
 
 En Praxia trabajamos con dueños que ya pasaron por una mala experiencia. Por eso todo lo de esta lista va por escrito en nuestras propuestas, con opciones para elegir cuánto resolver primero. Si quieres ver de qué depende el precio, lee [cuánto cuesta automatizar una tienda online](/blog/cuanto-cuesta-automatizar-tienda-online), y antes de empezar, el [checklist antes de automatizar tu tienda](/blog/checklist-antes-automatizar-tienda-online).
+
+## 9. Comprar una herramienta por área
+
+Marketing contrata una, atención otra y almacén una tercera. Cada una funciona y ninguna comparte datos, así que alguien exporta archivos todas las noches. Antes de sumar otra suscripción, dibuja el recorrido de un pedido y marca dónde se copia información a mano. Pide que cualquier propuesta explique cómo se conecta con lo que ya tienes y qué herramientas podrías dejar de pagar.
+
+Lo construimos a medida para [marcas que venden en línea](/industrias/ecommerce/), dentro de nuestro servicio de [sistema integral a medida](/servicios/sistema-integral-medida/).

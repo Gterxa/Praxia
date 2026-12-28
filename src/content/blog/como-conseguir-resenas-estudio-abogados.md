@@ -36,6 +36,7 @@ faq:
   - pregunta: "¿Puedo regalar una consulta a cambio de una reseña?"
     respuesta: "No. La política de contenido de Google Maps prohíbe los incentivos a cambio de reseñas, y esas se retiran."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Cliente de un estudio laboral escribiendo una reseña en Google desde su celular"
 ---
 
@@ -56,7 +57,7 @@ En la mayoría de negocios, pedir una reseña es simple. En un estudio, la rese�
 
 ## El momento
 
-El mejor momento es el que el cliente elige sin saberlo: cuando escribe para agradecer. En el ejemplo, Javier escribió feliz porque le depositaron su liquidación. Ese mensaje es la puerta: un agradecimiento de vuelta, el enlace y una aclaración que le quita la duda de cuánto exponerse.
+El mejor momento es el que el cliente elige sin saberlo: cuando escribe para agradecer. Por ejemplo, un cliente escribe feliz porque le depositaron su liquidación. Ese mensaje es la puerta: un agradecimiento de vuelta, el enlace y una aclaración que le quita la duda de cuánto exponerse.
 
 Para el enlace, tu Perfil de Empresa en Google permite [crear un enlace para solicitar reseñas](https://support.google.com/business/answer/3474122?hl=es) que abre directamente la ventana para escribir. Y una regla que no se negocia: la [política de contenido de Google Maps](https://support.google.com/contributionpolicy/answer/7400114?hl=es) prohíbe dar descuentos o servicios a cambio de una reseña.
 
@@ -78,7 +79,7 @@ Con las reseñas positivas, igual: agradecer sin agregar nada que el cliente no 
 - Las positivas pueden tener un borrador de agradecimiento para aprobar.
 - Las negativas las responde siempre un socio, con el criterio de arriba.
 
-Forma parte de [contenido y reseñas para tu estudio](/soluciones/abogados/contenido). Para la otra mitad de la presencia, lee [cómo publicar contenido legal en redes](/blog/como-publicar-contenido-legal-redes).
+Para la otra mitad de la presencia, lee [cómo publicar contenido legal en redes](/blog/como-publicar-contenido-legal-redes).
 
 ## Reseñas y referidos van juntos
 
@@ -87,3 +88,9 @@ En los estudios, la mayoría de clientes nuevos llega por recomendación. Una re
 ## Qué hacer los primeros meses
 
 Responde primero las reseñas que ya existen, positivas y negativas, con el criterio de confidencialidad. Después activa el pedido para las materias donde corresponde. Y revisa cada mes si las reseñas nuevas mencionan algo que se repite: tiempo de respuesta, claridad, trato. Son pistas concretas de qué cuidar.
+
+## Quién decide a qué cliente se le pide
+
+En una firma con varias áreas, el mismo cliente puede haber cerrado bien un tema y tener otro en pleno conflicto. Antes de pedir la reseña hay que mirar la relación completa. Conviene que el socio responsable apruebe el envío y que ciertas materias queden excluidas por regla. Si el estudio atiende empresas, una referencia autorizada por escrito suele servir más que una reseña pública.
+
+El alcance de este trabajo está en la página para [estudios de abogados](/industrias/legal/) y en la de [ventas y marketing con IA](/servicios/ventas-marketing/).

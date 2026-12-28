@@ -34,6 +34,7 @@ faq:
   - pregunta: "¿Dónde consigo la lista que usa la mina?"
     respuesta: "Pídela al área de seguridad o de contratos de la mina. Muchas la comparten; si no, usa las observaciones de auditorías anteriores como base."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Jefa de seguridad de una contratista revisando legajos de personal con una lista de verificación en una oficina de campamento"
 ---
 
@@ -93,4 +94,8 @@ En Perú, el [DS 024-2016-EM](https://busquedas.elperuano.pe/dispositivo/NL/1409
 
 Si juntar la muestra toma días porque los documentos están repartidos, el problema es de orden, no de cumplimiento. Con todo archivado por trabajador, fecha y frente, la auditoría interna se arma en minutos y el tiempo se usa en revisar, no en buscar.
 
-Lee [cómo reducir las observaciones de auditoría](/blog/reducir-observaciones-auditoria-contratista-minero) o revisa [documentación de seguridad para contratistas mineros](/soluciones/mineria/documentos).
+## Auditar varias unidades con la misma vara
+
+Si trabajas en más de una mina, usa la misma muestra y la misma escala en todas, aunque cada titular pida formatos propios. Así puedes comparar. Una observación que aparece en tres unidades es una falla de la empresa y se corrige una vez, desde la oficina. Una que aparece en una sola es un tema de esa operación. Registrar ambas en el mismo lugar evita levantar dos veces lo mismo.
+
+Sigue con [cómo reducir las observaciones de auditoría](/blog/reducir-observaciones-auditoria-contratista-minero). Para verlo conectado con las demás áreas, revisa lo que construimos para [contratistas mineras](/industrias/mineria/) y el servicio de [automatización del trabajo administrativo](/servicios/automatizacion-back-office/).

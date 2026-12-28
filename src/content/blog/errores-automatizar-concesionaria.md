@@ -53,7 +53,7 @@ La IA responde con tu inventario. Si un auto se vendió y sigue en la lista, la 
 
 Las concesionarias oficiales trabajan con reglas de la marca: cómo se comunican precios y campañas, qué se puede prometer sobre garantía, a veces qué herramientas usar. Una IA que responde sin conocer esas reglas puede decir algo que la marca no permite.
 
-**Mejor:** revisar las reglas de comunicación al inicio y armar las respuestas con ellas. En el ejemplo de esta página, la IA responde exactamente a qué versiones aplica la campaña según lo publicado y deriva al asesor lo que está fuera.
+**Mejor:** revisar las reglas de comunicación al inicio y armar las respuestas con ellas. Por ejemplo, la IA responde exactamente a qué versiones aplica la campaña según lo publicado y deriva al asesor lo que está fuera.
 
 ## 3. Dejar fuera a los vendedores y asesores de servicio
 
@@ -77,7 +77,7 @@ Descuentos, bonos, tasas, aprobación de crédito, valor de tasación. Son temas
 
 Las campañas cambian cada mes, llegan modelos nuevos, cambian las condiciones de financiamiento. Si nadie actualiza la IA, en pocas semanas está respondiendo con información vieja.
 
-**Mejor:** dejar por escrito quién actualiza qué, con qué frecuencia y cómo se piden cambios. En Praxia lo dejamos funcionando, seguimos contigo y explicamos a tu equipo cómo hacer los cambios simples sin depender de nosotros.
+**Mejor:** dejar por escrito quién actualiza qué, con qué frecuencia y cómo se piden cambios. Durante los primeros 30 días en operación corregimos sin cobro adicional lo que no funcione como se entregó, y lo nuevo se cotiza aparte.
 
 ## Resumen
 
@@ -91,3 +91,5 @@ Las campañas cambian cada mes, llegan modelos nuevos, cambian las condiciones d
 | Sin soporte | Plan de actualización por escrito |
 
 Antes de elegir proveedor, revisa el [checklist para contratar automatización en una concesionaria](/blog/checklist-contratar-automatizacion-concesionaria).
+
+El alcance de este trabajo está en la página para [concesionarias](/industrias/concesionarias/) y en la de [sistema integral a medida](/servicios/sistema-integral-medida/).

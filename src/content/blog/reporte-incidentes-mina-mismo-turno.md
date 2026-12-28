@@ -34,6 +34,7 @@ faq:
   - pregunta: "¿Sirve para incidentes sin lesiones?"
     respuesta: "Sí, y es donde más valor tiene: registrar los incidentes menores permite ver patrones antes de que pase algo grave."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Camioneta de mina detenida en una rampa con conos de seguridad alrededor y un supervisor tomando fotos"
 ---
 
@@ -77,4 +78,10 @@ El roce con un muro, la caída de una herramienta, el casi accidente. Esos regis
 
 Un formato corto en el celular, que funciona sin señal y envía el aviso a las personas correctas apenas se conecta. Un registro ordenado de todos los incidentes por lugar, tipo y fecha. Y un resumen mensual para tu comité de seguridad con lo que más se repite.
 
-El criterio, la investigación y las medidas correctivas son de tu equipo de seguridad. Revisa el proceso completo en [reportes para contratistas mineros](/soluciones/mineria/reportes).
+El criterio, la investigación y las medidas correctivas son de tu equipo de seguridad.
+
+## Del reporte al cambio en las demás unidades
+
+Un incidente en una mina debería enseñarle algo a todas. Para eso el reporte necesita terminar en acciones con responsable y fecha, y la oficina central debe poder avisar a las otras operaciones que usan el mismo equipo o hacen la misma tarea. Mantenimiento, recursos humanos y operaciones ven solo lo que les corresponde. La investigación y sus conclusiones siguen a cargo del área de seguridad.
+
+Para verlo conectado con las demás áreas, revisa lo que construimos para [contratistas mineras](/industrias/mineria/) y el servicio de [integración de sistemas](/servicios/integracion-sistemas/).

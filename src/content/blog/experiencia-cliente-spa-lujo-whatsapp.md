@@ -40,7 +40,7 @@ faq:
   - pregunta: "¿Qué pasa con las clientas que prefieren llamar?"
     respuesta: "Se las atiende por teléfono como siempre. WhatsApp es un canal más, no una obligación."
   - pregunta: "¿Se pueden detectar fechas especiales como cumpleaños?"
-    respuesta: "Si la clienta lo cuenta, como en el ejemplo, se anota y el equipo puede preparar un detalle. Nunca se usan datos que la clienta no compartió."
+    respuesta: "Si la clienta lo cuenta se anota y el equipo puede preparar un detalle. Nunca se usan datos que la clienta no compartió."
 fecha: 2026-11-10
 portadaAlt: "Piscina interior de un spa con tumbonas"
 ---
@@ -60,7 +60,7 @@ La experiencia de una clienta de spa de lujo por WhatsApp no es una sucesión de
 
 ## 1. La primera respuesta
 
-Una clienta que escribe de noche para regalarse algo por su cumpleaños, como en el ejemplo de esta página, espera respuesta inmediata y cálida. No un menú, no un «te respondemos mañana». Un saludo que reconoce lo que dijo («feliz cumpleaños por adelantado») y una pregunta que abre la conversación.
+Una clienta que escribe de noche para regalarse algo por su cumpleaños espera respuesta inmediata y cálida. No un menú, no un «te respondemos mañana». Un saludo que reconoce lo que dijo («feliz cumpleaños por adelantado») y una pregunta que abre la conversación.
 
 ## 2. La recomendación
 
@@ -107,3 +107,5 @@ Se automatizan la rapidez de la primera respuesta, la reserva sobre la agenda, l
 ## Cómo saber si funciona
 
 Más que contar mensajes, mira cuántas consultas nocturnas terminan en reserva, cuántas clientas vuelven dentro de los meses siguientes y qué dicen las reseñas sobre la atención antes y después de la visita. Para profundizar, lee [automatización de WhatsApp para un spa de lujo](/blog/automatizacion-whatsapp-spa-lujo) y [errores en la recepción de un spa de lujo](/blog/errores-recepcion-spa-lujo).
+
+Mira qué construimos para [centros de bienestar con varias sedes](/industrias/wellness/) y cómo funciona nuestro servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

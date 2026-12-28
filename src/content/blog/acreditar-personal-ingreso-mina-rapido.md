@@ -34,6 +34,7 @@ faq:
   - pregunta: "¿Qué hago si la mina cambia los requisitos?"
     respuesta: "Actualiza tu lista de inmediato y revisa qué trabajadores quedan afectados. Si el control está digital, el sistema te dice quiénes son en segundos."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Garita de control de acceso a una unidad minera con una barrera y trabajadores esperando con sus carpetas"
 ---
 
@@ -80,4 +81,8 @@ Cada documento que entra tiene una fecha de vencimiento. Anótala con un aviso v
 
 Todo lo anterior se puede hacer con disciplina y un Excel. El problema es que depende de que una persona lo haga perfecto todos los días. Lo que automatizamos es la parte repetitiva: el trabajador recibe por WhatsApp la lista de lo que le falta y envía sus documentos ahí mismo, el sistema los clasifica en su legajo, verifica contra los requisitos de la mina, agenda el examen y avisa cuando el expediente está completo.
 
-Si quieres ver el proceso completo, revisa [documentación y acreditación para contratistas mineros](/soluciones/mineria/documentos) o usa el [checklist de ingreso de personal a mina](/blog/checklist-ingreso-personal-mina).
+## La acreditación vista desde operaciones, no solo desde el papel
+
+Para una contratista con varios contratos, cada persona sin acreditar es un puesto vacío en la guardia. Por eso recursos humanos, seguridad y operaciones deberían mirar la misma lista: quién sube en la próxima rotación, qué le falta y en manos de quién está el pendiente. Si un trabajador puede moverse entre unidades, conviene saber qué requisitos ya cumple para la otra mina antes de reasignarlo.
+
+Te puede servir el [checklist de ingreso de personal a mina](/blog/checklist-ingreso-personal-mina). Para verlo conectado con las demás áreas, revisa lo que construimos para [contratistas mineras](/industrias/mineria/) y el servicio de [automatización del trabajo administrativo](/servicios/automatizacion-back-office/).

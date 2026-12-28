@@ -36,6 +36,7 @@ faq:
   - pregunta: "¿Puedo saber quién vio la conversación de un paciente?"
     respuesta: "Sí. Cada persona de tu equipo entra con su propio usuario y queda registro de los accesos."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Recepción de una clínica de salud mental tranquila, con una computadora con la pantalla bloqueada"
 ---
 
@@ -80,7 +81,7 @@ En Praxia firmamos un acuerdo de confidencialidad y protección de datos revisad
 
 ## Principio 5: el paciente sabe qué esperar
 
-Como en el ejemplo de la clínica de salud mental, los pacientes a veces preguntan quién ve sus mensajes. La respuesta tiene que ser clara y cierta: este número es para citas, lo atiende recepción, lo clínico no pasa por acá. Decirlo con transparencia genera más confianza que cualquier sello.
+Los pacientes a veces preguntan quién ve sus mensajes. La respuesta tiene que ser clara y cierta: este número es para citas, lo atiende recepción, lo clínico no pasa por acá. Decirlo con transparencia genera más confianza que cualquier sello.
 
 ## Lo que no te vamos a prometer
 
@@ -97,3 +98,9 @@ Una forma práctica de saber si los datos están bien cuidados es hacerse estas 
 - ¿Cuánto tiempo se guardan las conversaciones y quién lo decidió?
 
 Muchas clínicas descubren al responderlas que el riesgo más grande no está en la tecnología nueva, sino en prácticas viejas: el WhatsApp de recepción abierto en un celular sin clave o las órdenes médicas guardadas en la galería de fotos de alguien.
+
+## Un inventario de dónde están hoy los datos
+
+En una clínica con varias áreas, los datos de un paciente suelen estar en el sistema de historias, en el laboratorio, en caja, en correos y en celulares del personal. Antes de automatizar, haz ese inventario y decide qué fuente es la oficial para cada dato. Automatizar sobre copias multiplica el problema. Ordenar primero reduce los lugares que hay que proteger y deja claro quién responde por cada uno.
+
+Praxia construye este proceso para [clínicas privadas](/industrias/clinicas/): revisa el servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

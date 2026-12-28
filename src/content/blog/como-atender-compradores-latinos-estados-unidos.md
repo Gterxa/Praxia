@@ -42,6 +42,7 @@ faq:
   - pregunta: "¿Qué documentos piden a un comprador que vive afuera?"
     respuesta: "Depende del país y del tipo de operación. Lo útil es tener esa lista escrita y enviarla desde el inicio, para que el comprador vaya preparando lo que necesita del consulado."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Comprador en su casa en Estados Unidos haciendo una videollamada para ver un departamento en Latinoamérica"
 ---
 
@@ -92,4 +93,8 @@ Muchos compran para alquilar. Si tu inmobiliaria administra alquileres, decirlo 
 
 Algunos compradores escriben en español, otros en inglés y muchos mezclan. Responder en el idioma en que escriben, sin corregirlos, hace la conversación natural. La IA lo hace sola; tu asesor puede hacer la videollamada en español.
 
-La atención inicial automatizada está explicada en [atención de leads para inmobiliarias](/soluciones/inmobiliarias/atencion), y si te preocupa lo que pasa fuera de horario en general, revisa [cómo atender clientes fuera de horario](/blog/como-atender-clientes-inmobiliaria-fuera-horario).
+## Lo que cambia para legal y finanzas
+
+Vender a alguien que vive afuera mueve a otras áreas. Legal revisa poderes otorgados en el extranjero y su validez, finanzas recibe transferencias internacionales y debe sustentar el origen de los fondos, y ventas maneja otro huso horario. Tener una ruta definida para este tipo de comprador, con requisitos, responsables y plazos, evita que cada operación se resuelva desde cero. Los requisitos concretos los confirma tu asesor legal.
+
+Lee también [cómo atender clientes fuera de horario](/blog/como-atender-clientes-inmobiliaria-fuera-horario). El alcance de este trabajo está en la página para [inmobiliarias](/industrias/inmobiliarias/) y en la de [recepcionistas con IA](/servicios/recepcionistas-ia/).

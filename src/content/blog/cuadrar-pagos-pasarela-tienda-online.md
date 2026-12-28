@@ -95,4 +95,6 @@ Dinero que se recupera (pagos pendientes que se cobran a tiempo), errores que no
 
 ## Para seguir
 
-El cruce de pagos es una parte del [reporte diario de tu tienda online](/soluciones/ecommerce/reportes). Si todavía no tienes un reporte base, empieza por [cómo armar un reporte diario de ventas](/blog/reporte-diario-ventas-tienda-online). Y si vendes mucho contra entrega, mira [cómo confirmar pedidos contra entrega por WhatsApp](/blog/confirmar-pedidos-contraentrega-whatsapp).
+Si todavía no tienes un reporte base, empieza por [cómo armar un reporte diario de ventas](/blog/reporte-diario-ventas-tienda-online). Y si vendes mucho contra entrega, mira [cómo confirmar pedidos contra entrega por WhatsApp](/blog/confirmar-pedidos-contraentrega-whatsapp).
+
+Mira qué construimos para [marcas que venden en línea](/industrias/ecommerce/) y cómo funciona nuestro servicio de [integración de sistemas](/servicios/integracion-sistemas/).

@@ -42,6 +42,7 @@ faq:
   - pregunta: "¿Funciona también para inquilinos actuales que escriben de noche?"
     respuesta: "Puede tomar el reclamo, pedir fotos si es un desperfecto y avisar al responsable. Las urgencias reales se derivan a un número de emergencia que tú defines."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Persona revisando departamentos en su celular desde el sofá un domingo en la noche"
 ---
 
@@ -80,7 +81,7 @@ Para esas, la IA toma los datos, le dice al interesado cuándo lo contactarán y
 
 ## Ajustar los horarios de visita a cuándo puede el interesado
 
-El ejemplo de esta página muestra algo que se repite: muchos interesados solo pueden visitar después del trabajo o el fin de semana. Si tus asesores solo muestran propiedades de lunes a viernes en horario de oficina, pierdes a ese público. Algunas inmobiliarias asignan uno o dos asesores a horarios extendidos ciertos días, y la IA ofrece esos horarios a quien los necesita.
+Muchos interesados solo pueden visitar después del trabajo o el fin de semana. Si tus asesores solo muestran propiedades de lunes a viernes en horario de oficina, pierdes a ese público. Algunas inmobiliarias asignan uno o dos asesores a horarios extendidos ciertos días, y la IA ofrece esos horarios a quien los necesita.
 
 ## Cómo empezar
 
@@ -89,4 +90,10 @@ El ejemplo de esta página muestra algo que se repite: muchos interesados solo p
 3. Carga los datos de tus propiedades en un formato que se pueda leer.
 4. Define los horarios de visita disponibles, incluidos los extendidos.
 
-Más detalle en [atención de leads para inmobiliarias](/soluciones/inmobiliarias/atencion). Si atiendes también a compradores que viven en otro país y escriben con diferencia horaria, lee [cómo atender compradores latinos en Estados Unidos](/blog/como-atender-compradores-latinos-estados-unidos).
+Si atiendes también a compradores que viven en otro país y escriben con diferencia horaria, lee [cómo atender compradores latinos en Estados Unidos](/blog/como-atender-compradores-latinos-estados-unidos).
+
+## El reparto de la mañana siguiente
+
+Con varios proyectos y muchos asesores, la noche deja una pila de conversaciones avanzadas. La regla de reparto importa tanto como la respuesta: por proyecto, por zona, por turno o por carga actual. Quien pidió visita para hoy va primero. El jefe de ventas necesita ver cuántas de esas conversaciones fueron tomadas antes de las diez, porque una buena atención nocturna se pierde si nadie continúa.
+
+Praxia construye este proceso para [inmobiliarias](/industrias/inmobiliarias/): revisa el servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

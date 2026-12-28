@@ -39,6 +39,7 @@ faq:
   - pregunta: "¿Conviene un video?"
     respuesta: "Sí, un recorrido corto del exterior e interior con el motor encendido ayuda mucho, sobre todo para compradores que no pueden visitar pronto."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Camioneta 4x4 seminueva fotografiada de tres cuartos en el patio de una concesionaria"
 ---
 
@@ -64,7 +65,7 @@ El anuncio de un auto usado tiene que responder las preguntas del comprador ante
 - [ ] Revisión de ingreso de la concesionaria, si se hizo.
 - [ ] Garantía de seminuevos, si la ofreces, y qué cubre.
 
-En el ejemplo de esta página, el comprador pregunta por mantenimientos y llantas, y las dos respuestas ya están en el anuncio. Eso convierte una consulta en una visita.
+Por ejemplo, un comprador pregunta por mantenimientos y llantas, y las dos respuestas ya están en el anuncio. Eso convierte una consulta en una visita.
 
 ## Condiciones de venta
 
@@ -106,4 +107,8 @@ Más las fotos de cualquier detalle visible. Luz natural, auto limpio, fondo des
 - [ ] Al cambiar el precio, se cambia en todos los canales.
 - [ ] Al venderse, se da de baja el mismo día en todos lados.
 
-Para que cada anuncio salga así sin depender de cada persona, revisa [contenido para concesionarias](/soluciones/concesionarias/contenido) y [cómo vender seminuevos más rápido](/blog/como-vender-autos-seminuevos-mas-rapido).
+## Cuando el stock de usados está en varias sedes
+
+Cada usado inmoviliza capital desde el día que entra. En un grupo conviene ver todos juntos con sus días en stock, el gasto de preparación acumulado, la sede donde están y las consultas recibidas. Un auto con veinte consultas y ninguna visita tiene un problema de anuncio o de precio. Otro sin consultas quizá se venda mejor en otra ciudad, y moverlo a tiempo sale más barato que rebajarlo.
+
+Para seguir, lee [cómo vender seminuevos más rápido](/blog/como-vender-autos-seminuevos-mas-rapido). El alcance de este trabajo está en la página para [concesionarias](/industrias/concesionarias/) y en la de [ventas y marketing con IA](/servicios/ventas-marketing/).

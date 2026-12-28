@@ -72,7 +72,7 @@ La pregunta útil no es «¿es caro?», sino «¿cuánto me está costando hoy n
 2. **Horas de tu equipo** dedicadas a contestar lo mismo, copiar códigos de rastreo y armar reportes.
 3. **Carritos abandonados** que nadie sigue.
 
-Si sumas lo que se pierde en esas tres partidas en un mes, tienes una referencia para comparar cualquier propuesta. Para la primera puedes usar la [calculadora de consultas sin responder](/calculadoras/perdida-consultas-sin-responder-tienda) con tus propios datos.
+Si sumas lo que se pierde en esas tres partidas en un mes, tienes una referencia para comparar cualquier propuesta.
 
 ## Lo que hace que una propuesta sea comparable
 
@@ -103,3 +103,5 @@ Las respuestas definen qué conviene automatizar primero y, con eso, el tamaño 
 Dos tiendas con el mismo número de mensajes pueden necesitar cosas muy distintas. Una vende ropa con muchas tallas y devoluciones; otra vende café y casi no tiene cambios, pero despacha a todo el país. Sin ver tus conversaciones, tus herramientas y tus números, cualquier precio es una adivinanza. Por eso el primer paso es el diagnóstico, donde vemos dónde se pierde la plata y armamos opciones a la medida de lo que buscas resolver y de lo que puedes invertir hoy.
 
 Si quieres entender por partes, mira cuánto depende de cada proceso: [cuánto cuesta un chatbot de WhatsApp para ecommerce](/blog/cuanto-cuesta-chatbot-whatsapp-ecommerce), [cuánto cuesta automatizar devoluciones](/blog/cuanto-cuesta-automatizar-devoluciones-ecommerce) y [cuánto cuesta un reporte de ventas automático](/blog/cuanto-cuesta-reporte-ventas-automatico-tienda).
+
+Lo construimos a medida para [marcas que venden en línea](/industrias/ecommerce/), dentro de nuestro servicio de [sistema integral a medida](/servicios/sistema-integral-medida/).

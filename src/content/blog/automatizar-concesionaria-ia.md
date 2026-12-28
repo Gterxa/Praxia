@@ -36,7 +36,7 @@ faq:
   - pregunta: "¿Mis vendedores tienen que aprender algo nuevo?"
     respuesta: "Siguen usando WhatsApp. Lo nuevo es recibir resúmenes y avisos de a quién llamar. Se les capacita con casos de tu propio salón."
   - pregunta: "¿Qué pasa con las ventas a empresas?"
-    respuesta: "Se detectan desde la primera conversación y pasan a tu área corporativa con lo esencial anotado, como en el ejemplo."
+    respuesta: "Se detectan desde la primera conversación y pasan a tu área corporativa con lo esencial anotado."
 fecha: 2026-11-10
 portadaAlt: "Reunión de trabajo con laptops alrededor de una mesa"
 ---
@@ -67,8 +67,8 @@ Cada uno tiene su forma de trabajar y su propio equipo. La automatización se ar
 
 ## En qué orden conviene
 
-1. **Respuesta al lead.** Si tus consultas esperan horas, todo lo demás rinde menos. Detalle en [atención para concesionarias](/soluciones/concesionarias/atencion).
-2. **Seguimiento de cotizaciones.** Es donde más ventas se escapan en silencio. Ver [seguimiento para concesionarias](/soluciones/concesionarias/seguimiento).
+1. **Respuesta al lead.** Si tus consultas esperan horas, todo lo demás rinde menos.
+2. **Seguimiento de cotizaciones.** Es donde más ventas se escapan en silencio.
 3. **Pruebas de manejo y taller.** Con más leads atendidos, la agenda se vuelve el cuello de botella.
 4. **Seminuevos.** Si tu área de usados tiene rotación lenta, puede ir antes.
 5. **Reporte diario.** Sale casi solo cuando los anteriores funcionan.
@@ -77,13 +77,15 @@ Tu orden puede ser otro. Si tu taller es tu mayor fuente de ingresos y el teléf
 
 ## Casos que hay que pensar desde el inicio
 
-- **Ventas a empresas y flotas.** Tienen otro ciclo y otro interlocutor. En el ejemplo de esta página, la IA las detecta y las pasa al área correcta.
+- **Ventas a empresas y flotas.** Tienen otro ciclo y otro interlocutor. Por ejemplo, la IA las detecta y las pasa al área correcta.
 - **Varias marcas en el mismo grupo.** Cada marca con su inventario y sus vendedores.
 - **Clientes que vuelven.** El que compró hace años y quiere cambiar de auto tiene que ser reconocido.
 - **Dealers latinos en Estados Unidos.** Clientes que escriben en español, en inglés o mezclando. Más en la [guía para dealers latinos](/blog/guia-dealers-latinos-estados-unidos).
 
 ## Cómo trabajamos un proyecto
 
-Empezamos con un diagnóstico de tu operación y te presentamos tres opciones: la completa, la que de verdad recomendamos para empezar y la que entra en tu presupuesto. Todo queda por escrito: alcance, plazos, contrato y factura. Probamos con conversaciones reales antes de encender y, después de la entrega, seguimos contigo. Si tu jefe de ventas o tu asesor de servicio no entiende algo, se lo explicamos sin jerga.
+La propuesta va por escrito, con alcance cerrado y un precio fijo desglosado. Al pago total eres dueño del código y de los datos, sin cobro por usuario. Todo queda por escrito: alcance, plazos, contrato y factura. Durante los primeros 30 días en operación corregimos sin cobro adicional lo que no funcione como se entregó, y lo nuevo se cotiza aparte. Si tu jefe de ventas o tu asesor de servicio no entiende algo, se lo explicamos sin jerga.
 
 Para entender qué mueve la inversión, lee [cuánto cuesta automatizar una concesionaria](/blog/cuanto-cuesta-automatizar-concesionaria). Y si quieres revisar si estás listo, usa el [checklist para automatizar una concesionaria](/blog/checklist-automatizar-concesionaria).
+
+Para verlo conectado con las demás áreas, revisa lo que construimos para [concesionarias](/industrias/concesionarias/) y el servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

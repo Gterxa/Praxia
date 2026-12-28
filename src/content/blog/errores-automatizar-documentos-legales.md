@@ -35,10 +35,11 @@ faq:
   - pregunta: "¿La IA puede adaptar una cláusula al caso?"
     respuesta: "En lo que hacemos, no redacta libremente. Si un caso necesita una cláusula distinta, el abogado la escribe o elige una variante aprobada."
   - pregunta: "¿Cómo se verifican los datos del cliente?"
-    respuesta: "Pidiendo confirmación de los datos clave, como en el ejemplo, y comparándolos con los documentos que el cliente subió. Lo que no coincide se marca para el abogado."
+    respuesta: "Pidiendo confirmación de los datos clave y comparándolos con los documentos que el cliente subió. Lo que no coincide se marca para el abogado."
   - pregunta: "¿Queda registro de qué documento salió?"
     respuesta: "Sí. Cada borrador queda guardado con la versión de la plantilla, los datos usados, quién lo revisó y cuándo."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Abogado notarial comparando un documento de identidad con los datos de un contrato en pantalla"
 ---
 
@@ -54,7 +55,7 @@ Las herramientas de IA escriben muy bien, y ese es el riesgo: pueden redactar un
 
 | Dato | Error típico | Cómo se previene |
 |---|---|---|
-| Número de documento | Un dígito mal leído de una foto | Confirmar con el cliente, como en el ejemplo |
+| Número de documento | Un dígito mal leído de una foto | Confirmar con el cliente |
 | Nombre completo | Faltan apellidos o hay errores de tipeo | Compararlo con el documento de identidad |
 | Dirección | Incompleta o desactualizada | Pedirla en campos separados |
 | Montos y fechas | Formato confuso | Pedir confirmación explícita |
@@ -78,7 +79,7 @@ El cliente que manda sus datos y no sabe cuándo recibirá el documento empieza 
 
 ## Cómo hacerlo bien
 
-Plantillas vigentes con responsable, datos verificados, variantes aprobadas, revisión obligatoria y registro de todo. Así está armado el proceso de [documentos legales desde tu plantilla, revisados por un abogado](/soluciones/abogados/documentos). Para preparar tus plantillas, usa la [checklist de plantillas](/blog/checklist-plantillas-documentos-estudio).
+Plantillas vigentes con responsable, datos verificados, variantes aprobadas, revisión obligatoria y registro de todo. Para preparar tus plantillas, usa la [checklist de plantillas](/blog/checklist-plantillas-documentos-estudio).
 
 ## La pregunta que conviene hacerse
 
@@ -91,3 +92,9 @@ Cuando los datos que el cliente escribió no coinciden con los del documento que
 ## Un control simple antes de enviar
 
 Además de la revisión del contenido, conviene una verificación final de tres cosas en cada documento: que el nombre del cliente aparezca igual en todas las páginas, que las fechas sean coherentes entre sí y que no quede ningún campo vacío o con el marcador de la plantilla. Es una revisión de un minuto que evita el error más vergonzoso: enviar un contrato con un espacio que dice «NOMBRE DEL ARRENDATARIO».
+
+## Error 9: que cada área automatice por su cuenta
+
+En una firma con varias prácticas, un equipo arma sus contratos con una herramienta, otro con macros y un tercero sigue copiando el último modelo. El estudio pierde el control de versiones justo cuando más documentos produce. Conviene una biblioteca común con dueños por materia y un registro de qué versión se usó en cada documento. Si aparece un error en una cláusula, se sabe a qué clientes avisar.
+
+Para verlo conectado con las demás áreas, revisa lo que construimos para [estudios de abogados](/industrias/legal/) y el servicio de [automatización del trabajo administrativo](/servicios/automatizacion-back-office/).

@@ -36,6 +36,7 @@ faq:
   - pregunta: "¿Cómo sé qué ventas vinieron del seguimiento?"
     respuesta: "Marcando cada compra hecha después de un mensaje de seguimiento, con el enlace o el código del carrito."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Mesa de centro de madera de nogal en una sala con luz de tarde"
 ---
 
@@ -67,7 +68,7 @@ Un mensaje de carrito con un enlace a la página principal de la tienda obliga a
 
 ## 5. No responder cuando el cliente contesta
 
-Este es el error que más ventas pierde. El mensaje invita a preguntar, el cliente pregunta («¿la suben al piso 8?», como en el ejemplo de esta página) y nadie contesta hasta el día siguiente. El mensaje abrió una conversación y la dejó colgando.
+Este es el error que más ventas pierde. El mensaje invita a preguntar, el cliente pregunta («¿la suben al piso 8?») y nadie contesta hasta el día siguiente. El mensaje abrió una conversación y la dejó colgando.
 
 **Mejor:** que la respuesta llegue en minutos, con los datos de tu tienda, y que los casos complejos pasen a una persona.
 
@@ -96,4 +97,8 @@ Antes de escribir cualquier mensaje, conviene saber en qué paso del proceso de 
 
 Las respuestas de los clientes a los mensajes de carrito son un tesoro. Si muchos preguntan por el costo de envío, quizás el envío aparece muy tarde en el proceso de compra. Si preguntan por medidas, la ficha está incompleta. Corregir eso recupera ventas sin enviar un solo mensaje más. Por eso conviene que alguien lea esas respuestas una vez por semana y anote los patrones que se repiten.
 
-Para el paso a paso, lee [cómo recuperar carritos abandonados por WhatsApp](/blog/recuperar-carritos-abandonados-whatsapp), y para decidir el canal, [WhatsApp o correo para carritos abandonados](/comparativas/whatsapp-vs-correo-carritos-abandonados).
+## 7. Recuperar carritos de productos sin stock
+
+En una marca con varios canales, la última unidad pudo venderse en tienda o en un marketplace mientras el mensaje salía. El cliente vuelve, paga y recibe una disculpa. El envío debe consultar el stock real de ese momento. También conviene compartir los motivos de abandono con las áreas que pueden actuar: el precio del envío con logística, los rechazos de tarjeta con finanzas y las dudas de talla con producto.
+
+Te puede servir [cómo recuperar carritos abandonados por WhatsApp](/blog/recuperar-carritos-abandonados-whatsapp). Para verlo conectado con las demás áreas, revisa lo que construimos para [marcas que venden en línea](/industrias/ecommerce/) y el servicio de [CRM a medida](/servicios/crm-medida/).

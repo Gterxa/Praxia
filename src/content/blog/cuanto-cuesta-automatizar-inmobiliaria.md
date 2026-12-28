@@ -30,7 +30,7 @@ conversacion:
       hora: "20:10"
 faq:
   - pregunta: "¿Por qué no publican precios en la web?"
-    respuesta: "Porque dos inmobiliarias que piden «lo mismo» pueden necesitar trabajos muy distintos. Preferimos darte un número que corresponda a tu operación, en un diagnóstico, con tres opciones para elegir."
+    respuesta: "Porque dos inmobiliarias que piden «lo mismo» pueden necesitar trabajos muy distintos. Preferimos darte un número que corresponda a tu operación, en un diagnóstico, con precio fijo según el alcance."
   - pregunta: "¿Hay un pago mensual además del proyecto?"
     respuesta: "Depende de lo que se arme. Algunas herramientas que se usan (como WhatsApp para empresas o el almacenamiento) tienen su propio costo de uso, y el acompañamiento después de la entrega es opcional. Todo se detalla por escrito antes de empezar."
   - pregunta: "¿Puedo empezar con algo pequeño y crecer después?"
@@ -87,10 +87,12 @@ Antes de comparar presupuestos, conviene saber cuánto pierdes hoy. Una forma si
 3. Piensa cuántos de esos podrían haber terminado en una operación.
 4. Multiplica por tu comisión promedio.
 
-Ese número, mes a mes, es lo que la automatización tiene que recuperar. Si quieres hacerlo con tus números, usa la [calculadora de leads perdidos](/calculadoras/leads-perdidos-inmobiliaria).
+Ese número, mes a mes, es lo que la automatización tiene que recuperar.
 
 ## Cómo trabajamos el presupuesto
 
-En el diagnóstico revisamos tu operación y te presentamos tres opciones: el sistema completo, lo que de verdad te recomendamos para empezar y lo que entra en tu presupuesto. Cada una con lo que incluye y en cuánto tiempo podrías recuperar la inversión. Tú eliges.
+Cada propuesta de Praxia tiene un precio fijo según el alcance, por escrito y con lo que incluye y lo que no. El código y los datos son tuyos al pago total.
 
 Si quieres entender el costo de una pieza específica, lee [cuánto cuesta un chatbot para inmobiliaria](/blog/cuanto-cuesta-chatbot-inmobiliaria) o [cuánto cuesta un CRM inmobiliario](/blog/cuanto-cuesta-crm-inmobiliario).
+
+El alcance de este trabajo está en la página para [inmobiliarias](/industrias/inmobiliarias/) y en la de [sistema integral a medida](/servicios/sistema-integral-medida/).

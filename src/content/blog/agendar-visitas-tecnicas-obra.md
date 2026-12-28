@@ -34,6 +34,7 @@ faq:
   - pregunta: "¿Sirve para las visitas del cliente a su obra?"
     respuesta: "Sí. Los recorridos con el cliente se agendan igual, con el residente, y el recordatorio incluye las indicaciones de seguridad para entrar a obra."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Ingeniero con casco y cinta métrica midiendo un muro en el techo de una casa de un piso, con la dueña observando"
 ---
 
@@ -77,4 +78,8 @@ Después de la visita, el ingeniero registra lo que vio y la fecha comprometida 
 
 Ofrecer horarios libres según el calendario de cada ingeniero, agendar, confirmar, recordar, liberar espacios no confirmados y avisar al ingeniero si la visita se cancela antes de salir. El ingeniero solo va a las visitas que sí van a pasar.
 
-Lee [cómo responder solicitudes de presupuesto de construcción](/blog/responder-solicitudes-presupuesto-construccion) o revisa el proceso en [visitas técnicas y de obra para constructoras](/soluciones/constructoras/citas).
+## Cuando varias áreas piden al mismo ingeniero
+
+En una constructora con varias obras, al mismo ingeniero lo buscan comercial para una visita de presupuesto, producción para una revisión y postventa para un reclamo. Si cada área lleva su agenda, los cruces aparecen el mismo día. Conviene una sola agenda con el tipo de visita, la prioridad y el tiempo de traslado, y que la gerencia vea cuántas visitas de presupuesto terminaron en propuesta.
+
+Para seguir, lee [cómo responder solicitudes de presupuesto de construcción](/blog/responder-solicitudes-presupuesto-construccion). Lo construimos a medida para [constructoras](/industrias/constructoras/), dentro de nuestro servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

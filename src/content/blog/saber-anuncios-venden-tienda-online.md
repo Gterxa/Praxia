@@ -39,6 +39,7 @@ faq:
   - pregunta: "¿Qué pasa con las ventas que se cierran por WhatsApp?"
     respuesta: "Si el anuncio manda al chat, la conversación tiene que quedar marcada con su origen. Si no, esas ventas no aparecen en ninguna campaña."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Aretes dorados sobre una bandeja de cerámica junto a una laptop con gráficos de campañas"
 ---
 
@@ -73,7 +74,7 @@ Si alguna vez comparaste las compras que muestra el administrador de anuncios co
 
 ## Un ejemplo de lo que aparece
 
-En el ejemplo de esta página, el carrusel de bolsos se veía muy bien en la plataforma porque generaba muchas compras iniciadas. Al cruzarlo con la tienda, buena parte de esas compras quedaron con pago pendiente o se cancelaron. El video de aretes, que en la plataforma parecía más modesto, era el que traía pedidos pagados y sin devoluciones. Sin el cruce, la dueña habría subido el presupuesto de la campaña equivocada.
+Por ejemplo, el carrusel de bolsos se veía muy bien en la plataforma porque generaba muchas compras iniciadas. Al cruzarlo con la tienda, buena parte de esas compras quedaron con pago pendiente o se cancelaron. El video de aretes, que en la plataforma parecía más modesto, era el que traía pedidos pagados y sin devoluciones. Sin el cruce, la dueña habría subido el presupuesto de la campaña equivocada.
 
 ## Errores comunes
 
@@ -92,4 +93,10 @@ Una campaña nueva necesita unos días para estabilizarse, y las compras de prod
 
 ## Dónde ver este cruce
 
-Este análisis puede llegar como parte del reporte semanal de tu tienda, con una línea por campaña y una recomendación simple. Para armar el reporte base, lee [cómo armar un reporte diario de ventas](/blog/reporte-diario-ventas-tienda-online), y para el proceso completo, [el reporte diario de tu tienda online](/soluciones/ecommerce/reportes).
+Este análisis puede llegar como parte del reporte semanal de tu tienda, con una línea por campaña y una recomendación simple.
+
+## De las ventas al margen por campaña
+
+Para una marca con muchas categorías, una campaña puede vender mucho de lo que menos deja. El cruce completo suma el margen del producto, la comisión del canal, el envío y las devoluciones. Esa información está en compras, finanzas y logística, y rara vez llega a quien maneja los anuncios. Acordar una fórmula común permite que marketing decida con el mismo número que mira la gerencia.
+
+Te puede servir [cómo armar un reporte diario de ventas](/blog/reporte-diario-ventas-tienda-online). Lo construimos a medida para [marcas que venden en línea](/industrias/ecommerce/), dentro de nuestro servicio de [integración de sistemas](/servicios/integracion-sistemas/).

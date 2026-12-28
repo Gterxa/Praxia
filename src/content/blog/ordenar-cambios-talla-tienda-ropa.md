@@ -42,6 +42,7 @@ faq:
   - pregunta: "¿Puedo automatizar la aprobación de los cambios de talla?"
     respuesta: "Sí, para los casos simples: dentro del plazo, prenda sin uso y talla nueva en stock. Lo demás llega a tu equipo."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Vestidos de lino colgados en un perchero con etiquetas de talla"
 ---
 
@@ -91,8 +92,10 @@ Después de una fecha fuerte llega la ola de cambios: regalos que no quedaron, c
 
 ## Ayudar a elegir antes de comprar
 
-La otra cara del cambio de talla es la consulta antes de comprar. Si el chat de la tienda puede ayudar a elegir la talla con medidas reales de cada prenda, muchos cambios no llegan a existir. Esa es una de las preguntas más frecuentes de la [atención de preventa](/soluciones/ecommerce/atencion), y una de las que más plata ahorra.
+La otra cara del cambio de talla es la consulta antes de comprar. Si el chat de la tienda puede ayudar a elegir la talla con medidas reales de cada prenda, muchos cambios no llegan a existir. Esa es una de las preguntas más frecuentes de la atención de preventa, y una de las que más plata ahorra.
 
-## Para seguir
+## Lo que el cambio de talla mueve en inventario
 
-Para ver el proceso completo de postventa, mira [cambios, devoluciones y garantías sin Excel](/soluciones/ecommerce/documentos), y si estás evaluando el costo, lee [cuánto cuesta automatizar cambios y devoluciones](/blog/cuanto-cuesta-automatizar-devoluciones-ecommerce).
+Cada cambio saca una prenda del stock y promete el regreso de otra que todavía viaja. En una marca con volumen, esas unidades en tránsito pueden ser cientos y conviene verlas aparte. Almacén sabe qué va a recibir, revisa su estado y decide si vuelve a la venta. Producto recibe el resumen por modelo: si una referencia concentra los cambios hacia una talla mayor, el molde necesita revisión.
+
+Lee también [cuánto cuesta automatizar cambios y devoluciones](/blog/cuanto-cuesta-automatizar-devoluciones-ecommerce). Praxia construye este proceso para [marcas que venden en línea](/industrias/ecommerce/): revisa el servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

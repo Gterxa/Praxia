@@ -39,6 +39,7 @@ faq:
   - pregunta: "¿Qué hago con las ocasiones especiales?"
     respuesta: "Anotarlas al reservar, asignarles un responsable y revisarlas en el resumen del día para que nada falte."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Mostrador de recepción de un spa termal con flores frescas y una agenda abierta"
 ---
 
@@ -53,7 +54,7 @@ La recepción de un spa de lujo es el primer y el último momento de la experien
 - [ ] **Detalles preparados:** flores, té especial, nota escrita, lo que se haya prometido.
 - [ ] **Terapeutas confirmadas** y cualquier cambio avisado a la clienta afectada.
 
-En el ejemplo de esta página, la recepción recibe ese resumen en su celular antes de abrir y detecta a tiempo una ficha pendiente y un detalle para un aniversario.
+La recepción recibe ese resumen en su celular antes de abrir y detecta a tiempo una ficha pendiente y un detalle para un aniversario.
 
 ## Al recibir
 
@@ -117,3 +118,9 @@ La clienta que viene por primera vez merece un cuidado extra en la recepción: u
 Si la recepción se reparte en turnos, el resumen del día y la historia de cada clienta son lo que asegura que la de la tarde sepa lo mismo que la de la mañana. Sin eso, la experiencia depende de quién atiende.
 
 Para ver qué suele fallar, lee [errores en la recepción de un spa de lujo](/blog/errores-recepcion-spa-lujo), y para el resto del recorrido de la clienta, la [guía de experiencia de cliente por WhatsApp](/blog/experiencia-cliente-spa-lujo-whatsapp).
+
+## Un estándar para todas las recepciones
+
+En una cadena, la experiencia depende de quién esté en el mostrador. Escribir el estándar ayuda, y verlo cumplido requiere datos: citas confirmadas antes de abrir, fichas completas, minutos de espera y clientas que salen con su próxima reserva. Comparar esos cuatro números entre sedes muestra qué local puede enseñar a los demás. La coordinadora conversa con hechos y no con impresiones de una visita.
+
+El alcance de este trabajo está en la página para [centros de bienestar con varias sedes](/industrias/wellness/) y en la de [recepcionistas con IA](/servicios/recepcionistas-ia/).

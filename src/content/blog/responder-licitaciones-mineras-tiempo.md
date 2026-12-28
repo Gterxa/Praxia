@@ -34,6 +34,7 @@ faq:
   - pregunta: "¿Qué pasa si me equivoco en un documento de la propuesta?"
     respuesta: "Depende de las reglas de cada proceso. Algunos permiten subsanar y otros descalifican. Por eso conviene una revisión final con la lista de las bases en mano."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Equipo de una contratista reunido alrededor de una mesa con bases de licitación impresas, laptops y un cronograma en la pizarra"
 ---
 
@@ -84,4 +85,8 @@ Antes de presentar, alguien que no armó la propuesta la revisa con la lista de 
 
 El registro de fechas al recibir las bases, los recordatorios a cada responsable, la búsqueda de documentos en tu biblioteca y un primer borrador de la propuesta técnica con tus propuestas anteriores. La estrategia, el precio y la revisión final siguen siendo de tu equipo.
 
-Revisa el proceso completo en [licitaciones y homologaciones para contratistas mineros](/soluciones/mineria/seguimiento).
+## Usar lo que ya sabe la empresa para cotizar mejor
+
+La mejor base para una propuesta es el gasto real de contratos parecidos: rendimiento por guardia, consumo de combustible, horas de parada y rotación de personal. En muchas contratistas ese dato existe, pero está en la cabeza de cada residente. Si operaciones lo registra durante el contrato, el área de propuestas calcula con números propios y la gerencia sabe hasta dónde puede bajar sin comprometer el margen.
+
+Para verlo conectado con las demás áreas, revisa lo que construimos para [contratistas mineras](/industrias/mineria/) y el servicio de [CRM a medida](/servicios/crm-medida/).

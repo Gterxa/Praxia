@@ -39,6 +39,7 @@ faq:
   - pregunta: "¿Los pacientes tienen que enterarse?"
     respuesta: "Es buena práctica y en muchos países una obligación: que sepan para qué se usan sus datos y quién los trata. Tu aviso de privacidad debería decirlo."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Directora de una clínica leyendo un acuerdo de tratamiento de datos con un bolígrafo en la mano"
 ---
 
@@ -92,7 +93,7 @@ Un buen proveedor responde estas preguntas sin incomodarse, con lenguaje claro y
 
 ## Nuestras respuestas
 
-Nosotros trabajamos con lo mínimo que pide cada proceso, dejamos fuera historias y resultados, damos un usuario a cada persona de tu equipo y dejamos firmado el tratamiento de la información, con un documento revisado por abogado, antes del primer acceso. Sobre sellos: no contamos con ninguno en normas de salud, y así lo decimos. Más detalle en [cómo cuidar los datos de tus pacientes al automatizar](/blog/como-cuidar-datos-pacientes-automatizacion) y en cómo se ordenan los [documentos de la clínica](/soluciones/clinicas/documentos).
+Nosotros trabajamos con lo mínimo que pide cada proceso, dejamos fuera historias y resultados, damos un usuario a cada persona de tu equipo y dejamos firmado el tratamiento de la información, con un documento revisado por abogado, antes del primer acceso. Sobre sellos: no contamos con ninguno en normas de salud, y así lo decimos.
 
 ## Un último consejo
 
@@ -101,3 +102,9 @@ Haz estas preguntas también a los proveedores que ya tienes: el sistema de agen
 ## Quién debería hacer estas preguntas
 
 En una clínica, idealmente las hace la dirección junto con quien lleve los temas legales o de calidad. Recepción y sistemas pueden aportar detalles, pero la decisión de abrir datos de pacientes a un tercero es de quien responde por la clínica.
+
+## Sobre los permisos dentro de tu propia clínica
+
+El riesgo no viene solo del proveedor. En una clínica con decenas de usuarios, pregunta cómo se limita lo que ve cada cargo: caja no necesita el diagnóstico y marketing no necesita el resultado de un examen. Pide que quede registro de quién abrió qué ficha, que el acceso se corte el día que alguien deja la clínica y que exista un responsable interno de revisar esos accesos.
+
+Para seguir, lee [cómo cuidar los datos de tus pacientes al automatizar](/blog/como-cuidar-datos-pacientes-automatizacion). Praxia construye este proceso para [clínicas privadas](/industrias/clinicas/): revisa el servicio de [automatización del trabajo administrativo](/servicios/automatizacion-back-office/).

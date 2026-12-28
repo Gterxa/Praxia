@@ -39,6 +39,7 @@ faq:
   - pregunta: "¿Cuánto tiempo le toma al médico?"
     respuesta: "Lo que tarde en leer un borrador y corregir lo que haga falta. La idea es que sean minutos por semana, no tardes enteras."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Pediatra revisando en su celular un borrador de publicación entre consulta y consulta"
 ---
 
@@ -52,7 +53,7 @@ Casi todas las clínicas empiezan igual: alguien abre la cuenta con entusiasmo, 
 
 **2. El borrador llega hecho.** Con la pregunta y las respuestas que ya da tu equipo, se arma un borrador en lenguaje simple. El médico no parte de una hoja en blanco.
 
-**3. La aprobación es corta.** El borrador llega por WhatsApp o correo. El profesional lo lee, corrige lo que haga falta y responde «sí». Como en el ejemplo de la pediatra, una corrección de una línea es suficiente.
+**3. La aprobación es corta.** El borrador llega por WhatsApp o correo. El profesional lo lee, corrige lo que haga falta y responde «sí». Una corrección de una línea es suficiente.
 
 **4. El calendario es chico.** Mejor dos publicaciones por semana durante un año que diez en un mes y después nada.
 
@@ -75,7 +76,7 @@ Una ventaja de sacar los temas del WhatsApp es que cada respuesta aprobada se us
 - Fotos de pacientes, solo con autorización escrita.
 - Ningún dato que identifique a un paciente, ni siquiera en una respuesta a un comentario.
 
-El contenido es parte de [redes y reseñas para clínicas](/soluciones/clinicas/contenido). Para la otra mitad de la presencia, lee [cómo conseguir más reseñas en Google](/blog/como-conseguir-resenas-google-clinica).
+Para la otra mitad de la presencia, lee [cómo conseguir más reseñas en Google](/blog/como-conseguir-resenas-google-clinica).
 
 ## Ideas de formato que no exigen producción
 
@@ -88,3 +89,9 @@ No hace falta un equipo de diseño. Estos formatos funcionan con lo que ya tiene
 - **Temporada:** lo que conviene revisar en verano, en invierno o antes del inicio de clases.
 
 Con cinco formatos rotando, el calendario de un año se llena sin repetir. Y como todo sale de lo que los pacientes preguntan, cada publicación tiene alguien que la estaba esperando.
+
+## Con varias especialidades, el problema es el turno de cada una
+
+En una clínica grande, las especialidades que más insisten acaban ocupando todo el calendario. Ayuda repartir los espacios según lo que la clínica quiere impulsar este trimestre y la capacidad de cada agenda: promocionar un servicio sin cupos genera molestias. Marketing propone, el jefe de la especialidad aprueba con plazo y, si no responde, entra la pieza siguiente. Así la publicación no se detiene por una persona.
+
+Para verlo conectado con las demás áreas, revisa lo que construimos para [clínicas privadas](/industrias/clinicas/) y el servicio de [ventas y marketing con IA](/servicios/ventas-marketing/).

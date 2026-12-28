@@ -74,4 +74,4 @@ Una de las fuentes más comunes de discusión es el adicional que se ejecutó po
 
 Partimos de tu última valorización hecha a mano y de tu formato de parte diario. Armamos el flujo para una obra y, durante un periodo, el sistema prepara su borrador mientras tu equipo trabaja como siempre. Al corte comparamos las dos. Si coinciden, lo extendemos a las demás obras.
 
-Revisa también [cómo cobrar las valorizaciones de obra a tiempo](/blog/cobrar-valorizaciones-obra-tiempo) y el proceso de [seguimiento de presupuestos y cobros](/soluciones/constructoras/seguimiento).
+Lee también [cómo cobrar las valorizaciones de obra a tiempo](/blog/cobrar-valorizaciones-obra-tiempo). Praxia construye este proceso para [constructoras](/industrias/constructoras/): revisa el servicio de [CRM a medida](/servicios/crm-medida/).

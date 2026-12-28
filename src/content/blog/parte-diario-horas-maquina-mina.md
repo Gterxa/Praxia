@@ -34,6 +34,7 @@ faq:
   - pregunta: "¿La foto del horómetro sirve como sustento?"
     respuesta: "Ayuda mucho, sobre todo si tiene fecha y hora. Muchas contratistas la toman al inicio y al final de cada turno como práctica."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Primer plano del horómetro de una excavadora en el tablero de cabina con la mano de un operador sosteniendo un celular"
 ---
 
@@ -74,4 +75,8 @@ El mejor momento para corregir un error es el mismo día, cuando el supervisor y
 
 No hace falta cambiar el formato que te pide la mina. Lo que cambia es dónde se llena: en el celular del supervisor, con los mismos campos, funcionando sin señal. Al final del turno, el parte llega ordenado a la oficina, con las horas sumadas por equipo y las paradas clasificadas, listo para alimentar la [valorización automática](/blog/automatizar-valorizaciones-mineras).
 
-Lee también los [errores más comunes en reportes diarios](/blog/errores-reportes-diarios-contratista-minero) o revisa [reportes para contratistas mineros](/soluciones/mineria/reportes).
+## El horómetro lo miran cuatro áreas
+
+Operaciones lo usa para medir producción, valorizaciones para cobrar, mantenimiento para programar el siguiente servicio y combustible para controlar el consumo por hora. Si cada una toma su lectura, habrá cuatro cifras distintas para la misma máquina. Con una sola lectura revisada al día siguiente, la gerencia puede comparar equipos propios contra alquilados y decidir cuál conviene mantener en cada contrato.
+
+Para seguir, lee los [errores más comunes en reportes diarios](/blog/errores-reportes-diarios-contratista-minero). Lo construimos a medida para [contratistas mineras](/industrias/mineria/), dentro de nuestro servicio de [integración de sistemas](/servicios/integracion-sistemas/).

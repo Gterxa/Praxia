@@ -39,6 +39,7 @@ faq:
   - pregunta: "¿Se puede conectar con la facturación?"
     respuesta: "Si tu sistema de facturación tiene cómo conectarse, el recordatorio sale cuando se emite la factura. Si no, se arma con un registro simple de vencimientos."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Asistente administrativa de un estudio revisando una lista de cuotas por vencer en la computadora"
 ---
 
@@ -73,7 +74,7 @@ Muchos estudios cobran por etapas del caso. Ahí el recordatorio tiene un aliado
 
 ## Cuando el cliente tiene una dificultad
 
-Como en el ejemplo, a veces el cliente responde que no puede pagar en la fecha. La automatización no negocia ni decide: pasa el pedido a quien maneja la facturación, que responde rápido y coordina. Esa rapidez importa: un cliente que avisa y recibe una respuesta comprensiva en una hora sigue confiando en el estudio.
+A veces el cliente responde que no puede pagar en la fecha. La automatización no negocia ni decide: pasa el pedido a quien maneja la facturación, que responde rápido y coordina. Esa rapidez importa: un cliente que avisa y recibe una respuesta comprensiva en una hora sigue confiando en el estudio.
 
 ## Lo que necesita el estudio
 
@@ -82,7 +83,7 @@ Como en el ejemplo, a veces el cliente responde que no puede pagar en la fecha. 
 - La persona que atiende pedidos de prórroga o dudas de facturación.
 - Las reglas de cuántos recordatorios se mandan y cuándo pasa a una persona.
 
-El recordatorio de honorarios es parte del [seguimiento de clientes del estudio](/soluciones/abogados/seguimiento). Si quieres ver el panorama de los clientes que no contrataron, lee [cómo convertir más consultas en clientes](/blog/como-convertir-consultas-clientes-estudio).
+Si quieres ver el panorama de los clientes que no contrataron, lee [cómo convertir más consultas en clientes](/blog/como-convertir-consultas-clientes-estudio).
 
 ## Lo que gana el estudio
 
@@ -95,3 +96,9 @@ Buena parte de los problemas de cobranza se previenen al principio. Si la propue
 ## El registro como herramienta comercial
 
 Con unos meses de recordatorios, el estudio sabe qué clientes pagan a tiempo, cuáles necesitan un aviso extra y qué tipo de casos suelen atrasarse. Esa información ayuda a estructurar mejor los honorarios de casos similares en el futuro: más pagos por etapas en un tipo de proceso, un adelanto mayor en otro.
+
+## La cobranza vista por los socios
+
+En un estudio con varias áreas, la deuda se reparte entre socios que prefieren no hablar del tema con su cliente. Un reporte mensual por cliente, área y antigüedad quita lo personal del asunto. También muestra el trabajo hecho y todavía sin facturar, que suele ser mayor que la deuda vencida. Administración envía los recordatorios y el socio interviene solo cuando el cliente pide hablar de condiciones.
+
+El alcance de este trabajo está en la página para [estudios de abogados](/industrias/legal/) y en la de [CRM a medida](/servicios/crm-medida/).

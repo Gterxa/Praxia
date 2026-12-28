@@ -39,6 +39,7 @@ faq:
   - pregunta: "¿Vale la pena preguntar cómo le fue después?"
     respuesta: "Sí. Detecta problemas antes de que se conviertan en una reseña negativa y muestra al cliente que te importa."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Asesor de servicio mostrando en una tablet la foto de unas pastillas de freno gastadas"
 ---
 
@@ -54,7 +55,7 @@ El cliente deja su auto a las ocho y no sabe nada hasta que llama a las tres par
 
 Es la queja más difícil de reparar. El cliente llega a recoger su auto y la cuenta es mayor a lo que esperaba porque se hizo algo «que hacía falta». Aunque el trabajo fuera necesario, el cliente siente que se aprovecharon.
 
-**Corrección:** antes de cualquier trabajo adicional, mensaje con foto, explicación simple, tiempo extra y presupuesto, y aprobación por escrito. En el ejemplo de esta página, el cliente agradece la foto: entiende por qué y decide él.
+**Corrección:** antes de cualquier trabajo adicional, mensaje con foto, explicación simple, tiempo extra y presupuesto, y aprobación por escrito. Por ejemplo, un cliente agradece la foto: entiende por qué y decide él.
 
 ## 3. Citas que no se respetan
 
@@ -98,4 +99,10 @@ Un cliente insatisfecho que nadie escucha publica su queja o se va en silencio. 
 | Sin próximo servicio | Recordatorio por tiempo o kilometraje |
 | Sin pregunta posterior | Consulta de satisfacción |
 
-Todos estos mensajes se automatizan desde la agenda del taller. Ver [citas para concesionarias](/soluciones/concesionarias/citas) y [cómo recuperar clientes de taller](/blog/como-recuperar-clientes-taller-postventa).
+Todos estos mensajes se automatizan desde la agenda del taller.
+
+## 8. No conectar el taller con almacén
+
+Muchos atrasos que el cliente reclama al asesor nacen en un repuesto que nadie pidió. Cuando la orden de trabajo reserva el repuesto y muestra si está en la sede, en otra o por importar, el asesor da una fecha realista desde el inicio. La gerencia ve cuántas órdenes están detenidas por falta de piezas y cuáles se repiten, información que compras necesita para definir el stock mínimo.
+
+Lee también [cómo recuperar clientes de taller](/blog/como-recuperar-clientes-taller-postventa). El alcance de este trabajo está en la página para [concesionarias](/industrias/concesionarias/) y en la de [recepcionistas con IA](/servicios/recepcionistas-ia/).

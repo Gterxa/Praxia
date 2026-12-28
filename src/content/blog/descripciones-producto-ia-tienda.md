@@ -39,6 +39,7 @@ faq:
   - pregunta: "¿Sirve para tiendas de lujo?"
     respuesta: "Sí, siempre que la guía de marca esté bien hecha. En lujo, la revisión de una persona es todavía más importante."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Alfombras tejidas enrolladas en un taller con etiquetas de medidas"
 ---
 
@@ -71,7 +72,7 @@ Una ficha que vende suele tener este orden:
 
 ## El paso que no se salta: la revisión
 
-En el ejemplo de esta página, la IA escribió que una alfombra era de lana pura porque así venía en la planilla del proveedor. El dueño sabía que la base era de algodón. Ese tipo de error solo lo detecta alguien que conoce el producto. Por eso el flujo sano es: la IA redacta, una persona revisa y aprueba, y recién ahí se publica.
+Por ejemplo, la IA escribió que una alfombra era de lana pura porque así venía en la planilla del proveedor. El dueño sabía que la base era de algodón. Ese tipo de error solo lo detecta alguien que conoce el producto. Por eso el flujo sano es: la IA redacta, una persona revisa y aprueba, y recién ahí se publica.
 
 La revisión se vuelve más rápida con el tiempo, porque cada corrección mejora la guía y los datos que usa la IA en las siguientes fichas.
 
@@ -89,8 +90,14 @@ Una preocupación común es si Google castiga el contenido escrito con IA. Googl
 
 ## Del chat a la ficha
 
-Cuando la atención por chat y el contenido trabajan juntos, aparecen mejoras que nadie habría pensado. Si diez clientes preguntaron esta semana si una mochila entra en el avión, esa respuesta va a la ficha. Si muchos preguntan por el tamaño real de un producto, toca una foto con referencia. Lo explicamos en [fichas de producto, posts y comentarios al día](/soluciones/ecommerce/contenido).
+Cuando la atención por chat y el contenido trabajan juntos, aparecen mejoras que nadie habría pensado. Si diez clientes preguntaron esta semana si una mochila entra en el avión, esa respuesta va a la ficha. Si muchos preguntan por el tamaño real de un producto, toca una foto con referencia.
 
 ## Para empezar
 
 Elige diez productos que más preguntas generan en el chat y reescribe sus fichas con este método. Mide durante unas semanas si bajan las consultas sobre esos productos y las devoluciones por «no era lo que esperaba». Si funciona, extiende el método al resto del catálogo. Para el resto del contenido de tu tienda, lee [cómo publicar contenido sin community manager](/blog/publicar-contenido-tienda-sin-community-manager).
+
+## Con miles de productos y varios equipos
+
+A esa escala, la dificultad está en los datos: compras tiene la composición, almacén las medidas y marketing las fotos. Conviene una ficha maestra por producto de la que salgan la web, los marketplaces y los catálogos. La IA redacta a partir de ella y marca lo que falta en lugar de inventarlo. Un responsable por categoría aprueba, y cada cambio de composición actualiza todos los canales.
+
+Para verlo conectado con las demás áreas, revisa lo que construimos para [marcas que venden en línea](/industrias/ecommerce/) y el servicio de [ventas y marketing con IA](/servicios/ventas-marketing/).

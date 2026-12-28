@@ -39,6 +39,7 @@ faq:
   - pregunta: "¿Qué pasa con las devoluciones desde Estados Unidos?"
     respuesta: "Conviene definir antes si hay devolución física, cambio o crédito en tienda, y quién paga el envío de vuelta. Sin eso, cada caso se negocia y se vuelve caro."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Cojín de alpaca tejido sobre un sofá junto a una caja de envío internacional"
 ---
 
@@ -94,4 +95,10 @@ El calendario comercial de Estados Unidos no es el mismo que el de tu país. Tha
 
 ## Por dónde empezar
 
-Si ya vendes algo a Estados Unidos, revisa tus conversaciones de las últimas semanas con clientes de allá: a qué hora llegaron, en qué idioma y qué preguntaron. Esa lista te dice qué automatizar primero. Para ver cómo se resuelve la atención de preventa, mira [atención de preventa para tiendas online](/soluciones/ecommerce/atencion).
+Si ya vendes algo a Estados Unidos, revisa tus conversaciones de las últimas semanas con clientes de allá: a qué hora llegaron, en qué idioma y qué preguntaron. Esa lista te dice qué automatizar primero.
+
+## Operar el nuevo mercado como parte de la empresa
+
+Cuando las ventas afuera crecen, aparecen preguntas para varias áreas: qué stock se reserva para ese mercado, desde qué almacén sale, cómo se registran los impuestos y quién atiende las devoluciones. Vale la pena separar sus cifras desde el primer día para saber si deja margen después de envíos y aranceles. Los temas tributarios y aduaneros cambian con frecuencia, así que confírmalos con un especialista antes de fijar precios.
+
+Lo construimos a medida para [marcas que venden en línea](/industrias/ecommerce/), dentro de nuestro servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

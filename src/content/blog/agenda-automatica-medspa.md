@@ -92,4 +92,6 @@ Los medspas en ciudades con mucha población latina reciben reservas en español
 
 Para armar la agenda necesitamos tu lista de tratamientos con duración y profesional, las reglas de evaluación previa e intervalos que define tu equipo médico, tu ficha de salud y tus políticas de cancelación y adelantos. Después se prueba con tu recepción, que es quien mejor detecta cuando una regla no está bien puesta.
 
-Para ver el proceso completo de citas en wellness, mira [agenda, confirmaciones y lista de espera para spas](/soluciones/wellness/citas). Si te estás preguntando por el costo, lee [de qué depende el costo de una agenda online para medspa](/blog/cuanto-cuesta-agenda-online-medspa).
+Si te estás preguntando por el costo, lee [de qué depende el costo de una agenda online para medspa](/blog/cuanto-cuesta-agenda-online-medspa).
+
+Lo construimos a medida para [centros de bienestar con varias sedes](/industrias/wellness/), dentro de nuestro servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

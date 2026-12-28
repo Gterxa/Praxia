@@ -39,6 +39,7 @@ faq:
   - pregunta: "¿Tengo que salir en video?"
     respuesta: "No para empezar. Publicaciones de texto bien escritas funcionan. Si algún abogado se anima a grabar, se suma después."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Abogado revisando en el celular un borrador de publicación sobre contratos de alquiler"
 ---
 
@@ -83,7 +84,7 @@ Cada estudio tiene su propia lista, y se renueva sola con cada semana de consult
 
 No mires solo los «me gusta». Mira si llegan consultas que mencionan una publicación («vi lo de la garantía»), y si esas personas llegan mejor informadas a la primera reunión. Si la atención por WhatsApp pregunta cómo llegó cada persona, en pocos meses sabrás qué temas traen clientes.
 
-El proceso completo está en [contenido y reseñas para tu estudio](/soluciones/abogados/contenido). Y para que la presencia sea completa, lee [cómo conseguir reseñas para tu estudio](/blog/como-conseguir-resenas-estudio-abogados).
+Y para que la presencia sea completa, lee [cómo conseguir reseñas para tu estudio](/blog/como-conseguir-resenas-estudio-abogados).
 
 ## Lo que conviene evitar en las publicaciones
 
@@ -100,3 +101,9 @@ Una buena publicación trae mensajes. Si la atención por WhatsApp ya está func
 ## Formatos que un abogado puede sostener
 
 Un carrusel de cinco láminas con una pregunta y su respuesta, una foto del abogado con dos líneas de texto, un video corto respondiendo una duda frente a la cámara del celular. Cualquiera de los tres funciona si el contenido es claro. Elige el que tu equipo pueda repetir cada semana sin esfuerzo: la constancia vale más que la producción.
+
+## Un calendario para varias áreas y varios socios
+
+Con seis áreas de práctica, cada una quiere su espacio y ninguna tiene tiempo. Ayuda partir de una pregunta: qué materia quiere hacer crecer el estudio este semestre. Desde ahí se reparten los temas, cada uno con un abogado que revisa y un plazo para hacerlo. Un registro de lo publicado, con fecha y norma citada, permite actualizar o retirar una pieza cuando la ley cambia.
+
+Mira qué construimos para [estudios de abogados](/industrias/legal/) y cómo funciona nuestro servicio de [ventas y marketing con IA](/servicios/ventas-marketing/).

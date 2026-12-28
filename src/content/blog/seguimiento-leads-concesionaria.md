@@ -39,6 +39,7 @@ faq:
   - pregunta: "¿Necesito un CRM automotriz para hacer seguimiento?"
     respuesta: "Ayuda, pero no es obligatorio para empezar. Lo esencial es que cada lead tenga etapa, responsable y próxima fecha en un lugar que todos vean."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Vendedor de concesionaria haciendo una llamada de seguimiento junto a una pickup en el salón"
 ---
 
@@ -60,7 +61,7 @@ El problema no es que los vendedores no quieran hacer seguimiento. Es que, con d
 | Espera crédito | Saber si ya tiene respuesta y qué documentos faltan | Cuando el banco suele responder |
 | Compró en otro lado | Nada de venta; solo saber el motivo | Una vez |
 
-En el ejemplo de esta página, el mensaje después de la prueba de manejo descubre lo que frena al cliente: quiere saber cuánto le dan por su camioneta. Sin ese mensaje, el vendedor nunca se enteraba.
+El mensaje después de la prueba de manejo descubre lo que frena al cliente: quiere saber cuánto le dan por su camioneta. Sin ese mensaje, el vendedor nunca se enteraba.
 
 ## Lo que hace bueno un mensaje de seguimiento
 
@@ -82,4 +83,8 @@ Sin un tablero, el gerente pregunta en la reunión «¿cómo vas con tus cliente
 
 La automatización registra cada lead con su etapa y su vendedor, programa los mensajes de rutina según la etapa, los manda por WhatsApp y le avisa al vendedor cuando el cliente responde con interés. El vendedor no tiene que recordar a quién escribir: recibe la lista de quién está listo para una llamada.
 
-Detalle del servicio en [seguimiento para concesionarias](/soluciones/concesionarias/seguimiento). Para medir cuánto se pierde hoy, usa la [calculadora de leads sin seguimiento](/calculadoras/leads-sin-seguimiento-concesionaria), y para ver los errores más comunes, lee [errores en el seguimiento de leads de autos](/blog/errores-seguimiento-leads-autos).
+## Una definición común de cada etapa para todas las sedes
+
+Si para un local «cotizado» significa enviar un precio y para otro haber evaluado el crédito, el embudo del grupo no se puede sumar. Conviene escribir qué debe cumplirse para pasar de etapa y aplicarlo igual en todas partes. Con eso, la gerencia proyecta ventas con más criterio, compras decide qué modelos pedir y finanzas anticipa los desembolsos de los bancos.
+
+Para seguir, lee [errores en el seguimiento de leads de autos](/blog/errores-seguimiento-leads-autos). El alcance de este trabajo está en la página para [concesionarias](/industrias/concesionarias/) y en la de [CRM a medida](/servicios/crm-medida/).

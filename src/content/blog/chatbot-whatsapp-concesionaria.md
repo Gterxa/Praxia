@@ -42,6 +42,7 @@ faq:
   - pregunta: "¿El chatbot puede mandar fotos y videos de los autos?"
     respuesta: "Sí, si están cargados en el inventario. Un video corto del interior suele convencer más que diez fotos."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Celular mostrando una conversación de WhatsApp sobre un sedán híbrido frente al salón de una concesionaria"
 ---
 
@@ -78,7 +79,7 @@ Obligar a todos a pasar por «Presiona 1 para ventas, 2 para taller» funciona p
 - **Negociar.** Descuentos, bonos y condiciones especiales los decide un vendedor.
 - **Aprobar crédito.** Puede explicar los pasos y pedir documentos, no decir que está aprobado.
 - **Tasar en firme.** Puede dar una estimación si así lo decides, pero la tasación final la hace el tasador viendo el auto.
-- **Prometer plazos que no controla.** Si la entrega depende de fábrica, lo confirma el vendedor, como en el ejemplo de esta página.
+- **Prometer plazos que no controla.** Si la entrega depende de fábrica, lo confirma el vendedor.
 
 ## Lo que gana tu equipo
 
@@ -95,4 +96,8 @@ El gerente ve cuántas consultas entraron, de qué canal y cuántas terminaron e
 - ¿Qué pasa cuando el cliente pide hablar con un vendedor fuera de horario?
 - ¿De quién son las conversaciones y los datos?
 
-Para entender qué mueve el precio, lee [cuánto cuesta un chatbot para concesionaria](/blog/cuanto-cuesta-chatbot-concesionaria), y si estás dudando entre botones e IA, revisa la [comparativa entre chatbot de botones e IA](/comparativas/chatbot-botones-vs-ia-concesionaria). El servicio completo está en [atención para concesionarias](/soluciones/concesionarias/atencion).
+## En un grupo con varias marcas o empresas
+
+El cliente escribe por un auto y no sabe que la marca pertenece a una razón social y el taller a otra. El asistente debe entenderlo y derivar bien, con el inventario y las políticas de cada empresa. Conviene que el cliente tenga una ficha única en el grupo: quien compró en una marca y hace servicio en otra es el mismo, y tratarlo como desconocido desperdicia una relación.
+
+Te puede servir [cuánto cuesta un chatbot para concesionaria](/blog/cuanto-cuesta-chatbot-concesionaria). Para verlo conectado con las demás áreas, revisa lo que construimos para [concesionarias](/industrias/concesionarias/) y el servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

@@ -79,7 +79,7 @@ Este es el punto que más separa un CRM útil de una agenda de contactos. Cada i
 
 ### Avisar cuando alguien vuelve
 
-Cuando un interesado que llevaba semanas en silencio responde, el asesor tiene que enterarse en el momento, con el historial a la vista. Es justo lo que pasa en el ejemplo de esta página: la clienta vuelve un año después y se le atiende como si fuera ayer.
+Cuando un interesado que llevaba semanas en silencio responde, el asesor tiene que enterarse en el momento, con el historial a la vista. Por ejemplo, una clienta vuelve un año después y se le atiende como si fuera ayer.
 
 ### Mostrar el embudo al gerente
 
@@ -89,7 +89,7 @@ Cuántos leads entraron, cuántos tuvieron respuesta, cuántos visitaron, cuánt
 
 Un CRM conectado a WhatsApp ordena la información. Si además tiene una IA que contesta la primera consulta y hace el seguimiento de rutina, el asesor se libera de la parte repetitiva. La IA responde «¿sigue disponible?» a las once de la noche, pregunta lo que busca el interesado, lo registra y agenda la visita. El asesor entra cuando hay que mostrar, negociar o cerrar.
 
-Esa combinación es lo que armamos en Praxia para inmobiliarias: la [atención de leads](/soluciones/inmobiliarias/atencion) y el [seguimiento de compradores](/soluciones/inmobiliarias/seguimiento) trabajando sobre el registro de tu inmobiliaria.
+Esa combinación es lo que armamos en Praxia para inmobiliarias: la atención de leads y el seguimiento de compradores trabajando sobre el registro de tu inmobiliaria.
 
 ## Cómo saber si te conviene ahora
 
@@ -103,4 +103,4 @@ Te conviene si se cumplen al menos dos de estas:
 
 Si manejas pocas propiedades y contestas todo tú en minutos, todavía no lo necesitas. Primero conviene crecer la cartera.
 
-Si quieres comparar con lo que tienes hoy, lee [CRM inmobiliario vs Excel](/comparativas/crm-inmobiliario-vs-excel), y para entender de qué depende la inversión, revisa [cuánto cuesta un CRM inmobiliario](/blog/cuanto-cuesta-crm-inmobiliario).
+Para seguir, lee [cuánto cuesta un CRM inmobiliario](/blog/cuanto-cuesta-crm-inmobiliario). El alcance de este trabajo está en la página para [inmobiliarias](/industrias/inmobiliarias/) y en la de [recepcionistas con IA](/servicios/recepcionistas-ia/).

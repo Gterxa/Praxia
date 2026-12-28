@@ -39,6 +39,7 @@ faq:
   - pregunta: "¿Qué hago si ya cometí varios de estos errores?"
     respuesta: "Se corrigen. Lo más urgente es conectar los datos reales y abrir la salida a una persona; el tono se ajusta después."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Sartén de hierro sobre una mesa de cocina junto a una caja abierta de envío"
 ---
 
@@ -64,7 +65,7 @@ Hay clientes que necesitan hablar con alguien: un reclamo, un pedido especial, u
 
 ## 4. Atender reclamos con textos automáticos
 
-En el ejemplo de esta página, una clienta molesta recibe una disculpa, se le piden solo los datos indispensables y su caso pasa como prioritario a una persona. Lo contrario, responder un reclamo con un texto genérico de «revisa nuestra política de cambios», convierte una molestia en una mala reseña.
+Lo correcto: una clienta molesta recibe una disculpa, se le piden solo los datos indispensables y su caso pasa como prioritario a una persona. Lo contrario, responder un reclamo con un texto genérico de «revisa nuestra política de cambios», convierte una molestia en una mala reseña.
 
 **Cómo evitarlo:** detectar el tono del mensaje y derivar los reclamos de inmediato.
 
@@ -103,3 +104,9 @@ Muchas tiendas quieren encender en el mismo mes la preventa, el seguimiento de p
 | Métricas vacías | Decisiones a ciegas | Medir ventas y tiempos |
 
 Si estás empezando, lee [automatización de WhatsApp para tiendas online](/blog/automatizacion-whatsapp-tienda-online) y el [checklist antes de automatizar tu tienda](/blog/checklist-antes-automatizar-tienda-online).
+
+## 8. Dejar afuera a almacén y despacho
+
+La atención puede responder en segundos y aun así fallar, si el pedido sigue detenido y nadie en almacén lo sabe. En una marca con varias áreas, cada incidencia debería abrir una tarea en el equipo que puede resolverla y volver con una respuesta. Revisen juntos, una vez por semana, los motivos de contacto más frecuentes. Buena parte se elimina corrigiendo la operación y no respondiendo mejor.
+
+Praxia construye este proceso para [marcas que venden en línea](/industrias/ecommerce/): revisa el servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

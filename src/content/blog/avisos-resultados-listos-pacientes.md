@@ -39,6 +39,7 @@ faq:
   - pregunta: "¿Se puede avisar también al médico que pidió el examen?"
     respuesta: "Sí, si tu clínica lo hace hoy por otro medio, el aviso puede llegarle también para que lo tenga presente."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Paciente revisando en su laptop el portal de resultados de un laboratorio clínico"
 ---
 
@@ -76,7 +77,7 @@ Es inevitable: apenas el paciente ve el aviso, o apenas abre el resultado, pregu
 
 ## Lo que gana tu clínica
 
-Menos llamadas a recepción, pacientes que recogen sus resultados antes y más consultas de seguimiento, porque el aviso ofrece la cita en el momento en que el paciente más la necesita. Todo eso sin que un resultado viaje por un chat. Es parte de los [documentos de la clínica](/soluciones/clinicas/documentos), junto con las [indicaciones antes de un procedimiento](/blog/como-preparar-pacientes-antes-procedimiento).
+Menos llamadas a recepción, pacientes que recogen sus resultados antes y más consultas de seguimiento, porque el aviso ofrece la cita en el momento en que el paciente más la necesita. Todo eso sin que un resultado viaje por un chat.
 
 ## Un detalle que importa
 
@@ -85,3 +86,9 @@ Revisa que el número de teléfono registrado sea el del paciente o el que él a
 ## Cuando el resultado tarda más de lo esperado
 
 Si un examen se demora más de lo habitual (porque se envió a un laboratorio externo o necesita una segunda lectura), un mensaje que avise la nueva fecha evita llamadas y ansiedad. El paciente no necesita saber por qué se demora: necesita saber cuándo estará y que nadie se olvidó de su examen.
+
+## El aviso depende de que laboratorio y admisión compartan el estado
+
+En una clínica con laboratorio, imágenes y varias sedes, el resultado pasa por toma de muestra, proceso, validación y entrega. El aviso debe salir solo cuando el profesional validó, y admisión debería ver en qué paso está cada orden para contestar sin llamar al laboratorio. La gerencia puede medir cuántos días toma cada tipo de examen por sede y encontrar dónde se acumula la demora.
+
+Para seguir, lee las [indicaciones antes de un procedimiento](/blog/como-preparar-pacientes-antes-procedimiento). Mira qué construimos para [clínicas privadas](/industrias/clinicas/) y cómo funciona nuestro servicio de [automatización del trabajo administrativo](/servicios/automatizacion-back-office/).

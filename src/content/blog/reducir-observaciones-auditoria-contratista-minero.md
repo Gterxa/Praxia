@@ -34,6 +34,7 @@ faq:
   - pregunta: "¿Sirve hacer una auditoría interna?"
     respuesta: "Sí, y es lo que más reduce observaciones. Una revisión interna con la misma lista que usa la mina te muestra los huecos antes de que lleguen."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Auditor de seguridad con casco blanco revisando una carpeta junto a un supervisor de contratista en una oficina de mina"
 ---
 
@@ -75,4 +76,8 @@ Si tus ATS e IPERC se llenan completos y se archivan el mismo día, desaparece u
 
 Un sistema que guarda cada documento en su lugar, avisa antes de cada vencimiento y genera en minutos el paquete que pide el auditor (por trabajador, por puesto o por periodo) convierte la auditoría en un trámite. Tu equipo de seguridad llega preparado y puede concentrarse en lo que de verdad importa: las condiciones en campo.
 
-Usa el [checklist de auditoría de seguridad para contratistas](/blog/checklist-auditoria-seguridad-contratista-minero) para tu revisión interna, o revisa [documentación de seguridad](/soluciones/mineria/documentos).
+## Medir las observaciones como cualquier otro indicador
+
+La gerencia suele enterarse de las auditorías por el informe final. Sirve más seguir tres números por unidad: observaciones abiertas, días que llevan sin levantarse y cuántas son repetidas. Una observación repetida dice que se corrigió el papel y no la causa. Con el historial de todas las operaciones se decide qué procedimiento cambiar a nivel de empresa y qué supervisor necesita apoyo.
+
+Para seguir, lee el [checklist de auditoría de seguridad para contratistas](/blog/checklist-auditoria-seguridad-contratista-minero). Praxia construye este proceso para [contratistas mineras](/industrias/mineria/): revisa el servicio de [automatización del trabajo administrativo](/servicios/automatizacion-back-office/).

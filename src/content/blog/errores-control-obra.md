@@ -83,4 +83,4 @@ Si tu forma de saber qué pasa es llamar a cada residente, te enteras tarde y so
 | Subcontratistas sin control | Atrasos en cadena | Asistencia y avance registrados |
 | Llamadas | Información tardía | Resumen diario |
 
-Revisa el proceso completo en [parte diario y avance para constructoras](/soluciones/constructoras/reportes).
+Praxia construye este proceso para [constructoras](/industrias/constructoras/): revisa el servicio de [integración de sistemas](/servicios/integracion-sistemas/).

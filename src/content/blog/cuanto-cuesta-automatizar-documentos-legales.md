@@ -81,9 +81,7 @@ Si una propuesta promete «automatizar todos tus documentos» sin listar cuáles
 
 ## Por etapas
 
-Para la mayoría de estudios conviene una primera etapa con los documentos más repetidos. En pocas semanas se nota el cambio en las horas del equipo, y lo que se aprende sirve para sumar el resto. En Praxia te damos tres caminos en el diagnóstico (completo, recomendado y el que entra en tu presupuesto) con lo que incluye cada uno y en cuánto tiempo se recupera. Y seguimos contigo después de entregar, porque las plantillas cambian con el tiempo.
-
-El proceso completo está en [documentos legales desde tu plantilla, revisados por un abogado](/soluciones/abogados/documentos). Si te preguntas si vale la pena frente a seguir con tus modelos de Word, lee [plantillas de Word o automatización](/comparativas/plantillas-word-vs-automatizacion-documentos).
+Para la mayoría de estudios conviene una primera etapa con los documentos más repetidos. En pocas semanas se nota el cambio en las horas del equipo, y lo que se aprende sirve para sumar el resto. La propuesta va por escrito, con alcance cerrado y un precio fijo desglosado. Al pago total eres dueño del código y de los datos, sin cobro por usuario. Durante los primeros 30 días en operación corregimos sin cobro adicional lo que no funcione como se entregó, y lo nuevo se cotiza aparte.
 
 ## Un costo escondido que se reduce
 
@@ -98,3 +96,5 @@ Hay un beneficio que no aparece en ninguna propuesta: el tiempo que el estudio p
 - ¿Por qué canal llegan hoy los datos de los clientes?
 
 Con esas respuestas, cualquier propuesta se vuelve comparable, y el diagnóstico es mucho más corto. Si alguna pregunta no tiene respuesta, ya encontraste algo para ordenar, automatices o no.
+
+El alcance de este trabajo está en la página para [estudios de abogados](/industrias/legal/) y en la de [automatización del trabajo administrativo](/servicios/automatizacion-back-office/).

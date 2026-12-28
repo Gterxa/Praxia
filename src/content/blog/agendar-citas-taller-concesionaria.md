@@ -39,6 +39,7 @@ faq:
   - pregunta: "¿Puede recordar el próximo mantenimiento meses después?"
     respuesta: "Sí, según el tiempo o el kilometraje estimado. Es una de las tareas que más clientes devuelve al taller."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Recepción de taller de concesionaria con un asesor de servicio recibiendo un auto temprano en la mañana"
 ---
 
@@ -77,7 +78,7 @@ Un taller no tiene «horas libres» como una agenda personal: tiene puestos, té
 
 ## El mensaje que más clientes trae de vuelta
 
-El ejemplo de esta página empieza con la concesionaria escribiendo primero: «tu auto ya pasó los 30,000 km». Ese recordatorio, enviado en el momento correcto, es lo que hace que el cliente no se olvide ni busque otro taller. Muchos clientes no saben qué servicio les toca; si se lo dices tú, se lo haces fácil.
+Funciona mejor cuando la concesionaria escribe primero: «tu auto ya pasó los 30,000 km». Ese recordatorio, enviado en el momento correcto, es lo que hace que el cliente no se olvide ni busque otro taller. Muchos clientes no saben qué servicio les toca; si se lo dices tú, se lo haces fácil.
 
 ## Lo que se mide
 
@@ -86,4 +87,10 @@ El ejemplo de esta página empieza con la concesionaria escribiendo primero: «t
 - Clientes que no volvieron a su servicio siguiente.
 - Tiempo entre la recepción y el aviso de auto listo.
 
-Para la agenda del salón y del taller juntos, revisa [citas para concesionarias](/soluciones/concesionarias/citas). Si te preocupan los clientes que dejan de venir, lee [cómo recuperar clientes de taller](/blog/como-recuperar-clientes-taller-postventa) y los [errores más comunes en postventa](/blog/errores-postventa-taller).
+Si te preocupan los clientes que dejan de venir, lee [cómo recuperar clientes de taller](/blog/como-recuperar-clientes-taller-postventa) y los [errores más comunes en postventa](/blog/errores-postventa-taller).
+
+## La cita como punto de partida para repuestos
+
+En un grupo con varias sedes, una cita confirmada debería avisar a almacén qué repuestos necesita ese servicio. Si falta uno, se puede traer de otra sede antes de que llegue el cliente. También permite repartir la carga: cuando un taller está lleno y otro tiene elevadores libres, se ofrece la segunda opción al agendar. La gerencia compara así la ocupación real de cada local y no solo sus ventas.
+
+Para verlo conectado con las demás áreas, revisa lo que construimos para [concesionarias](/industrias/concesionarias/) y el servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

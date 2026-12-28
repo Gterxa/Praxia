@@ -34,6 +34,7 @@ faq:
   - pregunta: "¿Qué hago si el cliente no aprueba?"
     respuesta: "Pregunta qué partida le genera dudas, resuélvela con el residente y pide aprobar el resto mientras tanto."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Clienta revisando en su celular fotos de un techo recién vaciado mientras sostiene una hoja de valorización"
 ---
 
@@ -84,3 +85,9 @@ Se aprueba la valorización y la factura sale días después porque nadie avisó
 | Seguimiento | Fecha de aprobación pedida y recordatorio de pago |
 
 Lee [cómo cobrar las valorizaciones de obra a tiempo](/blog/cobrar-valorizaciones-obra-tiempo) o revisa [qué hace un sistema de valorizaciones de obra](/blog/sistema-valorizaciones-obra).
+
+## Dónde se cruza la valorización con otras áreas
+
+Muchos retrasos nacen fuera de la oficina técnica. Un adicional ejecutado que legal todavía no formalizó, un certificado de calidad que nadie adjuntó o una factura emitida con el concepto equivocado detienen el cobro igual que un metrado mal hecho. Sirve una lista de requisitos por contrato, con el área responsable de cada uno, revisada una semana antes del corte y no el mismo día.
+
+Mira qué construimos para [constructoras](/industrias/constructoras/) y cómo funciona nuestro servicio de [CRM a medida](/servicios/crm-medida/).

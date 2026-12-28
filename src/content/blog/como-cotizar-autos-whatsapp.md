@@ -42,6 +42,7 @@ faq:
   - pregunta: "¿La IA puede armar cotizaciones?"
     respuesta: "Puede armar la cotización con los precios de lista y las condiciones que tú cargas. Descuentos especiales y condiciones fuera de lo estándar los aprueba un vendedor."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Celular con una cotización de auto en PDF abierta sobre el escritorio de un vendedor"
 ---
 
@@ -67,7 +68,7 @@ Una cotización que responde exactamente a lo que pidió el cliente se destaca s
 
 ## Antes de cotizar, dos preguntas
 
-En el ejemplo de esta página, antes de mandar la cotización se pregunta forma de pago y color. Esas dos respuestas convierten una lista de precios en una propuesta. Si el cliente va a financiar, la cotización lleva la simulación; si paga al contado, no tiene sentido mandarla con cuotas.
+Por ejemplo, antes de mandar la cotización se pregunta forma de pago y color. Esas dos respuestas convierten una lista de precios en una propuesta. Si el cliente va a financiar, la cotización lleva la simulación; si paga al contado, no tiene sentido mandarla con cuotas.
 
 ## Texto y PDF
 
@@ -82,7 +83,7 @@ La cotización enviada no es el final, es el inicio del seguimiento:
 3. **Antes de que venza:** avisar que la vigencia termina, si es real.
 4. **Si llega algo nuevo:** el color que quería, una unidad con entrega inmediata.
 
-Cada cotización enviada debe quedar registrada con su fecha y su próximo contacto. Ahí es donde se recuperan las ventas que hoy se pierden. Ver [seguimiento para concesionarias](/soluciones/concesionarias/seguimiento).
+Cada cotización enviada debe quedar registrada con su fecha y su próximo contacto. Ahí es donde se recuperan las ventas que hoy se pierden.
 
 ## Lo que no conviene hacer
 
@@ -94,3 +95,9 @@ Cada cotización enviada debe quedar registrada con su fecha y su próximo conta
 ## Cómo se automatiza
 
 La IA pregunta forma de pago y preferencias, arma la cotización con los precios y condiciones vigentes que tú cargas, la envía con el resumen y propone la prueba de manejo. La cotización queda registrada y el seguimiento se programa solo. Los descuentos y condiciones especiales los decide el vendedor. Si muchas cotizaciones se te enfrían, lee los [errores en el seguimiento de leads de autos](/blog/errores-seguimiento-leads-autos).
+
+## La cotización que respeta las reglas del grupo
+
+Con varias sedes, el mismo auto puede cotizarse con tres descuentos distintos. Ayuda que la cotización tome el precio vigente, el bono de la marca y los accesorios desde una sola fuente, y que un descuento mayor al permitido pida aprobación. Todas quedan registradas con vendedor, modelo y resultado. La gerencia puede revisar cuánto margen se cede por sede y si ese descuento de verdad ayudó a cerrar.
+
+Mira qué construimos para [concesionarias](/industrias/concesionarias/) y cómo funciona nuestro servicio de [CRM a medida](/servicios/crm-medida/).

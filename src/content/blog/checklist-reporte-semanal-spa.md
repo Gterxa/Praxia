@@ -39,6 +39,7 @@ faq:
   - pregunta: "¿Puedo armarlo yo con una hoja de cálculo?"
     respuesta: "Puedes, pero si depende de copiar datos cada lunes, se deja de hacer. Lo ideal es que se arme solo desde la agenda y la caja."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Taza de té y una libreta con anotaciones junto a un celular con el resumen semanal de un spa"
 ---
 
@@ -71,7 +72,7 @@ El reporte semanal de un spa sirve si se lee en cinco minutos y termina en decis
 - [ ] **Clientas habituales que no volvieron** en el tiempo que suelen tardar.
 - [ ] **Primeras visitas** de la semana, para el seguimiento.
 
-Estas listas son las que más plata recuperan. Cada una es un grupo de clientas a las que conviene escribir esta semana, como en el ejemplo de esta página.
+Estas listas son las que más plata recuperan. Cada una es un grupo de clientas a las que conviene escribir esta semana.
 
 ## Clientas
 
@@ -126,4 +127,10 @@ No todo es corregir. Si una terapeuta llenó su agenda con clientas que volviero
 
 ## Cómo se arma
 
-Las cifras salen de tu agenda, tu caja, tu registro de paquetes y tus reseñas. Con esas fuentes conectadas, el reporte se arma solo y llega cada lunes a tu WhatsApp, con las listas de acción listas para usar. Para ver el proceso completo, mira [el reporte semanal de tu spa](/soluciones/wellness/reportes), y para el detalle de la ocupación, [cómo medir la ocupación de las cabinas](/blog/medir-ocupacion-cabinas-spa).
+Las cifras salen de tu agenda, tu caja, tu registro de paquetes y tus reseñas. Con esas fuentes conectadas, el reporte se arma solo y llega cada lunes a tu WhatsApp, con las listas de acción listas para usar.
+
+## Comparar sedes sin castigar a la más nueva
+
+Un local recién abierto siempre pierde contra uno con años. Conviene comparar cada sede contra su propio historial y contra locales de edad parecida. Mira juntos ocupación, venta por hora de cabina, consumo de productos y clientas nuevas que regresan. Si una sede vende bien y gasta el doble en insumos, el problema está en cabina. Ese cruce solo aparece cuando agenda, caja y almacén se leen juntos.
+
+Para seguir, lee [cómo medir la ocupación de las cabinas](/blog/medir-ocupacion-cabinas-spa). Mira qué construimos para [centros de bienestar con varias sedes](/industrias/wellness/) y cómo funciona nuestro servicio de [integración de sistemas](/servicios/integracion-sistemas/).

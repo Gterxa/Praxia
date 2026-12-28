@@ -39,6 +39,7 @@ faq:
   - pregunta: "¿Las preguntas cambian según la temporada?"
     respuesta: "Sí. En fechas de regalos sube la pregunta del plazo y el envoltorio. Conviene revisar las respuestas antes de cada temporada."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Lámpara colgante de ratán encendida sobre una mesa de comedor de madera"
 ---
 
@@ -82,11 +83,11 @@ Estas conversaciones pasan a tu equipo con el contexto, para que nadie le haga r
 
 ## La pregunta frecuente es una ficha incompleta
 
-Si muchos clientes preguntan si la lámpara trae el foco, como en el ejemplo de esta página, la ficha debería decirlo. Cada pregunta repetida es una pista de algo que falta en la tienda. Corregirlo baja las consultas y las devoluciones por compras equivocadas. Lo desarrollamos en [cómo escribir descripciones de producto con IA](/blog/descripciones-producto-ia-tienda).
+Si muchos clientes preguntan si la lámpara trae el foco, la ficha debería decirlo. Cada pregunta repetida es una pista de algo que falta en la tienda. Corregirlo baja las consultas y las devoluciones por compras equivocadas. Lo desarrollamos en [cómo escribir descripciones de producto con IA](/blog/descripciones-producto-ia-tienda).
 
 ## Cómo responder bien, no solo rápido
 
-Una respuesta correcta no siempre vende. Las respuestas que mejor funcionan en preventa tienen tres partes: contestan exactamente lo que se preguntó, agregan el dato que el cliente va a necesitar después (si preguntó por talla, quizás quiere saber del cambio) y terminan con un siguiente paso concreto, como el enlace directo al producto en la variante correcta. En el ejemplo de esta página, la respuesta sobre el tamaño de la lámpara suma una sugerencia que termina en una compra de dos unidades.
+Una respuesta correcta no siempre vende. Las respuestas que mejor funcionan en preventa tienen tres partes: contestan exactamente lo que se preguntó, agregan el dato que el cliente va a necesitar después (si preguntó por talla, quizás quiere saber del cambio) y terminan con un siguiente paso concreto, como el enlace directo al producto en la variante correcta. Por ejemplo, la respuesta sobre el tamaño de la lámpara suma una sugerencia que termina en una compra de dos unidades.
 
 ## Lo que no conviene responder solo
 
@@ -98,4 +99,10 @@ En fechas de regalos sube la pregunta del plazo de envío y el envoltorio; en la
 
 ## Para seguir
 
-Con la lista armada, el siguiente paso es que esas respuestas lleguen en minutos y a cualquier hora. Lo explicamos en [atención de preventa para tiendas online](/soluciones/ecommerce/atencion) y en [cómo responder DMs de Instagram fuera de horario](/blog/responder-dms-instagram-fuera-horario).
+Con la lista armada, el siguiente paso es que esas respuestas lleguen en minutos y a cualquier hora.
+
+## Quién mantiene cada respuesta
+
+En una marca con varios equipos, la respuesta sobre materiales la conoce producto; la del envío, logística; la de cuotas, finanzas. Asigna a cada tema un responsable y una fecha de revisión. Cuando logística cambia de courier, actualiza un solo lugar y la web, el chat y las tiendas responden lo mismo. La gerencia puede ver qué pregunta creció este mes, muchas veces la primera señal de un problema.
+
+Para seguir, lee [cómo responder DMs de Instagram fuera de horario](/blog/responder-dms-instagram-fuera-horario). Lo construimos a medida para [marcas que venden en línea](/industrias/ecommerce/), dentro de nuestro servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

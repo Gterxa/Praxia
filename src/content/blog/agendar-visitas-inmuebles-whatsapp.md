@@ -42,6 +42,7 @@ faq:
   - pregunta: "¿Qué pasa si el asesor se enferma o tiene una emergencia?"
     respuesta: "Se marca su ausencia y las visitas de ese día se reasignan a otro asesor o se reprograman con un mensaje al interesado."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Interesados conversando con una asesora frente a la puerta de una casa en venta"
 ---
 
@@ -81,7 +82,7 @@ Si el interesado no contesta, el asesor recibe un aviso y decide: va igual, llam
 
 La visita no termina cuando el interesado se va. Un mensaje unas horas después preguntando qué le pareció abre dos caminos: si le gustó, el asesor sabe que hay que avanzar; si no, el interesado dice qué le faltó y eso permite ofrecerle otra propiedad esa misma semana.
 
-Esa información alimenta el [seguimiento de compradores](/soluciones/inmobiliarias/seguimiento) y el [reporte de tu inmobiliaria](/soluciones/inmobiliarias/reportes).
+Esa información alimenta el seguimiento de compradores y el reporte de tu inmobiliaria.
 
 ## Qué necesitas para empezar
 
@@ -90,4 +91,10 @@ Esa información alimenta el [seguimiento de compradores](/soluciones/inmobiliar
 - Un número de WhatsApp de la inmobiliaria.
 - Las zonas que cubre cada asesor.
 
-Con eso armamos la agenda, la probamos con visitas reales y la encendemos cuando tu equipo se siente cómodo. La página de [agenda de visitas para inmobiliarias](/soluciones/inmobiliarias/citas) tiene el detalle del servicio.
+Con eso armamos la agenda, la probamos con visitas reales y la encendemos cuando tu equipo se siente cómodo.
+
+## Con varios proyectos y varias salas de venta
+
+En una inmobiliaria con varios proyectos, la visita se reserva contra tres agendas: la del asesor, la de la sala de ventas y la del departamento piloto. Si falta una, dos familias llegan a la misma hora. Ayuda que la gerencia vea también qué pasa después: visitas por proyecto, separaciones por cada diez visitas y proyectos con mucha demanda y pocos espacios. Ese dato decide dónde reforzar el equipo.
+
+Praxia construye este proceso para [inmobiliarias](/industrias/inmobiliarias/): revisa el servicio de [CRM a medida](/servicios/crm-medida/).

@@ -42,6 +42,7 @@ faq:
   - pregunta: "¿Puede tratar de usted?"
     respuesta: "Sí. El trato, el saludo y la firma se definen contigo. Muchas marcas de lujo prefieren el usted y así queda configurado."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Aretes de perla sobre un estuche de terciopelo con un celular mostrando mensajes de Instagram"
 ---
 
@@ -98,4 +99,10 @@ Con esas cuatro respuestas sabes si el asistente suma o resta. Si la última no 
 
 El asistente necesita conocer el catálogo con sus detalles (materiales, quilates, medidas, cuidados), tus reglas de envío y cambios, y quién de tu equipo recibe cada tipo de conversación. La primera versión se prueba con conversaciones reales de tu cuenta, y la asesora que más conoce a tus clientas es quien da el visto bueno.
 
-Si tu marca también vende en tienda o por cita, sigue con [citas de showroom y videollamada](/soluciones/ecommerce/citas). Y si te preocupa el trato, lee los [errores más comunes de una tienda de lujo en WhatsApp](/blog/errores-tienda-lujo-whatsapp).
+Y si te preocupa el trato, lee los [errores más comunes de una tienda de lujo en WhatsApp](/blog/errores-tienda-lujo-whatsapp).
+
+## Conectar la conversación con el stock de cada boutique
+
+En una marca con varias tiendas, la pregunta «¿lo tienen?» lleva otra escondida: dónde. El asistente debería ver el stock por boutique y en línea, y ofrecer una reserva en la más cercana. La asesora de ese local recibe la conversación con la pieza y la talla. La gerencia ve cuántas ventas de tienda empezaron en Instagram, un dato que normalmente se pierde entre dos equipos.
+
+Para verlo conectado con las demás áreas, revisa lo que construimos para [marcas que venden en línea](/industrias/ecommerce/) y el servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

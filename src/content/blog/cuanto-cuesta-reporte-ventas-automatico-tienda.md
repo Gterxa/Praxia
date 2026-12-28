@@ -42,6 +42,7 @@ faq:
   - pregunta: "¿Quién lo arregla si un dato deja de llegar?"
     respuesta: "Eso tiene que estar en el acuerdo de mantenimiento: quién revisa, en cuánto tiempo y cómo te avisan."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Zapatillas blancas en una caja junto a una laptop con un gráfico de ventas"
 ---
 
@@ -93,4 +94,10 @@ Muchas tiendas descubren al armar el reporte que sus datos no están ordenados: 
 
 El error más común es diseñar el reporte desde los datos disponibles y no desde las decisiones. Antes de cotizar, haz una lista de las tres o cuatro decisiones que tomas cada semana: qué reponer, qué anuncio subir o bajar, qué producto empujar, a quién pagarle primero. El reporte tiene que responder esas preguntas en menos de un minuto. Todo lo demás es adorno.
 
-Para ver cómo se arma en la práctica, lee [cómo armar un reporte diario de ventas](/blog/reporte-diario-ventas-tienda-online). Y para el proceso completo de reportes en ecommerce, mira [el reporte diario de tu tienda online](/soluciones/ecommerce/reportes).
+Para ver cómo se arma en la práctica, lee [cómo armar un reporte diario de ventas](/blog/reporte-diario-ventas-tienda-online).
+
+## Un reporte para cada área, con las mismas cifras
+
+En una marca mediana, marketing mira ventas brutas, finanzas ventas cobradas y operaciones pedidos despachados. Las reuniones se van en discutir cuál es la correcta. La parte más valiosa del proyecto es acordar esas definiciones una vez y que todos los reportes salgan de la misma base. Inclúyelo en el alcance como un entregable, porque define la calidad de todo lo que venga después.
+
+Para verlo conectado con las demás áreas, revisa lo que construimos para [marcas que venden en línea](/industrias/ecommerce/) y el servicio de [integración de sistemas](/servicios/integracion-sistemas/).

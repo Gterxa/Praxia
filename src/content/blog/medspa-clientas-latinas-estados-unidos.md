@@ -41,6 +41,7 @@ faq:
   - pregunta: "¿Hay temas culturales que considerar?"
     respuesta: "La confianza y el trato cercano pesan mucho. Explicar con calma, dar tiempo para preguntar y no presionar suele funcionar mejor que la venta directa."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Sala de espera de un medspa con revistas en español e inglés y plantas tropicales"
 ---
 
@@ -79,7 +80,7 @@ En medicina estética, la clienta latina que llega por primera vez suele tener m
 
 ## La recomendación
 
-En el ejemplo de esta página, la clienta llega porque su prima le recomendó el medspa. En la comunidad latina, esa recomendación pesa mucho. Conviene preguntar a cada clienta nueva cómo llegó, agradecer a quien la recomendó y cuidar especialmente a las clientas que más recomiendan. Si tienes un programa de referidos, que respete las reglas de publicidad en salud de tu estado.
+Por ejemplo, una clienta llega porque su prima le recomendó el medspa. En la comunidad latina, esa recomendación pesa mucho. Conviene preguntar a cada clienta nueva cómo llegó, agradecer a quien la recomendó y cuidar especialmente a las clientas que más recomiendan. Si tienes un programa de referidos, que respete las reglas de publicidad en salud de tu estado.
 
 ## Horarios y fechas
 
@@ -95,4 +96,10 @@ Las clientas latinas, como cualquier paciente, confían sus datos de salud al me
 
 ## Por dónde empezar
 
-Revisa tus conversaciones del último mes: cuántas fueron en español, cuántas mezclaron idiomas y a qué hora llegaron. Después, lista tus documentos clínicos y verifica cuáles existen en español. Con eso sabes qué falta. Para el proceso de atención, mira [consultas de spa respondidas a cualquier hora](/soluciones/wellness/atencion), y para la agenda, [agenda automática para un medspa](/blog/agenda-automatica-medspa).
+Revisa tus conversaciones del último mes: cuántas fueron en español, cuántas mezclaron idiomas y a qué hora llegaron. Después, lista tus documentos clínicos y verifica cuáles existen en español. Con eso sabes qué falta.
+
+## Para una empresa con locales en varias ciudades
+
+La comunidad latina de Miami, Houston o Nueva York no habla igual ni busca lo mismo. Es útil mantener una base común aprobada y permitir ajustes por local en tono, horarios y fechas. Las reglas sobre quién puede realizar cada tratamiento y cómo se anuncia cambian según el estado, así que la dirección médica y legal deben validar los textos de cada uno antes de publicarlos.
+
+Te puede servir [agenda automática para un medspa](/blog/agenda-automatica-medspa). Mira qué construimos para [centros de bienestar con varias sedes](/industrias/wellness/) y cómo funciona nuestro servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

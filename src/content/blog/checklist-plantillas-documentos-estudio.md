@@ -39,6 +39,7 @@ faq:
   - pregunta: "¿Las plantillas pueden estar en Word?"
     respuesta: "Sí. Es lo más común y funciona bien una vez ordenadas."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Carpeta de plantillas de contratos laborales abierta en una pantalla con campos resaltados"
 ---
 
@@ -73,7 +74,7 @@ En casi todos los estudios, la carpeta de modelos es un archivo histórico más 
 ## 4. Variantes
 
 - [ ] Si un documento tiene versiones muy distintas (arrendamiento de vivienda o comercial; contrato a plazo fijo o indeterminado), tratarlas como plantillas separadas.
-- [ ] Definir la pregunta que decide qué variante usar, como en el ejemplo: ¿es a plazo fijo?, ¿cuál es la causa?
+- [ ] Definir la pregunta que decide qué variante usar: ¿es a plazo fijo?, ¿cuál es la causa?
 
 ## 5. Responsable
 
@@ -95,7 +96,7 @@ En casi todos los estudios, la carpeta de modelos es un archivo histórico más 
 
 ## Qué viene después
 
-Con las plantillas ordenadas, la automatización se arma rápido: el cliente entrega sus datos de forma guiada, el borrador sale de la versión vigente y el abogado revisa. El proceso completo está en [documentos legales desde tu plantilla, revisados por un abogado](/soluciones/abogados/documentos). Y para no caer en los tropiezos típicos, lee [errores al automatizar documentos legales](/blog/errores-automatizar-documentos-legales).
+Con las plantillas ordenadas, la automatización se arma rápido: el cliente entrega sus datos de forma guiada, el borrador sale de la versión vigente y el abogado revisa. Y para no caer en los tropiezos típicos, lee [errores al automatizar documentos legales](/blog/errores-automatizar-documentos-legales).
 
 ## Un consejo práctico
 
@@ -118,3 +119,9 @@ Una carpeta única, con permisos de edición solo para los responsables, y una n
 ## Lo que gana el estudio aunque no automatice
 
 Una biblioteca ordenada ayuda a cualquier abogado nuevo a trabajar desde el primer día con los modelos correctos, reduce el tiempo de revisión entre colegas y deja al estudio preparado para cuando quiera automatizar. Es trabajo que se hace una vez y rinde por años.
+
+## Gobernar las plantillas entre varias áreas
+
+Con varias áreas de práctica, una cláusula común (confidencialidad, solución de controversias, protección de datos) aparece en decenas de modelos. Si cada equipo la edita por su lado, el estudio firma versiones distintas de la misma idea. Conviene mantener esas cláusulas una sola vez, con un socio responsable, y que los modelos las tomen de ahí. Cuando cambia la norma, se actualiza un texto y no cuarenta.
+
+El alcance de este trabajo está en la página para [estudios de abogados](/industrias/legal/) y en la de [automatización del trabajo administrativo](/servicios/automatizacion-back-office/).

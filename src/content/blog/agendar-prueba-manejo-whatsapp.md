@@ -42,6 +42,7 @@ faq:
   - pregunta: "¿Y si el cliente quiere probar dos modelos?"
     respuesta: "Se agendan las dos unidades en horarios seguidos, para que compare en la misma visita."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Cliente al volante de una SUV eléctrica durante una prueba de manejo con el vendedor de copiloto"
 ---
 
@@ -75,7 +76,7 @@ Muchas concesionarias tienen una sola unidad de prueba por modelo. Si dos vended
 
 ## Preparar la prueba según el comprador
 
-Una prueba de manejo genérica (vuelta a la manzana y regreso) vende menos que una pensada para el comprador. Si el resumen dice que el cliente maneja mucho en carretera, conviene una ruta con un tramo rápido. Si compara con otra marca, el vendedor sabe qué diferencias mostrar. Si es un eléctrico, como en el ejemplo, el comprador suele tener dudas de autonomía y carga que conviene resolver manejando.
+Una prueba de manejo genérica (vuelta a la manzana y regreso) vende menos que una pensada para el comprador. Si el resumen dice que el cliente maneja mucho en carretera, conviene una ruta con un tramo rápido. Si compara con otra marca, el vendedor sabe qué diferencias mostrar. Si es un eléctrico el comprador suele tener dudas de autonomía y carga que conviene resolver manejando.
 
 ## Pruebas a domicilio
 
@@ -88,4 +89,10 @@ Algunas concesionarias llevan el auto a la casa u oficina del comprador. Funcion
 - Ventas que tuvieron prueba de manejo.
 - Tiempo entre la primera consulta y la prueba.
 
-Esos datos van al [reporte diario de la concesionaria](/soluciones/concesionarias/reportes). Para el servicio completo de agenda, revisa [citas para concesionarias](/soluciones/concesionarias/citas), y si muchas pruebas no se concretan, lee [cómo reducir las pruebas de manejo a las que nadie llega](/blog/como-reducir-no-shows-prueba-manejo).
+Esos datos van al reporte diario de la concesionaria.
+
+## Autos de prueba compartidos entre sedes
+
+Un grupo con varios locales rara vez tiene todos los modelos de demostración en cada uno. La agenda debe saber dónde está cada unidad, cuándo se traslada y si tiene seguro y placa vigentes. El vendedor ofrece un horario que se puede cumplir. Con el registro, la gerencia ve qué modelos se prueban y no se venden, y cuáles se piden y nunca están disponibles.
+
+Te puede servir [cómo reducir las pruebas de manejo a las que nadie llega](/blog/como-reducir-no-shows-prueba-manejo). Praxia construye este proceso para [concesionarias](/industrias/concesionarias/): revisa el servicio de [integración de sistemas](/servicios/integracion-sistemas/).

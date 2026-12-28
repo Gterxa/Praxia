@@ -42,6 +42,7 @@ faq:
   - pregunta: "¿Conviene publicar el precio en Marketplace?"
     respuesta: "Sí. Sin precio, casi todas las consultas son para preguntarlo, y el que no puede pagarlo te hace perder tiempo."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Celular con una publicación de SUV seminuevo en Marketplace y varios mensajes sin leer"
 ---
 
@@ -62,7 +63,7 @@ El vendedor que intenta responder todo a mano se ahoga. El que responde solo a l
 | Llamar directamente | Mensaje primero; llamada si el cliente la pide |
 | Mandar diez fotos sin texto | Un dato clave y una pregunta |
 
-El buen primer mensaje confirma, agrega valor y pregunta. En el ejemplo de esta página, el comprador escribe de madrugada y en cinco mensajes ya tiene visita agendada.
+El buen primer mensaje confirma, agrega valor y pregunta. Por ejemplo, un comprador escribe de madrugada y en cinco mensajes ya tiene visita agendada.
 
 ## Filtrar sin espantar
 
@@ -95,4 +96,10 @@ Una forma natural de hacerlo es ofrecer algo que se manda mejor por WhatsApp: la
 
 ## Cómo se automatiza
 
-La IA responde cada consulta en minutos con datos del inventario, hace la pregunta de calificación, agenda la visita y pasa al vendedor solo a los compradores con interés real. Los anuncios vendidos se marcan para bajarlos. Más detalle en [atención para concesionarias](/soluciones/concesionarias/atencion), y para la parte de publicar, lee [cómo vender seminuevos más rápido](/blog/como-vender-autos-seminuevos-mas-rapido).
+La IA responde cada consulta en minutos con datos del inventario, hace la pregunta de calificación, agenda la visita y pasa al vendedor solo a los compradores con interés real. Los anuncios vendidos se marcan para bajarlos.
+
+## Muchos vendedores publicando el mismo inventario
+
+En un grupo, varios vendedores publican el mismo auto con fotos y precios distintos. El comprador lo nota y negocia uno contra otro. Conviene una publicación oficial por unidad, tomada del inventario, y una regla para asignar la consulta. Cuando el auto se vende, el anuncio baja en todos los canales. La gerencia ve cuántas consultas recibe cada unidad y quién las tomó.
+
+Sigue con [cómo vender seminuevos más rápido](/blog/como-vender-autos-seminuevos-mas-rapido). Para verlo conectado con las demás áreas, revisa lo que construimos para [concesionarias](/industrias/concesionarias/) y el servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

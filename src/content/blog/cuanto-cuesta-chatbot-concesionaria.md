@@ -39,6 +39,7 @@ faq:
   - pregunta: "¿Se puede pasar de un nivel a otro después?"
     respuesta: "Sí. Muchas concesionarias empiezan con la atención básica y suman agenda y seguimiento cuando ven resultados."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Familia mirando la tercera fila de asientos de una camioneta en el salón de una concesionaria"
 ---
 
@@ -55,7 +56,7 @@ Un chatbot para concesionaria cuesta según el nivel que necesitas: un menú de 
 | Seguimiento | No | No | Sí, con aviso al vendedor |
 | Trabajo de armado | Bajo | Medio | Alto |
 
-El nivel 3 es el que reemplaza buena parte del trabajo repetitivo de un vendedor. El nivel 1 ordena un poco la entrada, pero el comprador que escribe «¿la tercera fila sirve para adultos?», como en el ejemplo de esta página, no encuentra ese botón.
+El nivel 3 es el que reemplaza buena parte del trabajo repetitivo de un vendedor. El nivel 1 ordena un poco la entrada, pero el comprador que escribe «¿la tercera fila sirve para adultos?», no encuentra ese botón.
 
 ## Lo que más mueve el costo dentro de cada nivel
 
@@ -88,4 +89,8 @@ WhatsApp para empresas cobra por conversaciones y los modelos de IA por el uso. 
 - Qué costos mensuales de terceros hay.
 - Quién lo ajusta cuando cambian los modelos, las campañas o las tasas.
 
-Para compararlo con alternativas, lee la [comparativa entre chatbot de botones e IA](/comparativas/chatbot-botones-vs-ia-concesionaria), y para el panorama completo, [cuánto cuesta automatizar una concesionaria](/blog/cuanto-cuesta-automatizar-concesionaria).
+## El cuarto nivel: parte del sistema del grupo
+
+Para una empresa con ventas, taller, repuestos y varias sedes, el chatbot es la puerta de entrada de un sistema más grande. Consulta stock en vivo, agenda contra la capacidad del taller, crea la oportunidad y avisa a la sede correcta. La inversión se reparte entre la conversación y las conexiones con cada área. Vale la pena cotizar ambas por separado y definir qué conexión se construye primero.
+
+Te puede servir [cuánto cuesta automatizar una concesionaria](/blog/cuanto-cuesta-automatizar-concesionaria). Mira qué construimos para [concesionarias](/industrias/concesionarias/) y cómo funciona nuestro servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

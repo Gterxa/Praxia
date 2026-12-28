@@ -42,6 +42,7 @@ faq:
   - pregunta: "¿Cómo se cuida la información de personas en situación migratoria delicada?"
     respuesta: "Con el mínimo de datos por chat, accesos por persona en el estudio y la indicación de que los detalles se conversan directamente con el abogado."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Trabajador latino escribiendo de noche en su celular a un estudio de abogados en Texas"
 ---
 
@@ -64,7 +65,7 @@ Lo que sí hacen es escribir por WhatsApp, de noche, después del trabajo. El es
 
 ## La regla que no se cruza
 
-En Estados Unidos, dar orientación legal sin ser abogado autorizado es un problema serio, y el propio servicio de inmigración del gobierno [advierte sobre estafas de personas que se presentan como asesores sin serlo](https://www.uscis.gov/es/evite-las-estafas-de-inmigracion). Por eso el chat del estudio deja claro desde el primer mensaje que la opinión la da un abogado, y nunca orienta sobre qué hacer. Como en el ejemplo, la persona pregunta «qué hago» y la respuesta es agendar con el abogado, no un consejo.
+En Estados Unidos, dar orientación legal sin ser abogado autorizado es un problema serio, y el propio servicio de inmigración del gobierno [advierte sobre estafas de personas que se presentan como asesores sin serlo](https://www.uscis.gov/es/evite-las-estafas-de-inmigracion). Por eso el chat del estudio deja claro desde el primer mensaje que la opinión la da un abogado, y nunca orienta sobre qué hacer. La persona pregunta «qué hago» y la respuesta es agendar con el abogado, no un consejo.
 
 ## El cuidado con la información
 
@@ -82,7 +83,7 @@ Atender en español no es traducir. Es usar las palabras que usa el cliente, exp
 - La regla de urgencias y a quién se avisa.
 - El calendario de cada abogado, con su zona horaria.
 
-El proceso general de atención está en [cada consulta llega al abogado que corresponde](/soluciones/abogados/atencion). Para la parte de agenda con clientes en otras zonas horarias, lee [agenda de consultas por WhatsApp](/blog/agenda-consultas-abogado-whatsapp).
+Para la parte de agenda con clientes en otras zonas horarias, lee [agenda de consultas por WhatsApp](/blog/agenda-consultas-abogado-whatsapp).
 
 ## Lo que gana el estudio
 
@@ -99,3 +100,9 @@ Es muy común que escriba un hijo, una hermana o un amigo en nombre de quien tie
 ## Horarios que coinciden con la vida del cliente
 
 Muchas personas de la comunidad trabajan en turnos largos, en construcción, limpieza, restaurantes o cuidado de personas. Su momento para resolver pendientes es de noche o el domingo. Si el estudio ofrece primeras consultas por videollamada temprano en la mañana o al final de la tarde, y lo dice desde el primer mensaje, las ausencias bajan y la confianza sube. La atención automática puede ofrecer esos horarios primero a quien escribe de noche, que suele ser quien más los necesita.
+
+## Si la firma tiene oficinas en varios estados
+
+La licencia para ejercer es por estado, así que el filtro inicial debe ubicar dónde ocurrieron los hechos y dónde está el cliente antes de asignar oficina. Una recepción central en español puede atender a todas y entregar el caso al abogado habilitado. Los socios ven cuántas consultas llegan de estados donde no tienen presencia, un dato útil para decidir alianzas o una oficina nueva.
+
+El alcance de este trabajo está en la página para [estudios de abogados](/industrias/legal/) y en la de [recepcionistas con IA](/servicios/recepcionistas-ia/).

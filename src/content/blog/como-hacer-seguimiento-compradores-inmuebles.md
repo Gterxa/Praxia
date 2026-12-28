@@ -39,6 +39,7 @@ faq:
   - pregunta: "¿Puedo automatizar el seguimiento sin perder el trato personal?"
     respuesta: "Sí, si los mensajes nombran lo que vio y lo que busca cada comprador. Lo impersonal no es la automatización: es el mensaje genérico."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Familia en el jardín de una casa conversando con una asesora inmobiliaria"
 ---
 
@@ -89,4 +90,10 @@ Si ya compró o dejó de buscar, que pueda decirlo en un mensaje y deje de recib
 
 El seguimiento automatizado guarda lo que busca cada comprador, lo que vio, lo que le gustó y lo que le frenó. Con eso, cuando entra una propiedad que calza o cambia algo relevante, le escribe con un mensaje que nombra su caso. Si responde con interés, el asesor recibe un aviso con el historial completo y entra él.
 
-El asesor deja de llevar listas en la cabeza y dedica su tiempo a los compradores que están respondiendo. Mira cómo funciona en [seguimiento de compradores para inmobiliarias](/soluciones/inmobiliarias/seguimiento). Si tienes una base vieja de interesados que nunca recibieron seguimiento, lee [cómo reactivar leads antiguos](/blog/como-reactivar-leads-antiguos-inmobiliaria).
+El asesor deja de llevar listas en la cabeza y dedica su tiempo a los compradores que están respondiendo. Si tienes una base vieja de interesados que nunca recibieron seguimiento, lee [cómo reactivar leads antiguos](/blog/como-reactivar-leads-antiguos-inmobiliaria).
+
+## El seguimiento que sobrevive a la rotación de asesores
+
+En los equipos comerciales grandes, los asesores cambian y la decisión del comprador toma meses. Si la historia está en el celular de quien se fue, la empresa vuelve a empezar. Un historial por cliente, con las unidades que vio, sus objeciones y la fecha del próximo contacto, permite reasignar la cartera el mismo día. El jefe de ventas ve qué compradores avanzados llevan semanas sin noticias.
+
+Para verlo conectado con las demás áreas, revisa lo que construimos para [inmobiliarias](/industrias/inmobiliarias/) y el servicio de [CRM a medida](/servicios/crm-medida/).

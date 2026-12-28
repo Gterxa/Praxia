@@ -90,10 +90,10 @@ Si ves que las consultas respondidas rápido compran más que las que esperaron 
 
 La primera diferencia la nota quien atendía el chat. Deja de responder la misma duda de talla treinta veces y se dedica a los casos que piden criterio: un cliente indeciso entre dos piezas, una empresa que quiere regalos corporativos, un reclamo. La segunda la nota el dueño: por primera vez puede ver qué preguntas se repiten, qué productos generan dudas y en qué momento del día llegan las conversaciones que terminan en compra.
 
-Esa información sirve para mejorar las fichas de producto y para decidir cuándo publicar. Si quieres ver el proceso completo de atención para tiendas, lo explicamos en [atención de preventa para ecommerce](/soluciones/ecommerce/atencion).
+Esa información sirve para mejorar las fichas de producto y para decidir cuándo publicar.
 
 ## Cómo se pone en marcha
 
 El orden que seguimos con una tienda es simple. Primero leemos varias semanas de tus conversaciones reales para entender qué preguntan tus clientes y cómo les contesta tu equipo. Después conectamos tu tienda para que las respuestas salgan de tu stock, tus envíos y tus políticas. Luego tu equipo prueba con casos reales y corrige el tono, y recién ahí se enciende. Las primeras semanas revisamos contigo las conversaciones para ajustar lo que haga falta.
 
-Si todavía estás comparando opciones, te puede servir ver la diferencia entre un [bot de botones y un asistente con IA](/comparativas/bot-botones-vs-asistente-ia-tienda-online), o calcular con tus propios números [cuánto te cuestan las consultas sin responder](/calculadoras/perdida-consultas-sin-responder-tienda).
+Para verlo conectado con las demás áreas, revisa lo que construimos para [marcas que venden en línea](/industrias/ecommerce/) y el servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

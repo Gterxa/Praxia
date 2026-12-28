@@ -61,7 +61,7 @@ Además, en autos el ciclo de compra puede durar semanas. Cuando el ranking mues
 | Seguimiento | Cotizaciones con segundo contacto | Ventas que se escapan en silencio |
 | Cierre | Cotizaciones que terminan en venta | Problemas de negociación, crédito o parte de pago |
 
-En el ejemplo de esta página, la vendedora responde rápido y lleva a sus clientes a probar el auto, pero no registra ni envía las cotizaciones. Sin cotización registrada no hay seguimiento, y esos clientes se pierden. La conversación con ella es muy distinta a «tienes que vender más».
+Por ejemplo, una vendedora responde rápido y lleva a sus clientes a probar el auto, pero no registra ni envía las cotizaciones. Sin cotización registrada no hay seguimiento, y esos clientes se pierden. La conversación con ella es muy distinta a «tienes que vender más».
 
 ## Comparar con leads parecidos
 
@@ -82,7 +82,7 @@ Si los indicadores dependen de que cada vendedor los anote, los números no se p
 - La cotización, enviada y registrada.
 - La venta, en el sistema de la concesionaria.
 
-Con la [atención automatizada](/soluciones/concesionarias/atencion), la [agenda de pruebas](/soluciones/concesionarias/citas) y el [seguimiento de cotizaciones](/soluciones/concesionarias/seguimiento) funcionando, estos datos existen solos.
+Con la atención automatizada, la agenda de pruebas y el seguimiento de cotizaciones funcionando, estos datos existen solos.
 
 ## Cómo usar los números
 
@@ -92,3 +92,5 @@ Con la [atención automatizada](/soluciones/concesionarias/atencion), la [agenda
 4. **Reparto de leads con datos**: más leads de un canal a quien mejor los convierte.
 
 El formato del reporte está en la [guía del reporte diario para concesionarias](/blog/guia-reporte-diario-concesionaria).
+
+Mira qué construimos para [concesionarias](/industrias/concesionarias/) y cómo funciona nuestro servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

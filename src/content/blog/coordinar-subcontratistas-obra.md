@@ -34,6 +34,7 @@ faq:
   - pregunta: "¿El subcontratista ve toda la obra?"
     respuesta: "No. Recibe solo su programación, sus pendientes y lo que necesita para su trabajo."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Electricistas de un subcontratista pasando cables por tuberías en una losa de edificio en construcción"
 ---
 
@@ -79,4 +80,8 @@ El subcontratista presenta su avance, el residente lo verifica con el parte y se
 
 La programación semanal enviada a cada subcontratista por WhatsApp, la confirmación de asistencia, el registro de su avance en el parte diario, el control de sus documentos y el aviso a administración cuando un hito queda aprobado. Todo queda guardado en la carpeta de la obra.
 
-Revisa [documentos de obra ordenados para constructoras](/soluciones/constructoras/documentos) o lee los [errores más comunes en el control de obra](/blog/errores-control-obra).
+## Una ficha por subcontratista para toda la empresa
+
+Con varias obras, el mismo subcontratista puede ir bien en una y mal en otra sin que nadie lo note. Una ficha única junta sus contratos, avances aprobados, pagos, retenciones, documentos de seguridad y observaciones de calidad. Antes de adjudicarle otra obra, la gerencia revisa su historial. Y antes de pagarle, administración confirma que el avance está aprobado y sus documentos siguen vigentes.
+
+Lee también los [errores más comunes en el control de obra](/blog/errores-control-obra). El alcance de este trabajo está en la página para [constructoras](/industrias/constructoras/) y en la de [automatización del trabajo administrativo](/servicios/automatizacion-back-office/).

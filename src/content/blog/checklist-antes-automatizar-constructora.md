@@ -34,6 +34,7 @@ faq:
   - pregunta: "¿Qué pasa si no funciona?"
     respuesta: "Por eso se prueba en una obra antes de extenderlo, y el alcance, los entregables y lo que pasa si algo no funciona quedan por escrito."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Dueño de constructora y su residente revisando juntos un celular en la caseta de una obra"
 ---
 
@@ -61,8 +62,6 @@ Si llevas años en el rubro, probablemente compraste o probaste un programa que 
 - [ ] Recuerdo si en el último año un cliente no reconoció un adicional o un atraso.
 - [ ] Sé cuántas veces por semana me llaman clientes para saber cómo va su obra.
 
-Para lo primero, la [calculadora de presupuestos sin seguimiento](/calculadoras/presupuestos-sin-seguimiento-constructora) te da un número de referencia.
-
 ## La decisión
 
 Con lo anterior, elige una sola fila de esta tabla para empezar:
@@ -82,4 +81,8 @@ Con lo anterior, elige una sola fila de esta tabla para empezar:
 
 Pídele que te explique sin jerga qué va a hacer, que te deje el alcance y los plazos por escrito, que te dé más de una opción según tu presupuesto y que te diga qué pasa cuando abras una obra nueva o cambies un formato. Si algo de eso falta, pregunta antes de firmar.
 
-Para ordenar ideas, lee [qué automatizar primero en una constructora](/blog/ia-constructoras-automatizar-primero) o revisa la página de [constructoras](/soluciones/constructoras).
+## Los puntos que se agregan con varias obras y varias áreas
+
+Si diriges más de tres o cuatro obras a la vez, suma cuatro revisiones: que todas usen los mismos códigos de partida, que compras y almacén hablen del mismo material con el mismo nombre, que esté decidido quién corrige un dato mal cargado y que contabilidad acepte el formato de salida. Sin esos acuerdos, cada obra termina con su propia versión del sistema.
+
+Sigue con [qué automatizar primero en una constructora](/blog/ia-constructoras-automatizar-primero). Praxia construye este proceso para [constructoras](/industrias/constructoras/): revisa el servicio de [sistema integral a medida](/servicios/sistema-integral-medida/).

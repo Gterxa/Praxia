@@ -60,7 +60,7 @@ En casi todos los estudios hay una carpeta llamada «modelos» con decenas de do
 ## Cómo funciona, paso a paso
 
 1. **El pedido entra.** El cliente pide un documento o el abogado lo solicita en el sistema del estudio.
-2. **Se piden los datos.** El cliente recibe por WhatsApp o en un formulario la lista exacta de datos y documentos, como en el ejemplo del poder.
+2. **Se piden los datos.** El cliente recibe por WhatsApp o en un formulario la lista exacta de datos y documentos.
 3. **Se verifican.** Si falta algo o una foto no se lee, se pide de nuevo.
 4. **Se arma el borrador.** Con la plantilla correcta y los datos en cada lugar donde corresponden.
 5. **Revisa el abogado.** Corrige, ajusta lo que el caso necesite y aprueba.
@@ -81,7 +81,7 @@ Antes de automatizar, hay que elegir la versión vigente de cada documento. Lo h
 - Clientes que reciben su documento antes.
 - Un registro de qué documentos se hicieron, para quién y cuándo.
 
-El proceso completo está en [documentos legales desde tu plantilla, revisados por un abogado](/soluciones/abogados/documentos). Si quieres saber de qué depende la inversión, lee [cuánto cuesta automatizar documentos legales](/blog/cuanto-cuesta-automatizar-documentos-legales).
+Si quieres saber de qué depende la inversión, lee [cuánto cuesta automatizar documentos legales](/blog/cuanto-cuesta-automatizar-documentos-legales).
 
 ## La confidencialidad de los documentos
 
@@ -96,3 +96,5 @@ Lo que antes era una semana de transcripción para la asistente se convierte en 
 ## Un detalle de formato
 
 Los borradores salen con el formato del estudio: encabezado, numeración, tipografía y pie. Si un notario o una entidad pide un formato específico, se arma una plantilla para ese destino.
+
+Mira qué construimos para [estudios de abogados](/industrias/legal/) y cómo funciona nuestro servicio de [automatización del trabajo administrativo](/servicios/automatizacion-back-office/).

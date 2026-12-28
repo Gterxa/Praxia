@@ -39,6 +39,7 @@ faq:
   - pregunta: "¿Las reseñas ayudan a aparecer en Google Maps?"
     respuesta: "Google indica que la cantidad y la calificación de las reseñas influyen en el posicionamiento local, junto con otros factores como la relevancia y la distancia."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Celular mostrando estrellas de reseñas sobre una toalla de spa doblada"
 ---
 
@@ -94,4 +95,10 @@ Cada reseña merece respuesta: las buenas, con un agradecimiento que mencione al
 
 ## Cómo se automatiza
 
-El pedido de reseña se conecta a la agenda: cuando una cita se marca como hecha, unas horas después sale el mensaje. Las respuestas negativas se detectan y pasan a una persona. Tú recibes un resumen semanal de cuántas reseñas llegaron y qué dicen. Para el proceso completo, mira [publicaciones y reseñas para spas sin agencia](/soluciones/wellness/contenido).
+El pedido de reseña se conecta a la agenda: cuando una cita se marca como hecha, unas horas después sale el mensaje. Las respuestas negativas se detectan y pasan a una persona. Tú recibes un resumen semanal de cuántas reseñas llegaron y qué dicen.
+
+## Cada sede con su ficha y su responsable
+
+Una cadena tiene tantas reputaciones como locales. El mensaje debe llevar a la ficha de la sede visitada, y conviene que cada administradora responda por la suya con un tono común. La gerencia mira la nota, la cantidad de reseñas nuevas y los temas repetidos por local. Si tres comentarios seguidos hablan de la limpieza de una sede, eso se atiende esa semana y no en la reunión del mes.
+
+Mira qué construimos para [centros de bienestar con varias sedes](/industrias/wellness/) y cómo funciona nuestro servicio de [ventas y marketing con IA](/servicios/ventas-marketing/).

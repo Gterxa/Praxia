@@ -34,6 +34,7 @@ faq:
   - pregunta: "¿Cada cuánto debería revisarse el parte?"
     respuesta: "El mismo día, idealmente al cierre de cada turno. Una revisión automática que avise cuando algo no cuadra hace que la revisión humana sea corta."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Libreta de parte diario con anotaciones a lápiz y manchas de barro sobre el capó de una camioneta en mina"
 ---
 
@@ -84,3 +85,9 @@ Si el administrador que consolida los partes se enferma o renuncia, la valorizac
 | Dependencia de una persona | Valorización paralizada | Consolidado automático |
 
 Si quieres el detalle de cómo armarlo bien, lee [cómo armar el parte diario de horas máquina](/blog/parte-diario-horas-maquina-mina). Si estás evaluando herramientas, revisa [qué debe hacer un software de reportes diarios](/blog/software-reportes-diarios-contratista-minero).
+
+## El octavo error: nadie en la oficina lo usa el mismo día
+
+Un parte perfecto que se lee a fin de mes llega tarde para corregir. En una contratista con varias unidades conviene que alguien revise cada mañana las diferencias: equipos con horas muy bajas, paradas sin causa o guardias sin parte. Mantenimiento recibe las fallas, operaciones los bajos rendimientos y valorizaciones lo que falta sustentar. Ahí el parte deja de ser un requisito y ayuda a decidir.
+
+Mira qué construimos para [contratistas mineras](/industrias/mineria/) y cómo funciona nuestro servicio de [integración de sistemas](/servicios/integracion-sistemas/).

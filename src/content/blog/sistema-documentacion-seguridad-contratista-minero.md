@@ -34,6 +34,7 @@ faq:
   - pregunta: "¿Mis datos quedan en un servidor de ustedes?"
     respuesta: "Los documentos quedan en tus propias cuentas, con un acuerdo de confidencialidad firmado. Si un día dejas de trabajar con nosotros, todo sigue siendo tuyo."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Estante de oficina en campamento minero con archivadores de colores etiquetados por cuadrilla y un casco encima"
 ---
 
@@ -70,4 +71,10 @@ Ningún sistema decide si un trabajador está apto ni reemplaza el análisis de 
 
 Empezamos por leer lo que tienes, como esté, y armamos el legajo de cada trabajador. Configuramos las alertas con los requisitos de cada mina con la que trabajas. Llevamos al celular los formatos de campo que hoy se llenan en papel. Y lo probamos con una cuadrilla durante una rotación completa antes de extenderlo.
 
-El detalle del proceso está en [documentación de seguridad para contratistas mineros](/soluciones/mineria/documentos). Si quieres saber qué influye en la inversión, lee [de qué depende el costo de un sistema de documentos de seguridad](/blog/cuanto-cuesta-sistema-documentos-seguridad-minera).
+Si quieres saber qué influye en la inversión, lee [de qué depende el costo de un sistema de documentos de seguridad](/blog/cuanto-cuesta-sistema-documentos-seguridad-minera).
+
+## Permisos por área y por unidad
+
+En una empresa con varios contratos, no todos deben ver todo. Los resultados médicos son datos sensibles y corresponden a salud ocupacional; al supervisor le basta saber si la persona está apta. Cada unidad ve a su personal, la gerencia ve el conjunto y el auditor recibe solo la muestra que pidió. Pregunta por este manejo de permisos antes de elegir, porque agregarlo después suele obligar a rehacer el sistema.
+
+Praxia construye este proceso para [contratistas mineras](/industrias/mineria/): revisa el servicio de [automatización del trabajo administrativo](/servicios/automatizacion-back-office/).

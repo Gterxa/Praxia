@@ -39,6 +39,7 @@ faq:
   - pregunta: "¿Se puede empezar solo con cambios de talla?"
     respuesta: "Sí, y es una buena forma de empezar: es el caso más repetido y el más fácil de dejar en reglas."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Casaca de montaña doblada junto a una bolsa de devolución y una etiqueta de courier"
 ---
 
@@ -94,4 +95,10 @@ También están las horas de las personas que hoy resuelven cada caso. Muchas ve
 
 ## Lo que necesitas tener listo
 
-Antes de pedir cualquier propuesta, escribe tu política completa: plazos, condiciones, quién paga el envío de vuelta, qué productos no se cambian. Si no la tienes, empieza por el [checklist de política de cambios y devoluciones](/blog/checklist-politica-cambios-devoluciones). Con ella en mano, el diagnóstico es más rápido y la propuesta, más precisa. Para ver el proceso completo, revisa [cambios, devoluciones y garantías sin Excel](/soluciones/ecommerce/documentos).
+Antes de pedir cualquier propuesta, escribe tu política completa: plazos, condiciones, quién paga el envío de vuelta, qué productos no se cambian. Si no la tienes, empieza por el [checklist de política de cambios y devoluciones](/blog/checklist-politica-cambios-devoluciones). Con ella en mano, el diagnóstico es más rápido y la propuesta, más precisa.
+
+## En una marca con almacén y tiendas físicas
+
+El alcance crece cuando una compra en línea puede devolverse en tienda, cuando hay varios almacenes o cuando la prenda debe pasar por revisión antes del reembolso. Cada paso agrega una regla y un responsable. Pide que la propuesta dibuje el recorrido completo, incluido el reingreso al stock y el asiento en contabilidad. Una devolución que el cliente ve resuelta y el inventario no, reaparece como faltante.
+
+Para verlo conectado con las demás áreas, revisa lo que construimos para [marcas que venden en línea](/industrias/ecommerce/) y el servicio de [automatización del trabajo administrativo](/servicios/automatizacion-back-office/).

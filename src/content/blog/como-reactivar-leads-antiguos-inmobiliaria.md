@@ -39,6 +39,7 @@ faq:
   - pregunta: "¿Hay que tener cuidado con WhatsApp al mandar muchos mensajes?"
     respuesta: "Sí. WhatsApp para empresas exige plantillas aprobadas para escribir primero a quien no te escribió recientemente, y limita los envíos masivos. Por eso se hace con la herramienta correcta y por tandas."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Pantalla con una lista de contactos antiguos de una inmobiliaria siendo ordenada por zona"
 ---
 
@@ -83,7 +84,7 @@ Un buen mensaje de reactivación es corto y tiene tres partes:
 2. **Pregunta si sigue buscando.** Una pregunta fácil de responder.
 3. **Deja una salida.** Si ya encontró o no le interesa, que pueda decirlo.
 
-En el ejemplo de esta página, la interesada ya había alquilado, pero ahora quiere comprar. Sin el mensaje, esa operación se iba a otra inmobiliaria.
+Por ejemplo, una interesada ya había alquilado, pero ahora quiere comprar. Sin el mensaje, esa operación se iba a otra inmobiliaria.
 
 ## Paso 5: qué hacer con las respuestas
 
@@ -94,4 +95,10 @@ En el ejemplo de esta página, la interesada ya había alquilado, pero ahora qui
 
 ## Cómo se automatiza
 
-La automatización junta y limpia la base, manda los mensajes por tandas con las plantillas aprobadas, conversa con quienes responden para actualizar su búsqueda y pasa al asesor solo a los que tienen interés real. Mira cómo se arma en [seguimiento para inmobiliarias](/soluciones/inmobiliarias/seguimiento), y el paso a paso del seguimiento normal en [cómo hacer seguimiento a compradores](/blog/como-hacer-seguimiento-compradores-inmuebles).
+La automatización junta y limpia la base, manda los mensajes por tandas con las plantillas aprobadas, conversa con quienes responden para actualizar su búsqueda y pasa al asesor solo a los que tienen interés real.
+
+## La base es de la empresa, no de cada proyecto
+
+Una inmobiliaria con historia tiene interesados repartidos entre proyectos ya vendidos. Quien no alcanzó un departamento hace dos años puede encajar en el lanzamiento de este trimestre. Para aprovecharlo hace falta una base única, sin duplicados, con lo que buscaba cada persona y su autorización de contacto. Antes de un lanzamiento, la gerencia ya puede estimar cuántos interesados conocidos coinciden con la zona y el presupuesto.
+
+Sigue con [cómo hacer seguimiento a compradores](/blog/como-hacer-seguimiento-compradores-inmuebles). Praxia construye este proceso para [inmobiliarias](/industrias/inmobiliarias/): revisa el servicio de [CRM a medida](/servicios/crm-medida/).

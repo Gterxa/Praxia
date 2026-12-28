@@ -39,6 +39,7 @@ faq:
   - pregunta: "¿Se pueden corregir estos errores sin automatizar?"
     respuesta: "Algunos sí, con disciplina y reglas. Pero responder en minutos a toda hora y registrar cada conversación es muy difícil de sostener a mano con volumen."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Celular con varios chats sin leer de interesados en propiedades sobre el escritorio vacío de un asesor"
 ---
 
@@ -72,7 +73,7 @@ Leads que llegan a un correo compartido y los toma quien los ve primero. Resulta
 
 Si la propiedad consultada ya no está o no calza, la conversación termina en «lo siento, ya se vendió». El interesado buscaba algo parecido y tú probablemente lo tienes.
 
-**Cómo corregirlo:** cuando la propiedad no está o no calza, ofrecer dos o tres parecidas en la misma respuesta, como en el ejemplo de esta página.
+**Cómo corregirlo:** cuando la propiedad no está o no calza, ofrecer dos o tres parecidas en la misma respuesta.
 
 ## 6. Mantener publicadas propiedades vendidas
 
@@ -98,4 +99,8 @@ Si la conversación vive solo en el WhatsApp personal del asesor, nadie más sab
 | Publicaciones vencidas | Baja el mismo día del cierre |
 | Sin registro | Número y registro de la inmobiliaria |
 
-Si quieres ver cuánto te cuesta el primer error con tus números, usa la [calculadora de leads perdidos](/calculadoras/leads-perdidos-inmobiliaria). Para la solución completa, revisa [atención de leads para inmobiliarias](/soluciones/inmobiliarias/atencion).
+## 8. Dos asesores de la misma empresa con precios distintos
+
+Pasa cuando cada proyecto maneja su propia lista y el interesado escribe por dos canales. Recibe dos precios y desconfía de ambos. Se evita con un precio vigente por unidad, descuentos con aprobador y un aviso cuando el mismo teléfono ya está siendo atendido por otra persona. En una empresa con varias salas, esa última regla previene además las discusiones por la comisión.
+
+El alcance de este trabajo está en la página para [inmobiliarias](/industrias/inmobiliarias/) y en la de [recepcionistas con IA](/servicios/recepcionistas-ia/).

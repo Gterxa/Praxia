@@ -39,6 +39,7 @@ faq:
   - pregunta: "¿Qué ve recepción al llegar?"
     respuesta: "Una lista de lo que pasó en la noche: citas reservadas, mensajes que esperan a una persona y cualquier urgencia que se derivó."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Celular sobre una mesa de noche con un mensaje de una clínica respondido a las 11 de la noche"
 ---
 
@@ -78,10 +79,16 @@ La clave está en el segundo grupo, que casi todas las clínicas olvidan. Un pac
 
 La mañana empieza distinta. En vez de cuarenta mensajes sin leer, recepción encuentra una lista: estas citas se reservaron en la noche, estos pacientes esperan una respuesta de una persona, esta urgencia se derivó a las 2 de la mañana y el doctor de turno ya la atendió. El trabajo del día empieza ordenado.
 
-Y los pacientes notan algo que pocas clínicas les dan: les contestaron cuando escribieron. Para profundizar en qué debe contestar un asistente y qué no, lee [chatbot de WhatsApp para tu clínica](/blog/chatbot-whatsapp-clinica-privada). El proceso completo está en [atención a pacientes para clínicas](/soluciones/clinicas/atencion).
+Y los pacientes notan algo que pocas clínicas les dan: les contestaron cuando escribieron. Para profundizar en qué debe contestar un asistente y qué no, lee [chatbot de WhatsApp para tu clínica](/blog/chatbot-whatsapp-clinica-privada).
 
 ## El fin de semana es otro mundo
 
 Los sábados y domingos tienen su propio patrón. Llegan más preguntas de padres sobre sus hijos, más consultas para la semana siguiente y más mensajes de personas que trabajan de lunes a viernes y recién tienen tiempo de ocuparse de su salud. Si tu clínica atiende el sábado en la mañana, conviene que la atención automática sepa exactamente qué servicios están disponibles ese día, para no ofrecer lo que solo existe entre semana.
 
 También conviene definir qué pasa el domingo en la noche: muchas personas escriben para pedir cita el lunes temprano, y si la respuesta llega recién a media mañana, esos horarios ya se ocuparon.
+
+## Con varias sedes, el fuera de horario no es igual para todas
+
+Una sede puede cerrar a las seis y otra atender hasta las diez. El paciente que escribe de noche debería recibir la opción que sí está abierta y saber qué servicios ofrece. Para eso los horarios y servicios por local deben estar en un solo lugar que administración actualice, incluidos los feriados. A la mañana siguiente, cada sede recibe solo sus pendientes y la gerencia ve cuánta demanda llega de noche.
+
+Mira qué construimos para [clínicas privadas](/industrias/clinicas/) y cómo funciona nuestro servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

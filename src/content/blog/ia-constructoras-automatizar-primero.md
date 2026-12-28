@@ -32,7 +32,7 @@ faq:
   - pregunta: "¿Mis datos de costos quedan seguros?"
     respuesta: "Quedan en tus cuentas y bajo acuerdo de confidencialidad. El alcance de lo que procesa el sistema se define por escrito."
   - pregunta: "¿Necesito contratar a alguien de tecnología?"
-    respuesta: "No para empezar. Lo armamos, te lo explicamos sin jerga y seguimos contigo para los ajustes."
+    respuesta: "No para empezar. Si algo no funciona como se entregó, lo corregimos en los primeros 30 días; los cambios de alcance se cotizan aparte."
 fecha: 2026-11-10
 portadaAlt: "Trabajador con casco y chaleco en una obra"
 ---
@@ -68,6 +68,6 @@ La primera semana se elige la obra y el residente, y se copia su formato de part
 
 ## Lo que pedimos y lo que dejamos
 
-Te pedimos tus formatos y un residente con ganas de probar. Te dejamos tres alcances por escrito, explicados sin jerga, y el compromiso de seguir ajustando cuando abras una obra nueva o cambies algo.
+Te pedimos tus formatos y un residente con ganas de probar. Cada propuesta de Praxia tiene un precio fijo según el alcance, por escrito y con lo que incluye y lo que no. El código y los datos son tuyos al pago total. Si algo no funciona como se entregó, lo corregimos en los primeros 30 días; los cambios de alcance se cotizan aparte.
 
-Antes de decidir, revisa el [checklist antes de automatizar tu constructora](/blog/checklist-antes-automatizar-constructora) o la página de [constructoras](/soluciones/constructoras).
+Lee también el [checklist antes de automatizar tu constructora](/blog/checklist-antes-automatizar-constructora). El alcance de este trabajo está en la página para [constructoras](/industrias/constructoras/) y en la de [sistema integral a medida](/servicios/sistema-integral-medida/).

@@ -36,6 +36,7 @@ faq:
   - pregunta: "¿Funciona con una hoja de cálculo?"
     respuesta: "Sí, si está bien llevada y es una sola. Muchas veces el primer paso es justamente unificar los registros que hoy están dispersos."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Calendario de pared de un estudio de litigios con fechas marcadas y un celular con una alerta de plazo"
 ---
 
@@ -86,7 +87,7 @@ La responsabilidad profesional sigue siendo del abogado, y conviene que así sea
 4. Acuerda quién marca el estado y cuándo.
 5. Recién entonces, conecta las alertas.
 
-Este registro es parte de [consultas, casos y plazos de la semana en un mensaje](/soluciones/abogados/reportes). Para medir cuánta carga tiene cada abogado, lee [cómo medir la carga de trabajo del estudio](/blog/como-medir-carga-trabajo-estudio).
+Para medir cuánta carga tiene cada abogado, lee [cómo medir la carga de trabajo del estudio](/blog/como-medir-carga-trabajo-estudio).
 
 ## La disciplina que hace que funcione
 
@@ -101,3 +102,9 @@ Con un registro único, ese plazo habría estado a la vista de su supervisor des
 ## Qué pasa con los plazos que no son judiciales
 
 No todo lo que vence está en un juzgado. Renovaciones de contratos de clientes, vencimientos de poderes, inscripciones registrales, presentaciones ante entidades administrativas. Muchos estudios los llevan aparte o no los llevan. Sumarlos al mismo registro, con su responsable, convierte esas fechas en oportunidades: avisarle a un cliente que su contrato vence en dos meses es un servicio que muchas veces termina en un trabajo nuevo.
+
+## Cuando el estudio tiene cientos de expedientes activos
+
+Con ese volumen, el control individual no alcanza y hace falta una segunda mirada. Cada plazo debería tener un titular y un suplente, porque las vacaciones y las renuncias existen. Los socios ven los vencimientos de la semana por área y los que siguen sin confirmar a pocos días. Al cambiar un abogado de equipo, el sistema muestra qué plazos deja, para reasignarlos el mismo día.
+
+Lo construimos a medida para [estudios de abogados](/industrias/legal/), dentro de nuestro servicio de [integración de sistemas](/servicios/integracion-sistemas/).

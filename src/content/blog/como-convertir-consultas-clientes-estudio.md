@@ -39,6 +39,7 @@ faq:
   - pregunta: "¿Qué parte se automatiza?"
     respuesta: "La primera respuesta, la agenda, el pedido de documentos y el seguimiento. La reunión y la propuesta siguen siendo trabajo del abogado."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Dueño de una panadería reunido con un abogado laboral revisando documentos sobre la mesa"
 ---
 
@@ -56,7 +57,7 @@ Cada uno de estos puntos tiene una tasa de pérdida, y la de todo el camino es l
 
 ## Punto 1: la primera respuesta
 
-Una persona con un problema legal está preocupada y quiere saber si alguien la puede ayudar. Escribe a dos o tres estudios. El que responde primero, con una respuesta clara y un paso concreto, suele quedarse con la reunión. En el ejemplo de la panadería, el dueño escribió a las 6 de la tarde y a las 6 y 9 ya tenía reunión para el día siguiente, antes de la inspección. Si la respuesta hubiera llegado al otro día, probablemente ya habría hablado con otro estudio.
+Una persona con un problema legal está preocupada y quiere saber si alguien la puede ayudar. Escribe a dos o tres estudios. El que responde primero, con una respuesta clara y un paso concreto, suele quedarse con la reunión. Por ejemplo, un dueño de una panadería escribe a las 6 de la tarde y a las 6 y 9 ya tiene reunión para el día siguiente, antes de la inspección. Si la respuesta hubiera llegado al otro día, probablemente ya habría hablado con otro estudio.
 
 ## Punto 2: la agenda
 
@@ -80,7 +81,7 @@ Durante un mes, cuenta cuántas consultas llegan a cada punto. Es posible que de
 
 ## Lo que se automatiza y lo que no
 
-Los puntos 1, 2, 3 (el pedido de documentos) y 5 se automatizan en buena parte. La reunión y la propuesta son el corazón del trabajo del abogado y no se delegan. El proceso completo está en [consultas que se convierten y clientes bien informados](/soluciones/abogados/seguimiento).
+Los puntos 1, 2, 3 (el pedido de documentos) y 5 se automatizan en buena parte. La reunión y la propuesta son el corazón del trabajo del abogado y no se delegan.
 
 ## Un último punto: la experiencia después de contratar
 
@@ -93,3 +94,9 @@ Para saber dónde está tu fuga, arma una tabla simple con cinco columnas para e
 ## Una mejora pequeña en cada punto
 
 No hace falta duplicar ninguna tasa. Mejorar un poco la respuesta, un poco la agenda y un poco el seguimiento suma, porque los efectos se multiplican a lo largo del camino. Cuesta menos esfuerzo que conseguir el doble de consultas.
+
+## Lo que muestran los números por área de práctica
+
+Un estudio puede convertir muy bien en una materia y casi nada en otra, y el promedio lo oculta. Separar por área, por abogado y por origen del cliente permite hacer preguntas concretas: si las propuestas de corporativo demoran diez días, el problema está en su elaboración. También conviene medir los clientes de un área que contratan otra, porque ahí crece una firma sin gastar en captación.
+
+Lo construimos a medida para [estudios de abogados](/industrias/legal/), dentro de nuestro servicio de [CRM a medida](/servicios/crm-medida/).

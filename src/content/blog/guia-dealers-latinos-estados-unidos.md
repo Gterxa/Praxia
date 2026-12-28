@@ -42,6 +42,7 @@ faq:
   - pregunta: "¿Pueden atender a mi dealer desde Latinoamérica?"
     respuesta: "Sí. Trabajamos en remoto, por videollamada y WhatsApp, y tenemos experiencia con negocios latinos en Estados Unidos. La única sede de Praxia está en Lima."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Lote de un dealer en Estados Unidos con pickups usadas y un vendedor conversando en español con un cliente"
 ---
 
@@ -64,7 +65,7 @@ Muchos dealers pierden a estos compradores no por precio ni por inventario, sino
 | ¿Hay alguien que hable español? | Sí, y nombrar a la persona |
 | ¿Puedo ir después del trabajo o el domingo? | Ofrecer los horarios reales del dealer |
 
-En el ejemplo de esta página, el cliente pregunta por crédito con poco historial. La IA no promete nada: lo pasa al especialista que habla español, en un horario que le sirve al cliente. Esa respuesta da más confianza que una promesa.
+Por ejemplo, un cliente pregunta por crédito con poco historial. La IA no promete nada: lo pasa al especialista que habla español, en un horario que le sirve al cliente. Esa respuesta da más confianza que una promesa.
 
 ## El idioma: seguir al cliente
 
@@ -84,4 +85,10 @@ La IA hace la primera atención, pero la prueba de manejo, la conversación de c
 
 ## Cómo trabajamos con dealers en Estados Unidos
 
-Atendemos en remoto, por videollamada y WhatsApp, desde Lima. Armamos la atención en español e inglés con tu inventario, tus horarios y tus reglas, y dejamos todo por escrito: alcance, contrato y factura. Para el detalle de la atención automatizada, revisa [atención para concesionarias](/soluciones/concesionarias/atencion), y para el canal, la [guía de WhatsApp Business para concesionarias](/blog/guia-whatsapp-business-concesionarias).
+Atendemos en remoto, por videollamada y WhatsApp, desde Lima. Armamos la atención en español e inglés con tu inventario, tus horarios y tus reglas, y dejamos todo por escrito: alcance, contrato y factura.
+
+## Para un grupo con varios lotes
+
+Los precios, los trámites y las reglas de publicidad y financiamiento cambian según el estado. Un grupo con varios lotes necesita que la respuesta en español use las condiciones del local correcto y no una versión general. Lo mejor es que las áreas de financiamiento y cumplimiento aprueben los textos en los dos idiomas, y que cada conversación quede guardada con el lote y el vendedor responsable.
+
+Te puede servir la [guía de WhatsApp Business para concesionarias](/blog/guia-whatsapp-business-concesionarias). Praxia construye este proceso para [concesionarias](/industrias/concesionarias/): revisa el servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

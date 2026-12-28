@@ -42,6 +42,7 @@ faq:
   - pregunta: "¿Se puede sumar después el cobro de adelantos?"
     respuesta: "Sí. Se puede empezar sin adelantos y agregarlos cuando veas que las inasistencias lo justifican."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Equipo de depilación láser en una cabina de medspa con luz clara"
 ---
 
@@ -75,7 +76,7 @@ Una agenda que no sabe nada de esto deja que se reserven citas que después hay 
 
 ## Conectar o cambiar de sistema
 
-Si tu medspa ya usa un programa de gestión, lo primero es revisar si permite que otro sistema lea y escriba en su agenda. Si lo permite, la agenda por WhatsApp se monta encima y tu equipo sigue trabajando como siempre. Si no lo permite, hay dos caminos: armar un puente con una agenda intermedia o cambiar de programa. Cambiar suele ser más caro de lo que parece, por la migración de datos y el reentrenamiento del equipo. Lo comparamos en [software de spa o automatización a la medida](/comparativas/software-spa-vs-automatizacion-medida).
+Si tu medspa ya usa un programa de gestión, lo primero es revisar si permite que otro sistema lea y escriba en su agenda. Si lo permite, la agenda por WhatsApp se monta encima y tu equipo sigue trabajando como siempre. Si no lo permite, hay dos caminos: armar un puente con una agenda intermedia o cambiar de programa. Cambiar suele ser más caro de lo que parece, por la migración de datos y el reentrenamiento del equipo.
 
 ## El cuidado de los datos de salud
 
@@ -83,7 +84,7 @@ Las fichas de un medspa contienen información sensible. Guardarlas bien (acceso
 
 ## Cómo pensar el retorno
 
-Una agenda bien armada en un medspa suele pagar por tres lados: menos citas que hay que mover por errores de reserva, menos inasistencias gracias a la confirmación y la preparación previa, y menos horas de recepción coordinando por teléfono. Para estimar el segundo, usa la [calculadora de inasistencias](/calculadoras/perdida-inasistencias-spa) con tus números.
+Una agenda bien armada en un medspa suele pagar por tres lados: menos citas que hay que mover por errores de reserva, menos inasistencias gracias a la confirmación y la preparación previa, y menos horas de recepción coordinando por teléfono.
 
 ## El tiempo de tu equipo médico
 
@@ -96,3 +97,9 @@ Si tu medspa tiene más de un local, cada sede suele tener sus propias profesion
 ## Antes de pedir la propuesta
 
 Ten a mano tu lista de tratamientos con duración, quién los hace y qué equipo usan, las reglas de evaluación e intervalos que define tu equipo médico, tu ficha de salud y tu política de cancelación. Con eso el diagnóstico es más rápido y la propuesta más precisa. Para ver la agenda funcionando, lee [agenda automática para un medspa](/blog/agenda-automatica-medspa).
+
+## La agenda y lo que cuelga de ella
+
+En una cadena, de la agenda dependen comisiones, consumo de insumos, paquetes, caja y reportes por sede. Una agenda aislada tiene una inversión menor y deja todo eso en hojas de cálculo. Al pedir propuesta, separa ambos alcances y solicita que la primera etapa ya registre los datos que las siguientes van a necesitar. Migrar dos veces la historia de tus pacientes sale más caro que pensarlo antes.
+
+El alcance de este trabajo está en la página para [centros de bienestar con varias sedes](/industrias/wellness/) y en la de [recepcionistas con IA](/servicios/recepcionistas-ia/).

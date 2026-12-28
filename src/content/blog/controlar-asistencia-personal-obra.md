@@ -34,6 +34,7 @@ faq:
   - pregunta: "¿Cómo se conecta con la planilla?"
     respuesta: "El sistema prepara el resumen de días, horas y horas extra por trabajador en el formato que use tu contador o tu sistema de planillas."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Capataz con casco pasando lista a una cuadrilla de obreros al inicio de la jornada frente a un edificio en construcción"
 ---
 
@@ -78,4 +79,8 @@ Con las horas por partida, puedes comparar el costo real de mano de obra contra 
 
 La lista en el celular, el recordatorio al capataz, el registro de faltas y el contacto al trabajador, la suma de horas por partida, la aprobación de horas extra y el resumen para la planilla.
 
-Lee [cómo hacer el parte diario sin papel](/blog/parte-diario-obra-sin-papel), que incluye el personal en obra, o revisa [parte diario y avance](/soluciones/constructoras/reportes).
+## El mismo registro para obra, planilla y seguridad
+
+El dato de quién entró hoy lo usan tres áreas. Producción calcula rendimiento por cuadrilla, planilla calcula horas y extras, y seguridad verifica que esa persona tenga su inducción y su seguro vigentes. Si cada una lleva su lista, las diferencias aparecen el día de pago. Con un solo registro, la persona sin documentos vigentes se detecta en la puerta y la planilla recibe horas ya revisadas.
+
+Sigue con [cómo hacer el parte diario sin papel](/blog/parte-diario-obra-sin-papel). Para verlo conectado con las demás áreas, revisa lo que construimos para [constructoras](/industrias/constructoras/) y el servicio de [integración de sistemas](/servicios/integracion-sistemas/).

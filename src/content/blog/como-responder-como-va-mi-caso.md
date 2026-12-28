@@ -39,6 +39,7 @@ faq:
   - pregunta: "¿Cada cuánto se manda el mensaje sin novedades?"
     respuesta: "Lo define el estudio según el tipo de proceso. En procesos largos, un mensaje periódico evita que el cliente sienta que lo olvidaron."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Cliente de un estudio laboral leyendo en su celular un mensaje con el estado de su proceso"
 ---
 
@@ -69,7 +70,7 @@ Cuando el abogado revisa un expediente y algo cambió, actualiza la etapa en el 
 
 ## Paso 3: responde la pregunta al momento
 
-Cuando el cliente pregunta por WhatsApp, recibe el texto de la etapa actual, como en el ejemplo. Si pregunta algo más («¿es normal que demore?», «¿qué significa esto?»), la pregunta pasa al abogado con el mensaje completo. El cliente no se queda sin respuesta y el abogado solo interviene cuando hace falta.
+Cuando el cliente pregunta por WhatsApp, recibe el texto de la etapa actual. Si pregunta algo más («¿es normal que demore?», «¿qué significa esto?»), la pregunta pasa al abogado con el mensaje completo. El cliente no se queda sin respuesta y el abogado solo interviene cuando hace falta.
 
 ## Paso 4: avisa aunque no pase nada
 
@@ -84,7 +85,7 @@ En procesos que pasan meses sin movimiento, un mensaje periódico que diga «tu 
 
 ## Lo que cambia
 
-Las llamadas de «¿cómo va mi caso?» bajan, los abogados dejan de interrumpir su trabajo para responder lo mismo, y los clientes se sienten mejor atendidos que antes. El proceso completo está en [consultas que se convierten y clientes bien informados](/soluciones/abogados/seguimiento), y la parte de confidencialidad en [cómo cuidar la confidencialidad de tus clientes con IA](/blog/como-cuidar-confidencialidad-clientes-ia).
+Las llamadas de «¿cómo va mi caso?» bajan, los abogados dejan de interrumpir su trabajo para responder lo mismo, y los clientes se sienten mejor atendidos que antes.
 
 ## Cuando el cliente es una empresa
 
@@ -93,3 +94,9 @@ Las empresas con varios casos en el estudio no preguntan «cómo va mi caso»: p
 ## Lo que no conviene automatizar en los avisos
 
 Las malas noticias. Si el juzgado falló en contra, si se perdió una instancia o si el caso tomó un giro difícil, el cliente tiene que enterarse por su abogado, en una conversación. El aviso automático, en esos casos, solo debe decir que hay una novedad y que el abogado lo llamará.
+
+## El cliente con muchos casos a la vez
+
+Una empresa con treinta procesos no quiere treinta mensajes. Necesita un cuadro con cada expediente, su etapa, el último movimiento, el próximo hito y el riesgo que estima su abogado. Si el estudio registra las etapas de la misma forma en todas las áreas, ese cuadro se genera solo y el socio lo revisa antes de enviarlo. Los montos y las estrategias se comparten únicamente por el canal acordado.
+
+Sigue con [cómo cuidar la confidencialidad de tus clientes con IA](/blog/como-cuidar-confidencialidad-clientes-ia). Para verlo conectado con las demás áreas, revisa lo que construimos para [estudios de abogados](/industrias/legal/) y el servicio de [CRM a medida](/servicios/crm-medida/).

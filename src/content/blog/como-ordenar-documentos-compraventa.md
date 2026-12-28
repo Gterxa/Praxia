@@ -39,6 +39,7 @@ faq:
   - pregunta: "¿Se puede automatizar el pedido de documentos?"
     respuesta: "Sí. La lista, los pedidos, los recordatorios y el archivo se automatizan. La revisión legal sigue en manos de tu notario o abogado."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Mesa de notaría con carpetas de compraventa, un sello y un bolígrafo"
 ---
 
@@ -78,7 +79,7 @@ Para cada operación, alguien debe poder ver en segundos qué está completo, qu
 
 ## Las fechas mandan
 
-El ejemplo de esta página muestra algo importante: el mensaje no solo pide el documento, dice para cuándo se necesita y por qué. Si la notaría pide la carpeta dos días antes, el vendedor tiene que saberlo. Trabajar hacia atrás desde la fecha de firma evita las corridas de último momento.
+Un buen mensaje no solo pide el documento, dice para cuándo se necesita y por qué. Si la notaría pide la carpeta dos días antes, el vendedor tiene que saberlo. Trabajar hacia atrás desde la fecha de firma evita las corridas de último momento.
 
 ## Qué se automatiza
 
@@ -88,4 +89,10 @@ El ejemplo de esta página muestra algo importante: el mensaje no solo pide el d
 - El archivo en la carpeta de la operación.
 - El aviso al responsable cuando la carpeta está completa.
 
-La revisión legal, la minuta y la firma siguen siendo de tu notario y tu abogado. Más detalle en [documentos para inmobiliarias](/soluciones/inmobiliarias/documentos), y si quieres la lista de control para el día de cierre, usa el [checklist de cierre de compraventa](/blog/checklist-cierre-compraventa-documentos).
+La revisión legal, la minuta y la firma siguen siendo de tu notario y tu abogado.
+
+## La carpeta que siguen ventas, legal y finanzas
+
+En una empresa con varios proyectos, la misma carpeta la consultan tres áreas con preguntas distintas. Ventas quiere saber qué falta para firmar, legal qué está observado y finanzas qué se pagó. Una vista por área sobre un único expediente evita correos de ida y vuelta. Conviene también limitar el acceso a los documentos personales y financieros del comprador a quienes intervienen en su operación.
+
+Te puede servir el [checklist de cierre de compraventa](/blog/checklist-cierre-compraventa-documentos). Mira qué construimos para [inmobiliarias](/industrias/inmobiliarias/) y cómo funciona nuestro servicio de [automatización del trabajo administrativo](/servicios/automatizacion-back-office/).

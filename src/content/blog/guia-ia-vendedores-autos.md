@@ -38,6 +38,7 @@ faq:
   - pregunta: "¿El vendedor puede tomar una conversación en cualquier momento?"
     respuesta: "Sí. Cuando entra en un chat, la IA deja de responder ahí hasta que él la devuelva."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Vendedor de autos revisando su agenda del día en el celular junto a una SUV en el salón"
 ---
 
@@ -47,7 +48,7 @@ Con IA, el vendedor de autos deja de partir su sábado entre el salón y el celu
 
 Sin IA, el vendedor abre WhatsApp y encuentra los mensajes de la noche en desorden. Algunos son clientes suyos, otros son consultas nuevas, algunos ya escribieron a otra concesionaria.
 
-Con IA, recibe un resumen: sus tres citas del día con lo esencial de cada cliente y los que respondieron con interés durante la noche. Es lo que muestra el ejemplo de esta página. Antes de entrar al salón, ya sabe que la estimación del auto de la Sra. Ortiz está lista y que dos clientes que esperaban crédito tienen respuesta.
+Con IA, recibe un resumen: sus tres citas del día con lo esencial de cada cliente y los que respondieron con interés durante la noche.  Antes de entrar al salón, ya sabe que la estimación del auto de la Sra. Ortiz está lista y que dos clientes que esperaban crédito tienen respuesta.
 
 ## 10:00, primera prueba de manejo
 
@@ -85,4 +86,8 @@ Sin IA, el vendedor revisa su celular tratando de recordar a quién quedó en es
 | Preparó el resumen de cada cita | Entregó un auto |
 | Dejó la lista de pendientes | Decidió qué priorizar el lunes |
 
-Para el panorama de la concesionaria completa, lee [automatizar una concesionaria con IA](/blog/automatizar-concesionaria-ia), y si comparas con un equipo dedicado solo a leads, revisa la [comparativa entre BDC y asistente con IA](/comparativas/bdc-vs-asistente-ia-concesionaria).
+## Y qué vio el gerente ese día
+
+Mientras el vendedor atendía, la gerencia pudo ver las consultas por sede, las pruebas cumplidas, las tasaciones pendientes y las entregas en riesgo de la semana. Nadie tuvo que preparar un reporte: los datos salieron de las conversaciones y registros del día. En un grupo con varios locales, esa vista común permite mover un auto, un vendedor o una cita antes de que termine el sábado.
+
+Lee también [automatizar una concesionaria con IA](/blog/automatizar-concesionaria-ia). El alcance de este trabajo está en la página para [concesionarias](/industrias/concesionarias/) y en la de [sistema integral a medida](/servicios/sistema-integral-medida/).

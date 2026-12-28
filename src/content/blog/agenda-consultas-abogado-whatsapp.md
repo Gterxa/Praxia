@@ -39,6 +39,7 @@ faq:
   - pregunta: "¿Qué pasa si el abogado se enferma o tiene una audiencia imprevista?"
     respuesta: "Se bloquea su agenda y los clientes afectados reciben un mensaje con nuevos horarios para elegir."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Abogada de inmigración preparando una videollamada con documentos del cliente abiertos en la pantalla"
 ---
 
@@ -76,7 +77,7 @@ Quien falta a una cita con un abogado casi nunca lo hace por desinterés: surgi�
 - La duración de la primera consulta y si tiene costo.
 - Qué papeles pide cada área.
 
-El proceso completo está en [consultas legales agendadas y con los papeles subidos](/soluciones/abogados/citas). Para estudios que cobran esa primera reunión, el horario queda firme recién cuando entra el pago por el medio que ya utilizan.
+Para estudios que cobran esa primera reunión, el horario queda firme recién cuando entra el pago por el medio que ya utilizan.
 
 ## Un cuidado con los documentos que se suben
 
@@ -91,3 +92,9 @@ Si no la cobras, conviene igual pedir una pequeña muestra de compromiso: confir
 ## La agenda de un estudio con varias sedes
 
 Cuando el estudio tiene oficina en dos ciudades, o abogados que alternan entre la oficina y audiencias, la agenda tiene que saber dónde está cada uno cada día. El cliente de Trujillo no debería recibir un horario presencial en Lima. Ese detalle, que parece menor, es de los que más reprogramaciones causa cuando se agenda a mano.
+
+## Que la consulta agendada abra la ficha del cliente
+
+En un estudio con varias áreas, la cita debería crear una ficha preliminar con el nombre de las partes, la materia y quién lo derivó. Eso permite revisar conflictos de interés antes de la reunión, algo que en una firma con decenas de abogados no puede depender de la memoria. Si la consulta se convierte en encargo, esa misma ficha pasa a ser el expediente y administración no vuelve a pedir los datos.
+
+Lo construimos a medida para [estudios de abogados](/industrias/legal/), dentro de nuestro servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

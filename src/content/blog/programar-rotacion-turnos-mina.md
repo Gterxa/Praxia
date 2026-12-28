@@ -34,6 +34,7 @@ faq:
   - pregunta: "¿El trabajador puede ver su calendario?"
     respuesta: "Sí. Puede preguntar por WhatsApp su próxima subida y bajada y recibe la respuesta con la fecha y el punto de embarque."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Bus de personal minero estacionado al amanecer con trabajadores subiendo sus maletas y un supervisor con una lista"
 ---
 
@@ -76,4 +77,8 @@ Los cambios entre trabajadores pasan siempre. Que se pidan por escrito y se refl
 
 Todo lo anterior se hace hoy por llamadas y mensajes uno por uno, muchas veces de noche. Un sistema conectado al calendario manda los avisos, recibe las confirmaciones por WhatsApp, cruza con los documentos y le presenta al supervisor la lista de faltantes con sus posibles reemplazos. El supervisor solo decide.
 
-Revisa el proceso completo en [exámenes, inducciones y subidas a mina](/soluciones/mineria/citas) y lee los [errores más comunes en la gestión de turnos](/blog/errores-gestion-turnos-mina).
+## La rotación como dato central de la empresa
+
+De la rotación dependen el transporte, el campamento, la alimentación, la planilla y los exámenes médicos. En una contratista con cientos de personas conviene que sea la fuente y que las demás áreas lean de ahí. La gerencia puede ver además la cobertura por puesto crítico: si hay dos operadores para un equipo que necesita tres, se sabe con semanas de anticipación y no la madrugada de la subida.
+
+Lee también los [errores más comunes en la gestión de turnos](/blog/errores-gestion-turnos-mina). Praxia construye este proceso para [contratistas mineras](/industrias/mineria/): revisa el servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

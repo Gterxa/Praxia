@@ -34,6 +34,7 @@ faq:
   - pregunta: "¿Puedo ver el historial de una obra?"
     respuesta: "Sí. Cada registro se guarda por obra, fecha y partida, con sus fotos, y puedes pedir el resumen de cualquier periodo."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Celular sostenido frente a un edificio en obra gris con andamios, mostrando un chat con fotos de avance"
 ---
 
@@ -67,4 +68,8 @@ No reemplaza el criterio del residente ni del ingeniero. No decide si una partid
 
 Para constructoras que llevan varias obras a la vez, con residentes que ya usan WhatsApp todo el día, y donde el dueño se entera de los atrasos cuando ya es tarde. Si quieres medir el problema primero, revisa [qué revisar en el reporte semanal de obra](/blog/checklist-reporte-semanal-obra).
 
-El proceso completo está en [parte diario y avance para constructoras](/soluciones/constructoras/reportes).
+## Lo que cambia cuando el avance se cruza con compras y planilla
+
+El avance por sí solo dice qué se hizo. Cruzado con las compras y las horas del personal dice a qué precio se hizo. En una constructora con varias obras, ese cruce permite notar que una partida va al 60 % de avance y ya consumió el 80 % de su material mientras todavía hay margen para corregir. Para lograrlo, el parte, el almacén y el tareo deben usar la misma partida.
+
+Lo construimos a medida para [constructoras](/industrias/constructoras/), dentro de nuestro servicio de [integración de sistemas](/servicios/integracion-sistemas/).

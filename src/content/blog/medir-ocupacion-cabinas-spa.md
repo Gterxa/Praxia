@@ -101,8 +101,10 @@ Si hoy tu agenda está en papel, no esperes a tener un sistema para medir. Toma 
 
 ## Del dato a la acción
 
-El dato sirve si alguien lo mira. Por eso lo práctico es recibirlo en un reporte semanal corto por WhatsApp, con la ocupación por franja, las inasistencias y una o dos observaciones. Lo explicamos en [el reporte semanal de tu spa](/soluciones/wellness/reportes). Para llenar los huecos que aparezcan, sigue con [cómo llenar los horarios vacíos de tu spa](/blog/llenar-horarios-vacios-spa).
+El dato sirve si alguien lo mira. Por eso lo práctico es recibirlo en un reporte semanal corto por WhatsApp, con la ocupación por franja, las inasistencias y una o dos observaciones. Para llenar los huecos que aparezcan, sigue con [cómo llenar los horarios vacíos de tu spa](/blog/llenar-horarios-vacios-spa).
 
 ## Ocupación por terapeuta
 
 Además de las cabinas, conviene medir la ocupación de cada terapeuta. Puede haber cabinas libres porque falta personal en ciertos turnos, o terapeutas esperando porque todas las cabinas están ocupadas. Con los dos números juntos se ve cuál es el cuello de botella real, y la decisión cambia: contratar, mover turnos o habilitar otro espacio.
+
+Para verlo conectado con las demás áreas, revisa lo que construimos para [centros de bienestar con varias sedes](/industrias/wellness/) y el servicio de [integración de sistemas](/servicios/integracion-sistemas/).

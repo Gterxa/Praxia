@@ -39,6 +39,7 @@ faq:
   - pregunta: "¿Puedo empezar con un bot simple y mejorarlo después?"
     respuesta: "Se puede, aunque muchas veces conviene empezar ya conectado al catálogo, porque migrar después implica rehacer gran parte."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Ropa de bebé de algodón doblada junto a un celular con una conversación de WhatsApp"
 ---
 
@@ -51,7 +52,7 @@ Cuando alguien dice «chatbot de WhatsApp» puede estar hablando de dos cosas:
 - **Bot de botones:** muestra un menú («1. Ver catálogo, 2. Estado de pedido, 3. Hablar con un asesor») y responde textos fijos. Es más simple de armar y sirve cuando las preguntas son pocas y siempre iguales.
 - **Asistente con IA conectado a tu tienda:** entiende frases como «¿el body verde viene en 6 a 9 meses?», busca el dato en tu catálogo y responde en lenguaje natural. Requiere más trabajo de armado y pruebas.
 
-El primero suele costar menos al inicio, pero en una tienda con muchas variantes de talla y color se queda corto rápido: el cliente no quiere navegar menús, quiere una respuesta. Comparamos los dos en detalle en [bot de botones o asistente con IA](/comparativas/bot-botones-vs-asistente-ia-tienda-online).
+El primero suele costar menos al inicio, pero en una tienda con muchas variantes de talla y color se queda corto rápido: el cliente no quiere navegar menús, quiere una respuesta.
 
 ## Qué partes tiene el costo
 
@@ -96,3 +97,9 @@ Un costo que casi nadie cuenta es el tiempo de tu propio equipo durante el armad
 Pide que cada propuesta te diga, por escrito, qué tipo de bot es, qué se conecta, qué pasa cuando el bot no sabe la respuesta, cómo se calcula el costo mensual y quién hace los ajustes cuando cambia tu catálogo. Si una propuesta no contesta alguna de estas preguntas, ese es el costo escondido.
 
 En Praxia el precio sale del diagnóstico, después de ver tus conversaciones y tu volumen, y te lo presentamos en opciones para que elijas cuánto quieres resolver primero. Si quieres ver el panorama completo de la tienda, empieza por [cuánto cuesta automatizar una tienda online](/blog/cuanto-cuesta-automatizar-tienda-online).
+
+## Cuánto depende de tus sistemas y no del chat
+
+Para una marca con volumen, la conversación es la parte pequeña. La inversión está en leer con seguridad la tienda, el almacén, el courier y el sistema de facturación, y en mantener esas conexiones cuando alguno cambia. Haz una lista de tus sistemas, con quién los administra y si permiten conexión. Con ese inventario, las propuestas que recibas serán comparables y tendrán menos sorpresas.
+
+Mira qué construimos para [marcas que venden en línea](/industrias/ecommerce/) y cómo funciona nuestro servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

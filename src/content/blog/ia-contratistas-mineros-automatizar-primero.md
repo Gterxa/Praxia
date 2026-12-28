@@ -34,6 +34,7 @@ faq:
   - pregunta: "¿Qué pasa si la IA se equivoca?"
     respuesta: "Por eso nada sale a la mina sin revisión de tu equipo, sobre todo al principio. El sistema prepara, alguien de tu equipo aprueba."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Gerente de contratista minera conversando con su administrador frente a una laptop en una oficina con ventana a una planta concentradora"
 ---
 
@@ -70,6 +71,10 @@ Todos tienen algo en común: son repetitivos, se pueden revisar fácil y un erro
 
 ## Cómo trabajamos
 
-Llevamos la tecnología a la operación, no la operación a la tecnología: armamos sobre tus formatos, tu WhatsApp y tu Excel. Te damos tres opciones de alcance, todo por escrito, y te lo explicamos sin jerga. Y cuando la mina cambia algo, seguimos contigo.
+Llevamos la tecnología a la operación, no la operación a la tecnología: armamos sobre tus formatos, tu WhatsApp y tu Excel. Recibes una propuesta con el alcance detallado y un solo precio fijo. El sistema queda en tu nube y el código es tuyo al pago total. Si algo no funciona como se entregó, lo corregimos en los primeros 30 días; los cambios de alcance se cotizan aparte.
 
-Antes de decidir, revisa el [checklist antes de automatizar](/blog/checklist-antes-automatizar-contratista-minero) o la página de [contratistas mineros](/soluciones/mineria).
+## El orden importa más cuando hay varias unidades
+
+La tentación es automatizar todo en la unidad más grande. Suele resultar mejor tomar un proceso que todas comparten, como el parte diario, dejarlo funcionando en una operación y llevarlo a las demás con el mismo criterio. Cada unidad nueva cuesta menos esfuerzo que la anterior y la gerencia empieza a comparar. Los procesos que solo existen en un contrato pueden esperar a la siguiente etapa.
+
+Lee también el [checklist antes de automatizar](/blog/checklist-antes-automatizar-contratista-minero). El alcance de este trabajo está en la página para [contratistas mineras](/industrias/mineria/) y en la de [sistema integral a medida](/servicios/sistema-integral-medida/).

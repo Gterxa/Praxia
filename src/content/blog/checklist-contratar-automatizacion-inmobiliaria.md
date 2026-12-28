@@ -38,6 +38,7 @@ faq:
   - pregunta: "¿Qué pasa si la IA le responde mal a un cliente?"
     respuesta: "Pregunta al proveedor cómo se revisan las conversaciones las primeras semanas, quién corrige y en cuánto tiempo. Eso tiene que estar en el acuerdo de soporte."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Dueño de inmobiliaria revisando un contrato de servicios con un bolígrafo en la mano"
 ---
 
@@ -92,8 +93,14 @@ Ese miedo es razonable. Este checklist sirve para desarmarlo con hechos antes de
 
 ## Cómo trabajamos esto en Praxia
 
-Trabajamos con la formalidad de una consultora: contrato, alcance, factura y documentos revisados con abogado. Te presentamos tres opciones (la completa, la que de verdad te recomendamos y la que entra en tu presupuesto), lo dejamos funcionando y seguimos contigo. Te explicamos todo con palabras de tu negocio, hasta con audios si hace falta.
+Trabajamos con la formalidad de una consultora: contrato, alcance, factura y documentos revisados con abogado. Cada propuesta de Praxia tiene un precio fijo según el alcance, por escrito y con lo que incluye y lo que no. El código y los datos son tuyos al pago total. Durante los primeros 30 días en operación corregimos sin cobro adicional lo que no funcione como se entregó, y lo nuevo se cotiza aparte. Te explicamos todo con palabras de tu negocio, hasta con audios si hace falta.
 
-El ejemplo de esta página muestra algo que también conviene probar antes de contratar: si tu inmobiliaria atiende a latinos en Estados Unidos, la IA tiene que manejar el cambio de idioma con naturalidad, como hace el cliente.
+Hay algo más que conviene probar antes de contratar: si tu inmobiliaria atiende a latinos en Estados Unidos, la IA tiene que manejar el cambio de idioma con naturalidad, como hace el cliente.
 
 Antes de este checklist, revisa si tu operación está lista con el [checklist para automatizar una inmobiliaria](/blog/checklist-automatizar-inmobiliaria). Y para entender de qué depende la inversión, lee [cuánto cuesta automatizar una inmobiliaria](/blog/cuanto-cuesta-automatizar-inmobiliaria).
+
+## Si la van a usar ventas, legal y finanzas
+
+Agrega estos puntos a la propuesta: qué ve y qué puede cambiar cada área, quién aprueba un descuento o una devolución, cómo se registra cada cambio de precio y qué pasa con tu sistema contable. Pide una prueba con una operación real de principio a fin, desde el lead hasta el cobro de una cuota. Ahí se nota si la herramienta fue pensada para una empresa o para un asesor.
+
+Para verlo conectado con las demás áreas, revisa lo que construimos para [inmobiliarias](/industrias/inmobiliarias/) y el servicio de [sistema integral a medida](/servicios/sistema-integral-medida/).

@@ -34,6 +34,7 @@ faq:
   - pregunta: "¿Trabajan con contratistas chilenas?"
     respuesta: "Sí, en remoto. Adaptamos los formatos y listas a la norma chilena y a lo que pide tu mandante."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Camioneta de contratista con banderín de seguridad en un camino de tierra en el desierto, con una faena minera al fondo"
 ---
 
@@ -82,4 +83,10 @@ Muchas contratistas trabajan en los dos países. Las normas son distintas (en Pe
 
 ## Cómo te ayudamos desde Lima
 
-Trabajamos en remoto con contratistas en Chile, por videollamada y WhatsApp. Armamos el legajo, las alertas y los formatos de campo con la lista de tu mandante. Revisa el proceso en [documentación de seguridad para contratistas mineros](/soluciones/mineria/documentos).
+Trabajamos en remoto con contratistas en Chile, por videollamada y WhatsApp. Armamos el legajo, las alertas y los formatos de campo con la lista de tu mandante.
+
+## Para grupos que operan en dos países
+
+Si tu empresa tiene operaciones en Perú y en Chile, conviene separar lo que cambia de lo que no. Cambian la norma, los nombres de los documentos y las exigencias de cada mandante. No cambia la lógica: una persona, sus requisitos, sus fechas y su faena. Un solo sistema puede manejar ambos juegos de reglas y darle a la gerencia una sola vista del personal habilitado en cada país.
+
+Para verlo conectado con las demás áreas, revisa lo que construimos para [contratistas mineras](/industrias/mineria/) y el servicio de [automatización del trabajo administrativo](/servicios/automatizacion-back-office/).

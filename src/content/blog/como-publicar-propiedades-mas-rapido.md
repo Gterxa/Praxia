@@ -39,6 +39,7 @@ faq:
   - pregunta: "¿Las fotos del celular sirven?"
     respuesta: "Para alquileres y usados, un celular actual con buena luz suele alcanzar. Para propiedades de alto valor conviene un fotógrafo. Lo importante es tener la secuencia completa de ambientes."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Sala amoblada con ventanal hacia un parque, fotografiada para una publicación inmobiliaria"
 ---
 
@@ -85,6 +86,10 @@ Una propiedad vendida o alquilada que sigue publicada genera consultas que termi
 
 ## Cómo se automatiza
 
-El asesor manda fotos y datos por WhatsApp. La automatización revisa que estén los datos obligatorios y pide los que faltan, arma la ficha base con el tono de tu inmobiliaria y prepara las versiones para cada canal. Un coordinador aprueba y se publica. En el ejemplo de esta página, todo el proceso toma unos minutos desde que el asesor manda los datos.
+El asesor manda fotos y datos por WhatsApp. La automatización revisa que estén los datos obligatorios y pide los que faltan, arma la ficha base con el tono de tu inmobiliaria y prepara las versiones para cada canal. Un coordinador aprueba y se publica. Por ejemplo, todo el proceso toma unos minutos desde que el asesor manda los datos.
 
-Más detalle en [contenido para inmobiliarias](/soluciones/inmobiliarias/contenido), y la lista de lo que no puede faltar en el [checklist de ficha de propiedad](/blog/checklist-ficha-propiedad).
+## Publicar un proyecto completo, no una unidad
+
+Con un edificio de cien departamentos, el trabajo está en mantener vivos los anuncios. Los precios suben por etapa de avance, algunas tipologías se agotan y otras necesitan impulso. Si las publicaciones se alimentan del inventario, una unidad separada sale de los portales el mismo día. Marketing puede comparar además qué tipología recibe consultas y avisar a comercial cuáles no se están moviendo.
+
+Sigue con el [checklist de ficha de propiedad](/blog/checklist-ficha-propiedad). El alcance de este trabajo está en la página para [inmobiliarias](/industrias/inmobiliarias/) y en la de [ventas y marketing con IA](/servicios/ventas-marketing/).

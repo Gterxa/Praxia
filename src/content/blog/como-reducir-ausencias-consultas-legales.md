@@ -39,6 +39,7 @@ faq:
   - pregunta: "¿Funciona con clientes en otros países?"
     respuesta: "Sí, y ahí la zona horaria es clave: el recordatorio dice la hora del cliente o aclara de qué ciudad es la hora."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Laptop de una abogada con una videollamada en espera y la silla del cliente vacía en la pantalla"
 ---
 
@@ -63,7 +64,7 @@ Las tres primeras se resuelven con un buen recordatorio. Las dos últimas, con u
 | Enlace o dirección | La ausencia más tonta es no saber cómo conectarse |
 | Opción de confirmar o reprogramar | Respondiendo el mensaje, sin llamar |
 
-Como en el ejemplo, el cliente que no puede ir a la hora reservada elige otra en el mismo chat, y el horario original queda libre para otra persona.
+El cliente que no puede ir a la hora reservada elige otra en el mismo chat, y el horario original queda libre para otra persona.
 
 ## El compromiso antes de la consulta
 
@@ -81,7 +82,7 @@ Al día siguiente, un mensaje corto: «te esperábamos ayer, ¿quieres que te bu
 
 ## Medir para mejorar
 
-Cuenta durante un mes cuántas primeras consultas se agendaron, cuántas se hicieron y cuántas se reprogramaron. Si las ausencias son muchas en un horario o una modalidad, ahí hay una pista. El proceso completo está en [consultas legales agendadas y con los papeles subidos](/soluciones/abogados/citas), y la agenda por WhatsApp en detalle en [agenda de consultas por WhatsApp](/blog/agenda-consultas-abogado-whatsapp).
+Cuenta durante un mes cuántas primeras consultas se agendaron, cuántas se hicieron y cuántas se reprogramaron. Si las ausencias son muchas en un horario o una modalidad, ahí hay una pista.
 
 ## El costo que no se ve
 
@@ -94,3 +95,9 @@ Hay un tipo de ausencia que los recordatorios no resuelven: la de quien tiene mi
 ## Qué hacer con el horario libre
 
 Cuando alguien cancela con tiempo, ese espacio puede ofrecerse a quien estaba esperando una primera consulta para más adelante. En estudios con agenda llena, una cancelación avisada es una consulta adelantada para otra persona.
+
+## Medir la ausencia por área y por tipo de reunión
+
+En un estudio grande, la ausencia rara vez se reparte de forma pareja. Las consultas virtuales gratuitas pueden concentrar casi todas, mientras las reuniones con empresas se cumplen. Separarlas evita aplicar un cobro previo a quien no lo necesita. Con el registro por área, los socios deciden dónde pedir un adelanto, dónde basta un recordatorio y en qué horarios conviene no comprometer a un abogado sénior.
+
+Te puede servir [agenda de consultas por WhatsApp](/blog/agenda-consultas-abogado-whatsapp). Para verlo conectado con las demás áreas, revisa lo que construimos para [estudios de abogados](/industrias/legal/) y el servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

@@ -39,6 +39,7 @@ faq:
   - pregunta: "¿Qué pasa con las expresiones o modismos?"
     respuesta: "Se revisan en las pruebas. Las respuestas se escriben pensando en cada idioma, no traduciendo literalmente."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Aretes de aro dorados en una caja de regalo con una tarjeta en blanco"
 ---
 
@@ -89,4 +90,10 @@ Si tus clientes de Estados Unidos dejan reseñas en inglés, conviene responderl
 
 ## Para empezar
 
-Revisa tus conversaciones de los últimos meses con clientes de afuera: en qué idioma escribieron, qué preguntaron y qué respuestas se dieron. Con eso se arma la primera versión de las respuestas en los dos idiomas. Para la parte de envíos y devoluciones internacionales, lee [cómo atender a clientes en Estados Unidos desde una tienda latina](/blog/vender-estados-unidos-tienda-latina), y para el proceso completo de atención, [atención de preventa para tiendas online](/soluciones/ecommerce/atencion).
+Revisa tus conversaciones de los últimos meses con clientes de afuera: en qué idioma escribieron, qué preguntaron y qué respuestas se dieron. Con eso se arma la primera versión de las respuestas en los dos idiomas.
+
+## Con equipos en dos países
+
+Cuando una marca opera en Latinoamérica y Estados Unidos, el idioma es la parte visible. Detrás hay dos inventarios, dos couriers, impuestos distintos y políticas de cambio propias. La respuesta correcta depende de qué almacén atiende ese pedido. Es útil que el sistema identifique el mercado del cliente y use sus reglas, y que cada equipo vea el historial aunque la conversación haya empezado en el otro país.
+
+Lee también [cómo atender a clientes en Estados Unidos desde una tienda latina](/blog/vender-estados-unidos-tienda-latina). El alcance de este trabajo está en la página para [marcas que venden en línea](/industrias/ecommerce/) y en la de [recepcionistas con IA](/servicios/recepcionistas-ia/).

@@ -39,6 +39,7 @@ faq:
   - pregunta: "¿Puedo empezar solo con los avisos?"
     respuesta: "Sí. Muchas veces conviene empezar por avisar beneficios sin usar y renovaciones, y sumar el cobro automático después."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Tarjeta de membresía de un club de bienestar sobre una toalla doblada"
 ---
 
@@ -65,7 +66,7 @@ Por eso la automatización de membresías tiene dos caras: la administrativa (co
 
 ## La pieza que más cambia el resultado
 
-Conectar las membresías con la agenda es lo que permite saber quién usa lo que paga. Sin esa conexión, el sistema sabe que Gabriela tiene membresía, pero no que lleva tres semanas sin venir. Con la conexión, puede escribirle a tiempo, como en el ejemplo de esta página, y convertir una baja probable en una reserva.
+Conectar las membresías con la agenda es lo que permite saber quién usa lo que paga. Sin esa conexión, el sistema sabe que Gabriela tiene membresía, pero no que lleva tres semanas sin venir. Con la conexión, puede escribirle a tiempo, y convertir una baja probable en una reserva.
 
 Si hoy tu agenda está en un programa que no permite conexión, esa es la primera conversación del diagnóstico.
 
@@ -86,3 +87,9 @@ También conviene definir qué pasa con las membresías en pausa por viaje, emba
 ## Antes de pedir propuesta
 
 Escribe tus tipos de membresía con lo que incluye cada una, cómo cobras hoy, cuántas clientas activas tienes y cómo llevas el registro. Para entender el lado del cuidado, lee [cómo retener a los miembros de un centro de bienestar](/blog/retener-miembros-centro-bienestar), y para ver los tropiezos más comunes, [errores con las membresías de un centro de bienestar](/blog/errores-membresias-centro-bienestar).
+
+## Membresías que se usan en cualquier sede
+
+Permitir que un miembro entrene o se atienda en cualquier local es atractivo para vender y exigente para administrar. Hay que validar el ingreso en cada puerta, repartir el ingreso entre sedes y evitar que un beneficio se use dos veces. Esas reglas las definen gerencia y finanzas antes de construir. Si todavía no existen, reserva tiempo para acordarlas, porque pesan en la inversión más que los avisos.
+
+Mira qué construimos para [centros de bienestar con varias sedes](/industrias/wellness/) y cómo funciona nuestro servicio de [CRM a medida](/servicios/crm-medida/).

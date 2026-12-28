@@ -39,6 +39,7 @@ faq:
   - pregunta: "¿Necesito un programa para esto?"
     respuesta: "Ayuda mucho. Si la agenda está en un programa conectado al WhatsApp, la reserva, la confirmación y la cancelación se anotan solas."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Cuaderno de reservas abierto junto a un celular con mensajes de clientas en una recepción de spa"
 ---
 
@@ -54,7 +55,7 @@ La clienta reserva por WhatsApp, la recepcionista la anota en un cuaderno. Otra 
 
 «Mañana a las 4 tengo libre», dice la recepcionista sin mirar, y resulta que a las 4 ya había alguien. Ahora hay que escribirle a una de las dos clientas para moverla, y ninguna queda contenta.
 
-**Mejor:** que los horarios ofrecidos salgan de la agenda real en el momento, como en el ejemplo de esta página.
+**Mejor:** que los horarios ofrecidos salgan de la agenda real en el momento.
 
 ## 3. Tardar en confirmar la reserva
 
@@ -108,4 +109,8 @@ Si reconoces varios de estos errores, empieza por el primero: una sola agenda. C
 | Una sola persona | Todo se traba sin ella | Información en el sistema |
 | Celular personal | Reservas sin respuesta | WhatsApp del spa |
 
-Para ver cómo se ordena todo esto, mira [agenda, confirmaciones y lista de espera para spas](/soluciones/wellness/citas), y si estás comparando opciones, [agenda online o reservas por WhatsApp](/comparativas/agenda-online-vs-whatsapp-spa).
+## 9. Una agenda distinta por local
+
+En una cadena, la clienta pide cambiar su cita a otra sede y dos recepcionistas tienen que llamarse. Una agenda común con vista por local, cabina y terapeuta resuelve el cambio en el momento. También protege del doble turno a las terapeutas que rotan. La gerencia ve el sábado completo de la empresa y puede ofrecer la sede con espacio antes de decir que no hay horario.
+
+El alcance de este trabajo está en la página para [centros de bienestar con varias sedes](/industrias/wellness/) y en la de [recepcionistas con IA](/servicios/recepcionistas-ia/).

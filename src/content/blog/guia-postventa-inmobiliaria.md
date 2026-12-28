@@ -42,6 +42,7 @@ faq:
   - pregunta: "¿Cuándo pedir un referido?"
     respuesta: "Cuando el comprador ya se mudó y sus observaciones están resueltas. Pedirlo antes, con pendientes abiertos, suele caer mal."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Técnico revisando la puerta de vidrio de una ducha en un departamento recién entregado"
 ---
 
@@ -74,7 +75,7 @@ En proyectos nuevos, siempre aparecen: una puerta que no cierra, una mancha de p
 - Un plazo.
 - Aviso al comprador cuando se programa y cuando se resuelve.
 
-En el ejemplo de esta página, el comprador reporta de noche, recibe respuesta inmediata, se le pide un video y queda registrado. Al día siguiente, alguien lo contacta para coordinar. Eso es lo que el comprador recuerda.
+Por ejemplo, un comprador reporta de noche, recibe respuesta inmediata, se le pide un video y queda registrado. Al día siguiente, alguien lo contacta para coordinar. Eso es lo que el comprador recuerda.
 
 ### 3. Garantías
 
@@ -100,4 +101,8 @@ Las garantías tienen plazos según el tipo de elemento y la ley de cada país. 
 
 Lo que no se automatiza es la reparación ni la conversación con un comprador molesto: eso lo atiende una persona, con el historial a la vista.
 
-La parte de documentos de entrega está en [documentos para inmobiliarias](/soluciones/inmobiliarias/documentos), y si vendes en planos, la postventa empieza antes: lee [cómo vender departamentos en preventa](/blog/como-vender-preventa-departamentos).
+## Postventa le devuelve información al resto de la empresa
+
+En una inmobiliaria con varios proyectos, las observaciones de los compradores muestran qué contratista, acabado o proveedor falla. Si se registran con unidad, partida y responsable, el equipo de obra corrige en el siguiente edificio y administración puede retener un pago con sustento. La gerencia ve cuántos días toma cerrar una observación por proyecto, un número que los compradores comentan entre ellos antes de recomendar.
+
+Para seguir, lee [cómo vender departamentos en preventa](/blog/como-vender-preventa-departamentos). Para verlo conectado con las demás áreas, revisa lo que construimos para [inmobiliarias](/industrias/inmobiliarias/) y el servicio de [automatización del trabajo administrativo](/servicios/automatizacion-back-office/).

@@ -38,6 +38,7 @@ faq:
   - pregunta: "¿Qué pasa si no sé qué preguntas me hacen más?"
     respuesta: "Revisa tus conversaciones de las últimas semanas y anota las que se repiten. Con veinte o treinta conversaciones ya aparece el patrón."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Cuadernos y lápices de papelería de autor sobre un escritorio con una lista de pendientes"
 ---
 
@@ -107,3 +108,9 @@ Con los bloques marcados, el diagnóstico avanza mucho más rápido: en lugar de
 Muchas tiendas automatizan y después no pueden decir si funcionó, porque no sabían cómo estaban antes. Anotar hoy cuánto tardas en responder, cuántas consultas llegan de noche y cuántas compras salen del chat te permite comparar en unas semanas con números propios, no con impresiones.
 
 Para conocer los errores que conviene evitar, lee [errores al automatizar la atención de una tienda online](/blog/errores-automatizar-atencion-ecommerce), y si estás comparando proveedores, [errores al contratar la automatización de tu tienda](/blog/errores-contratar-automatizacion-ecommerce).
+
+## Bloque 6: las áreas detrás de la tienda
+
+Si tu marca ya tiene almacén, finanzas, compras y atención, revisa los puntos donde se pasan el pedido. Quién descuenta el stock y en qué momento. Cómo se entera finanzas de una devolución. Qué hace atención cuando el courier pierde un paquete. Con qué código llama cada área al mismo producto. Un proyecto que empieza con esas respuestas claras avanza mucho más rápido que uno que las descubre después.
+
+Para verlo conectado con las demás áreas, revisa lo que construimos para [marcas que venden en línea](/industrias/ecommerce/) y el servicio de [sistema integral a medida](/servicios/sistema-integral-medida/).

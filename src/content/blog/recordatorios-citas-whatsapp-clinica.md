@@ -39,6 +39,7 @@ faq:
   - pregunta: "¿Se puede mandar el recordatorio a un familiar?"
     respuesta: "Sí, al número que registraron para la cita. En pediatría o con adultos mayores suele ser el de quien acompaña."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Mamá revisando en su celular el recordatorio de la cita pediátrica de su hijo"
 ---
 
@@ -79,7 +80,7 @@ Cuando el recordatorio está conectado a la agenda, la respuesta se procesa sola
 3. **Cancela:** el horario se libera y se ofrece a quien estaba esperando.
 4. **No responde:** queda en la lista de recepción para decidir si se le llama.
 
-Si quieres ver el proceso completo de agenda, está en [citas y recordatorios para clínicas](/soluciones/clinicas/citas). Si ya tienes recordatorios y no funcionan, revisa [los errores más comunes en recordatorios de citas](/blog/errores-recordatorios-citas-clinica).
+Si ya tienes recordatorios y no funcionan, revisa [los errores más comunes en recordatorios de citas](/blog/errores-recordatorios-citas-clinica).
 
 ## Qué necesitas para empezar
 
@@ -99,3 +100,9 @@ Ninguna de esas cosas es culpa de recepción. Es que un proceso que depende de q
 ## Un ejemplo de cómo se arma el texto
 
 Para una consulta de control, un buen recordatorio podría ser: «Hola Ana, te recordamos tu control con el doctor Rivas el martes 14 a las 5:30 pm en la sede Centro. Responde 1 para confirmar o 2 para cambiar la hora». Para una primera consulta, conviene sumar algo más: «Es tu primera visita: llega 10 minutos antes para registrarte y trae tu documento». Para un examen con preparación, el recordatorio lleva solo la cita, y las indicaciones van en un mensaje aparte que no se pierde entre los datos de hora y sede.
+
+## Lo que cada sede puede cambiar y lo que no
+
+En una red conviene fijar un estándar: el mismo número, la misma estructura de mensaje y las mismas reglas de reprogramación. Cada sede agrega solo lo propio, como la dirección, el piso o el estacionamiento. Dirección médica aprueba las indicaciones previas por tipo de cita. Con un formato común, la gerencia puede comparar la tasa de confirmación entre locales y copiar lo que funciona en el mejor.
+
+Para verlo conectado con las demás áreas, revisa lo que construimos para [clínicas privadas](/industrias/clinicas/) y el servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

@@ -42,6 +42,7 @@ faq:
   - pregunta: "¿Se integra con nuestro calendario?"
     respuesta: "Sí. Lee los horarios libres del abogado de cada materia y agenda la primera consulta ahí mismo."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Abogado de un estudio corporativo leyendo en el celular una consulta nueva ya clasificada por materia"
 ---
 
@@ -65,7 +66,7 @@ Si en tu estudio un abogado o una asistente pasa horas al día leyendo y respond
 
 ## Lo que nunca hace
 
-Hay una línea que un chatbot de estudio no cruza, y como en el ejemplo, el cliente suele intentar cruzarla: «¿lo mío tiene solución?». La respuesta es siempre la misma: lo evalúa un abogado en la consulta. El chatbot no opina sobre el fondo de un caso, no calcula montos, no interpreta normas y no promete resultados. Esa regla protege al cliente, que no recibe una opinión equivocada, y al estudio, que no queda atado a algo que nunca dijo un abogado.
+Hay una línea que un chatbot de estudio no cruza, y el cliente suele intentar cruzarla: «¿lo mío tiene solución?». La respuesta es siempre la misma: lo evalúa un abogado en la consulta. El chatbot no opina sobre el fondo de un caso, no calcula montos, no interpreta normas y no promete resultados. Esa regla protege al cliente, que no recibe una opinión equivocada, y al estudio, que no queda atado a algo que nunca dijo un abogado.
 
 ## Lo que gana el estudio
 
@@ -86,7 +87,7 @@ Hay una línea que un chatbot de estudio no cruza, y como en el ejemplo, el clie
 5. Se escribe la respuesta para quien no es del estudio, con una orientación útil.
 6. Se prueba con consultas reales antes de encender.
 
-El detalle del proceso está en [cada consulta llega al abogado que corresponde](/soluciones/abogados/atencion). Si quieres saber de qué depende la inversión, lee [cuánto cuesta un chatbot para un estudio de abogados](/blog/cuanto-cuesta-chatbot-estudio-abogados).
+Si quieres saber de qué depende la inversión, lee [cuánto cuesta un chatbot para un estudio de abogados](/blog/cuanto-cuesta-chatbot-estudio-abogados).
 
 ## La confidencialidad desde el primer mensaje
 
@@ -103,3 +104,9 @@ Una parte importante de las consultas no va a ser para tu estudio. Una respuesta
 ## La semana de prueba
 
 Antes de encenderlo, cada abogado le escribe al chatbot como si fuera un cliente difícil: alguien que insiste en saber si su caso se gana, alguien que cuenta una urgencia a medias, alguien que escribe en otro idioma. Lo que falla se corrige en esa semana, no frente a un cliente real.
+
+## En un estudio con varias áreas de práctica
+
+El mismo mensaje puede interesar a dos áreas: un despido con acuerdo de confidencialidad toca laboral y corporativo. El asistente ordena la consulta, pero la regla de reparto la deciden los socios: quién la recibe, en cuánto tiempo responde y qué pasa si no lo hace. Con ese registro, la firma ve qué áreas reciben más demanda de la que atienden y cuántas consultas se derivan entre equipos.
+
+Lo construimos a medida para [estudios de abogados](/industrias/legal/), dentro de nuestro servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

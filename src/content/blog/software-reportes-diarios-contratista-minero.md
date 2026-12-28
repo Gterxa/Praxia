@@ -65,7 +65,7 @@ Lo que necesitas no es un programa bonito. Es que el dato se escriba una sola ve
 
 ## Software comprado o flujo armado a tu medida
 
-Hay dos caminos. Uno es un programa de mercado que adaptas como puedas. El otro es un flujo armado sobre lo que ya usas (WhatsApp, formularios en el celular y tu propio Excel de valorización) que hace solo lo que tu operación necesita. Lo comparamos en detalle en [software minero o automatización a medida](/comparativas/software-minero-vs-automatizacion-medida).
+Hay dos caminos. Uno es un programa de mercado que adaptas como puedas. El otro es un flujo armado sobre lo que ya usas (WhatsApp, formularios en el celular y tu propio Excel de valorización) que hace solo lo que tu operación necesita.
 
 En Praxia trabajamos el segundo camino. Copiamos tu formato actual, lo llevamos al celular y conectamos los datos con tu valorización. Antes de cambiar nada en todos tus frentes, lo probamos en uno durante un mes y comparamos el resultado con lo que hizo tu equipo a mano.
 
@@ -80,4 +80,4 @@ Te conviene si se cumplen al menos dos de estas:
 
 Si recién empiezas tu primer contrato y tú mismo armas el parte, quizá todavía no. Primero conviene tener la operación estable.
 
-Para ver cómo encaja con el resto de la operación, revisa [reportes para contratistas mineros](/soluciones/mineria/reportes) o calcula [cuántas horas se te van en papeleo](/calculadoras/horas-papeleo-contratista-minero).
+Mira qué construimos para [contratistas mineras](/industrias/mineria/) y cómo funciona nuestro servicio de [integración de sistemas](/servicios/integracion-sistemas/).

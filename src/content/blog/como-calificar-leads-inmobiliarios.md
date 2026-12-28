@@ -42,6 +42,7 @@ faq:
   - pregunta: "¿Cuántas preguntas se pueden hacer antes de que el interesado se aburra?"
     respuesta: "Dos o tres en la primera conversación, intercaladas con respuestas. El resto se completa en la visita o en el seguimiento."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Asesora inmobiliaria tomando notas en una libreta mientras conversa por teléfono con un interesado"
 ---
 
@@ -91,6 +92,12 @@ Un mensaje con cuatro preguntas recibe una respuesta a medias. Una pregunta por 
 
 La IA responde la consulta con los datos de la propiedad, hace las preguntas de calificación dentro de la conversación y registra las respuestas. Según las reglas que tú defines, agenda la visita, pasa el lead a un asesor o lo deja en seguimiento. Tu asesor recibe un resumen corto: qué busca, para cuándo, cómo paga y qué zonas acepta.
 
-En el ejemplo de esta página, la IA descubre algo que vale más que la casa con piscina: la familia necesita vender su departamento. Eso es una segunda operación para la inmobiliaria, y el asesor lo sabe antes de llamar.
+Por ejemplo, la IA descubre algo que vale más que la casa con piscina: la familia necesita vender su departamento. Eso es una segunda operación para la inmobiliaria, y el asesor lo sabe antes de llamar.
 
-Para ver cómo se arma la atención completa, revisa [atención de leads para inmobiliarias](/soluciones/inmobiliarias/atencion). Y si tus asesores pierden tiempo con visitas que no llegan, lee [cómo reducir visitas canceladas](/blog/como-reducir-visitas-canceladas-inmobiliaria).
+Y si tus asesores pierden tiempo con visitas que no llegan, lee [cómo reducir visitas canceladas](/blog/como-reducir-visitas-canceladas-inmobiliaria).
+
+## La calificación como lenguaje común entre marketing y ventas
+
+Marketing dice que trajo quinientos leads y ventas dice que eran malos. La discusión se acaba cuando ambos acuerdan qué es un lead calificado y lo registran igual. Con varios proyectos, eso permite saber qué campaña trae compradores con capacidad de pago para cada uno y mover el presupuesto. También sirve para derivar: quien no califica para un proyecto puede encajar en otro de la misma empresa.
+
+Lo construimos a medida para [inmobiliarias](/industrias/inmobiliarias/), dentro de nuestro servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

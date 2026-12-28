@@ -39,6 +39,7 @@ faq:
   - pregunta: "¿Puedo empezar con una prueba pequeña?"
     respuesta: "Sí, y suele ser buena idea: un proceso, una especialidad o una sede. Lo que aprendes ahí mejora el resto."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Gerente de un policlínico revisando un contrato de servicio en su escritorio"
 ---
 
@@ -78,4 +79,10 @@ El precio más bajo puede ser el más caro si el alcance es corto, si no incluye
 
 ## Cómo lo hacemos en Praxia
 
-Empezamos con un diagnóstico gratis para medir dónde pierde tu clínica. Te damos tres opciones: la completa, la que de verdad te recomendamos y la que entra en tu presupuesto, cada una con su alcance y su retorno. Firmamos el acuerdo de datos antes de tocar nada, te explicamos todo sin jerga y, después de encender, seguimos contigo. Para elegir con criterio, revisa también la [lista de preguntas sobre datos de salud](/blog/checklist-proveedor-ia-datos-salud) y lo que trae un [buen sistema de seguimiento](/soluciones/clinicas/seguimiento).
+Empezamos con un diagnóstico gratis para medir dónde pierde tu clínica. Cada propuesta de Praxia tiene un precio fijo según el alcance, por escrito y con lo que incluye y lo que no. El código y los datos son tuyos al pago total. Durante los primeros 30 días en operación corregimos sin cobro adicional lo que no funcione como se entregó, y lo nuevo se cotiza aparte.
+
+## Error 8: decidir sin las áreas que lo van a usar
+
+La compra suele resolverse entre gerencia y sistemas. Meses después, laboratorio o convenios explican que su proceso no entra en lo contratado. Una reunión corta con cada jefatura antes de firmar evita ese gasto: qué hacen hoy, qué dato necesitan y qué excepción aparece todas las semanas. Esas excepciones deben figurar en el alcance por escrito, porque son las que deciden si el equipo lo adopta.
+
+Te puede servir la [lista de preguntas sobre datos de salud](/blog/checklist-proveedor-ia-datos-salud). Mira qué construimos para [clínicas privadas](/industrias/clinicas/) y cómo funciona nuestro servicio de [CRM a medida](/servicios/crm-medida/).

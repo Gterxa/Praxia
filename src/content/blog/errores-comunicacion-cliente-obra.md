@@ -34,6 +34,7 @@ faq:
   - pregunta: "¿Qué hago si el cliente habla directo con los obreros?"
     respuesta: "Pídele con amabilidad que las decisiones y consultas pasen por el residente o el canal de la empresa, y explícale por qué: evita malentendidos y trabajos mal hechos."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Cliente conversando con un maestro de obra en una construcción mientras el ingeniero residente observa desde atrás"
 ---
 
@@ -82,4 +83,8 @@ El cliente escribe a las 10 de la noche porque es cuando tiene tiempo. Si nadie 
 | Pregunta de noche | Respuesta con el estado real de la obra |
 | Reclamo | Pasa al responsable, con el caso ordenado |
 
-Revisa el proceso en [atención para constructoras](/soluciones/constructoras/atencion).
+## Un error propio de las empresas con varias áreas: tres versiones
+
+El cliente le pregunta al residente por el plazo, a comercial por el adicional y a administración por la factura, y recibe respuestas que no coinciden. No hay mala intención, cada uno responde con lo que tiene. Se corrige con una ficha de obra compartida donde estén la fecha vigente, los adicionales aprobados y el estado de pagos, y con una sola persona encargada de comunicar los cambios.
+
+El alcance de este trabajo está en la página para [constructoras](/industrias/constructoras/) y en la de [recepcionistas con IA](/servicios/recepcionistas-ia/).

@@ -42,6 +42,7 @@ faq:
   - pregunta: "¿Pasa la conversación a WhatsApp?"
     respuesta: "Si tú lo prefieres, sí: muchas veces la reserva se cierra en Instagram y los recordatorios llegan por WhatsApp."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Cuencos tibetanos sobre un mat de yoga en una sala de bienestar con luz natural"
 ---
 
@@ -92,4 +93,8 @@ No debería mandar mensajes a todas tus seguidoras para vender un taller. Instag
 
 La persona que dirige el centro deja de contestar «¿es para principiantes?» veinte veces por semana y recupera tiempo para lo que hace mejor. Las clases se llenan con más anticipación porque las reservas se cierran cuando la clienta tiene el interés, no al día siguiente. Y aparece información útil: qué publicaciones generan más preguntas, qué clases se piden y no existen, en qué horarios hay demanda que no estás cubriendo.
 
-Esa información sirve para decidir qué contenido publicar, lo que desarrollamos en [publicaciones y reseñas para spas sin agencia](/soluciones/wellness/contenido). Para el proceso de atención completo, mira [consultas de spa respondidas a cualquier hora](/soluciones/wellness/atencion).
+## Una cuenta, varias sedes
+
+Muchas cadenas manejan una sola cuenta de Instagram para todos los locales. La primera pregunta útil es qué sede le queda mejor a la persona, porque de ahí dependen horarios, clases y precios. La conversación pasa luego a ese equipo con lo ya respondido. La gerencia ve cuántas consultas llegan de zonas donde no tiene local, un dato valioso al momento de elegir la próxima apertura.
+
+Lo construimos a medida para [centros de bienestar con varias sedes](/industrias/wellness/), dentro de nuestro servicio de [ventas y marketing con IA](/servicios/ventas-marketing/).

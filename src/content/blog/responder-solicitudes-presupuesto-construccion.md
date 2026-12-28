@@ -40,6 +40,7 @@ faq:
   - pregunta: "¿Atiendo pedidos fuera de mi zona?"
     respuesta: "Decide tus zonas y responde con cordialidad a los que estén fuera. Un pedido lejano mal atendido te cuesta más que no tomarlo."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Terreno vacío cercado con una persona y un ingeniero con casco conversando y señalando los límites"
 ---
 
@@ -82,4 +83,8 @@ Después de enviarlo, pregunta si lo pudo revisar y si tiene dudas. Lo explicamo
 
 La primera respuesta inmediata a cualquier hora, las preguntas de calificación, la agenda de la visita con los horarios libres de tus ingenieros y el seguimiento después de enviar el presupuesto. La visita y el presupuesto siguen siendo de tu equipo.
 
-Revisa [cómo agendar visitas técnicas de obra](/blog/agendar-visitas-tecnicas-obra) o el proceso en [atención para constructoras](/soluciones/constructoras/atencion).
+## Qué pedidos merecen el tiempo de presupuestos
+
+Cuando el área de presupuestos recibe más pedidos de los que puede atender, responder a todos por orden de llegada es una mala regla. Ayuda calificar primero: tipo de obra, ubicación, monto estimado, plazo y si existe expediente técnico. Comercial descarta o prioriza con esos datos y la gerencia ve la carga de trabajo por presupuestista, junto con el porcentaje de propuestas que terminan en contrato.
+
+Lee también [cómo agendar visitas técnicas de obra](/blog/agendar-visitas-tecnicas-obra). Praxia construye este proceso para [constructoras](/industrias/constructoras/): revisa el servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

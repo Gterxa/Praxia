@@ -41,6 +41,7 @@ faq:
   - pregunta: "¿Necesito a alguien técnico en mi equipo?"
     respuesta: "No. Necesitas a alguien que conozca la operación y pueda tomar decisiones sobre cómo se atiende. La parte técnica la hacemos nosotros."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Libreta con una lista de verificación junto a llaves y planos en el escritorio de una inmobiliaria"
 ---
 
@@ -53,7 +54,7 @@ Antes de automatizar tu inmobiliaria conviene revisar cinco frentes: propiedades
 - [ ] Hay una persona responsable de marcar una propiedad como vendida o alquilada el día que pasa.
 - [ ] Sabes qué datos extra pregunta siempre tu público (mascotas, cochera, mantenimiento, internet, cercanía a universidades).
 
-Si la IA va a contestar por tus propiedades, necesita leerlas. En el ejemplo de esta página, puede ofrecer minidepartamentos para estudiantes porque la ficha dice que están amoblados, con internet y cerca de la universidad.
+Si la IA va a contestar por tus propiedades, necesita leerlas. Por ejemplo, puede ofrecer minidepartamentos para estudiantes porque la ficha dice que están amoblados, con internet y cerca de la universidad.
 
 ## Frente 2: por dónde entran los leads
 
@@ -95,4 +96,10 @@ Ninguno de estos resultados es malo. Lo importante es saber dónde estás para q
 
 ## Qué hacemos con esto en el diagnóstico
 
-Si llegas al diagnóstico con este checklist revisado, la conversación va directo a lo que importa: qué proceso automatizar primero y qué hay que ordenar antes. Te proponemos tres caminos (completo, recomendado y el que entra en tu presupuesto) y dejamos por escrito qué incluye cada uno.
+Si llegas al diagnóstico con este checklist revisado, la conversación va directo a lo que importa: qué proceso automatizar primero y qué hay que ordenar antes. La propuesta va por escrito, con alcance cerrado y un precio fijo desglosado. Al pago total eres dueño del código y de los datos, sin cobro por usuario.
+
+## Frente 6: lo que pasa después de la separación
+
+Si tu empresa desarrolla o comercializa varios proyectos, revisa además cuatro puntos: que cada unidad tenga un código único usado por ventas, legal y finanzas; que los descuentos tengan un aprobador según el monto; que los cronogramas de pago estén en un solo lugar, y que postventa reciba los datos del comprador sin pedirlos otra vez. Esos traspasos suelen consumir más horas que la atención.
+
+Praxia construye este proceso para [inmobiliarias](/industrias/inmobiliarias/): revisa el servicio de [sistema integral a medida](/servicios/sistema-integral-medida/).

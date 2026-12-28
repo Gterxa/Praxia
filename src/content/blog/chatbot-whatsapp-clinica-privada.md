@@ -42,6 +42,7 @@ faq:
   - pregunta: "¿Funciona en una clínica con varias especialidades?"
     respuesta: "Sí, y es donde más ayuda: el paciente dice qué necesita y el chatbot le muestra solo los horarios y requisitos de esa especialidad."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Paciente en su casa de noche escribiéndole por WhatsApp a una clínica de traumatología"
 ---
 
@@ -89,7 +90,7 @@ Después de unas semanas, mira tres cosas:
 
 ## Por dónde empezar
 
-Lo que más rinde al principio es contestar de noche y en fin de semana, y conectar la agenda para que el paciente reserve sin esperar. Cómo se arma paso a paso lo cuenta la página de [atención a pacientes para clínicas](/soluciones/clinicas/atencion). Si quieres saber de qué depende la inversión, lee [cuánto cuesta un chatbot para una clínica](/blog/cuanto-cuesta-chatbot-clinica).
+Lo que más rinde al principio es contestar de noche y en fin de semana, y conectar la agenda para que el paciente reserve sin esperar. Si quieres saber de qué depende la inversión, lee [cuánto cuesta un chatbot para una clínica](/blog/cuanto-cuesta-chatbot-clinica).
 
 ## Preguntas que conviene hacerle a cualquier proveedor
 
@@ -101,10 +102,16 @@ Antes de contratar un chatbot para tu clínica, haz estas preguntas y pide las r
 - **¿Qué datos de pacientes guarda y por cuánto tiempo?** Lo mínimo, y con un plazo definido.
 - **¿Qué pasa después de la entrega?** Un chatbot que nadie ajusta se desactualiza en semanas: cambian horarios, médicos y convenios.
 
-En Praxia esas respuestas van en la propuesta, junto con un acuerdo de confidencialidad y protección de datos revisado con abogado, y seguimos ajustando el asistente contigo después de encenderlo.
+Si algo no funciona como se entregó, lo corregimos en los primeros 30 días; los cambios de alcance se cotizan aparte.
 
 ## Un día después de encenderlo
 
 La primera mañana con el asistente funcionando, recepción suele encontrarse con algo inesperado: varias citas reservadas durante la noche, de pacientes que nunca antes habían escrito. Eran personas que antes preguntaban, no recibían respuesta y seguían buscando. También aparecen dos o tres conversaciones marcadas para una persona: alguien que preguntó por un resultado, alguien que quería hablar de un reclamo. Esas son las que recepción atiende primero, con calma y con todo el contexto a la vista.
 
 En las semanas siguientes cambia el tipo de trabajo de recepción. Disminuye el copiar y pegar horarios y aumenta el tiempo para el paciente que está en el mostrador, para coordinar con aseguradoras y para llamar a quien de verdad necesita una llamada.
+
+## Con varias especialidades y sedes
+
+Un paciente escribe a la clínica, no a un área. El asistente tiene que saber que ese examen se hace solo en una sede, que tal especialista atiende los martes y que ese seguro no cubre el procedimiento en todos los locales. Esa información vive en admisión, convenios y dirección médica. Ayuda nombrar un responsable por tema que la mantenga al día, porque un dato viejo confunde a cientos de pacientes.
+
+Praxia construye este proceso para [clínicas privadas](/industrias/clinicas/): revisa el servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

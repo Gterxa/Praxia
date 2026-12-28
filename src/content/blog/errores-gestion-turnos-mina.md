@@ -34,6 +34,7 @@ faq:
   - pregunta: "¿La rotación de personal tiene que ver con esto?"
     respuesta: "Influye. Un trabajador que no sabe cuándo baja o al que cambian el turno sin avisar tiene menos razones para quedarse."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Bus de personal minero con varios asientos vacíos estacionado en un terminal de madrugada"
 ---
 
@@ -83,4 +84,8 @@ Si no registras quién faltó y por qué, no puedes ver patrones: el mismo traba
 | Calendarios sueltos | Un calendario central por contrato |
 | Faltas sin registro | Registro de cada falta con su motivo |
 
-Lee [cómo programar la rotación de turnos en mina](/blog/programar-rotacion-turnos-mina) o revisa el proceso en [exámenes, inducciones y subidas a mina](/soluciones/mineria/citas).
+## Lo que un cambio de turno mueve en otras áreas
+
+Cambiar a una persona de guardia mueve su bus o vuelo, su habitación, su alimentación, sus días de descanso y su planilla. Si el cambio se conversa por teléfono, cada área se entera por separado y alguna no se entera. Con un registro único, el supervisor lo solicita, el sistema verifica que el reemplazo tenga documentos vigentes y logística y planilla reciben el aviso al mismo tiempo.
+
+Te puede servir [cómo programar la rotación de turnos en mina](/blog/programar-rotacion-turnos-mina). Para verlo conectado con las demás áreas, revisa lo que construimos para [contratistas mineras](/industrias/mineria/) y el servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

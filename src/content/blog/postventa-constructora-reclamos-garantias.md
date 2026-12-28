@@ -37,6 +37,7 @@ faq:
   - pregunta: "¿Cómo evito que los reclamos lleguen a mi celular personal?"
     respuesta: "Entregando en el acta un canal oficial de postventa, que responda con un registro ordenado y avise a la persona responsable."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Ingeniero revisando con una linterna una mancha de humedad en el techo de un dormitorio, junto a la dueña de la casa"
 ---
 
@@ -82,4 +83,8 @@ Si los reclamos se registran, después de varias obras ves patrones: el mismo ti
 
 Recibir el reclamo a cualquier hora, pedir fotos, registrar, responder con un plazo, agendar la visita, recordarla y pedir la conformidad al cierre. La evaluación técnica y la reparación son de tu equipo.
 
-Revisa el [checklist de entrega de obra](/blog/checklist-entrega-obra) o el proceso en [atención para constructoras](/soluciones/constructoras/atencion).
+## Los reclamos que le enseñan algo a la empresa
+
+Un reclamo suelto se repara. Veinte reclamos por la misma filtración en tres edificios señalan un detalle constructivo, un material o un subcontratista. Para verlo, cada caso debe registrar partida, proveedor, obra y gasto de reparación. Con ese historial, calidad corrige el procedimiento, compras reclama la garantía al proveedor y presupuestos incluye una reserva realista en los próximos proyectos.
+
+Para seguir, lee el [checklist de entrega de obra](/blog/checklist-entrega-obra). Para verlo conectado con las demás áreas, revisa lo que construimos para [constructoras](/industrias/constructoras/) y el servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

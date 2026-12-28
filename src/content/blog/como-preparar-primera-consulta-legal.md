@@ -39,6 +39,7 @@ faq:
   - pregunta: "¿Qué pasa con información muy sensible?"
     respuesta: "Se le dice al cliente que los detalles delicados los converse directamente en la reunión. Por chat basta con un resumen general."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Abogada de familia leyendo una sentencia en su escritorio antes de una reunión con una clienta"
 ---
 
@@ -70,13 +71,13 @@ Cada estudio ajusta su lista. Lo importante es que cada documento se explique co
 
 ## Cómo pedirlo sin abrumar
 
-El mensaje se manda después de agendar, con tiempo para que el cliente lo consiga. Pide pocas cosas, explica para qué sirven y aclara que si no las tiene, la reunión igual se hace. Como en el ejemplo, ese tono hace que el cliente colabore en vez de sentirse examinado.
+El mensaje se manda después de agendar, con tiempo para que el cliente lo consiga. Pide pocas cosas, explica para qué sirven y aclara que si no las tiene, la reunión igual se hace. Ese tono hace que el cliente colabore en vez de sentirse examinado.
 
 ## Lo que recibe el abogado
 
 Antes de la reunión, el abogado tiene en la carpeta del cliente el resumen, los documentos y las respuestas a las preguntas del filtro. No tiene que buscar en su celular ni en el correo. Puede leer todo en diez minutos y llegar preparado.
 
-Esta preparación es parte de la [agenda de consultas legales](/soluciones/abogados/citas). Para el paso siguiente, cuando el cliente no contrata en la reunión, lee [seguimiento de consultas que no contrataron](/blog/seguimiento-consultas-estudio-abogados).
+Para el paso siguiente, cuando el cliente no contrata en la reunión, lee [seguimiento de consultas que no contrataron](/blog/seguimiento-consultas-estudio-abogados).
 
 ## Un cuidado con lo que se escribe por chat
 
@@ -89,3 +90,9 @@ Antes de cada primera consulta, el abogado recibe una ficha corta: nombre, mater
 ## Después de la reunión
 
 La preparación no termina cuando empieza la consulta. Si el abogado anota al final qué propuso, qué dudas quedaron y cuándo conviene volver a escribir, el seguimiento posterior sale solo y con el contexto correcto. Es el puente entre una buena primera reunión y un cliente que contrata.
+
+## Preparar una reunión con un cliente corporativo
+
+La primera reunión con una empresa pide otra ficha: razón social, representante con facultades, contratos vigentes, si tiene abogados internos y qué otras áreas del estudio la han atendido. Llegar sin saber que un colega le lleva un tema laboral deja mala impresión. Si el estudio tiene un registro único de clientes, esa historia aparece al agendar y el socio puede invitar a la persona adecuada.
+
+Mira qué construimos para [estudios de abogados](/industrias/legal/) y cómo funciona nuestro servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

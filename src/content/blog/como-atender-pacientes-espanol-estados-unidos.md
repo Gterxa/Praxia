@@ -39,6 +39,7 @@ faq:
   - pregunta: "¿Funciona por mensaje de texto además de WhatsApp?"
     respuesta: "Se puede evaluar. Muchos pacientes latinos usan WhatsApp con su familia y lo prefieren, pero en el diagnóstico vemos qué canales usan tus pacientes."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Madre latina escribiendo en su celular en la sala de espera de una clínica familiar en Estados Unidos"
 ---
 
@@ -76,7 +77,7 @@ Atender en español no es solo cambiar de idioma. Es escribir como escribe el pa
 3. Pide al área médica que apruebe en español las indicaciones de preparación más usadas.
 4. Define a quién pasa lo que necesita una persona y cómo se traduce.
 
-El proceso completo de atención está en [tu clínica contesta a sus pacientes a cualquier hora](/soluciones/clinicas/atencion). Para la parte de los datos, lee [cómo cuidar los datos de tus pacientes al automatizar](/blog/como-cuidar-datos-pacientes-automatizacion).
+Para la parte de los datos, lee [cómo cuidar los datos de tus pacientes al automatizar](/blog/como-cuidar-datos-pacientes-automatizacion).
 
 ## Seguros, copagos y otras palabras que confunden
 
@@ -87,3 +88,9 @@ La atención automática puede explicar en lenguaje simple los términos que má
 ## Lo que gana el resto de tu equipo
 
 Cuando las preguntas en español se resuelven solas, el personal bilingüe de la clínica deja de ser el cuello de botella. Esas personas ya no pasan el día traduciendo horarios: se dedican a las consultas que de verdad necesitan a alguien que hable el idioma, como acompañar a un paciente nervioso antes de un procedimiento o explicar una factura complicada.
+
+## Cuando la clínica tiene varios locales
+
+Pocas redes tienen personal bilingüe en todas las sedes y a toda hora. Centralizar la atención administrativa en español permite que un equipo pequeño cubra todos los locales y que cada sede reciba al paciente con su idioma ya anotado. Es útil medir cuántas citas en español se piden por sede: ese número ayuda a decidir dónde contratar al siguiente profesional bilingüe y dónde basta con un intérprete calificado.
+
+El alcance de este trabajo está en la página para [clínicas privadas](/industrias/clinicas/) y en la de [recepcionistas con IA](/servicios/recepcionistas-ia/).

@@ -42,6 +42,7 @@ faq:
   - pregunta: "¿El cliente puede cambiar la dirección por WhatsApp?"
     respuesta: "Puede pedirlo, y la solicitud llega a tu equipo con el pedido identificado. Si el paquete aún no salió, se cambia; si ya salió, se coordina con el courier."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Bolsas de café de especialidad listas para despacho con etiquetas de envío"
 ---
 
@@ -96,4 +97,8 @@ Si vendes a otros países, el seguimiento tiene un tramo más delicado: el paque
 
 Cuando el seguimiento se contesta solo, la persona que pasaba la mañana copiando códigos puede dedicarse a los envíos con problemas, que son los que de verdad generan malas reseñas. Y como el cliente sabe en todo momento dónde está su pedido, baja la ansiedad que termina en reclamos públicos.
 
-Esto es una parte de la [atención automática para tiendas online](/soluciones/ecommerce/atencion). Si tus consultas de postventa son sobre todo cambios y devoluciones, sigue con [cambios, devoluciones y garantías sin Excel](/soluciones/ecommerce/documentos).
+## El estado real depende de varios sistemas
+
+En una marca con volumen, el pedido pasa por la tienda, el almacén, uno o varios couriers y, a veces, una transportadora local. Cada uno tiene su propio estado. El cliente necesita uno solo, traducido a palabras simples. Con esa unión, operaciones detecta además pedidos detenidos sin que nadie pregunte y puede comparar a los couriers por zona: tiempo de entrega, devoluciones y paquetes perdidos.
+
+Lo construimos a medida para [marcas que venden en línea](/industrias/ecommerce/), dentro de nuestro servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

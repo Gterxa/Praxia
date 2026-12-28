@@ -42,6 +42,7 @@ faq:
   - pregunta: "¿Incluye responder en Instagram?"
     respuesta: "Puede incluirlo. Conectar Instagram además de WhatsApp es una pieza más del armado."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Sauna de madera iluminada con batas blancas colgadas en la entrada"
 ---
 
@@ -92,3 +93,9 @@ Para que el asistente suene a tu spa, alguien de tu equipo tiene que participar 
 ## Cómo lo vemos en Praxia
 
 El precio sale del diagnóstico, después de revisar tus conversaciones, tu carta y tu agenda. Te presentamos opciones para que elijas cuánto resolver primero, con el alcance por escrito y el detalle de lo que se paga cada mes. Si quieres ver el asistente en acción, lee [automatización de WhatsApp para un spa de lujo](/blog/automatizacion-whatsapp-spa-lujo), y para el panorama completo, [cuánto cuesta automatizar un spa](/blog/cuanto-cuesta-automatizar-spa).
+
+## Si el asistente atiende a varios locales
+
+Cada sede agrega su carta, sus horarios, su equipo y a veces sus precios. El trabajo baja mucho si esa información está en un solo sistema con las diferencias marcadas, y sube si hay que reconstruirla de cinco cartas distintas. Antes de cotizar, pide a cada administradora su lista vigente y compáralas. Es frecuente encontrar el mismo masaje con tres nombres y tres duraciones.
+
+Mira qué construimos para [centros de bienestar con varias sedes](/industrias/wellness/) y cómo funciona nuestro servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

@@ -36,6 +36,7 @@ faq:
   - pregunta: "¿Y las emergencias?"
     respuesta: "Conviene que la política diga que las emergencias se evalúan caso a caso. Lo importante es que no se vuelva la regla."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Piedras calientes y una vela encendida sobre una camilla de spa"
 ---
 
@@ -63,7 +64,7 @@ Evita la letra chica, los porcentajes confusos y las cláusulas que nadie entien
 
 **Al confirmar.** El día anterior, junto a la pregunta de confirmación, se recuerda que es el momento de mover la cita si hace falta.
 
-**Si preguntan.** Como en el ejemplo de esta página, cuando la clienta pregunta qué pasa si avisa el mismo día, la respuesta es clara y explica el porqué.
+**Si preguntan.** Por ejemplo, cuando la clienta pregunta qué pasa si avisa el mismo día, la respuesta es clara y explica el porqué.
 
 ## Adelanto o penalidad
 
@@ -92,4 +93,10 @@ El tono hace la diferencia. «Si no avisas a tiempo, se cobrará la mitad de la 
 
 ## Antes de endurecer la política
 
-Si tienes muchas inasistencias, la tentación es endurecer la política. Antes, revisa si la confirmación del día anterior permite mover la cita con un mensaje. Muchas clientas no cancelan con tiempo porque avisar es incómodo. Lee [cómo reducir las inasistencias en tu spa](/blog/reducir-inasistencias-spa), y para el proceso completo, [agenda, confirmaciones y lista de espera para spas](/soluciones/wellness/citas).
+Si tienes muchas inasistencias, la tentación es endurecer la política. Antes, revisa si la confirmación del día anterior permite mover la cita con un mensaje. Muchas clientas no cancelan con tiempo porque avisar es incómodo.
+
+## La misma regla en todos los locales
+
+Las clientas que visitan dos sedes notan de inmediato si una cobra la cancelación y la otra la perdona. La política debe ser una para toda la empresa, con las excepciones definidas y un cargo autorizado para aprobarlas. Registrar cada excepción con su motivo permite revisar si se concentran en un local o en una clienta. Así la conversación con cada administradora se basa en casos reales.
+
+Para seguir, lee [cómo reducir las inasistencias en tu spa](/blog/reducir-inasistencias-spa). Praxia construye este proceso para [centros de bienestar con varias sedes](/industrias/wellness/): revisa el servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

@@ -34,6 +34,7 @@ faq:
   - pregunta: "¿Quién debería armar la valorización?"
     respuesta: "Alguien que conozca bien el contrato. Pero si los partes diarios están limpios, el armado es una suma y la revisión es lo que importa."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Hoja de valorización impresa con observaciones marcadas en rojo sobre un escritorio junto a un casco"
 ---
 
@@ -84,3 +85,9 @@ Un error de un mes que no se corrigió se repite en el siguiente, o se acumula e
 | Arrastre | Revisión del mes anterior antes de cerrar el actual |
 
 Para el proceso completo, lee [automatizar las valorizaciones mineras](/blog/automatizar-valorizaciones-mineras) y [cómo cobrarlas a tiempo](/blog/cobrar-valorizaciones-mineras-tiempo).
+
+## Quién responde por cada línea
+
+En una empresa con varias áreas, la valorización junta datos ajenos: horas de operaciones, disponibilidad de mantenimiento, metrados de topografía y tarifas de contratos. Cuando la minera observa una línea, se pierde tiempo averiguando de quién es. Asignar un responsable por tipo de dato y guardar el origen de cada cifra permite responder con el documento correcto, sin rearmar todo el expediente del mes.
+
+Mira qué construimos para [contratistas mineras](/industrias/mineria/) y cómo funciona nuestro servicio de [integración de sistemas](/servicios/integracion-sistemas/).

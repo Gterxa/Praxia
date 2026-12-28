@@ -39,6 +39,7 @@ faq:
   - pregunta: "¿Qué pasa con las preguntas después de la campaña?"
     respuesta: "Llegan las de seguimiento de pedidos. Prepara esas respuestas también, porque la ola de «¿dónde está mi pedido?» viene justo después."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Cajas apiladas en un almacén pequeño de tienda online durante una noche de ventas"
 ---
 
@@ -91,3 +92,9 @@ Cada campaña deja información que vale para la siguiente: qué preguntas apare
 Vender algo que ya no hay. En una campaña, el stock cambia minuto a minuto, y si la atención responde con una lista de la mañana, se van a vender productos agotados. Eso significa cancelar pedidos, devolver dinero y explicar a clientes molestos en plena temporada. La atención tiene que leer el stock en vivo, siempre.
 
 Para una lista completa de lo que hay que revisar antes de la fecha, usa el [checklist de temporada alta para tiendas online](/blog/checklist-temporada-alta-tienda-online). Y si la ola de consultas de pedidos te preocupa, lee [cómo automatizar el «¿dónde está mi pedido?»](/blog/automatizar-donde-esta-mi-pedido).
+
+## La campaña se gana entre almacén, courier y atención
+
+Una marca que despacha miles de pedidos necesita que esas tres áreas miren el mismo tablero: pedidos pagados, preparados, entregados al courier y con incidencia. Si almacén se atrasa, atención avisa antes de recibir el reclamo y marketing baja la promesa de entrega en la web. Acuerden con anticipación quién puede tomar esa decisión un sábado por la noche, porque las aprobaciones lentas empeoran el atraso.
+
+Para verlo conectado con las demás áreas, revisa lo que construimos para [marcas que venden en línea](/industrias/ecommerce/) y el servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

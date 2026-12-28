@@ -39,6 +39,7 @@ faq:
   - pregunta: "¿Cuánto tiempo guardo a alguien en la lista?"
     respuesta: "Lo que tenga sentido para tu producto. Para ropa de temporada, algunas semanas; para productos permanentes, más tiempo."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Suéteres de alpaca doblados en una repisa con etiquetas de tallas"
 ---
 
@@ -78,7 +79,7 @@ Si vuelven pocas unidades y la lista es larga, conviene avisar por tandas. Prime
 
 ## Lo que la lista te enseña
 
-La lista de espera es también información de compras. Si cincuenta personas esperan la talla M de un modelo y cinco la XL, ya sabes cómo repartir el próximo pedido al proveedor. Si un color tiene una lista larga y otro ninguna, también. Cruzar esa lista con tu reporte de ventas es una de las formas más simples de comprar mejor. Lo explicamos en [el reporte diario de tu tienda online](/soluciones/ecommerce/reportes).
+La lista de espera es también información de compras. Si cincuenta personas esperan la talla M de un modelo y cinco la XL, ya sabes cómo repartir el próximo pedido al proveedor. Si un color tiene una lista larga y otro ninguna, también. Cruzar esa lista con tu reporte de ventas es una de las formas más simples de comprar mejor.
 
 ## Productos de lujo y piezas únicas
 
@@ -94,4 +95,10 @@ Cuenta cuántas personas había en la lista, cuántas recibieron el aviso y cuá
 
 ## Cómo encaja con el resto del seguimiento
 
-El aviso de reposición es una de las tres piezas del seguimiento que más venden en una tienda online, junto con el carrito abandonado y la recompra. Si quieres ver las tres juntas, mira [carritos, recompra y avisos de reposición](/soluciones/ecommerce/seguimiento). Si tu problema principal son los carritos, sigue con [cómo recuperar carritos abandonados por WhatsApp](/blog/recuperar-carritos-abandonados-whatsapp).
+El aviso de reposición es una de las tres piezas del seguimiento que más venden en una tienda online, junto con el carrito abandonado y la recompra. Si tu problema principal son los carritos, sigue con [cómo recuperar carritos abandonados por WhatsApp](/blog/recuperar-carritos-abandonados-whatsapp).
+
+## La lista de espera como dato para compras
+
+En una marca con muchas referencias, saber que ciento veinte personas esperan una talla cambia una orden de compra. Ese número debería llegar a quien planifica, junto con las ventas y el stock en tránsito. También importa el reparto: si la mercadería entra a varios almacenes y tiendas, conviene reservar primero lo que ya tiene demanda registrada. Así el aviso sale con unidades reales detrás.
+
+Praxia construye este proceso para [marcas que venden en línea](/industrias/ecommerce/): revisa el servicio de [integración de sistemas](/servicios/integracion-sistemas/).

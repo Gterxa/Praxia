@@ -36,6 +36,7 @@ faq:
   - pregunta: "¿Y si el hueco es de una hora y media?"
     respuesta: "Se ofrece un tratamiento que entre en ese tiempo. La agenda sabe cuánto dura cada servicio y propone los que encajan."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Piedras volcánicas calientes ordenadas sobre una toalla en una camilla de spa"
 ---
 
@@ -88,4 +89,10 @@ En fechas fuertes, como diciembre o el Día de la Madre, el problema se invierte
 
 ## Cómo encaja con la confirmación
 
-La lista de espera solo funciona si las cancelaciones llegan con tiempo, y eso depende de la confirmación del día anterior. Por eso las dos piezas van juntas. Para la primera parte, lee [cómo reducir las inasistencias en tu spa](/blog/reducir-inasistencias-spa); para el sistema completo, [agenda, confirmaciones y lista de espera para spas](/soluciones/wellness/citas).
+La lista de espera solo funciona si las cancelaciones llegan con tiempo, y eso depende de la confirmación del día anterior. Por eso las dos piezas van juntas.
+
+## Repartir la demanda entre sedes
+
+Un local lleno el jueves y otro vacío a diez minutos es un problema de coordinación. Con una agenda común se ofrece la segunda sede en el momento de reservar. A nivel de empresa conviene mirar también los turnos: si las mañanas de martes están vacías en todos los locales, mover horas de terapeutas a la tarde puede ayudar más que una promoción. Es una decisión de gerencia con datos de agenda.
+
+Lee también [cómo reducir las inasistencias en tu spa](/blog/reducir-inasistencias-spa). Para verlo conectado con las demás áreas, revisa lo que construimos para [centros de bienestar con varias sedes](/industrias/wellness/) y el servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

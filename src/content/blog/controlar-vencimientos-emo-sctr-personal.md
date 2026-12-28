@@ -34,6 +34,7 @@ faq:
   - pregunta: "¿Y si el trabajador está en mina cuando vence?"
     respuesta: "Es justamente el caso que hay que evitar. Por eso el cruce se hace contra el turno completo, no solo contra el día de subida."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Calendario de pared en una oficina de campamento con fechas de rotación marcadas en colores y un casco colgado al lado"
 ---
 
@@ -75,4 +76,10 @@ Con veinte trabajadores, este método funciona en Excel. Con cien trabajadores, 
 
 Además, cuando la clínica envía el resultado del examen, el sistema lo guarda en el legajo y actualiza la fecha sola, sin que nadie la copie.
 
-Más detalle en [documentación de seguridad para contratistas mineros](/soluciones/mineria/documentos) y en la programación de [exámenes, inducciones y subidas](/soluciones/mineria/citas). Si te interesa el paso previo, lee [cómo acreditar personal para ingresar a mina](/blog/acreditar-personal-ingreso-mina-rapido).
+Si te interesa el paso previo, lee [cómo acreditar personal para ingresar a mina](/blog/acreditar-personal-ingreso-mina-rapido).
+
+## Cuando son cientos de trabajadores en varias unidades
+
+Con ese volumen, una lista de vencimientos ya no alcanza y hace falta un orden de atención. Primero va quien vence antes de su próxima subida, luego quien vence durante la guardia y al final el resto. Recursos humanos programa los exámenes en los días de descanso, seguridad confirma la vigencia y operaciones arma la rotación solo con personal habilitado. Las tres áreas trabajan sobre la misma fecha.
+
+Para verlo conectado con las demás áreas, revisa lo que construimos para [contratistas mineras](/industrias/mineria/) y el servicio de [automatización del trabajo administrativo](/servicios/automatizacion-back-office/).

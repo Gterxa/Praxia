@@ -39,6 +39,7 @@ faq:
   - pregunta: "¿Cuántas veces pido la reseña?"
     respuesta: "Una vez por compra. Si no responde, no insistas."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Difusor de aromas con varillas sobre una mesa de noche junto a un celular"
 ---
 
@@ -95,4 +96,10 @@ No todas las reseñas valen lo mismo para el próximo comprador. Una que dice «
 
 ## Cómo encaja con el resto del seguimiento
 
-El pedido de reseña es una pieza del seguimiento después de la venta, junto con el aviso de recompra y el de reposición. Si ya conversas con el cliente unos días después de la entrega, puedes aprovechar para recomendarle algo que combine con lo que compró, como en el ejemplo de esta página. Mira el proceso completo en [carritos, recompra y avisos de reposición](/soluciones/ecommerce/seguimiento) y, para tiendas de lujo, [cómo aumentar la recompra](/blog/aumentar-recompra-tienda-lujo).
+El pedido de reseña es una pieza del seguimiento después de la venta, junto con el aviso de recompra y el de reposición. Si ya conversas con el cliente unos días después de la entrega, puedes aprovechar para recomendarle algo que combine con lo que compró.
+
+## Llevar las reseñas a producto, compras y almacén
+
+En una marca con muchas referencias, las reseñas son una encuesta permanente que casi nadie clasifica. Agruparlas por producto y tema (calidad, talla, empaque, tiempo de entrega) permite que cada área reciba lo suyo. Compras puede reclamar a un proveedor con evidencia y almacén corregir un empaque. No conviene filtrar a quién se le pide según su satisfacción; la muestra pierde valor y las plataformas suelen prohibirlo.
+
+Te puede servir [cómo aumentar la recompra](/blog/aumentar-recompra-tienda-lujo). Para verlo conectado con las demás áreas, revisa lo que construimos para [marcas que venden en línea](/industrias/ecommerce/) y el servicio de [CRM a medida](/servicios/crm-medida/).

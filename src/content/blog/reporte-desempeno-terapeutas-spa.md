@@ -39,6 +39,7 @@ faq:
   - pregunta: "¿Cada cuánto conviene revisarlo?"
     respuesta: "Una vez al mes para conversar con cada terapeuta; semanalmente solo si estás ajustando turnos."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Terapeuta preparando aceites en una cabina de masajes antes de una sesión"
 ---
 
@@ -61,7 +62,7 @@ Una terapeuta con turnos de tarde los fines de semana va a tener más ocupación
 
 ## La señal más fuerte
 
-Que una clienta vuelva y pida a la misma terapeuta es la mejor evaluación posible. No depende del turno ni de la venta: depende de la experiencia en la cabina. En el ejemplo de esta página, una terapeuta nueva tiene poca ocupación, normal en su primer mes, pero casi todas sus clientas nuevas ya reservaron de nuevo con ella. Esa es una terapeuta a la que conviene darle más turnos.
+Que una clienta vuelva y pida a la misma terapeuta es la mejor evaluación posible. No depende del turno ni de la venta: depende de la experiencia en la cabina. Por ejemplo, una terapeuta nueva tiene poca ocupación, normal en su primer mes, pero casi todas sus clientas nuevas ya reservaron de nuevo con ella. Esa es una terapeuta a la que conviene darle más turnos.
 
 ## Inasistencias: no buscar culpables
 
@@ -84,7 +85,7 @@ Si una terapeuta acumula inasistencias en su agenda, lo primero es mirar cómo s
 
 ## Cómo se arma
 
-Los datos salen de tu agenda (ocupación, inasistencias, reservas repetidas), tu registro de paquetes y tus reseñas. Con la agenda conectada, el reporte mensual por terapeuta se arma solo y llega a tu WhatsApp. Si quieres que cada terapeuta reciba solo el suyo, también se puede. Para el reporte general del spa, mira [el reporte semanal de tu spa](/soluciones/wellness/reportes), y para la ocupación por cabina, [cómo medir la ocupación de las cabinas](/blog/medir-ocupacion-cabinas-spa).
+Los datos salen de tu agenda (ocupación, inasistencias, reservas repetidas), tu registro de paquetes y tus reseñas. Con la agenda conectada, el reporte mensual por terapeuta se arma solo y llega a tu WhatsApp. Si quieres que cada terapeuta reciba solo el suyo, también se puede.
 
 ## Lo que dicen las clientas en el chat
 
@@ -97,3 +98,9 @@ Si una terapeuta tiene buena ocupación pero pocas clientas que repiten, la conv
 ## Cuando el equipo crece
 
 Con dos o tres terapeutas, la dueña sabe de memoria cómo trabaja cada una. Con diez y dos sedes, ya no. El reporte reemplaza esa memoria con datos, y hace que las decisiones de turnos y reconocimientos sean más justas y más fáciles de explicar al equipo.
+
+## Terapeutas que trabajan en más de una sede
+
+Una terapeuta puede llenar su agenda en un local y tener poca demanda en otro. Si cada sede la evalúa por separado, ninguna ve el cuadro completo. Un registro único muestra dónde rinde mejor y ayuda a armar los turnos de la empresa. También permite calcular las comisiones con la misma regla en todos los locales y mostrarle a cada persona el detalle de su pago.
+
+Lee también [cómo medir la ocupación de las cabinas](/blog/medir-ocupacion-cabinas-spa). Para verlo conectado con las demás áreas, revisa lo que construimos para [centros de bienestar con varias sedes](/industrias/wellness/) y el servicio de [integración de sistemas](/servicios/integracion-sistemas/).

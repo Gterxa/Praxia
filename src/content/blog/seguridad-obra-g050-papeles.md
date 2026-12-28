@@ -34,6 +34,7 @@ faq:
   - pregunta: "¿Aplica a obras pequeñas?"
     respuesta: "La norma aplica a las actividades de construcción. Lo que cambia con el tamaño de la obra son algunas exigencias, como el personal de prevención; revisa la norma para tu caso."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Andamio de obra con baranda y rodapié, con un cartel de seguridad y trabajadores con arnés al fondo"
 ---
 
@@ -80,4 +81,8 @@ Tu responsable de prevención revisa una vez por semana qué falta en cada legaj
 
 Los formatos de inspección y capacitación en el celular, con foto y firma; el archivo automático en el legajo de la obra o del trabajador; los avisos de lo que falta o vence, y el paquete de documentos listo cuando se anuncia una inspección. El criterio de seguridad sigue siendo de tu responsable de prevención.
 
-Revisa [documentos de obra ordenados para constructoras](/soluciones/constructoras/documentos) o el [checklist de inicio de obra](/blog/checklist-inicio-obra).
+## El control desde la oficina central
+
+Con varias obras abiertas, el jefe de seguridad de la empresa no puede visitar cada caseta a diario. Lo que sí puede ver es un estado por obra: charlas registradas hoy, permisos de trabajo abiertos, personal con documentos por vencer y observaciones sin levantar. Eso le permite decidir a dónde ir primero. Los registros siguen firmándose en obra y la responsabilidad del plan sigue siendo de sus profesionales.
+
+Para seguir, lee el [checklist de inicio de obra](/blog/checklist-inicio-obra). Para verlo conectado con las demás áreas, revisa lo que construimos para [constructoras](/industrias/constructoras/) y el servicio de [automatización del trabajo administrativo](/servicios/automatizacion-back-office/).

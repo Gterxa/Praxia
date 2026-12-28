@@ -34,6 +34,7 @@ faq:
   - pregunta: "¿El cliente debe recibir este reporte?"
     respuesta: "No este. Al cliente se le manda un informe distinto, con fotos y en su lenguaje, sin costos ni notas internas."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Dueño de constructora leyendo en su celular un resumen semanal de obras, sentado en su camioneta frente a un edificio en construcción"
 ---
 
@@ -92,4 +93,10 @@ Lo explicamos en [cómo controlar los materiales de obra](/blog/controlar-materi
 
 ## Cuando el reporte se arma solo
 
-Si los residentes registran el día en el parte diario, todo lo de arriba ya existe: solo hay que sumarlo y ordenarlo. Un sistema puede armar este reporte cada viernes, para todas las obras, y dejarle al residente solo el comentario. Revisa [cómo hacer el parte diario sin papel](/blog/parte-diario-obra-sin-papel) o el proceso en [parte diario y avance para constructoras](/soluciones/constructoras/reportes).
+Si los residentes registran el día en el parte diario, todo lo de arriba ya existe: solo hay que sumarlo y ordenarlo. Un sistema puede armar este reporte cada viernes, para todas las obras, y dejarle al residente solo el comentario.
+
+## Del reporte por obra al tablero de la gerencia
+
+Con varias obras, el valor está en comparar. Para eso todas tienen que medir igual: el mismo corte semanal, las mismas partidas y la misma forma de calcular el avance. La gerencia mira primero las obras que se salieron del rango, y solo entonces baja al detalle. Un reporte que cada residente arma a su estilo obliga a leerlos todos para descubrir cuál tiene el problema.
+
+Lee también [cómo hacer el parte diario sin papel](/blog/parte-diario-obra-sin-papel). Para verlo conectado con las demás áreas, revisa lo que construimos para [constructoras](/industrias/constructoras/) y el servicio de [integración de sistemas](/servicios/integracion-sistemas/).

@@ -34,6 +34,7 @@ faq:
   - pregunta: "¿Dónde quedan los CV y documentos?"
     respuesta: "En una carpeta de tu empresa, ordenados por convocatoria y por postulante, con sus datos de contacto."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Afiche de convocatoria de trabajo para mina pegado en un panel de una plaza de pueblo andino, con gente leyendo"
 ---
 
@@ -76,4 +77,10 @@ Los que no cumplen reciben un mensaje cordial que explica por qué y quedan regi
 
 La entrevista, la evaluación técnica y la decisión de contratar siguen siendo de tu equipo. El asistente hace el trabajo repetitivo para que tu gente tenga tiempo para lo que importa.
 
-Cuando el postulante es contratado, sus documentos pasan directo a su legajo y arranca la [acreditación para ingreso a mina](/blog/acreditar-personal-ingreso-mina-rapido). Revisa el proceso en [convocatorias y presencia para contratistas mineros](/soluciones/mineria/contenido).
+Cuando el postulante es contratado, sus documentos pasan directo a su legajo y arranca la [acreditación para ingreso a mina](/blog/acreditar-personal-ingreso-mina-rapido).
+
+## El postulante de hoy es la base para el próximo contrato
+
+Una contratista que gana un contrato grande necesita gente en semanas. Quien ya guardó a los postulantes anteriores por puesto, experiencia, licencias y disponibilidad arranca con ventaja. Vale la pena anotar también quién trabajó antes, en qué unidad y si se recomienda volver a llamarlo. Operaciones pide el perfil, recursos humanos filtra sobre la base y seguridad revisa los documentos sin pedirlos de nuevo.
+
+Praxia construye este proceso para [contratistas mineras](/industrias/mineria/): revisa el servicio de [ventas y marketing con IA](/servicios/ventas-marketing/).

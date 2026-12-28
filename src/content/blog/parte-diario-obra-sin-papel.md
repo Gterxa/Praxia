@@ -34,6 +34,7 @@ faq:
   - pregunta: "¿Cuánto tiempo le toma al residente?"
     respuesta: "Depende de cuántos campos definas. La idea es que sea un registro de pocos minutos, sobre todo si dicta por audio."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Zapatas de concreto recién vaciadas en una obra con una ingeniera tomando fotos con su celular"
 ---
 
@@ -78,4 +79,8 @@ El hábito se sostiene cuando el residente ve que su parte sirve: la valorizaci�
 
 Recordar el parte, convertir audios en texto, extraer avance y personal, guardar fotos por obra y partida, sumar el avance y armar el resumen nocturno de todas las obras. El criterio técnico sigue siendo del residente.
 
-Lee también los [errores más comunes en el control de obra](/blog/errores-control-obra) o revisa [parte diario y avance para constructoras](/soluciones/constructoras/reportes).
+## Un solo parte, cinco áreas que lo usan
+
+En una constructora mediana, el parte alimenta a oficina técnica (avance), planilla (horas), almacén (consumos), equipos (horas máquina) y seguridad (incidentes). Definir juntos los campos evita que cada área pida después su propio formato al residente. Una buena prueba es revisar cada dato y preguntar quién lo usa. Si nadie responde, ese campo sobra y le quita minutos a quien está en obra.
+
+Sigue con los [errores más comunes en el control de obra](/blog/errores-control-obra). Praxia construye este proceso para [constructoras](/industrias/constructoras/): revisa el servicio de [integración de sistemas](/servicios/integracion-sistemas/).

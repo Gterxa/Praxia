@@ -39,6 +39,7 @@ faq:
   - pregunta: "¿Mis datos son míos si cambio de CRM?"
     respuesta: "Pregúntalo antes de firmar: si puedes exportar clientes, cotizaciones e historial. En lo que armamos nosotros, queda por escrito que los datos son de tu concesionaria."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Pantalla de CRM con el historial de un cliente de concesionaria y su auto anterior"
 ---
 
@@ -64,7 +65,7 @@ Si una fuente no entra sola, alguien la carga a mano, y eso es lo primero que se
 
 ### 2. Migrar la base de clientes
 
-Los clientes que compraron hace años y los que hacen su mantenimiento en tu taller son la mejor fuente de recompra. En el ejemplo de esta página, un mensaje a un cliente de hace cinco años termina en una cita con tasación de parte de pago. Para eso, esos clientes tienen que estar en el CRM con su auto, su fecha de compra y su historial de servicio.
+Los clientes que compraron hace años y los que hacen su mantenimiento en tu taller son la mejor fuente de recompra. Por ejemplo, un mensaje a un cliente de hace cinco años termina en una cita con tasación de parte de pago. Para eso, esos clientes tienen que estar en el CRM con su auto, su fecha de compra y su historial de servicio.
 
 ### 3. Configurar etapas y reglas
 
@@ -87,4 +88,8 @@ El vendedor vive en WhatsApp y en el salón. Si el CRM le pide cargar cada conve
 
 Algunas concesionarias no necesitan cambiar de CRM: necesitan que el que ya tienen se llene solo y que alguien haga el seguimiento de rutina. Conectar WhatsApp y una IA que registra, califica y hace seguimiento sobre tu CRM actual suele ser más rápido que migrar a uno nuevo. Si no tienes ninguno, se puede empezar con un registro simple y pasar a un CRM cuando el volumen lo pida.
 
-La [comparativa entre CRM automotriz y Excel](/comparativas/crm-automotriz-vs-excel) muestra cuándo conviene cada uno, y la página de [seguimiento para concesionarias](/soluciones/concesionarias/seguimiento) explica cómo trabaja la automatización sobre lo que ya usas.
+## Un CRM cubre ventas; el negocio tiene más áreas
+
+Los CRM automotrices ordenan prospectos. Taller, repuestos, almacén y facturación quedan en otros programas, y la gerencia sigue juntando reportes a mano. Antes de decidir, calcula las horas mensuales que tu equipo dedica a unir esos datos y los errores que aparecen en el camino. En un grupo con varias empresas, esa cuenta ayuda a comparar una suscripción con un sistema propio que conecte todo.
+
+El alcance de este trabajo está en la página para [concesionarias](/industrias/concesionarias/) y en la de [CRM a medida](/servicios/crm-medida/).

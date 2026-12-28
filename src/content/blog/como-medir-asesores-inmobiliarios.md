@@ -59,7 +59,7 @@ Además, el cierre llega al final de un proceso largo. Cuando ves que un asesor 
 | Visita a separación o segunda visita | Cuántas visitas avanzan | Falta de seguimiento después de la visita o propiedades mal elegidas |
 | Separación a cierre | Cuántas reservas se concretan | Problemas con documentos, crédito o negociación |
 
-Con estos cuatro, sabes en qué etapa está el problema de cada asesor. En el ejemplo de esta página, Pedro no tiene un problema de atención: tiene un problema de seguimiento después de la visita. La conversación con él cambia completamente.
+Con estos cuatro, sabes en qué etapa está el problema de cada asesor. Un asesor puede responder bien y perder ventas después de la visita: su problema es de seguimiento, no de atención. La conversación con él cambia completamente.
 
 ## Compara con lo que recibió cada uno
 
@@ -75,7 +75,7 @@ Si un asesor convierte por debajo del resto con leads de la misma fuente y zona,
 
 El error más común es pedirle a cada asesor que llene una planilla con sus números. Cada uno cuenta distinto, algunos se olvidan y otros la llenan el viernes de memoria. Los datos confiables salen del trabajo diario: cada lead registrado al entrar, cada respuesta con su hora, cada visita en la agenda, cada separación en el sistema.
 
-Si la [atención de leads](/soluciones/inmobiliarias/atencion) y la [agenda de visitas](/soluciones/inmobiliarias/citas) están automatizadas, estos datos ya existen. El [reporte para inmobiliarias](/soluciones/inmobiliarias/reportes) los junta y te los manda cada semana.
+Si la atención de leads y la agenda de visitas están automatizadas, estos datos ya existen. El reporte para inmobiliarias los junta y te los manda cada semana.
 
 ## Cómo usar los números con tu equipo
 
@@ -85,3 +85,5 @@ Si la [atención de leads](/soluciones/inmobiliarias/atencion) y la [agenda de v
 4. **Reparto con datos.** Si un asesor convierte muy bien un tipo de lead, que reciba más de ese tipo.
 
 El objetivo no es vigilar: es que cada asesor sepa en qué mejorar y que los leads lleguen a quien mejor los trabaja. Para el formato del reporte, revisa la [guía del reporte semanal](/blog/guia-reporte-semanal-inmobiliaria).
+
+Para verlo conectado con las demás áreas, revisa lo que construimos para [inmobiliarias](/industrias/inmobiliarias/) y el servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

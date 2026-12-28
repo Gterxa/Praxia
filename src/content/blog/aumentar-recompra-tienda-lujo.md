@@ -39,6 +39,7 @@ faq:
   - pregunta: "¿Qué pasa con los clientes que compraron una sola vez hace mucho?"
     respuesta: "Se les puede escribir una vez con algo genuinamente relevante. Si no responden, se respeta y se los deja de contactar."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Reloj de pulsera de lujo y una pulsera de oro rosa sobre un estuche de cuero"
 ---
 
@@ -93,3 +94,9 @@ También conviene mirar qué mensajes reciben respuesta. Si el aviso de la fecha
 La parte automática es la memoria y el calendario: guardar los datos de cada compra, saber cuándo se acerca una fecha y preparar el borrador del mensaje con lo que corresponde. La parte personal es la decisión final: el asesor revisa, ajusta y envía, o el mensaje sale solo si es de bajo riesgo, como el aviso de mantenimiento.
 
 Así tu equipo no tiene que acordarse de cien fechas, pero cada cliente siente que alguien se acordó de él. Para el trato a los clientes de mayor valor, lee [atención personal para compradores VIP](/blog/atencion-personal-compradores-vip), y para la postventa completa en lujo, [guía de postventa para tiendas de lujo](/blog/postventa-tienda-lujo).
+
+## Unir lo que se compró en línea y en boutique
+
+Una marca de lujo con tiendas físicas tiene media historia en cada lado. La asesora de boutique recuerda a la clienta, y la tienda en línea la trata como nueva. Con una ficha única, ambas saben qué piezas tiene, qué talla usa y qué servicio pidió. Comercial puede planificar la siguiente colección mirando qué compran juntos los clientes que vuelven, y no solo qué se vendió más.
+
+Praxia construye este proceso para [marcas que venden en línea](/industrias/ecommerce/): revisa el servicio de [CRM a medida](/servicios/crm-medida/).

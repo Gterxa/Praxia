@@ -34,6 +34,7 @@ faq:
   - pregunta: "¿Qué pasa si la mina cambia sus formatos después?"
     respuesta: "Se ajusta. Por eso conviene trabajar con alguien que siga contigo después de entregar, no con quien instala y desaparece."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Gerente de contratista minera en su oficina con una pizarra donde anotó procesos y tiempos con marcador"
 ---
 
@@ -90,4 +91,10 @@ Los procesos que más vemos en contratistas mineros:
 
 ## Con esto, el diagnóstico es corto
 
-Si llegas al diagnóstico con esta lista, en una conversación podemos decirte qué automatizar primero, qué no conviene tocar todavía y qué retorno esperar de cada opción. Puedes empezar midiendo con la [calculadora de horas de papeleo](/calculadoras/horas-papeleo-contratista-minero) o leyendo [qué automatizar primero en una contratista minera](/blog/ia-contratistas-mineros-automatizar-primero).
+Si llegas al diagnóstico con esta lista, en una conversación podemos decirte qué automatizar primero, qué no conviene tocar todavía y qué retorno esperar de cada opción.
+
+## 7. Las áreas que tienen que estar en la mesa
+
+En una contratista mediana, el proyecto se traba cuando un área se entera al final. Es útil sentar desde el inicio a operaciones, seguridad, recursos humanos, mantenimiento, almacén y administración, y que cada una diga qué dato entrega y cuál necesita recibir. También hay que nombrar a un responsable con autoridad para decidir cuando dos áreas quieren cosas distintas. Sin esa persona, las reuniones se repiten.
+
+Lee también [qué automatizar primero en una contratista minera](/blog/ia-contratistas-mineros-automatizar-primero). El alcance de este trabajo está en la página para [contratistas mineras](/industrias/mineria/) y en la de [integración de sistemas](/servicios/integracion-sistemas/).

@@ -34,6 +34,7 @@ faq:
   - pregunta: "¿Cuándo se cierra la liquidación?"
     respuesta: "Lo que diga tu contrato. Conviene que el cliente tenga la liquidación con anticipación, para que la revise antes de la entrega."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Ingeniero entregando un juego de llaves y una carpeta a una pareja en la sala vacía de una casa recién terminada"
 ---
 
@@ -89,4 +90,10 @@ El cliente olvida rápido los meses de obra y recuerda cómo fue la entrega. Si 
 
 ## Lo que ayuda a no olvidar nada
 
-Si la obra tuvo carpeta ordenada desde el [inicio](/blog/checklist-inicio-obra), la entrega es juntar lo que ya está: planos vigentes, actas, adicionales aprobados, fotos. Si no, es reconstruir. Lee también [cómo manejar la postventa, los reclamos y las garantías](/blog/postventa-constructora-reclamos-garantias) o revisa [documentos de obra ordenados](/soluciones/constructoras/documentos).
+Si la obra tuvo carpeta ordenada desde el [inicio](/blog/checklist-inicio-obra), la entrega es juntar lo que ya está: planos vigentes, actas, adicionales aprobados, fotos. Si no, es reconstruir.
+
+## Lo que otras áreas necesitan de esta entrega
+
+La entrega cierra la obra para producción, pero abre trabajo en otras áreas. Administración necesita el acta para liberar la retención, postventa necesita los planos finales y la lista de proveedores para atender garantías, y presupuestos necesita el gasto real por partida para cotizar mejor la siguiente. Si esos tres paquetes salen del mismo expediente, nadie tiene que perseguir al residente cuando ya está en otra obra.
+
+Te puede servir [cómo manejar la postventa, los reclamos y las garantías](/blog/postventa-constructora-reclamos-garantias). Lo construimos a medida para [constructoras](/industrias/constructoras/), dentro de nuestro servicio de [automatización del trabajo administrativo](/servicios/automatizacion-back-office/).

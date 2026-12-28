@@ -40,6 +40,7 @@ faq:
   - pregunta: "¿Qué hago con un paciente que falta siempre?"
     respuesta: "Que el reporte lo muestre y que tu equipo decida: pedir confirmación más temprano, darle solo ciertos horarios o pedir un adelanto. La decisión es de la clínica, no de la automatización."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Sala de fisioterapia vacía a primera hora de la mañana con una camilla preparada"
 ---
 
@@ -60,7 +61,7 @@ El recordatorio que obliga a llamar no sirve. El paciente que no puede ir no va 
 
 ## Paso 3: reprogramar sin pasar por recepción
 
-La mitad de las faltas son personas que no podían ir y no tenían una forma fácil de mover la cita. Cuando el recordatorio ofrece dos o tres horarios alternativos en el momento, como en el ejemplo de la sesión de fisioterapia, el paciente elige otro en vez de desaparecer. Y tu agenda recupera un horario que todavía se puede llenar.
+La mitad de las faltas son personas que no podían ir y no tenían una forma fácil de mover la cita. Cuando el recordatorio ofrece dos o tres horarios alternativos en el momento el paciente elige otro en vez de desaparecer. Y tu agenda recupera un horario que todavía se puede llenar.
 
 ## Paso 4: un aviso extra donde más se falta
 
@@ -86,10 +87,16 @@ Para procedimientos que bloquean una sala, un equipo o un especialista por varia
 
 ## Lo que se automatiza y lo que no
 
-Los pasos 2, 3, 4 y 5 se automatizan casi por completo: salen solos, cada respuesta actualiza la agenda y recepción solo ve lo que necesita una persona. Los pasos 1, 6 y 7 son decisiones de la clínica, y la automatización te da los números para tomarlas. El proceso completo está en [citas y recordatorios para clínicas](/soluciones/clinicas/citas). Para saber cuánto pierdes hoy, usa la [calculadora de inasistencias](/calculadoras/perdida-inasistencias-clinica).
+Los pasos 2, 3, 4 y 5 se automatizan casi por completo: salen solos, cada respuesta actualiza la agenda y recepción solo ve lo que necesita una persona. Los pasos 1, 6 y 7 son decisiones de la clínica, y la automatización te da los números para tomarlas.
 
 ## Lo que dicen los pacientes cuando se les pregunta
 
 Una práctica útil es preguntar, a quien faltó, qué pasó. No como reproche, sino con un mensaje simple al día siguiente: «Te esperábamos ayer, ¿quieres que te busquemos otro horario?». Las respuestas suelen ser muy concretas: se olvidaron, se les cruzó el trabajo, no tenían con quién dejar a los hijos, no encontraron estacionamiento, pensaban que era otro día. Cada una de esas razones apunta a un ajuste distinto: un recordatorio, un horario alternativo, una indicación de cómo llegar.
 
 Además, ese mensaje recupera a muchos pacientes que, por vergüenza de haber faltado, no habrían vuelto a llamar.
+
+## Comparar inasistencias entre sedes y especialidades
+
+El promedio de la clínica dice poco. La gerencia necesita ver qué especialidad, sede, franja y canal de reserva concentra las faltas, porque cada caso se corrige distinto. Una consulta agendada con seis semanas de anticipación se olvida; una que depende de la autorización del seguro se cae por un trámite. Con ese detalle, admisión, convenios y dirección médica saben qué parte les toca corregir.
+
+Lo construimos a medida para [clínicas privadas](/industrias/clinicas/), dentro de nuestro servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

@@ -38,6 +38,7 @@ faq:
   - pregunta: "¿Qué cambia si soy medspa?"
     respuesta: "Se suman las reglas clínicas, las fichas y consentimientos y el cuidado de los datos de salud, todo definido con tu profesional responsable."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Libreta con una lista de pendientes sobre la recepción de un spa junto a una vela"
 ---
 
@@ -116,3 +117,9 @@ Con este checklist completo o casi completo, el diagnóstico se dedica a lo impo
 Una agenda única, la carta en lenguaje de clienta y la política de cancelación por escrito. Con esas tres, el diagnóstico avanza rápido y la primera automatización (consultas y confirmaciones) se arma sobre una base firme.
 
 Para ver qué conviene evitar, lee [errores al llevar la agenda de un spa por WhatsApp](/blog/errores-agenda-spa-whatsapp) y, si eres medspa, [errores al automatizar un medspa](/blog/errores-automatizar-medspa).
+
+## Bloque 7: lo que administración necesita
+
+En una empresa con varios locales, revisa además el lado administrativo: cómo se calculan las comisiones de terapeutas, cómo cuadra cada caja con la agenda, quién controla los productos usados en cabina y cómo se registran las tarjetas de regalo pendientes de uso. Son tareas que hoy ocupan días a fin de mes. Si la agenda registra bien cada servicio, casi todo ese cálculo sale de ahí.
+
+Praxia construye este proceso para [centros de bienestar con varias sedes](/industrias/wellness/): revisa el servicio de [sistema integral a medida](/servicios/sistema-integral-medida/).

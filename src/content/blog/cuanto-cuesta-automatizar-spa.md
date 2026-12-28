@@ -76,7 +76,7 @@ Ninguno es más caro por capricho: cada uno tiene reglas distintas que la automa
 
 La comparación útil es contra lo que hoy pierdes. Hay tres números que conviene mirar:
 
-1. **Citas que no llegan o se cancelan tarde**, multiplicadas por lo que deja una cita. Puedes calcularlo con la [calculadora de inasistencias](/calculadoras/perdida-inasistencias-spa).
+1. **Citas que no llegan o se cancelan tarde**, multiplicadas por lo que deja una cita.
 2. **Consultas que llegan fuera de horario** y no terminan en reserva.
 3. **Horas de recepción** dedicadas a confirmar citas, responder lo mismo y buscar fichas.
 
@@ -99,6 +99,8 @@ Un spa cambia más de lo que parece: nuevos tratamientos, terapeutas que entran 
 
 ## Cómo llegamos a una propuesta
 
-En Praxia el precio sale del diagnóstico. Revisamos tu agenda, tus conversaciones de WhatsApp e Instagram, tu carta y tu forma de trabajar, y armamos opciones según lo que quieres resolver primero y lo que puedes invertir hoy. Lo más común en spas es empezar por las [citas y confirmaciones](/soluciones/wellness/citas), que se notan en la caja de la misma semana, y sumar después el seguimiento de paquetes.
+En Praxia el precio sale del diagnóstico. Revisamos tu agenda, tus conversaciones de WhatsApp e Instagram, tu carta y tu forma de trabajar, y armamos opciones según lo que quieres resolver primero y lo que puedes invertir hoy. Lo más común en spas es empezar por las citas y confirmaciones, que se notan en la caja de la misma semana, y sumar después el seguimiento de paquetes.
 
 Si quieres profundizar por partes, mira [de qué depende el costo de una agenda online para medspa](/blog/cuanto-cuesta-agenda-online-medspa) y [cuánto cuesta un asistente de WhatsApp para spa](/blog/cuanto-cuesta-asistente-whatsapp-spa).
+
+Lo construimos a medida para [centros de bienestar con varias sedes](/industrias/wellness/), dentro de nuestro servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

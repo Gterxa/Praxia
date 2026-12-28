@@ -34,6 +34,7 @@ faq:
   - pregunta: "¿Cómo sé por qué perdí un concurso?"
     respuesta: "Pregúntalo. Muchos clientes privados comparten el motivo si se lo pides con respeto. Regístralo para el siguiente."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Sala de reuniones con una propuesta técnica impresa y anillada, planos de un edificio y una laptop con un cronograma"
 ---
 
@@ -82,4 +83,8 @@ Confirma la recepción, pregunta por la fecha de decisión y, si pierdes, pregun
 
 Registrar las fechas al recibir las bases, recordar cada una al responsable, armar el borrador de consultas, mantener la carpeta de empresa al día con cada obra terminada, preparar un primer borrador de la propuesta técnica con tus propuestas anteriores y hacer el seguimiento después de presentar. El precio y la estrategia son tuyos.
 
-Revisa [seguimiento de presupuestos y cobros](/soluciones/constructoras/seguimiento) y los [errores al hacer seguimiento a presupuestos](/blog/errores-seguimiento-presupuestos-construccion).
+## Una licitación involucra a media empresa
+
+Presupuestos calcula, legal revisa las bases, finanzas consigue la carta fianza, recursos humanos junta los currículos y gerencia firma. El riesgo está en el eslabón que se enteró tarde. Un tablero por concurso, con cada entregable, su responsable y su fecha interna (varios días antes de la real), muestra qué falta. Al cerrar, se guarda el resultado y la diferencia contra el ganador para la siguiente.
+
+Lee también los [errores al hacer seguimiento a presupuestos](/blog/errores-seguimiento-presupuestos-construccion). Para verlo conectado con las demás áreas, revisa lo que construimos para [constructoras](/industrias/constructoras/) y el servicio de [CRM a medida](/servicios/crm-medida/).

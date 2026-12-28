@@ -37,6 +37,7 @@ faq:
   - pregunta: "¿Qué pasa con los interesados que no califican?"
     respuesta: "Reciben una respuesta cordial que explica qué tipo de obras haces, y quedan registrados por si su proyecto cambia más adelante."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Celular sobre la mesa de una cocina en remodelación con enchapes retirados y herramientas alrededor"
 ---
 
@@ -73,4 +74,8 @@ No da precios, no promete plazos y no toma decisiones sobre la obra. Todo eso es
 
 Si recibes pocas consultas y las respondes tú mismo en el día, todavía no es prioridad.
 
-Revisa [cómo responder solicitudes de presupuesto de construcción](/blog/responder-solicitudes-presupuesto-construccion) o el proceso completo en [atención para constructoras](/soluciones/constructoras/atencion).
+## Del mensaje al área que resuelve
+
+En una empresa con comercial, obra, postventa y administración, contestar es la mitad del trabajo: el mensaje tiene que llegar a quien resuelve. Un pedido de presupuesto entra como oportunidad con su responsable, un reclamo queda ligado a la obra y a su acta de entrega, y una factura pasa a administración. Así la gerencia puede ver cuántos mensajes siguen abiertos por área y desde cuándo.
+
+Sigue con [cómo responder solicitudes de presupuesto de construcción](/blog/responder-solicitudes-presupuesto-construccion). Lo construimos a medida para [constructoras](/industrias/constructoras/), dentro de nuestro servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

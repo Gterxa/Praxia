@@ -34,6 +34,7 @@ faq:
   - pregunta: "¿Qué pasa con los pedidos que llegan de noche?"
     respuesta: "Se atienden en el momento. La visita queda agendada y tu equipo recibe el pedido ordenado a primera hora."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Ingeniero civil en una oficina pequeña con un celular lleno de notificaciones y un plano de vivienda sobre el escritorio"
 ---
 
@@ -66,16 +67,22 @@ Haz este ejercicio con los últimos meses:
 3. ¿Cuántos presupuestos enviaste y a cuántos les hiciste seguimiento?
 4. ¿Cuántos se convirtieron en obra?
 
-Si hay una diferencia grande entre los pedidos que llegan y los que reciben respuesta rápida, o entre los presupuestos enviados y los que tuvieron seguimiento, ahí se te está yendo plata. La [calculadora de presupuestos sin seguimiento](/calculadoras/presupuestos-sin-seguimiento-constructora) te ayuda a ponerle un número.
+Si hay una diferencia grande entre los pedidos que llegan y los que reciben respuesta rápida, o entre los presupuestos enviados y los que tuvieron seguimiento, ahí se te está yendo plata.
 
-## Las tres opciones
+## Tres tamaños de proyecto
 
-- **El completo:** atención en todos tus canales, agenda conectada, seguimiento de presupuestos y respuestas a clientes con obra.
-- **El que de verdad te recomendamos:** atención por WhatsApp con agenda y seguimiento de presupuestos, que es donde está el mayor retorno.
-- **El que entra en tu presupuesto:** atención por WhatsApp que califica y te pasa el pedido ordenado, sin agenda conectada.
+- **Alcance completo:** atención en todos tus canales, agenda conectada, seguimiento de presupuestos y respuestas a clientes con obra.
+- **Alcance intermedio:** atención por WhatsApp con agenda y seguimiento de presupuestos, que es donde está el mayor retorno.
+- **Alcance inicial:** atención por WhatsApp que califica y te pasa el pedido ordenado, sin agenda conectada.
 
-Todo va por escrito, y después de encenderlo seguimos ajustando las preguntas con lo que pregunten tus interesados de verdad.
+Si algo no funciona como se entregó, lo corregimos en los primeros 30 días; los cambios de alcance se cotizan aparte.
 
 ## Para cotizar
 
-Ten a la mano los tipos de obra que haces, las zonas donde trabajas y una muestra de pedidos que te llegaron. Lee también [cómo responder solicitudes de presupuesto de construcción](/blog/responder-solicitudes-presupuesto-construccion) o el proceso completo de [atención para constructoras](/soluciones/constructoras/atencion).
+Ten a la mano los tipos de obra que haces, las zonas donde trabajas y una muestra de pedidos que te llegaron.
+
+## Qué cambia la inversión en una empresa con varias líneas
+
+Si atiendes vivienda, obras comerciales y licitaciones, cada línea hace preguntas distintas y tiene otro responsable. Eso pesa más que la cantidad de mensajes. También influye si el pedido debe crear la oportunidad en tu sistema comercial, consultar la agenda de los ingenieros y avisar a presupuestos. Pide que la propuesta separe esas conexiones, para decidir cuáles entran en la primera etapa y cuáles después.
+
+Te puede servir [cómo responder solicitudes de presupuesto de construcción](/blog/responder-solicitudes-presupuesto-construccion). Mira qué construimos para [constructoras](/industrias/constructoras/) y cómo funciona nuestro servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

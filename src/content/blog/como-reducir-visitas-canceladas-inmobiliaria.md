@@ -39,6 +39,7 @@ faq:
   - pregunta: "¿Y si el que cancela es el propietario?"
     respuesta: "También pasa. Se le confirma al propietario igual que al interesado, y si cancela, el interesado recibe aviso con tiempo y otro horario."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Lobby de un edificio frente al mar con una asesora esperando junto al ascensor"
 ---
 
@@ -67,7 +68,7 @@ Un mensaje simple con día, hora y dirección, que pida confirmar, cambiar o can
 
 ### 3. Recuerda el mismo día
 
-Unas horas antes, otro mensaje corto con la ubicación, el nombre del asesor y cómo entrar. En el ejemplo de esta página, ese mensaje permite que la interesada avise que llega tarde en vez de no llegar.
+Unas horas antes, otro mensaje corto con la ubicación, el nombre del asesor y cómo entrar. Ese mensaje permite que la interesada avise que llega tarde en vez de no llegar.
 
 ### 4. Haz fácil cancelar
 
@@ -95,4 +96,10 @@ Una visita con alguien que sabe para qué busca, para cuándo y cómo pagará se
 
 Todos estos mensajes salen solos según la agenda de cada asesor. Si el interesado cambia el horario, se ofrecen opciones libres y se actualiza la agenda. Si cancela, el horario se libera. Si no responde, el asesor recibe un aviso. El asesor no escribe ninguno de estos mensajes: solo se entera de lo que cambia.
 
-Para ver el servicio completo, revisa la [agenda de visitas para inmobiliarias](/soluciones/inmobiliarias/citas). Y si quieres saber qué otras cosas hacen que una visita no termine en venta, lee [errores en las visitas a inmuebles](/blog/errores-visitas-inmuebles).
+Y si quieres saber qué otras cosas hacen que una visita no termine en venta, lee [errores en las visitas a inmuebles](/blog/errores-visitas-inmuebles).
+
+## Lo que ve un jefe con veinte asesores
+
+La tasa de cancelación por asesor, por proyecto y por canal cuenta historias distintas. Un asesor con muchas visitas caídas quizá agenda sin calificar. Un proyecto con muchas puede tener mala señalización o un acceso complicado. Un portal con muchas trae curiosos. Con el dato separado, cada causa tiene su responsable: el jefe de ventas, el encargado del proyecto o marketing.
+
+Mira qué construimos para [inmobiliarias](/industrias/inmobiliarias/) y cómo funciona nuestro servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

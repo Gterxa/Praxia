@@ -39,6 +39,7 @@ faq:
   - pregunta: "¿Qué pasa con los asesores independientes que trabajan con la inmobiliaria?"
     respuesta: "Es un caso común. Se puede acordar que los leads que genera la inmobiliaria se atiendan desde su número y los propios del asesor sigan siendo suyos. Conviene dejarlo por escrito."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Varios celulares de asesores sobre una mesa de reuniones con chats de WhatsApp abiertos"
 ---
 
@@ -48,7 +49,7 @@ Los errores de WhatsApp que más le cuestan a una inmobiliaria son atender desde
 
 Es la forma en que empiezan casi todas las inmobiliarias, y funciona mientras el equipo es chico. El problema aparece con el volumen y con la rotación. Cada asesor tiene su cartera en su teléfono, el gerente no ve nada y, cuando un asesor se va, se lleva cientos de conversaciones con interesados que la inmobiliaria pagó por conseguir.
 
-En el ejemplo de esta página, el cliente vuelve después de que su asesor se fue. Como la conversación quedó en el registro de la inmobiliaria, otra asesora retoma sin que tenga que contar todo de nuevo. Con números personales, ese cliente se perdía.
+Por ejemplo, un cliente vuelve después de que su asesor se fue. Como la conversación quedó en el registro de la inmobiliaria, otra asesora retoma sin que tenga que contar todo de nuevo. Con números personales, ese cliente se perdía.
 
 ## Error 2: usar la aplicación gratuita para todo el equipo
 
@@ -86,3 +87,9 @@ Si las conversaciones no quedan registradas, no sabes cuánto tarda tu equipo en
 | Transición | Los interesados activos reciben aviso del nuevo número |
 
 El cambio se hace por etapas para no cortar conversaciones en curso. Para la guía completa del canal, lee [WhatsApp Business para inmobiliarias](/blog/guia-whatsapp-business-inmobiliarias).
+
+## Error 7: ofertas y descuentos que solo existen en un chat
+
+En una inmobiliaria con legal y finanzas, un descuento prometido por WhatsApp aparece recién al firmar, y entonces alguien tiene que decidir si se respeta. Cada condición especial debería registrarse con su aprobación antes de comunicarse. La conversación queda vinculada a la unidad y al cliente, de modo que legal redacta con las condiciones acordadas y la empresa no depende de una captura de pantalla.
+
+Praxia construye este proceso para [inmobiliarias](/industrias/inmobiliarias/): revisa el servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

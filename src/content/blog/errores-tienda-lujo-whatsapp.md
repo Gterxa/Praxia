@@ -39,6 +39,7 @@ faq:
   - pregunta: "¿Qué hago si un cliente reclama por WhatsApp?"
     respuesta: "Que lo atienda una persona de inmediato, con el pedido a la vista y capacidad de resolver. En lujo, un reclamo bien resuelto fortalece la relación."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Frascos de perfume de nicho sobre una bandeja de mármol con luz cálida"
 ---
 
@@ -52,7 +53,7 @@ Una tienda de lujo pierde clientes en WhatsApp por errores que en una boutique f
 
 ## 2. El silencio de la noche
 
-El cliente de lujo escribe cuando tiene tiempo: de noche, en un viaje, el fin de semana. Si la respuesta llega al día siguiente a media mañana, ya miró otras tres marcas. En el ejemplo de esta página, el cliente busca un perfume a las 11 de la noche y recibe una recomendación concreta en el momento, más la propuesta de muestras para el día siguiente.
+El cliente de lujo escribe cuando tiene tiempo: de noche, en un viaje, el fin de semana. Si la respuesta llega al día siguiente a media mañana, ya miró otras tres marcas. Por ejemplo, un cliente busca un perfume a las 11 de la noche y recibe una recomendación concreta en el momento, más la propuesta de muestras para el día siguiente.
 
 **Mejor:** responder lo informativo al instante y dejar lo personal coordinado para que el asesor lo tome temprano.
 
@@ -104,3 +105,9 @@ Muchas tiendas de lujo cuidan la venta y descuidan lo que viene después: el env
 | Reclamo automático | «No les importo» | Una persona, de inmediato |
 
 Para ver cómo responder sin perder el trato, lee [respuestas automáticas en Instagram para una tienda de lujo](/blog/chatbot-instagram-tienda-lujo) y [cómo dar atención personal a tus compradores VIP](/blog/atencion-personal-compradores-vip).
+
+## 9. Que la boutique y la tienda en línea no se conozcan
+
+El cliente pregunta por WhatsApp por una pieza que vio ayer en la boutique y nadie sabe de qué habla. Para él es la misma casa. Las asesoras de ambos lados deberían ver su historial, las piezas reservadas y los servicios pendientes. Ayuda acordar también cómo se reparte la comisión cuando la venta empieza en un canal y termina en otro, porque ahí nace buena parte del silencio.
+
+Mira qué construimos para [marcas que venden en línea](/industrias/ecommerce/) y cómo funciona nuestro servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

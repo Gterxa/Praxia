@@ -62,7 +62,7 @@ Leads, visitas realizadas y separaciones (o cierres) de la semana, con la difere
 
 ### Después: la alerta
 
-Una sola cosa que se salió de lo normal y por qué. En el ejemplo de esta página, la alerta descubre un patrón (las visitas a propiedades habitadas se caen más) que no se veía mirando solo totales. Esa alerta vale más que todos los números juntos.
+Una sola cosa que se salió de lo normal y por qué. Por ejemplo, la alerta descubre un patrón (las visitas a propiedades habitadas se caen más) que no se veía mirando solo totales. Esa alerta vale más que todos los números juntos.
 
 ### Debajo: el detalle
 
@@ -87,8 +87,8 @@ Si alguno de estos registros no existe, ese es el primer trabajo. Pedirle a cada
 
 ## Cómo hacer que llegue solo
 
-1. Los leads entran a un solo lugar con su fuente, desde la [atención automatizada](/soluciones/inmobiliarias/atencion).
-2. Las visitas se registran en la [agenda de visitas](/soluciones/inmobiliarias/citas).
+1. Los leads entran a un solo lugar con su fuente, desde la atención automatizada.
+2. Las visitas se registran en la agenda de visitas.
 3. Las separaciones y cierres se marcan en el registro de operaciones.
 4. Cada lunes temprano, un proceso junta todo, calcula las variaciones, busca la alerta y te lo manda por WhatsApp o correo.
 
@@ -99,4 +99,4 @@ Si alguno de estos registros no existe, ese es el primer trabajo. Pedirle a cada
 - **Sin alerta.** Un reporte que solo informa no ayuda a decidir.
 - **Datos manuales.** Si depende de que alguien lo llene, un día no se llena.
 
-Para usar estos números con tu equipo, lee [cómo medir a tus asesores inmobiliarios](/blog/como-medir-asesores-inmobiliarios), y para el servicio completo, [reportes para inmobiliarias](/soluciones/inmobiliarias/reportes).
+Sigue con [cómo medir a tus asesores inmobiliarios](/blog/como-medir-asesores-inmobiliarios). Praxia construye este proceso para [inmobiliarias](/industrias/inmobiliarias/): revisa el servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

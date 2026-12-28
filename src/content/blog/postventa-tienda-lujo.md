@@ -62,7 +62,7 @@ El momento de abrir la caja es parte de lo que el cliente pagó: el empaque, la 
 
 ## Etapa 4: la pregunta de los días siguientes
 
-Unos días después de la entrega, una pregunta genuina: «¿cómo le ha ido con la pieza?». En el ejemplo de esta página, esa pregunta descubre que el broche de un collar le cuesta a la clienta, y la tienda lo resuelve antes de que se convierta en una molestia que nunca se habría dicho.
+Unos días después de la entrega, una pregunta genuina: «¿cómo le ha ido con la pieza?». Esa pregunta descubre que el broche de un collar le cuesta a la clienta, y la tienda lo resuelve antes de que se convierta en una molestia que nunca se habría dicho.
 
 **Se automatiza:** el envío de la pregunta en la fecha. **No se automatiza:** la respuesta cuando hay algo que resolver.
 
@@ -101,4 +101,6 @@ Si vendes piezas de lujo a clientes en Estados Unidos o Europa, la postventa tie
 
 ## Cómo saber si funciona
 
-Mira cuántos clientes vuelven a comprar dentro del año, cuántos problemas se detectan por la pregunta de los días siguientes antes de que el cliente reclame y cuántos servicios de cuidado se agendan. Para el proceso de seguimiento completo, mira [carritos, recompra y avisos de reposición](/soluciones/ecommerce/seguimiento).
+Mira cuántos clientes vuelven a comprar dentro del año, cuántos problemas se detectan por la pregunta de los días siguientes antes de que el cliente reclame y cuántos servicios de cuidado se agendan.
+
+Lo construimos a medida para [marcas que venden en línea](/industrias/ecommerce/), dentro de nuestro servicio de [CRM a medida](/servicios/crm-medida/).

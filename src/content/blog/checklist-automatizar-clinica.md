@@ -42,6 +42,7 @@ faq:
   - pregunta: "¿Qué pasa si no tengo los números del último mes?"
     respuesta: "Se pueden reconstruir con la agenda, o se empieza a medir antes de automatizar. Lo importante es tener un punto de partida para comparar."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Coordinadora de una clínica dermatológica revisando una lista impresa con casillas marcadas"
 ---
 
@@ -108,3 +109,9 @@ Empieza con un proceso y una especialidad. Por ejemplo, recordatorios con respue
 ## Quién debería tener esta lista
 
 No la llene solo el dueño. La coordinadora de admisión conoce los números de la agenda, el área médica aprueba las indicaciones, recepción sabe qué preguntan los pacientes y administración maneja los accesos. Repartir la lista entre ellos toma una semana y deja el proyecto mucho mejor parado que si una sola persona intenta adivinar lo que saben los demás.
+
+## 8. Las áreas que participan en la decisión
+
+En una clínica mediana, dirección médica, admisión, caja, laboratorio, farmacia y sistemas ven el mismo paciente desde ángulos distintos. Antes de empezar, cada jefatura debería escribir qué dato le llega tarde y de quién depende. Ese mapa suele mostrar que el problema de una sede nace en un área que nadie había invitado a la reunión. Define también quién aprueba un cambio cuando dos áreas no coinciden.
+
+El alcance de este trabajo está en la página para [clínicas privadas](/industrias/clinicas/) y en la de [recepcionistas con IA](/servicios/recepcionistas-ia/).

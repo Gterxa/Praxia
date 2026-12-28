@@ -39,6 +39,7 @@ faq:
   - pregunta: "¿Me pueden bloquear el número?"
     respuesta: "WhatsApp puede limitar números que mandan mensajes no deseados y reciben muchos reportes. Escribir solo a quien te dio su número y con mensajes relevantes evita ese riesgo."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Celular con el perfil de empresa de una inmobiliaria en WhatsApp y su catálogo de propiedades"
 ---
 
@@ -64,7 +65,7 @@ Nombre de la inmobiliaria, dirección de la oficina, horario, web y una descripc
 
 ### Catálogo de propiedades
 
-El catálogo permite mostrar propiedades con foto, descripción y enlace. Funciona para tener a mano las que más consultas reciben. En el ejemplo de esta página, el interesado llega desde el catálogo y pregunta por una propiedad concreta.
+El catálogo permite mostrar propiedades con foto, descripción y enlace. Funciona para tener a mano las que más consultas reciben. Por ejemplo, un interesado llega desde el catálogo y pregunta por una propiedad concreta.
 
 ### Etiquetas
 
@@ -100,4 +101,8 @@ Conviene dar el paso cuando se cumplen dos o más de estas:
 - Deja de escribir a quien lo pide, de inmediato.
 - No mandes la misma propiedad a toda tu lista: personaliza según lo que busca cada uno.
 
-Para ver cómo se arma la atención completa, revisa [atención de leads para inmobiliarias](/soluciones/inmobiliarias/atencion), y para los errores más comunes del canal, [errores de WhatsApp en inmobiliarias](/blog/errores-whatsapp-inmobiliaria).
+## Cómo organizar los números en una empresa con varios proyectos
+
+Un número por proyecto parece ordenado y complica el seguimiento: quien pregunta por dos proyectos queda en dos lugares. Suele funcionar mejor un número de la empresa con etiquetas por proyecto y reparto automático. Postventa y cobranza pueden tener su propia línea, porque atienden a quien ya compró. Lo importante es que las tres compartan la ficha del cliente y se vea la historia completa.
+
+Lee también [errores de WhatsApp en inmobiliarias](/blog/errores-whatsapp-inmobiliaria). Praxia construye este proceso para [inmobiliarias](/industrias/inmobiliarias/): revisa el servicio de [recepcionistas con IA](/servicios/recepcionistas-ia/).

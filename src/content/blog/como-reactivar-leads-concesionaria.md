@@ -39,6 +39,7 @@ faq:
   - pregunta: "¿Hay límites de WhatsApp para estos envíos?"
     respuesta: "Sí. Para escribir primero a quien no te escribió recientemente se usan plantillas aprobadas y hay límites de envío. Por eso se hace con la herramienta correcta y por tandas."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Vendedor revisando una lista de cotizaciones antiguas en la pantalla de su escritorio en la concesionaria"
 ---
 
@@ -66,7 +67,7 @@ Si el motivo no está registrado, ese es el primer aprendizaje: a partir de ahor
 ## Paso 2: el mensaje
 
 - **Recuerda qué cotizó y cuándo.** Que sepa que alguien se acuerda de su caso.
-- **Nombra lo que lo frenó.** En el ejemplo de esta página, el crédito.
+- **Nombra lo que lo frenó.** Por ejemplo, el crédito.
 - **Trae la novedad.** Condiciones nuevas, la unidad que buscaba, el modelo nuevo.
 - **Propone un paso concreto.** Una simulación, una prueba de manejo, una tasación.
 
@@ -85,4 +86,8 @@ Se empieza por las cotizaciones más recientes y por los motivos con mejor ocasi
 
 La automatización junta las cotizaciones viejas, las ordena por modelo y motivo, prepara los mensajes con plantillas aprobadas, los manda por tandas y conversa con los que responden para actualizar su situación. El vendedor recibe solo a los interesados, con el resumen de lo que cotizaron y lo que cambió.
 
-Mira el servicio en [seguimiento para concesionarias](/soluciones/concesionarias/seguimiento), y para no volver a acumular cotizaciones frías, lee [seguimiento de leads de concesionaria](/blog/seguimiento-leads-concesionaria).
+## El taller también tiene leads de venta
+
+En un grupo con ventas y taller, la lista de posibles compradores está en dos lugares. Un auto con cinco años, muchos kilómetros y reparaciones cada vez más caras pertenece a alguien que puede estar pensando en cambiarlo. Cruzar el historial de taller con las cotizaciones antiguas da una lista mejor que cualquiera de las dos por separado. Quien autorizó el contacto recibe un mensaje sobre su propio auto.
+
+Para seguir, lee [seguimiento de leads de concesionaria](/blog/seguimiento-leads-concesionaria). Mira qué construimos para [concesionarias](/industrias/concesionarias/) y cómo funciona nuestro servicio de [CRM a medida](/servicios/crm-medida/).

@@ -39,6 +39,7 @@ faq:
   - pregunta: "¿Los documentos quedan seguros?"
     respuesta: "Se guardan en la carpeta del caso en el sistema que el estudio ya usa, con acceso solo para quien trabaja ese caso, según lo que se acuerde por escrito."
 fecha: 2026-11-10
+actualizado: 2026-12-28
 portadaAlt: "Clienta de un estudio inmobiliario fotografiando un recibo con su celular para enviarlo a su abogado"
 ---
 
@@ -65,7 +66,7 @@ Todo documento entra por el WhatsApp del estudio o por un formulario. Si el clie
 
 ## Paso 3: recordar lo que falta, no todo
 
-El recordatorio que funciona es corto y concreto: «nos falta la copia literal y el recibo de mantenimiento». No vuelve a mandar la lista entera, que el cliente ya ignoró una vez. Y ofrece ayuda: dónde se consigue, o si el estudio puede gestionarlo, como en el ejemplo.
+El recordatorio que funciona es corto y concreto: «nos falta la copia literal y el recibo de mantenimiento». No vuelve a mandar la lista entera, que el cliente ya ignoró una vez. Y ofrece ayuda: dónde se consigue, o si el estudio puede gestionarlo.
 
 ## Paso 4: archivar al llegar
 
@@ -78,7 +79,7 @@ Cada documento se revisa (que se lea, que sea el correcto), se nombra igual siem
 - El equipo deja de buscar documentos en correos y chats.
 - Los documentos confidenciales dejan de vivir en celulares personales.
 
-Esto es parte de [documentos legales desde tu plantilla](/soluciones/abogados/documentos), porque muchos de esos documentos alimentan después los borradores. Para el momento de la primera consulta, la lista es distinta y está en [cómo preparar la primera consulta legal](/blog/como-preparar-primera-consulta-legal).
+Para el momento de la primera consulta, la lista es distinta y está en [cómo preparar la primera consulta legal](/blog/como-preparar-primera-consulta-legal).
 
 ## Un detalle sobre la confidencialidad
 
@@ -86,7 +87,7 @@ Los documentos que manda un cliente pueden contener información muy sensible: d
 
 ## Cuando el documento lo tiene que pedir el estudio
 
-Algunos papeles el cliente no sabe conseguirlos o le cuesta: copias registrales, certificados de entidades públicas, vigencias de poder. En esos casos, como en el ejemplo, conviene ofrecer que el estudio los gestione. El cliente lo agradece y el caso avanza. La automatización puede registrar que ese documento quedó a cargo del estudio y recordárselo a la persona responsable hasta que llegue.
+Algunos papeles el cliente no sabe conseguirlos o le cuesta: copias registrales, certificados de entidades públicas, vigencias de poder. En esos casos conviene ofrecer que el estudio los gestione. El cliente lo agradece y el caso avanza. La automatización puede registrar que ese documento quedó a cargo del estudio y recordárselo a la persona responsable hasta que llegue.
 
 ## Documentos que vencen
 
@@ -95,3 +96,9 @@ Hay documentos que tienen fecha: certificados con vigencia limitada, poderes, co
 ## Un mensaje que funciona mejor que una lista larga
 
 En vez de mandar diez documentos de golpe, prueba pedirlos en dos tandas: primero los tres indispensables para empezar, después el resto. El cliente siente que avanza, los casos arrancan antes y la tasa de documentos recibidos suele subir.
+
+## Clientes empresa: los papeles vienen de varias áreas
+
+Cuando el cliente es una compañía, los documentos los tienen su contador, su gerente de recursos humanos y su área legal. Enviar una sola lista al contacto principal lo convierte en mensajero. Funciona mejor pedir a cada área lo suyo, con el avance visible para el responsable del caso y para el cliente. Y lo que ya entregó en un encargo anterior no se vuelve a pedir si sigue vigente.
+
+Lo construimos a medida para [estudios de abogados](/industrias/legal/), dentro de nuestro servicio de [automatización del trabajo administrativo](/servicios/automatizacion-back-office/).
