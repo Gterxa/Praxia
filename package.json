@@ -6,7 +6,7 @@
   "scripts": {
     "dev": "astro dev",
     "start": "astro dev",
-    "build": "astro build",
+    "build": "node scripts/publicar-programados.mjs && astro build",
     "preview": "astro preview",
     "check": "astro check",
     "og": "node scripts/generar-og.mjs",
