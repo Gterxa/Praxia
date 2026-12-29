@@ -285,7 +285,8 @@ async function contactoDelLink(token: string, cid: string, correo: string, telef
     return null; // id inválido o borrado: sigue por correo y teléfono
   }
   if (!contact || contact.locationId !== LOCATION_ID || !contact.tags?.includes('ig-pidio-link')) return null;
-  const faltan = { ...(contact.email ? {} : { email: correo }), ...(contact.phone ? {} : { phone: telefono }) };
+  const faltan = { ...(contact.email ? {} : { email: correo }), ...(contact.phone || !telefono ? {} : { phone: telefono }) };
+  if (!Object.keys(faltan).length && !customFields.length) return cid;
   try {
     await ghl(token, 'PUT', `/contacts/${cid}`, { ...faltan, customFields });
   } catch {
@@ -551,6 +552,8 @@ export interface ContactoWeb {
   /** En formato +51…; si no se pudo armar, no va (el teléfono tal cual queda en la nota). */
   telefono?: string;
   empresa?: string;
+  /** Id del contacto de Instagram, si llegó por el link del DM (?cid=). */
+  cid?: string;
   /** Todo lo que escribió, ya limpio, para leerlo en la ficha del contacto. */
   nota: string;
 }
@@ -583,7 +586,7 @@ export async function guardarContactoWeb(token: string, c: ContactoWeb): Promise
     return null;
   };
 
-  let contactId = await buscar();
+  let contactId = (c.cid ? await contactoDelLink(token, c.cid, c.correo, c.telefono ?? '', []) : null) ?? (await buscar());
   let yaExistia = Boolean(contactId);
   if (!contactId) {
     try {
@@ -623,4 +626,65 @@ export async function guardarContactoWeb(token: string, c: ContactoWeb): Promise
   }
   await ghl(token, 'POST', `/contacts/${contactId}/tags`, { tags: [etiqueta] });
   return { contactId };
+}
+
+/** Lo que eligió después de enviar la ficha de /contacto/ (POST /api/agenda). */
+export interface EleccionContacto {
+  accion: 'agendar' | 'escribir';
+  correo: string;
+  cid?: string;
+  /** Inicio del turno, tal como lo devolvió free-slots. Solo en «agendar». */
+  turno?: string;
+}
+
+/**
+ * Segundo paso de /contacto/: reservar el diagnóstico o pedir que le escriban.
+ * El contacto ya lo creó guardarContactoWeb; acá solo se busca, nunca se crea.
+ * Si el turno ya no está libre lanza ErrorGhl con estado 409.
+ */
+export async function registrarEleccion(token: string, e: EleccionContacto): Promise<void> {
+  const buscar = async () =>
+    (e.cid ? await contactoDelLink(token, e.cid, e.correo, '', []) : null) ??
+    (await ghl<{ contact: { id: string } | null }>(token, 'GET', `/contacts/search/duplicate?${new URLSearchParams({ locationId: LOCATION_ID, email: e.correo })}`)).contact?.id ??
+    null;
+  // El contacto se creó hace segundos: el índice de búsqueda puede tardar un poco.
+  const contactId = (await buscar()) ?? (await reintentarBusqueda(buscar));
+  if (!contactId) throw new ErrorGhl('contacto no encontrado', 404);
+
+  if (e.accion === 'escribir') {
+    await ghl(token, 'POST', `/contacts/${contactId}/tags`, { tags: ['prefiere-que-le-escriban'] });
+    return;
+  }
+
+  const turno = e.turno ?? '';
+  const inicio = new Date(turno).getTime();
+  const libres = await turnosLibres(token, Math.max(Date.now(), inicio - 86_400_000), inicio + 86_400_000);
+  if (!libres.some((d) => d.turnos.some((t) => new Date(t).getTime() === inicio))) throw new ErrorGhl('turno ocupado', 409);
+
+  await ghl(
+    token,
+    'POST',
+    '/calendars/events/appointments',
+    { calendarId: CALENDARIO, locationId: LOCATION_ID, contactId, startTime: turno, title: 'Diagnóstico inicial (web)', appointmentStatus: 'confirmed' },
+    VERSION_CALENDARIOS,
+  ).catch((x: unknown) => {
+    if (x instanceof ErrorGhl && (x.status === 400 || x.status === 422)) throw new ErrorGhl(x.message, 409);
+    throw x;
+  });
+
+  // La cita ya existe: si falla el registro interno queda en el log y la persona ve su reserva.
+  try {
+    await ghl(token, 'POST', `/contacts/${contactId}/tags`, { tags: ['agendo-diagnostico'] });
+    const abiertas = await oportunidadesAbiertas(token, contactId);
+    const delFunnel = abiertas.find((o) => ETAPAS_DEL_FUNNEL.includes(o.pipelineStageId));
+    if (delFunnel) await ghl(token, 'PUT', `/opportunities/${delFunnel.id}`, { pipelineId: PIPELINE, pipelineStageId: ETAPA_AGENDADO });
+    else if (!abiertas.length) {
+      await ghl(token, 'POST', '/opportunities/', {
+        locationId: LOCATION_ID, pipelineId: PIPELINE, pipelineStageId: ETAPA_AGENDADO, contactId,
+        name: `${e.correo} · contacto web`, status: 'open', source: 'web contacto',
+      });
+    }
+  } catch (x) {
+    console.error('[ghl] cita creada, falló el registro posterior:', x instanceof Error ? x.message : 'error');
+  }
 }
