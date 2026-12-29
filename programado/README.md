@@ -13,7 +13,8 @@
 
 `npm run build` corre primero `scripts/publicar-programados.mjs`. Ese script mira la fecha de Lima, copia a `public/` los artículos que
 ya tocan y rehace el índice, las páginas por tema, el RSS, el mapa del sitio y la lista del sitemap. Los cambios viven solo en ese build
-de Vercel, no hay commits diarios. Todo artículo ya publicado sigue saliendo en cada build.
+de Vercel, no hay commits diarios. `vercel.json` fija `buildCommand` (los ajustes del
+proyecto tenían `astro build` y se saltaban el script) e `ignoreCommand: exit 1` (construir siempre, aunque el commit sea el mismo). Todo artículo ya publicado sigue saliendo en cada build.
 
 Cada día a las 6:00 a. m. (Lima) la acción `Blog programado` pide a Vercel una construcción nueva y avisa a los buscadores por IndexNow.
 
