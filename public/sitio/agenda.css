@@ -1,0 +1,26 @@
+/* Segundo paso de /contacto/ (agenda.js). Usa las variables de praxia.css. */
+.ag { max-width: 816px; }
+.ag h2:focus { outline: 0; }
+.ag-p { margin-top: 13px; }
+.ag-ops { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; margin-top: 35px; }
+.ag-op, .ag-b { border: 1px solid var(--line); background: #fff; color: var(--noche); cursor: pointer; text-align: left; border-radius: var(--r-campo); transition: border-color .2s, background-color .2s; }
+.ag-op { display: flex; flex-direction: column; gap: 10px; padding: 28px 24px; }
+.ag-op strong { font: 500 19px/27px var(--sans); }
+.ag-op span { font: 400 16px/25px var(--serif); color: var(--mute); }
+.ag-op:first-child { border-color: var(--coral); }
+.ag-op:hover, .ag-b:hover { border-color: var(--noche); }
+.ag-op:focus-visible, .ag-b:focus-visible, .ag-mas:focus-visible { outline: 3px solid rgba(241, 100, 73, .45); outline-offset: 2px; }
+.ag-dias, .ag-fila { display: grid; grid-template-columns: repeat(auto-fill, minmax(116px, 1fr)); gap: 10px; }
+.ag-dias { margin-top: 28px; }
+.ag-b { min-height: 48px; padding: 0 10px; text-align: center; font: 500 15px/22px var(--sans); }
+.ag-b[hidden] { display: none; }
+.ag-b[aria-pressed=true] { background: var(--noche); border-color: var(--noche); color: #fff; }
+.ag-h { margin: 28px 0 12px; font: 500 15px/22px var(--sans); color: var(--mute); }
+.ag-pie { display: flex; flex-wrap: wrap; align-items: center; gap: 16px 28px; margin-top: 35px; }
+.ag-pie .btn:disabled { opacity: .45; pointer-events: none; }
+.ag-mas { min-height: 44px; padding: 0; border: 0; background: none; color: var(--noche); font: 500 15px/22px var(--sans); text-decoration: underline; text-underline-offset: 4px; cursor: pointer; }
+@media (max-width: 700px) {
+  .ag-ops { grid-template-columns: minmax(0, 1fr); gap: 14px; }
+  .ag-dias, .ag-fila { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .ag-pie .btn { width: 100%; justify-content: center; }
+}

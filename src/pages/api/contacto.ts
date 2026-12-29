@@ -125,6 +125,9 @@ export const POST: APIRoute = async (ctx) => {
   if (!TIPOS.includes(tipo)) return new Response(null, { status: 400 });
 
   const campos = limpiarCampos(b.campos);
+  // Viene del link del DM de Instagram (lo agrega public/sitio/agenda.js). No va en la nota.
+  const cid = /^[A-Za-z0-9]{10,40}$/.test(campos.cid ?? '') ? campos.cid : undefined;
+  delete campos.cid;
   const origen = limpiarOrigen(b.origen);
   const pagina = texto(b.pagina, 200);
   // Idioma en que la persona veía la web (lang del <html>): los correos a la persona salen en es, en o pt.
@@ -166,6 +169,7 @@ export const POST: APIRoute = async (ctx) => {
     telefono: campos.telefono ? telefonoE164(campos.telefono) : undefined,
     empresa: campos.empresa?.slice(0, 120),
     nota: lineas.join('\n').slice(0, 5000),
+    ...(tipo === 'contacto' && cid ? { cid } : {}),
   };
 
   const recibido = new Date();
