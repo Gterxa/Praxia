@@ -21,7 +21,7 @@
   function dia(d, largo) { return mayus(d.toLocaleDateString('es-PE', largo ? { weekday: 'long', day: 'numeric', month: 'long' } : { weekday: 'short', day: 'numeric', month: 'short' }).replace(/\./g, '')); }
   function hora(d) { return d.toLocaleTimeString('es-PE', { hour: 'numeric', minute: '2-digit' }); }
   function enviar(d) {
-    d.correo = persona.correo; if (cid) d.cid = cid;
+    // Quién es va en la cookie que dejó /api/contacto; acá solo viaja lo que eligió.
     return fetch('/api/agenda', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(d) });
   }
   var caja = el('div', 'ag'); caja.setAttribute('aria-live', 'polite');

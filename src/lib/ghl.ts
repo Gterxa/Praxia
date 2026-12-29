@@ -285,6 +285,8 @@ async function contactoDelLink(token: string, cid: string, correo: string, telef
     return null; // id inválido o borrado: sigue por correo y teléfono
   }
   if (!contact || contact.locationId !== LOCATION_ID || !contact.tags?.includes('ig-pidio-link')) return null;
+  // Un link reenviado: ese contacto ya es de otro correo. Sigue por correo y teléfono.
+  if (contact.email && contact.email.toLowerCase() !== correo.toLowerCase()) return null;
   const faltan = { ...(contact.email ? {} : { email: correo }), ...(contact.phone || !telefono ? {} : { phone: telefono }) };
   if (!Object.keys(faltan).length && !customFields.length) return cid;
   try {
@@ -631,25 +633,19 @@ export async function guardarContactoWeb(token: string, c: ContactoWeb): Promise
 /** Lo que eligió después de enviar la ficha de /contacto/ (POST /api/agenda). */
 export interface EleccionContacto {
   accion: 'agendar' | 'escribir';
-  correo: string;
-  cid?: string;
+  /** Sale del pase firmado que dio /api/contacto, nunca del navegador. */
+  contactId: string;
   /** Inicio del turno, tal como lo devolvió free-slots. Solo en «agendar». */
   turno?: string;
 }
 
 /**
  * Segundo paso de /contacto/: reservar el diagnóstico o pedir que le escriban.
- * El contacto ya lo creó guardarContactoWeb; acá solo se busca, nunca se crea.
+ * El contacto ya lo creó guardarContactoWeb.
  * Si el turno ya no está libre lanza ErrorGhl con estado 409.
  */
 export async function registrarEleccion(token: string, e: EleccionContacto): Promise<void> {
-  const buscar = async () =>
-    (e.cid ? await contactoDelLink(token, e.cid, e.correo, '', []) : null) ??
-    (await ghl<{ contact: { id: string } | null }>(token, 'GET', `/contacts/search/duplicate?${new URLSearchParams({ locationId: LOCATION_ID, email: e.correo })}`)).contact?.id ??
-    null;
-  // El contacto se creó hace segundos: el índice de búsqueda puede tardar un poco.
-  const contactId = (await buscar()) ?? (await reintentarBusqueda(buscar));
-  if (!contactId) throw new ErrorGhl('contacto no encontrado', 404);
+  const { contactId } = e;
 
   if (e.accion === 'escribir') {
     await ghl(token, 'POST', `/contacts/${contactId}/tags`, { tags: ['prefiere-que-le-escriban'] });
@@ -681,7 +677,7 @@ export async function registrarEleccion(token: string, e: EleccionContacto): Pro
     else if (!abiertas.length) {
       await ghl(token, 'POST', '/opportunities/', {
         locationId: LOCATION_ID, pipelineId: PIPELINE, pipelineStageId: ETAPA_AGENDADO, contactId,
-        name: `${e.correo} · contacto web`, status: 'open', source: 'web contacto',
+        name: 'Diagnóstico · contacto web', status: 'open', source: 'web contacto',
       });
     }
   } catch (x) {

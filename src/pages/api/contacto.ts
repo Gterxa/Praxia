@@ -22,6 +22,7 @@ import { getSecret } from 'astro:env/server';
 import { guardarContactoWeb, type ContactoWeb } from '../../lib/ghl';
 import { correoConfigurado, enviarCorreo } from '../../lib/correo/enviar';
 import { CORREO_EQUIPO, correoAvisoEquipo, correoBoletin, correoConfirmacion, hojaLibro, limpiarHoja } from '../../lib/correo/plantillas';
+import { COOKIE_PASE, DURACION_PASE, crearPase } from '../../lib/pase';
 import { libroConfigurado, marcarCopiaEnviada, registrarHoja } from '../../lib/libro';
 
 export const prerender = false;
@@ -211,8 +212,10 @@ export const POST: APIRoute = async (ctx) => {
   let enGhl = false;
   if (token) {
     try {
-      await guardarContactoWeb(token, contacto);
+      const { contactId } = await guardarContactoWeb(token, contacto);
       enGhl = true;
+      if (tipo === 'contacto')
+        ctx.cookies.set(COOKIE_PASE, crearPase(token, contactId), { path: '/api/agenda', httpOnly: true, secure: true, sameSite: 'strict', maxAge: DURACION_PASE });
     } catch (e) {
       // Sin datos de la persona en el log: solo el tipo y el error (método, ruta y estado).
       console.error('[api/contacto] ghl', tipo, e instanceof Error ? e.message : 'error');
