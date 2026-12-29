@@ -1,0 +1,53 @@
+# Publica cada mañana los artículos del blog que tocan ese día (programado/calendario.json).
+# No hace commits: pide a Vercel que vuelva a construir el sitio y, cuando salen, avisa a los buscadores (IndexNow).
+# Mientras el calendario diga "activo": false, termina en el primer paso sin hacer nada.
+name: Blog programado
+
+on:
+  schedule:
+    - cron: '0 11 * * *' # 6:00 a. m. en Lima
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: blog-programado
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            scripts
+            programado/calendario.json
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - id: hoy
+        run: echo "rutas=$(node scripts/publicar-programados.mjs --rutas-de-hoy)" >> "$GITHUB_OUTPUT"
+      - name: Pedir la construcción a Vercel
+        if: steps.hoy.outputs.rutas != ''
+        env:
+          HOOK: ${{ secrets.VERCEL_DEPLOY_HOOK }}
+        run: |
+          test -n "$HOOK" || { echo "::error::Falta el secreto VERCEL_DEPLOY_HOOK (ver programado/README.md)"; exit 1; }
+          curl --fail --silent --show-error --retry 3 -X POST "$HOOK" > /dev/null
+      - name: Esperar a que salgan y avisar a los buscadores
+        if: steps.hoy.outputs.rutas != ''
+        env:
+          RUTAS: ${{ steps.hoy.outputs.rutas }}
+        run: |
+          for ruta in $RUTAS; do
+            for intento in $(seq 1 40); do
+              codigo=$(curl -s -o /dev/null -w '%{http_code}' "https://www.trypraxia.tech$ruta")
+              [ "$codigo" = 200 ] && break
+              sleep 20
+            done
+            [ "$codigo" = 200 ] || { echo "::error::$ruta responde $codigo"; exit 1; }
+          done
+          node scripts/indexnow.mjs $RUTAS
