@@ -164,3 +164,12 @@ Solo el envío final mueve la oportunidad, y solo entre las 4 etapas del funnel:
 va más adelante (llamada hecha, cotización…), no la regresa. Los logs no llevan datos del lead.
 Pendiente: Cloudflare Turnstile o límite por IP si aparece spam. Los UTM se guardan en sessionStorage al entrar a
 /funnel (src/lib/origen.ts). Hay un campo trampa para bots y el endpoint rechaza otros orígenes.
+
+## DM directo por cuenta (ruta POST /api/dm-cuenta)
+
+GHL no deja filtrar un DM por la cuenta de Instagram que lo recibió. El workflow «IG - DM entrante
+praxia al funnel» quita la etiqueta `ig-dm-alvaro`, llama a esta ruta con `contactId` = `{{contact.id}}`
+(acción «Webhook», no «Custom webhook», que es de pago) y espera. La web lee `meta.ig.pageName` del
+último DM y, si fue a alvarosanchezai, pone la etiqueta. El If/Else manda el texto de Álvaro si está
+la etiqueta y el de Praxia si no: ante una falla sale el de Praxia. La integración «Funnel web»
+necesita además `conversations.readonly` y `conversations/message.readonly`.
