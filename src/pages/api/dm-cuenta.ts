@@ -8,25 +8,33 @@
  */
 import type { APIRoute } from 'astro';
 import { getSecret } from 'astro:env/server';
-import { etiquetarCuentaDelDm } from '../../lib/ghl';
+import { ErrorGhl, etiquetarCuentaDelDm } from '../../lib/ghl';
 
 export const prerender = false;
 
 const ID = /^[A-Za-z0-9]{15,30}$/;
 
-// Freno por instancia: 5 llamadas por contacto cada 10 minutos.
+// Freno por instancia cada 10 minutos. El general va primero: sin él, ids
+// inventados gastarían la cuota de la API de GHL.
 const VENTANA = 10 * 60_000;
 const vistos = new Map<string, number[]>();
-const pasaLimite = (clave: string) => {
+const pasaLimite = (clave: string, max: number) => {
   const ahora = Date.now();
   const marcas = (vistos.get(clave) ?? []).filter((t) => ahora - t < VENTANA);
-  if (marcas.length >= 5) return false;
+  if (marcas.length >= max) return false;
   if (vistos.size > 5000) vistos.clear();
   vistos.set(clave, [...marcas, ahora]);
   return true;
 };
 
-export const POST: APIRoute = async ({ request }) => {
+export const POST: APIRoute = async (ctx) => {
+  const { request } = ctx;
+  let ip = 'sin-ip';
+  try {
+    ip = request.headers.get('x-real-ip') || ctx.clientAddress || ip;
+  } catch {}
+  if (!pasaLimite(`ip:${ip}`, 40) || !pasaLimite('todos', 120)) return new Response(null, { status: 429 });
+
   const crudo = await request.text();
   // GHL manda la ficha entera del contacto además de los datos propios.
   if (crudo.length > 100_000) return new Response(null, { status: 413 });
@@ -38,7 +46,7 @@ export const POST: APIRoute = async ({ request }) => {
   }
   const id = b?.customData?.contactId ?? (b as { contactId?: unknown } | null)?.contactId ?? b?.contact_id;
   if (typeof id !== 'string' || !ID.test(id)) return new Response(null, { status: 400 });
-  if (!pasaLimite(id)) return new Response(null, { status: 429 });
+  if (!pasaLimite(id, 5)) return new Response(null, { status: 429 });
 
   if (import.meta.env.DEV) return new Response(null, { status: 204 });
   const token = getSecret('GHL_TOKEN');
@@ -48,6 +56,7 @@ export const POST: APIRoute = async ({ request }) => {
     return new Response(null, { status: 204 });
   } catch (e) {
     console.error('[api/dm-cuenta]', e instanceof Error ? e.message : 'error');
-    return new Response(null, { status: 502 });
+    // Solo el código de GHL (401, 404…), para saber qué falló sin abrir los logs.
+    return new Response(null, { status: 502, headers: e instanceof ErrorGhl ? { 'x-ghl': String(e.status) } : {} });
   }
 };
