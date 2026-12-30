@@ -684,3 +684,51 @@ export async function registrarEleccion(token: string, e: EleccionContacto): Pro
     console.error('[ghl] cita creada, falló el registro posterior:', x instanceof Error ? x.message : 'error');
   }
 }
+
+// La doc de conversaciones de HighLevel pide la versión v4.
+const VERSION_CONVERSACIONES = 'v4';
+/** Etiqueta que separa los DM en el workflow «IG - DM entrante praxia al funnel». */
+export const ETIQUETA_DM_ALVARO = 'ig-dm-alvaro';
+/** Solo cuenta un DM recién llegado: el endpoint es público. */
+const DM_RECIENTE = 15 * 60_000;
+
+interface MensajeGhl {
+  direction?: string;
+  dateAdded?: string;
+  messageType?: string;
+  meta?: { ig?: { pageId?: string; pageName?: string } };
+}
+
+/** Nombre de la cuenta de Instagram que recibió el último DM reciente, o null si no hay. */
+export function cuentaDelUltimoDm(mensajes: MensajeGhl[], ahora = Date.now()): string | null {
+  const ultimo = mensajes
+    .filter((m) => m.direction === 'inbound' && m.meta?.ig && !/comment/i.test(m.messageType ?? ''))
+    .map((m) => ({ cuenta: m.meta?.ig?.pageName ?? '', fecha: new Date(m.dateAdded ?? '').getTime() }))
+    .filter((m) => ahora - m.fecha < DM_RECIENTE)
+    .sort((a, b) => b.fecha - a.fecha)[0];
+  return ultimo?.cuenta.trim().replace(/^@/, '').toLowerCase() || null;
+}
+
+/**
+ * A qué cuenta de Instagram le escribieron. Los workflows de GHL no tienen ese
+ * filtro, pero cada mensaje lo trae en meta.ig. Si fue a @alvarosanchezai le
+ * pone la etiqueta y el workflow manda el texto de Álvaro; si no, se la quita y
+ * sale el de Praxia. Permisos: conversations.readonly y conversations/message.readonly.
+ */
+export async function etiquetarCuentaDelDm(token: string, contactId: string): Promise<'alvaro' | 'otra' | 'sin-dm'> {
+  const buscar = async (): Promise<string | null> => {
+    const q = new URLSearchParams({ locationId: LOCATION_ID, contactId });
+    const { conversations } = await ghl<{ conversations?: { id: string }[] }>(token, 'GET', `/conversations/search?${q}`, undefined, VERSION_CONVERSACIONES);
+    const mensajes: MensajeGhl[] = [];
+    for (const { id } of (conversations ?? []).slice(0, 3)) {
+      const r = await ghl<{ messages?: { messages?: MensajeGhl[] } }>(token, 'GET', `/conversations/${id}/messages?limit=20`, undefined, VERSION_CONVERSACIONES);
+      mensajes.push(...(r.messages?.messages ?? []));
+    }
+    return cuentaDelUltimoDm(mensajes);
+  };
+  const cuenta = (await buscar()) ?? (await reintentarBusqueda(buscar));
+  if (!cuenta) return 'sin-dm';
+  const alvaro = cuenta === 'alvarosanchezai';
+  await ghl(token, alvaro ? 'POST' : 'DELETE', `/contacts/${contactId}/tags`, { tags: [ETIQUETA_DM_ALVARO] });
+  return alvaro ? 'alvaro' : 'otra';
+}
