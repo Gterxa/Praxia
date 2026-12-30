@@ -167,9 +167,12 @@ Pendiente: Cloudflare Turnstile o límite por IP si aparece spam. Los UTM se gua
 
 ## DM directo por cuenta (ruta POST /api/dm-cuenta)
 
-GHL no deja filtrar un DM por la cuenta de Instagram que lo recibió. El workflow «IG - DM entrante
-praxia al funnel» quita la etiqueta `ig-dm-alvaro`, llama a esta ruta con `contactId` = `{{contact.id}}`
-(acción «Webhook», no «Custom webhook», que es de pago) y espera. La web lee `meta.ig.pageName` del
-último DM y, si fue a alvarosanchezai, pone la etiqueta. El If/Else manda el texto de Álvaro si está
-la etiqueta y el de Praxia si no: ante una falla sale el de Praxia. La integración «Funnel web»
-necesita además `conversations.readonly` y `conversations/message.readonly`.
+GHL no deja filtrar un DM por la cuenta de Instagram que lo recibió. Hay dos workflows con el mismo
+disparador: «IG - DM entrante praxia al funnel» (Praxia) e «IG - DM entrante (@alvarosanchezai)».
+Los dos llaman a esta ruta con `contactId` = `{{contact.id}}` (acción «Webhook», no «Custom webhook»,
+que es de pago), esperan 1 minuto y miran la etiqueta `ig-dm-alvaro`: con ella sigue solo el de
+Álvaro; sin ella, solo el de Praxia. La etiqueta la pone y la quita la web según `meta.ig.pageName`
+del último DM, no los workflows. Si la web falla, un contacto nuevo recibe el texto de Praxia.
+
+No juntarlos con «Add to workflow»: GHL exige que el mensaje con botones nazca de un disparador de DM.
+La integración «Funnel web» necesita además `conversations.readonly` y `conversations/message.readonly`.
